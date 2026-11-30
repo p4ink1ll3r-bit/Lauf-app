@@ -1,625 +1,874 @@
 # Änderungen auf Veranstalterseiten
 
-Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverändert · 12 neu im Bestand · 235 nicht abrufbar · 49 per robots.txt gesperrt
+Stand: 30.11.2026 12:03 · 3607 Seiten geprüft · 289 geändert · 3010 unverändert · 58 neu im Bestand · 199 nicht abrufbar · 51 per robots.txt gesperrt
 
 ## Geändert
 
-- **grosskarolinenfelder-nikolauslauf-2026** – https://www.karolauf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 27.11.2027, 2027
-  - weg: startplätze
-- **crossdogs-silvestertrail-2026** – https://crossdog.de/event/crossdogs-silvester-trail/
-  - neu: –
-  - weg: 31.12.2026, 2026, 09:00, 10:00, 10:15uhr, 10:20, 10:30uhr, 10:35, 10:55uhr, 11:00, 11:00uhr, 11:20uhr, 13:00uhr
+- **mountainman-nikolaus-trail-2026** – https://mountainman.de/trailrunning-events/hills/nikolaustrail-pommelsbrunn/  (nennt jetzt das Jahr des Laufs)
+  - neu: 6.30uhr
+  - weg: –
+- **silvesterlauf-munchen-2026, silvesterlauf-munchen-2027** – https://www.mrrc-muenchen.de/de/silvesterlauf/
+  - neu: 40euro
+  - weg: –
+- **crossdogs-silvestertrail-2026** – https://crossdog.de/event/crossdogs-silvester-trail/  (nennt jetzt das Jahr des Laufs)
+  - neu: 31.12.2026, 2026, 09:00, 10:00, 10:15uhr, 10:20, 10:30uhr, 10:35, 10:55uhr, 11:00, 11:00uhr, 11:20uhr, 13:00uhr
+  - weg: –
 - **silvesterlauf-gersthofen-2026** – https://silvester-lauf-gersthofen.de/ausschreibung/silvesterlauf/
+  - neu: 26.dezember, 30.dezember, 31.12., 31.dezember, €07, €09, €1, €11, €2, 2026, meldeschluss, nachmeldung, startplätze, 07:30, 09:00
+  - weg: –
+- **sparkassen-neujahrs-teamlauf-2027** – https://runandbike-team.de/neujahrsteamlauf/  (nennt jetzt das Jahr des Laufs)
+  - neu: 06.januar2027, 2025, 2027, 02:33, 05:49
+  - weg: –
+- **deggendorfer-halbmarathon-2027** – https://www.lv-deggendorf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.11.2026, 02.10.2026, 04.10.2026, 21.03., 21.03.2027, 21.10.2026, 30.05., 30.05.2027, 2026, 2027, 09.00uhr, 10:00, 11:17, 17:00uhr, 17:11
+  - weg: –
+- **marktlauf-rund-um-ruhstorf-2027, ruhstorfer-gelaendelauf-2027** – https://www.laruhstorf.de/veranstaltungen/  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.05.2027, 02.05.2027, 03.10.2027, 04.04.2027, 04.06.2027, 04.07.2027, 05.09.2027, 07.03.2027, 11.04.2027, 11.09.2027, 12.06.2027, 12.09.2027, 13.06.2027, 14.03.2027, 14.11.2027
+  - weg: 24.juli
+- **wendelsteiner-panoramalauf-2027** – https://tsv-wendelstein.de/panoramalauf  (nennt jetzt das Jahr des Laufs)
+  - neu: 18.04.2027, 26.04.2026, 2025, 2026, 2027
+  - weg: –
+- **djk-domlauf-passau-2027** – https://djk.domlauf.bistum-passau.de/
   - neu: –
-  - weg: 26.dezember, 30.dezember, 31.12., 31.dezember, €07, €09, €1, €11, €2, 2026, meldeschluss, nachmeldung, startplätze, 07:30, 09:00
-- **sparkassen-neujahrs-teamlauf-2027** – https://runandbike-team.de/neujahrsteamlauf/
-  - neu: –
-  - weg: 06.januar2027, 2025, 2027, 02:33, 05:49
-- **deggendorfer-halbmarathon-2027** – https://www.lv-deggendorf.de
-  - neu: –
-  - weg: 01.11.2026, 02.10.2026, 04.10.2026, 21.03., 21.03.2027, 21.10.2026, 30.05., 30.05.2027, 2026, 2027, 09.00uhr, 10:00, 11:17, 17:00uhr, 17:11
-- **wendelsteiner-panoramalauf-2027** – https://tsv-wendelstein.de/panoramalauf
-  - neu: –
-  - weg: 18.04.2027, 26.04.2026, 2025, 2026, 2027
-- **ultratrail-frankische-schweiz-2027** – https://www.ultratrail-fraenkische-schweiz.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 2.november2026
+  - weg: 27.11.2026, 27.november, 28.11.2026
 - **rogatemarktlauf-ergoldsbach-2027** – https://www.tsv-ergoldsbach.de
-  - neu: 12:26uhr, 12:50uhr, 13:26uhr, 14:52uhr, 15:16uhr
-  - weg: 2.august, 21.10.2026, 31.juli, 10:59uhr, 11:38uhr, 12:04uhr, 12:17uhr, 13:08uhr, 13:59uhr, 14:33uhr, 18:00uhr
+  - neu: 15:40uhr, 16:16uhr, 17:50uhr, 18:20uhr, 18:50uhr
+  - weg: 18.oktober, 10:00uhr, 14:00uhr, 15:58uhr, 17:16uhr, 18:08uhr, 18:47uhr
+- **maincityrun-2027** – https://laufen-triathlon.de/maincityrun/  (nennt jetzt das Jahr des Laufs)
+  - neu: 14:55
+  - weg: 57:16
 - **eggenfeldener-stadtlauf-2027** – https://www.eggenfelden.de/
-  - neu: –
-  - weg: 01.12.2026, 05.12.2026, 18.12.2026, 20.dezember2026, 27.11.2026, 31.12.2026, 2026, meldeschluss, nachmeldung, 08:00, 12:00uhr, 14:00, 15:30uhr, 16:00uhr, 18:00uhr
+  - neu: 05.12.2026, 18.12.2026, 20.dezember2026, 31.12.2026, 2026, meldeschluss, nachmeldung, 08:00, 12:00uhr, 14:00, 16:00uhr, 18:00uhr, 18:30uhr, 19:00uhr
+  - weg: –
 - **hardy-s-stadtlauf-furstenfeldbruck-2027** – https://www.hardys-fitness.de
-  - neu: –
-  - weg: 02.oktober2026
-- **waldershofer-stadtlauf-2027** – https://www.waldershof.de/event/waldershofer-stadtlauf-2025/
-  - neu: 5.dezember2026, 6.dezember2026
+  - neu: 02.oktober2026
   - weg: –
-- **brauereienlauf-frankische-toskana-2027** – https://brauereienlauf.de/
-  - neu: –
-  - weg: 01.12.2026, 18.09.2027, 2025, 2026, 2027, 2028
+- **brauereienlauf-frankische-toskana-2027** – https://brauereienlauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 18.09.2027, 2025, 2026, 2027, 2028
+  - weg: –
 - **chiemgau-trail-run-2027** – https://chiemgau-trail-run.de/
-  - neu: –
-  - weg: 16.oktober2026, 24.oktober2026, 2026, nachmeldung
+  - neu: 16.oktober2026, 24.oktober2026, 2026, nachmeldung
+  - weg: –
 - **omv-halbmarathon-altoetting-2027** – https://www.halbmarathon.de/
+  - neu: 20.09.2026, 20.september2026, 2026, 1:01, 1:08, 1:30, 1:45, 2:00, 2:15, 2:30
+  - weg: –
+- **maisels-funrun-bayreuth-2027** – https://www.maisels-funrun.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 13.januar2027, ausgebucht, startplätze
+  - weg: 11.11., anmeldung ab
+- **muppberg-trailrun-2027** – https://gotrail.run/de/termine/muppberg-trail
+  - neu: 09.mai2027, 17.mai2026
+  - weg: –
+- **goldbacher-winter-crosslaufserie-2026, goldbacher-winter-crosslaufserie-3-lauf-2027, goldbacher-winter-crosslaufserie-2-lauf-2027, goldbacher-winter-crosslaufserie-2027, goldbacher-winter-crosslaufserie-2-lauf-2026, goldbacher-winter-crosslaufserie-3-lauf-2026, goldbacher-winter-crosslaufserie-4-lauf-2026, goldbacher-winter-crosslaufserie-4-lauf-2027, goldbacher-winter-crosslaufserie-5-lauf-2026, goldbacher-winter-crosslaufserie-5-lauf-2027, goldbacher-winter-crosslaufserie-6-lauf-2026, goldbacher-winter-crosslaufserie-6-lauf-2027, goldbacher-winter-crosslaufserie-7-lauf-2027, goldbacher-winter-crosslaufserie-8-lauf-2027, goldbacher-winter-crosslaufserie-9-lauf-2027** – https://www.tv-goldbach.de/wintercross/content/mainstart.php  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 20.09.2026, 20.september2026, 2026, 1:01, 1:08, 1:30, 1:45, 2:00, 2:15, 2:30
-- **mainauenlauf-bayreuth-2027** – https://www.mainauenlauf.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.12.2026, 10:00uhr
-  - weg: 01.01., 01.01.2027, 12:00uhr
+  - weg: 26.11.2026
+- **riedlinger-misselauf-2026** – https://www.tsv-riedlingen.com/  (nennt jetzt das Jahr des Laufs)
+  - neu: 22.november
+  - weg: 12.august2026, 30:33, 30:54
 - **bibersfelder-herbstlauf-2026, bibersfelder-herbstlauf-2027, vellberger-volkslauf-2027** – https://stadtwerke-hall.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 22:00uhr
-  - weg: 23:00uhr
+  - neu: 17:30uhr
+  - weg: 09:00, 21:00uhr
 - **spiegelberger-raeuberweglauf-2026** – https://ultras.prospectum.com/events/2026_06_raeuberweglauf/  (nennt jetzt das Jahr des Laufs)
-  - neu: 5.12.
+  - neu: 6.12.
   - weg: –
-- **gruental-winterultra-2026, gruental-winterultra-2027, gruentalultra-2027** – https://neckarlauf.com  (nennt jetzt das Jahr des Laufs)
-  - neu: 13.03.2027, 20.02.2027
+- **weinsberger-weibertreulauf-2027** – https://www.tsv-weinsberg.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 23.11.2026
+- **freiburg-trailrun-2027** – https://freiburg-trailrun.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 2028
   - weg: –
-- **forchheimer-silvesterlauf-2026, forchheimer-silvesterlauf-2027** – https://www.sportfreunde-forchheim.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 14:25
-  - weg: 23.10.2026, 09:34
-- **soprema-neckar-run-mannheim-2027** – https://www.soprema-triathlon-team.de/soprema-neckar-run
+- **soprema-neckar-run-mannheim-2027** – https://www.soprema-triathlon-team.de/soprema-neckar-run  (nennt jetzt das Jahr des Laufs)
+  - neu: 13.07.2026, 18.04., 18.april2027, 20.07.2026, 27.07.2026, 2025, 2026, 2027, 02:00, 45:05
+  - weg: –
+- **badische-meile-2027** – https://badischemeile.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 14.märz2027
+  - weg: 21.märz2027
+- **holzgerlinger-waldtrail-2027** – https://spvgg-holzgerlingen-lauftreff.de/waldtrail  (nennt jetzt das Jahr des Laufs)
+  - neu: 05.06.2027, 05.12.2026, 06.12.2026, 29.05., 30.12.2026, 31.12.2026, 2025, 2026, 2027, 10:00uhr, 11.30uhr, 14:00uhr, 15:00uhr, 16:00uhr, 17:00uhr
+  - weg: –
+- **winterlaufserie-djk-goeppingen-2-lauf-2027, winterlaufserie-djk-goeppingen-3-lauf-2027, winterlaufserie-djk-goeppingen-1-lauf-2026** – http://www.djk-winterlaufserie.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12.12.2026, 2026
+  - weg: –
+- **kandel-berglauf-2027** – https://kandelberglauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 08.mai2027, 2026, 2027
+  - weg: –
+- **feuerbacher-volkslauf-rund-um-die-mammutbaeume-2027** – https://www.tffeuerbach.de/volkslauf.html  (nennt jetzt das Jahr des Laufs)
+  - neu: 08.mai2027, 2027
+  - weg: 09.mai2026
+- **himmelfahrtslauf-woessingen-2027** – https://www.tv-w.de
   - neu: –
-  - weg: 13.07.2026, 18.04., 18.april2027, 20.07.2026, 27.07.2026, 2025, 2026, 2027, 02:00, 45:05
-- **holzgerlinger-waldtrail-2027** – https://spvgg-holzgerlingen-lauftreff.de/waldtrail
-  - neu: –
-  - weg: 05.06.2027, 05.12.2026, 06.12.2026, 29.05., 30.12.2026, 31.12.2026, 2025, 2026, 2027, 10:00uhr, 11.30uhr, 14:00uhr, 15:00uhr, 16:00uhr, 17:00uhr
-- **winterlaufserie-djk-goeppingen-2-lauf-2027, winterlaufserie-djk-goeppingen-3-lauf-2027, winterlaufserie-djk-goeppingen-1-lauf-2026** – http://www.djk-winterlaufserie.de/
-  - neu: –
-  - weg: 12.12.2026, 2026
-- **kandel-berglauf-2027** – https://kandelberglauf.de
-  - neu: –
-  - weg: 08.mai2027, 2026, 2027
-- **feuerwehrlauf-bad-mergentheim-loeffelstelzen-2027** – http://www.ffw-loeffelstelzen.de/
-  - neu: –
-  - weg: 06.juli, 06.juli2025, 08.juni2025, 1.januar2024, 14.06.2026, 14.juni2026, 15.januar2025, 18.07.2025, 19.07., 19.juli2026, 20.07.2025, 24.04.2026, 29.märz, 29.märz2025, 31.mai2027
+  - weg: 8.oktober2026
+- **feuerwehrlauf-bad-mergentheim-loeffelstelzen-2027** – http://www.ffw-loeffelstelzen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 06.juli, 06.juli2025, 08.juni2025, 1.januar2024, 14.06.2026, 14.juni2026, 15.januar2025, 18.07.2025, 19.07., 19.juli2026, 20.07.2025, 24.04.2026, 29.märz, 29.märz2025, 31.mai2027
+  - weg: –
 - **esslinger-zeitung-lauf-2027** – https://www.esslinger-zeitung.de/sport/ez-lauf/infos-und-anmeldung
-  - neu: 3.dezember, 33:25
-  - weg: 1.dezember
-- **metzinger-ermstal-marathon-2027** – http://www.ermstal-marathon.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 10:30uhr, 11:30uhr
-  - weg: –
+  - neu: 12.dezember, 29:35, 30:28, 30:34, 32:30
+  - weg: 3.dezember, 2027, 28:31, 33:25
 - **mannheimer-frauenlauf-2027** – https://www.mannheimer-frauenlauf.de/
-  - neu: –
-  - weg: 14.juli2017, 23.07.2026, 23.juli2026, 2025, 2026, 00:21, 00:22, 02:00, 18:30, 22:00, 30:00, 36:12
-- **tuebinger-erbe-lauf-2027** – https://tuebinger-erbe-lauf.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 8.september2027
+  - neu: 14.juli2017, 23.07.2026, 23.juli2026, 2025, 2026, 00:21, 00:22, 02:00, 18:30, 22:00, 30:00, 36:12
+  - weg: –
+- **baedleslauf-stuttgart-zuffenhausen-2027** – https://www.ssv-zuffenhausen.de/veranstaltungen/
+  - neu: 14:00, 17:00uhr, 20:00uhr
   - weg: –
 - **durlacher-turmberglauf-2027** – https://tsdurlach.de
-  - neu: 05.12.2026, 06.12.2026, 10:00, 10:30, 11:00, 12:00, 13:25, 14:55, 16:15, 17:10, 17:15, 18:40
-  - weg: 12:30, 13:30, 14:30, 20:00, 21:30
-- **biberacher-geniesserlauf-2027** – https://biberacher-geniesserlauf.de
+  - neu: 11:45, 13:15
+  - weg: 16:15, 17:15
+- **lossburger-waldlauf-2027** – https://www.skiclub-lossburg.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 17.oktober, 18.oktober, 15eur, 20eur, 28eur, 33eur, 36eur, 41eur, 9eur, anmeldeschluss, meldeschluss, nachmeldung, startplätze, 10:15uhr, 11:00uhr
+  - weg: 11.oktober2026
 - **gaensebratenvernichtungslauf-wiesbaden-2026, gaensebratenvernichtungslauf-wiesbaden-2027** – http://www.lcolympia.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 18:15, 20:15, 6:00
-  - weg: 19:30, 9:00
+  - neu: 26.12.2026, 11.00uhr, 18:30, 19:15
+  - weg: 10:00, 17:00, 18:15
 - **50km-ultramarathon-des-rlt-rodgau-2027** – https://ultra.rlt-rodgau.de/
-  - neu: –
-  - weg: 1.januar2025, 1.september2026, 2.februar2025, 2.januar2026, 2.märz2026, 24.dezember2025, 25.01.2025, 28.februar2026, 30.januar2026, 31.01.2026, 6.februar2025, 6.juli2025, 2025, 2026, 2027
-- **wallernhaeuser-wintercross-nidda-wallernhausen-2027, wallernhaeuser-dorflauf-nidda-wallernhausen-2027** – http://www.llt-wallernhausen.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 19.02.2027, 20.06.2027, 20.juni2027, 21.02.2027, 21.februar2027, 2027, nachmeldung
+  - neu: 1.januar2025, 1.september2026, 2.februar2025, 2.januar2026, 2.märz2026, 24.dezember2025, 25.01.2025, 28.februar2026, 30.januar2026, 31.01.2026, 6.februar2025, 6.juli2025, 2025, 2026, 2027
   - weg: –
+- **buedingen-cross-2027** – https://laufprojektbuedingen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 09.12.2026
+  - weg: 08:45, 09:45uhr, 12:30, 13:00, 14:00, 8:45, 9:00, 9:15
+- **idsteiner-stadtlauf-2027** – http://www.tv1844idstein.de/
+  - neu: –
+  - weg: 28.oktober2026
 - **schwanheimer-pfingstlauf-frankfurt-schwanheim-2027** – http://www.schwanheimer-pfingstlauf.de/
-  - neu: –
-  - weg: 21.mai2026, 22.mai, 23.mai, 23.mai2026, 10,00euro, 14,00euro, 15,00euro, 17,00euro, 4,00euro, 5,00euro, 8,00euro, 9,00euro, 2026, abgesagt, nachmeldung
+  - neu: 21.mai2026, 22.mai, 23.mai, 23.mai2026, 10,00euro, 14,00euro, 15,00euro, 17,00euro, 4,00euro, 5,00euro, 8,00euro, 9,00euro, 2026, abgesagt, nachmeldung
+  - weg: –
 - **stockheimer-dorflauf-glauburg-2027** – http://tsv-stockheim.info/
+  - neu: 06.11., 06.november2026, 2026
+  - weg: –
+- **michelsberger-dorflauf-schwalmstadt-2027** – http://www.tuspo-michelsberg.de
+  - neu: 27.11.2026, 28.11.2026
+  - weg: 14.11.2026, 15.11.2026, 7.11.2026, 0:10
+- **leihgesterner-volkslauf-linden-2027** – https://www.tsg-leihgestern.de/
+  - neu: 19:30, 20:00
+  - weg: 14:30, 15:00
+- **himmelsleiterlauf-darmstadt-2027** – http://www.tg07-eberstadt.de
   - neu: –
-  - weg: 06.11., 06.november2026, 2026
+  - weg: 01.01.2024
+- **brueder-grimm-lauf-hanau-2027** – https://www.mkk.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 13.november
 - **taunussteiner-waldlauf-30-7-2027** – https://www.tvhahn.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 11:00, 12:30, 17:00, 20:00
-  - weg: 10:00, 10:15, 11:45, 13:00
-- **darmstaedter-stadtlauf-2027** – https://darmstadt-laeuft.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 23.06.2027
-  - weg: 24.06.2026
+  - neu: 10:15, 11:15, 14:00, 15:00, 15:30, 16:00, 17:15, 17:30, 18:15, 18:30, 19:00, 19:15, 19:30, 20:30
+  - weg: 11:00, 12:30, 20:00
+- **taunus-trailrun-selters-eisenbach-2027** – https://vlg-eisenbach.de/
+  - neu: –
+  - weg: 01.11.2026
 - **altstadtlauf-auf-der-goldspur-2027** – http://www.tsv-korbach.de/
-  - neu: –
-  - weg: 12.november2026, 20.november2026, 25.november2026, 2026, 12.00uhr, 18.00uhr
-- **guettersbacher-volkslauf-mossautal-2027** – http://www.sc-guettersbach.de/
-  - neu: –
-  - weg: 16.september2026, 20.september2026
+  - neu: 12.november2026, 20.november2026, 25.november2026, 2026, 12.00uhr, 18.00uhr
+  - weg: –
 - **kurparklauf-bad-homburg-v-d-hoehe-2027** – https://www.bad-homburg.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 14:30uhr, 16:00uhr, 17:00uhr
-  - weg: 13:00uhr
+  - neu: 09:00uhr, 11:00uhr, 12:45uhr, 18:00uhr
+  - weg: 19.november, 28.november, 12:00uhr, 14:30uhr, 15:00uhr
 - **ortsstrassenlauf-voehl-marienhagen-2027** – https://www.tv-marienhagen.de/
+  - neu: 10.dezember, 27.april1873, 3.dezember, 11:00uhr, 14:00uhr
+  - weg: 14:30uhr
+- **tg-biblis-silvesterlauf-2026** – https://www.tg-biblis.de/lauftreff
   - neu: –
-  - weg: 14.11., 13:30uhr
-- **heineparklauf-2027, froebellauf-2027** – https://www.laufclub-rudolstadt.de/  (nennt jetzt das Jahr des Laufs)
+  - weg: 14:00uhr
+- **heiligabend-lauf-thueringer-wald-2026, heiligabend-lauf-schmiedefeld-2027** – https://www.rennsteiglauf.de/laufkalender/heiligabend-lauf/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12:36
+  - weg: 11:31
+- **silvesterlauf-waldeck-2026** – http://bw-buergel.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 9:30uhr
+  - weg: 05.11.2026, 42:30
+- **dittrichshuetter-neujahrslauf-2027** – https://lac-rudolstadt.de/
+  - neu: 14.november
+  - weg: 1.oktober2025, 2025
 - **arnstaedter-citylauf-2027** – http://www.lsvlokarnstadt.de/
-  - neu: –
-  - weg: 17:00, 17:30, 18:30uhr, 19:00uhr
+  - neu: 17:00, 17:30, 18:30uhr, 19:00uhr
+  - weg: –
+- **gutsmuths-rennsteiglauf-2027, schneekopflauf-2027** – http://www.rennsteiglauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 12:42
+  - weg: 11:12
+- **schwarzatallauf-2027** – http://www.tsv-bad-blankenburg.de/
+  - neu: 17:00, 18:00, 18:30
+  - weg: –
 - **vogelberglauf-bleicherode-2027** – http://www.bleicherode.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 03.12.2026, 19:00
-  - weg: 22:00
+  - neu: 05.12.2026, 06.12.2026
+  - weg: 14:00, 20:00
+- **muehlhaeuser-altstadtlauf-2027** – http://www.muehlhausen.de/
+  - neu: 13.dezember2026, 28.november, 31.dezember2026, 9.dezember
+  - weg: 10.11.2026, 17.11.2026, 9.november
+- **s-run-sparkassenlauf-rund-um-das-duenkreuz-2027** – https://www.sgb07.de/
+  - neu: 02.12., 03.12., 04.12., 05.12., 07.12., 13.12.
+  - weg: 23.11., 24.11., 25.11., 26.11., 27.11., 28.11., 16:30, 17:30, 18:00
+- **holzlandlauf-2027** – https://holzlandlauf.info/  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.04.2027, 09.09.2027, 10.09.2027, 11.09., 11.september2027, 2027
+  - weg: 01.04.2026, 10.09.2026, 11.09.2026, 12.09., 12.september2026
 - **treffurter-stadtlauf-2027** – https://treffurt.de/
-  - neu: 01.12.2026, 16:00, 16:30, 17:30uhr, 20:00uhr
-  - weg: 14:30uhr, 15:30uhr
+  - neu: 05.12.2026, 06.12.2026, 09:00, 17.00uhr, 17:00uhr
+  - weg: 15:00uhr, 16:00, 20:00uhr
 - **steiger-honig-lauf-2027** – http://www.ltv-erfurt.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 10.07., 31.10., 10:00, 11:00, 12:00, 13:00, 8:00
+  - neu: 03.07., 10.07., 17.08., 26.10., 30.03., 15:00, 16:00, 17:00, 18:00, 18:30, 19:00, 19:30, 20:00, 20:30, 22:00
+  - weg: –
+- **crosslauf-im-weissiger-wald-2026** – https://www.leichtathletik-dresden.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 6.12.2026, 2027
+  - weg: 05.06.2026, 11.09., 27.08.2026
 - **braunsteichlauf-weisswasser-2026** – https://laufbewegung-wsw.de/braunsteichlauf-weisswasser/  (nennt jetzt das Jahr des Laufs)
-  - neu: 3.dezember2026, 11:32, 15:57, 7:41
-  - weg: 11:34, 15:58, 7:40
+  - neu: 4.dezember2026, 12:43, 7:43
+  - weg: 11:32, 7:41
 - **adventslauf-dohna-2026, adventslauf-dohna-2027** – https://www.msv-meusegast.de/veranstaltungen/adventslauf/  (nennt jetzt das Jahr des Laufs)
-  - neu: startplätze
+  - neu: 02.12.2026, meldeschluss, 12.00uhr
   - weg: –
-- **duebener-silvesterlauf-2026** – https://sv-bad-dueben.de/  (nennt jetzt das Jahr des Laufs)
+- **leipzig-marathon-2027** – http://www.leipzigmarathon.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 16:00
-- **citylauf-dresden-2027** – http://www.citylauf-dresden.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 3.dezember
-  - weg: 5.november
-- **altenbacher-lauf-2027** – https://eichberg-ev.de
-  - neu: 12.dezember2026, 4.dezember2026, 6.dezember2026
-  - weg: –
-- **oelsnitzer-lauftag-2027** – http://www.lc-oelsnitz.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 20.juni2027, 2027
-  - weg: –
-- **vsb-dresdner-nachtlauf-2027** – http://www.dresdner-nachtlauf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 3.dezember
-  - weg: 5.november
-- **geithainer-herbstlauf-2027** – http://laufen-in-geithain.de/
+  - weg: 27.11., 27.november
+- **zwickauer-sparkassen-stadtlauf-2027** – https://www.zwickau.de/de/index.php
   - neu: –
-  - weg: 05.09.2027, 5.september2027, 2025, 2026, 2027
+  - weg: 26.11.2026, 27.11.2026
+- **rammenauer-fichte-lauf-2027** – https://www.rammenau.de/index.php
+  - neu: 11:00uhr, 18:30uhr, 19:00uhr, 22:00uhr
+  - weg: 14:00uhr, 15:30uhr, 17:30uhr
+- **staedtelauf-plauen-hof-2027** – https://ksb-vogtland.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 05.november2026, 27.oktober, 10:00, 19:45uhr
+- **geithainer-herbstlauf-2027** – http://laufen-in-geithain.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 05.09.2027, 5.september2027, 2025, 2026, 2027
+  - weg: –
 - **herbstcrosslauf-2027** – https://ssv1863sayda.de
-  - neu: 20.12.2026
-  - weg: 15:00, 21:00
-- **duebener-heidelauf-2027** – http://www.sv-bad-dueben.de/
   - neu: –
-  - weg: 16:00
+  - weg: 06.09.2026, 07.september2026
 - **einsiedler-herbstcrosslauf-2027** – http://www.skiverein-einsiedel.de
-  - neu: 14.03.2023, 15.06.2017, 17.09.2015, 27.08.2023
-  - weg: 19.06.2024, 20.08.2024, 23.02.2013
+  - neu: 13.03.2019, 14.02.2025, 16.01.2016, 29.08.2022
+  - weg: 14.03.2023, 15.06.2017, 17.09.2015, 27.08.2023
 - **weller-neujahrslauf-in-salzwedel-2027** – http://www.sve-salzwedel.de
-  - neu: –
-  - weg: 17:00, 18:30uhr
-- **einetallauf-aschersleben-2027** – http://www.einetallauf.de/
-  - neu: –
-  - weg: 18.april2027, 2026, 2027, 08:00uhr, 09:15uhr, 09:30uhr, 09:40uhr, 09:55uhr, 10:00uhr, 10:15uhr, 11:00uhr, 14:00uhr, 8.00uhr
+  - neu: 17:00, 18:30uhr
+  - weg: –
+- **lauf-in-den-fruehling-zerbst-2027** – http://www.tsv-rot-weiss-zerbst.de/
+  - neu: 14:15uhr
+  - weg: 10.11.2026, 12:23uhr
+- **einetallauf-aschersleben-2027** – http://www.einetallauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 18.april2027, 2026, 2027, 08:00uhr, 09:15uhr, 09:30uhr, 09:40uhr, 09:55uhr, 10:00uhr, 10:15uhr, 11:00uhr, 14:00uhr, 8.00uhr
+  - weg: –
 - **altstadtlauf-halberstadt-2027** – http://altstadtlauf-halberstadt.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 10:33
-  - weg: 10:36
+  - neu: 11:44
+  - weg: 10:33
 - **weinathlon-2027** – https://www.sport-im-geiseltal.de/
-  - neu: –
-  - weg: 09:00, 10:00, 11:00, 12:00, 13:00, 15:00, 16:00, 16:30, 17:15, 17:30, 18:00, 18:30, 19:00, 19:30, 20:30
+  - neu: 09:00, 10:00, 11:00, 12:00, 13:00, 15:00, 16:00, 16:30, 17:15, 17:30, 18:00, 18:30, 19:00, 19:30, 20:30
+  - weg: –
 - **globus-theissen-lauf-2027** – https://www.la-club-theissen.de/
+  - neu: 2025, 2026
+  - weg: –
+- **zerbster-heimat-und-schuetzenfestlauf-2027** – https://tsv-rot-weiss-zerbst.de/
+  - neu: 14:15uhr
+  - weg: 10.11.2026, 12:23uhr
+- **arendsee-event-2027, fleesenseelauf-2027** – http://www.kersten-friedrich-events.com/  (nennt jetzt das Jahr des Laufs)
+  - neu: 06.dezember, 14:00uhr
+  - weg: –
+- **nikolauslauf-finsterwalde-2026** – http://www.neptun08-finsterwalde.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 21.november2026
+  - weg: –
+- **silvesterlauf-brandenburg-an-der-havel-2026, beetzseelauf-2027** – http://www.vfl-brandenburg.de  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 2025, 2026
-- **sportmeilen-run-rosstal-2027** – https://gotrail.run/de/termine/sportmeilen-run-rosstal
-  - neu: ausverkauft
-  - weg: –
-- **meyenburger-2-laender-lauf-2027** – https://prignitz-cup.de/
-  - neu: 2027
-  - weg: –
+  - weg: 28.november2026
 - **paradieslauf-belzig-dippmannsdorf-2027** – http://www.dippmannsdorf.de
-  - neu: –
-  - weg: 2026
-- **waldesruher-fruehlingslauf-2027, waldesruher-herbstlauf-2027** – https://www.bwmw.club/
-  - neu: –
-  - weg: 01.04.2024, 01.07.2026, 21.august2026, 21.september2026, 24.08.2026, 27.september2026, 3.oktober, 30.01.2024, 30.oktober2026, 4.oktober2026, 5.september2026, 9.november2026, 000eur, 2025, 2026
-- **kremmen-laeuft-2027** – https://www.kremmen.de/
-  - neu: 11:00uhr, 12:00uhr, 18:00uhr
+  - neu: 2026
   - weg: –
-- **badekappenlauf-2027, ostsee-sparkassen-halbmarathon-2027** – https://ostsee-sportspiele.de/
-  - neu: –
-  - weg: 13.juni2027, 14.juni2026, 2026, 2027
-- **lauf-um-den-senftenberger-see-2027** – http://www.lscgrosskoschen.de
-  - neu: –
-  - weg: 13.06.2026, 18.06.2016, 18.06.2027, 19.06.2027, €10, €3,2, €5,4, 2026, 2027, nachmeldung, 08:50uhr, 09:00uhr, 10:00uhr, 14:00uhr, 17:59uhr
-- **heidelauf-dallgow-2027** – https://sportverein-dallgow.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 14:00uhr, 20:00uhr
+- **waldesruher-fruehlingslauf-2027, waldesruher-herbstlauf-2027** – https://www.bwmw.club/
+  - neu: 01.04.2024, 01.07.2026, 21.august2026, 21.september2026, 24.08.2026, 27.september2026, 3.oktober, 30.01.2024, 30.oktober2026, 4.oktober2026, 5.september2026, 9.november2026, 000eur, 2025, 2026
+  - weg: –
+- **kremmen-laeuft-2027** – https://www.kremmen.de/
+  - neu: 19:00uhr, 20:00uhr
+  - weg: 11:00uhr, 18:00uhr
+- **wurzelwerk-backyard-ultra-2027** – https://running.life/de/termine/wurzelwerk-backyard-ultra
+  - neu: 07.05.2027, startplätze
+  - weg: –
+- **badekappenlauf-2027, ostsee-sparkassen-halbmarathon-2027** – https://ostsee-sportspiele.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 13.juni2027, 14.juni2026, 2026, 2027
+  - weg: –
+- **lauf-um-den-senftenberger-see-2027** – http://www.lscgrosskoschen.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 13.06.2026, 18.06.2016, 18.06.2027, 19.06.2027, €10, €3,2, €5,4, 2026, 2027, nachmeldung, 08:50uhr, 09:00uhr, 10:00uhr, 14:00uhr, 17:59uhr
+  - weg: –
+- **schwedter-stadtlauf-2027** – https://www.schwedt.eu/
+  - neu: 23.april2026, 7.november2026
+  - weg: 5.dezember2026
 - **jahn-gedenklauf-lanz-2027** – https://kreissportbund-prignitz.de/
+  - neu: 01.10., 12.dezember2026, 12.november, 12.november2026, 13.dezember2026, 13.oktober2026, 14.september2026, 15.oktober2026, 16.oktober, 16.oktober2026, 16.september2026, 17.september2026, 24.november2026, 25.september2026, 27.november2026
+  - weg: –
+- **scholle-natur-marathon-2027** – https://www.vfl-brandenburg.de/
   - neu: –
-  - weg: 01.10., 12.dezember2026, 12.november, 12.november2026, 13.dezember2026, 13.oktober2026, 14.september2026, 15.oktober2026, 16.oktober, 16.oktober2026, 16.september2026, 17.september2026, 24.november2026, 25.september2026, 27.november2026
-- **kolberger-berglauf-2027** – http://heimatvereinkolberg.de
-  - neu: 13:00
-  - weg: 18:00, 22:00
+  - weg: 28.november2026
 - **lauf-im-britzer-garten-2027** – https://www.nsf-la.de/
-  - neu: –
-  - weg: 01.01.2026, 01.03.2026, 07.11.2025, 1.januar2026, 1.märz, 11.mai2025, 12.05.2025, 13.september, 13.september2025, 17.09.2025, 17.11.2025, 22.03.2025, 2025, 2026
+  - neu: 01.01.2026, 01.03.2026, 07.11.2025, 1.januar2026, 1.märz, 11.mai2025, 12.05.2025, 13.september, 13.september2025, 17.09.2025, 17.11.2025, 22.03.2025, 2025, 2026
+  - weg: –
 - **generalprobe-55-km-2027** – https://lgmauerweg.de/generalprobe/
-  - neu: –
-  - weg: 23.mai, 24.mai, 24.mai2026, 26.juli, 2025, 2026
+  - neu: 23.mai, 24.mai, 24.mai2026, 26.juli, 2025, 2026
+  - weg: –
 - **run-of-spirit-2027** – http://www.run-of-spirit.de/
-  - neu: –
-  - weg: 13.mai2026, 22.05.2026, 22.mai2026, 25.mai, 25.mai2026, 29.märz2026, 11euro, 12euro, 14euro, 16euro, 20euro, 2euro, 3euro, 4euro, 5euro
+  - neu: 13.mai2026, 22.05.2026, 22.mai2026, 25.mai, 25.mai2026, 29.märz2026, 11euro, 12euro, 14euro, 16euro, 20euro, 2euro, 3euro, 4euro, 5euro
+  - weg: –
 - **steglitzer-volkslauf-2027, volks-crosslauf-des-tusli-2027** – https://tusli.de/
-  - neu: 27.11.
-  - weg: 04.november2026, 28.oktober2026
+  - neu: –
+  - weg: 1.november2026
 - **heinersdorfer-viertelmarathon-2027** – https://zukunftswerkstatt-heinersdorf.de/
   - neu: –
-  - weg: 14:00, 15:30, 15:30uhr, 17:00uhr
+  - weg: 15:00, 18:00uhr
 - **freundschaftslauf-der-llg-wustweiler-2026, illinger-city-lauf-2027, freundschaftslauf-der-llg-wustweiler-2027** – http://www.llgwustweiler.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 07.04.2019, 08.03.2014, 13.11.2022, 19.06.2016, 24.11.2026, 27.09.2020, 31.08.2024
-  - weg: 06.09.2018, 12.04.2026, 13.01., 17.02.2024, 19.05.2017, 22.11.2026, 25.05.2019, 26.10.2014
-- **int-martinslauf-2026, int-martinslauf-2027** – https://www.tv-losheim.de/
-  - neu: –
-  - weg: 02.03.2024, 04.02., 06.06.2024, 08.06.2024, 1.mai, 1.mai2020, 10.06.2026, 10.11.2024, 10.juni, 10.märz2023, 11.09.2022, 11.april2020, 11.november2022, 11.september2022, 12.10.
-- **advent-lauf-saarbruecken-2026, advent-lauf-saarbruecken-2027** – http://www.saar05-leichtathletik.de/
-  - neu: –
-  - weg: 14.11.2026, 17.oktober2026, 18.11., 18.november2026, 20.september, 24.september2026, 25.november2026, 4.november2026, 2026, 2027, 17:00, 1:19, 8:00
-- **internationaler-sparverein-silvesterlauf-saarbruecken-2026** – http://www.lsg-sb-sulzbachtal.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 15.11.2026, 21.11.2026, 8.11.2026, 2027, 11:57, 12:49, 13:32, 14:35, 18:00, 19:06, 19:31, 20:26, 22:09, 22:58, 23:37
-  - weg: 05.09.2026, 19.09.2026, 27.09.2026, 17:49, 18:03, 1:06, 51:55
+  - neu: 08.02.2016, 16.06.2019, 16.12.2017, 18.10.2014, 19.06.2021, 27.04.2025, 2025
+  - weg: 07.04.2019, 08.03.2014, 13.11.2022, 19.06.2016, 27.09.2020, 31.08.2024
+- **int-martinslauf-2026, int-martinslauf-2027** – https://www.tv-losheim.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 02.03.2024, 04.02., 06.06.2024, 08.06.2024, 1.mai, 1.mai2020, 10.06.2026, 10.11.2024, 10.juni, 10.märz2023, 11.09.2022, 11.april2020, 11.november2022, 11.september2022, 12.10.
+  - weg: –
+- **advent-lauf-saarbruecken-2026, advent-lauf-saarbruecken-2027** – http://www.saar05-leichtathletik.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 14.11.2026, 17.oktober2026, 18.11., 18.november2026, 20.september, 24.september2026, 25.november2026, 4.november2026, 2026, 2027, 17:00, 1:19, 8:00
+  - weg: –
 - **go-halbmarathon-2027** – http://saar05-leichtathletik.de/
-  - neu: –
-  - weg: 14.11.2026, 17.oktober2026, 18.11., 18.november2026, 20.september, 24.september2026, 25.november2026, 4.november2026, 2026, 2027, 17:00, 1:19, 8:00
+  - neu: 14.11.2026, 17.oktober2026, 18.11., 18.november2026, 20.september, 24.september2026, 25.november2026, 4.november2026, 2026, 2027, 17:00, 1:19, 8:00
+  - weg: –
 - **osterlauf-in-urexweiler-2027** – https://lcfru.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 18.november, 21.november2026, 6.dezember2026, startplätze, 12:00uhr
-- **st-ingberter-fruehlingslauf-2027** – http://www.djk-sg-igb.de/
-  - neu: –
-  - weg: 11.11.
+  - weg: 22.november2026
 - **sparkassen-city-lauf-saarbruecken-2027** – https://saar05-leichtathletik.de/
+  - neu: 14.11.2026, 17.oktober2026, 18.11., 18.november2026, 20.september, 24.september2026, 25.november2026, 4.november2026, 2026, 2027, 17:00, 1:19, 8:00
+  - weg: –
+- **limlauf-2027** – https://www.tv-limbach.de/
   - neu: –
-  - weg: 14.11.2026, 17.oktober2026, 18.11., 18.november2026, 20.september, 24.september2026, 25.november2026, 4.november2026, 2026, 2027, 17:00, 1:19, 8:00
+  - weg: 09:00
 - **benin-benefiz-lauf-2027** – http://www.llgwustweiler.de/
-  - neu: 07.04.2019, 08.03.2014, 13.11.2022, 19.06.2016, 24.11.2026, 27.09.2020, 31.08.2024
-  - weg: 06.09.2018, 12.04.2026, 13.01., 17.02.2024, 19.05.2017, 22.11.2026, 25.05.2019, 26.10.2014
-- **internationaler-fackellauf-2026, internationaler-fackellauf-2027, rodenbacher-trailrun-2027** – http://www.tv-rodenbach.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 08.02.2016, 16.06.2019, 16.12.2017, 18.10.2014, 19.06.2021, 27.04.2025, 2025
+  - weg: 07.04.2019, 08.03.2014, 13.11.2022, 19.06.2016, 27.09.2020, 31.08.2024
+- **internationaler-wurzelweg-lauf-2026, internationaler-wurzelweg-lauf-2027** – http://www.tgkonz.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 23.01.2027, 2027
+  - weg: –
+- **silberaulauf-2026, silberaulauf-2027, silberaulauf-fruehjahr-2027** – http://tvbadems.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 27.11.2026
+  - weg: 28.11.
+- **potzberg-berglauf-2026, potzberg-berglauf-2027** – http://www.tusglanmuenchweiler.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 14:30
+- **zitronenkraemerlauf-2027** – http://bekond.wordpress.com/  (nennt jetzt das Jahr des Laufs)
+  - neu: 20.12.2025, 20.12.2026, 16:00uhr, 17:30uhr
+  - weg: –
 - **faschings-crosslauf-2027** – https://www.lernelaufen.de/
-  - neu: –
-  - weg: 19.oktober2026, 2026, 2027
-- **internationaler-muermeslauf-2027** – https://ellscheid-vulkaneifel.de/
-  - neu: –
-  - weg: 10:00, 15:00, 16:30, 21:00
-- **rursee-marathon-2026** – http://www.rursee-marathon.de/
-  - neu: –
-  - weg: 2026
-- **robert-hannemann-volkslauf-2026, robert-hannemann-volkslauf-2027** – https://www.sv1860minden.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 13.11.2026
-- **mesumer-adventslauf-2026, mesumer-adventslauf-2027** – https://www.tv-mesum.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 12:00
-- **nikolauslauf-des-ruderclub-westfalen-herdecke-2026** – http://www.rc-herdecke.de/
-  - neu: 2027
+  - neu: 19.oktober2026, 2026, 2027
   - weg: –
-- **zuelpicher-seepark-nikolauslauf-mit-fun-firmenstaffel-2026** – https://www.tuszuelpich-leichtathletik.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 23.november
-  - weg: 21.juni
-- **boenener-lauf-lauf-am-foerderturm-2027** – http://www.lauffreundeboenen.de/
-  - neu: –
-  - weg: 10:00, 16:00uhr
-- **koelner-fruehlingslauf-2027** – https://koelner-fruehlingslauf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 8:44
-  - weg: 9:30
-- **zuelpicher-chlodwiglauf-2027** – http://www.tuszuelpich-leichtathletik.de
-  - neu: 23.november
-  - weg: 21.juni
-- **sonsbecker-fruehjahrscrosslauf-2027** – http://www.sv-sonsbeck.de/
-  - neu: 2025
-  - weg: 25.11.2026, 06:25
-- **internationaler-eschweiler-volkslauf-2027** – http://www.lsg-eschweiler.de/
-  - neu: –
-  - weg: 01.07.2025, 11.oktober2026, 12.juli2026, 13.september, 14.02.2025, 14.november2026, 19.september2026, 20.september2026, 21.november2026, 21.oktober2026, 23.november2026, 25.september2026, 27.09.2026, 27.september, 4.oktober2026
-- **exd-trailrun-2027** – https://www.e-xd.de/
-  - neu: –
-  - weg: 1.12., 11.april2026, 14.mai2026, 25.august2026, 3.april, 3.april2027, 2026, 2027
-- **duesseldorf-marathon-2027** – https://www.duesseldorfmarathon.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 20:54
-  - weg: 20:24
-- **internationaler-erndtebruecker-volkslauf-2027** – http://www.rothaar-laufserie.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 18:00uhr
-- **osterather-mailauf-2027** – https://otv1893.de/
-  - neu: 09:00, 10:30, 11:00
-  - weg: 13:00
-- **clarholzer-volkslauf-2027** – http://www.victoria-clarholz.de
-  - neu: –
-  - weg: 14:15uhr
-- **maria-hilf-lauf-2027** – https://www.mariahilf.de/
-  - neu: 09.12.2026
-  - weg: 14:30uhr
-- **langeneicker-pfingstlauf-2027** – https://www.langeneicke.de/
-  - neu: 2.dezember2026
+- **donnersberglauf-2027** – http://www.lc-donnersberg.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 28.november2026
   - weg: –
-- **vogelsanger-mailauf-2027** – http://www.vogelsanger-mailauf.de
+- **schweicher-faehrturmlauf-2027** – http://www.lauftreff-schweich.de
   - neu: –
-  - weg: 23.mai2027, 2026, 2027
-- **volkslauf-rund-um-koechel-2027** – http://sgsportfreunde69.de/
-  - neu: –
-  - weg: 01.03.2026, 13.dezember2026, 14.11.2026, 15.11.2026, 25.11.2026, 26.02.2026, 27.10.2026, 6.dezember2026, 2026, 14:30uhr
-- **koelner-leselauf-2027** – https://leselauf.de/
-  - neu: –
-  - weg: 12.mai2027, 000euro, 500euro, 2025, 2026, 2027, 16:00uhr, 16:30uhr, 17:30uhr, 19:00uhr, 19:10uhr
-- **bosselbachlauf-2027** – http://www.fc-germania-vossenack.de/
-  - neu: 05.august, 28.august
-  - weg: 03.juli, 31.mai
-- **oesterweger-feuerwehrlauf-2027** – https://www.versmold.de/
-  - neu: 05.12.2026, 07.12.2026
+  - weg: 15.november2026, 8.november2026
+- **donnersbergtrail-2027** – http://test.lc-donnersberg.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 28.november2026
   - weg: –
-- **hahner-kitzenhauslauf-2027** – http://www.indehahn.de/
+- **harthaeuser-waldlauf-2027** – http://www.asvharthausen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 23.januar2027, 4.dezember2026, 6.dezember2026, 14:00uhr
+  - weg: 16.11.2026, 16.november2026, 28.november2026, 12:00uhr, 14:30uhr
+- **gaeulauf-2027** – http://www.vg-edenkoben.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 03.01.2027, 24.12.2026, 24.dezember2026, 29.dezember, 3.januar2027
+  - weg: 25.november, 25.november2026, 26.november2026
+- **frankenthaler-strohhutfestlauf-2027** – http://www.frankenthal.de/
+  - neu: 12.dezember, 12.dezember2026, 12:00uhr, 9:00uhr
+  - weg: 23.11.2026, 25.11.2026, 8.dezember, 18.30uhr
+- **mitternachtslauf-2027-2** – http://www.tusglanmuenchweiler.de
   - neu: –
-  - weg: 12.dezember, 15.oktober2026, 16.november2026, 17.januar2027, 18.november2026, 19.mai2026, 20.oktober2026, 24.juni2026, 25.juni2026, 28.oktober2026, 3.november2026, 4.november2026, 7.mai2026, 7.oktober2026, 8.november
-- **rotary-benefizlauf-2027** – http://www.rotary-spendenlauf.de
-  - neu: –
-  - weg: 14.juni2026, 2026
-- **volksbank-stadtlauf-selm-2027** – http://www.fokus-selm.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 05.09.2027, 06.03.2027, 20:00uhr
-  - weg: 06.12.2026, 13.04.2027, 19.01.2027, 21.11.2027
-- **erftflitzer-lauf-2027** – http://www.sg-holzheim.de/
-  - neu: –
-  - weg: 02.04.2026, 18.04.2026, 21.06.2026, 23.03.2026, 2025, 2026, 20.15uhr
-- **letter-vituslauf-2027** – http://www.vfb-lette.de/
-  - neu: –
-  - weg: 15.juni, 16.juni, 18.juni, 19.09.2025, 19.juni2022, 20.09.2025, 21.juni, 2025
-- **oberhausener-kleeblatt-lauf-2027** – https://www.rwo1904.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 14:30, 16:30uhr
+  - weg: 14:30
+- **idar-obersteiner-altstadtlauf-2027** – http://www.idar-oberstein.de/
+  - neu: 10.dezember2026
   - weg: 25.11.2026
-- **volksbank-bever-lauf-2027** – https://www.bsv-ostbevern.de/
+- **monzinger-wingertslauf-2027** – http://wingertslauf.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 08.11.2026
-- **koelner-zoolauf-2027** – http://koelner-zoolauf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 11:41
-  - weg: 11:44
-- **lemgoer-hanselauf-2027** – http://www.tv-lemgo.de/
+  - weg: 09.01.2027
+- **stefan-andres-freundschaftslauf-2027** – https://lauftreff-schweich.de/
   - neu: –
-  - weg: 16:00uhr
-- **mindener-volkslauf-2027** – http://www.sv1860minden.de/
+  - weg: 15.november2026, 8.november2026
+- **nettetal-lauf-2027, winterlaufserie-ochtendung-1-lauf-2026, winterlaufserie-ochtendung-1-lauf-2027, winterlaufserie-ochtendung-2-lauf-2027, winterlaufserie-ochtendung-3-lauf-2027, winterlaufserie-ochtendung-4-lauf-2027** – http://www.djk-ochtendung.de  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 13.11.2026
-- **koelner-halbmarathon-die-generalprobe-2027** – http://www.koelner-halbmarathon.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 11:42
-  - weg: 11:44
-- **bergneustaedter-aggerenergie-und-sparkassen-nachtlauf-2027** – http://bergneustadt.de
-  - neu: 01.12.2026
-  - weg: 19:00, 21:00uhr
-- **night-run-2027** – https://www.d-running.de/
-  - neu: 48:10
-  - weg: 32:25
-- **citylauf-erftstadt-2027** – https://www.citylauf-erftstadt.de/
+  - weg: 15.oktober2026, 5.oktober2026, 6.oktober2026
+- **mussbacher-eselshautlauf-2027** – https://www.tv-mussbach.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 26.09.2027, 2026, 2027
-- **eper-michaelislauf-2027** – http://www.tv-westfalia07epe.de/
+  - weg: 11.11.2026, 22.11.2025
+- **dorstener-sparkassen-crosslauf-2026, dorstener-sparkassen-crosslauf-2027** – http://www.lt-dorsten.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 27.09.2026, 2026
-- **rursee-marathon-2027** – http://www.rursee-marathon.de
-  - neu: –
-  - weg: 2026
-- **roentgenlauf-remscheid-2027** – https://www.roentgenlauf.de
-  - neu: –
-  - weg: 14.märz2027, 31.10.2027, 4.4., 2026, 2027
-- **goettinger-cross-serie-lauf-1-2026, goettinger-cross-serie-lauf-2-2026, goettinger-cross-serie-lauf-3-2027** – http://www.lggoettingen.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 02.august2009, 07.september2010, 09.juni2015, 10.januar2011, 20.april2009, 26.juni2008, 27.april2015
-  - weg: 01.september2009, 02.juni2017, 11.september2014, 16.juni2023, 21.juni2010, 23.märz2026, 26.august2018
-- **muehlenberger-nikolauslauf-2026** – https://www.muehlenberger-nikolauslauf.de/
-  - neu: –
-  - weg: 06.12.2026, 2026
-- **winser-silvesterlauf-2026** – http://www.mtv-fichte.de/
-  - neu: –
-  - weg: 10.11.2026, 11.11.2026, 20.11.2026, 22.oktober2026, 23.11.2026, 24.11.2026, 25.11.2026, 31.dezember2026, 6.dezember2026, 9.november2026, 2026
-- **emder-silvesterlauf-2026** – http://www.emdersilvesterlauf.de
-  - neu: –
-  - weg: 05.10., 2026
-- **silvesterlauf-soegel-2026, silvesterlauf-soegel-2027** – https://www.sigiltra.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.12.2026
+  - weg: 23.11.2026
+- **rursee-marathon-2026** – http://www.rursee-marathon.de/
+  - neu: 2026
   - weg: –
-- **winterlauf-durch-den-georgengarten-2027** – https://www.dhc-hannover.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 18.dezember2025, 2.april2025, 29.april2023
-  - weg: 29.juli2025, 3.april2025, 30.märz2025
-- **volkslauf-um-den-altwarmbuechener-see-2027** – https://sc-altwarmbuechen.de/
-  - neu: 21.november, 2:06, 4:01, 4:07, 4:28, 4:29
-  - weg: 8.november, 0:30, 0:31, 0:38, 1:12, 1:24, 1:54, 24:17, 2:09, 2:15, 2:25, 3:03, 4:36, 4:47
-- **fruehlingslauf-badbergen-2027, eggermuehlener-volkslauf-2027, ankumer-dorflauf-2027, kettenkamper-volkslauf-2027, alfhausener-volkslauf-2027, hase-lauf-bersenbrueck-2027** – http://www.sparkassen-cup.com/
-  - neu: –
-  - weg: 5.dezember2026
-- **emder-berglauf-2027** – http://www.emder-lg.de/
-  - neu: –
-  - weg: 03.05.2026, 07.april, 11.09.2026, 11.april2026, 14.04.2026, 14.09.2025, 16.06.2026, 22.02.2026, 25.01.2026, 25.09.2025, 26.10.2025, 28.09.2025, 30.mai2026, 5.september, 2025
-- **quakenbruecker-hase-run-2027** – http://www.sparkassen-cup.com
-  - neu: –
-  - weg: 5.dezember2026
-- **gesmolder-bifurkationslauf-2027** – http://www.laufen-os.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.12.2027
-  - weg: 01.01.2027
-- **sparkassen-schlossparklauf-bueckeburg-2027** – https://vfl-bueckeburg.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.12., 08.12.
-  - weg: 20.11.2026
-- **oderpark-seelauf-2027** – http://www.tvg-hattorf.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 18.06.2027, 20.06.2027
-  - weg: anmeldeschluss, meldeschluss
-- **waldlauf-eckernworth-2027** – https://www.tvjahn-walsrode.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 23.01.2027
-  - weg: –
-- **stadtwerke-soltau-lauf-2027** – http://www.mtv-soltau.de/
-  - neu: 13.november2026
-  - weg: 20.november2026, 22.11.2026
-- **deichlauf-2027** – http://www.tus-hohnstorf.de/
-  - neu: –
-  - weg: 10:00, 12:00, 17:00, 18:30
-- **laatzen-leinelauf-2027** – http://www.leinelauf.de
-  - neu: –
-  - weg: 18.06.2027, 19.06.2026, 2025, 2026, 2027, 02:00, 24:52, 36:22, 42:52
-- **osnabruecker-mittsommernachtslauf-2027, osnabruecker-6-stunden-lauf-2027** – https://www.laufen-os.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.12.2027
-  - weg: 01.01.2027
-- **remmers-hasetal-marathon-2027** – http://www.remmers-hasetal-marathon.de/
-  - neu: –
-  - weg: 1.juli2026, 21.november2026, 26.06.2027, 26.juni2027, 2026, 2027
-- **benefizlauf-fuer-den-landkreis-helmstedt-jubilaeumslauf-2027** – http://www.stadt-helmstedt.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 04.12.2026, 05.12.2026
-  - weg: 18:00
-- **bergheide-cross-2027** – http://www.scb-langendamm.de/
-  - neu: 13.02., 14.03.
-  - weg: 19.10., 31.10., 11:10uhr
-- **lauf-um-und-am-gartower-see-2027** – http://www.sv-gartow.de/
-  - neu: –
-  - weg: 2.august2026, 24.april, 2026
-- **grafelder-volkslauf-2027** – http://www.sparkassen-cup.com/?Wertungslaeufe
-  - neu: –
-  - weg: 5.dezember2026
-- **wildkatzenlauf-2027** – http://www.bund-niedersachsen.de/
-  - neu: 27.februar
-  - weg: –
-- **rosengartenlauf-2027** – http://www.rosengartenlauf.de/
-  - neu: –
-  - weg: 22.august2027, 2025, 2026, 2027
-- **lammertsfehntjer-moorlauf-2027** – https://www.tsv-lammertsfehn.de/
-  - neu: –
-  - weg: 2026
-- **tuchmacher-stadtlauf-2027** – https://www.sparkassen-cup.com/index.php
-  - neu: –
-  - weg: 5.dezember2026
-- **emder-sparkassen-delftlauf-2027** – https://emder-lg.de/
-  - neu: –
-  - weg: 03.05.2026, 07.april, 11.09.2026, 11.april2026, 14.04.2026, 14.09.2025, 16.06.2026, 22.02.2026, 25.01.2026, 25.09.2025, 26.10.2025, 28.09.2025, 30.mai2026, 5.september, 2025
-- **wunstorfer-citylauf-2027** – https://www.tus-wunstorf.de/
-  - neu: –
-  - weg: 01.10.2026, 05.09.2026, 05.september2026, 08.02.2027, 12.9., 12.februar2027, 12.september2026, 13.9.2026, 13.september2025, 16.november2026, 16.september2026, 20.09.2026, 22.september2026, 23.08.2026, 24.10.2026
-- **auetal-oktoberlauf-2027** – http://www.tsvauetal.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 23.januar2027, 7.februar2027, 2027, 15:00uhr, 16:45uhr
-  - weg: 13:00uhr, 14:45uhr
-- **benther-berg-lauf-2027** – http://www.vsv-benthe.de/
-  - neu: 02.11.2026, 2.november2026
-  - weg: 27.10.2026, 27.oktober2026
-- **l3-laatzen-leinwiesen-lauf-2027** – https://www.laatzen.de
+- **ladbergen-ultramarathon-2026** – https://running.life/de/termine/ladbergen-marathon/2026-11-13
   - neu: –
   - weg: ausverkauft
-- **ratzeburger-adventslauf-2026, ratzeburger-adventslauf-2027** – https://adventslauf.de/
-  - neu: 11.05uhr, 11.15uhr
-  - weg: –
-- **zipfelmuetzen-nacht-im-stadtpark-norderstedt-2026** – https://norderstedt-weihnachten.de/
+- **ter-gluehweinlauf-marienhagen-2026** – https://www.gluehweinlauf-marienhagen.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 01.09.2027, 04.12.2026, 05.09.2027, 12.09.2027, 17.06.2027, 28.08., 28.08.2027, 29.08.2027, 4.dezember, 2026, 2027
-- **crosslauf-am-rodelberg-2026** – https://www.vfl-pinneberg.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 08.11.2026, 10.11.2026
-  - weg: 12.11.2026
-- **der-reporter-lauf-2027** – https://www.der-reporter.de/startseite/  (nennt jetzt das Jahr des Laufs)
-  - neu: 6.dezember
-  - weg: 23.november, 31.dezember
-- **kieler-crosslauf-2027** – https://kieler-tb.de/  (nennt jetzt das Jahr des Laufs)
+  - weg: ausgebucht
+- **aok-advents-aaseelauf-2026** – http://www.trifinish.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 2027
+  - weg: 01.05.2026
+- **hohe-ward-werse-ultramarathon-2026** – https://running.life/de/termine/hohe-ward-werse-ultramarathon
   - neu: –
-  - weg: 15:00uhr
-- **knicklauf-2027** – http://www.svschmalensee.de/
-  - neu: –
-  - weg: 14:00
-- **huehnerbrueckenlauf-2027** – http://mtv-handball.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 2.2., 24.01.2027, 27.06.2013, 4.2., 16:15, 18:00
-  - weg: 15.02.2026, 24.04.2026, 24.april, 16:45
-- **luebecker-frauenlauf-2027** – http://www.luebecker-frauenlauf.de
-  - neu: 01.12.2026, 2027
-  - weg: –
-- **barmstedter-stadtlauf-2027** – http://www.bmtv.de/
-  - neu: –
-  - weg: 13.02., 13.06., 17.01., 17.3., 30.01., 31.01., 2026, 08:00, 09:00, 09:30, 10:00, 11:30, 11:30uhr, 14:00, 16:00
-- **hamburg-airport-abendlauf-2027** – https://norderstedt-abendlauf.de/
-  - neu: –
-  - weg: 03.12.2027, 05.09.2027, 1.september2027, 12.09.2027, 17.06.2027, 2.september2026, 28.08.2027, 28.märz2026, 29.08.2027, 5.09.2027, 2025, 2026, 2027, startplätze
-- **stadtwerkelauf-pinneberg-2027** – http://www.vfl-pinneberg.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 08.11.2026, 10.11.2026
-  - weg: 12.11.2026
-- **weddelbrooker-dorflauf-2027** – http://www.tsvweddelbrook.de
-  - neu: –
-  - weg: 21.11.2026
-- **wald-und-heidelauf-kremperheide-2027** – http://www.lauftreff-kremperheide.de/
-  - neu: 22.02.2025, 2025
-  - weg: –
-- **nebelseelauf-2026** – https://www.seehotel-ichlim.de/
-  - neu: –
-  - weg: 01.09., 01.11., 02.01., 02.04., 02.07., 03.01., 03.07., 03.10., 04.10., 05.10., 06.04., 08.03., 11.12., 12.oktober2026, 13.05.
-- **ueckemuender-weihnachtslauf-2026** – https://uer-laufcup.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 23.01.2027, 2027
-  - weg: –
-- **ueckermuender-bahnlauf-i-2027, torgelower-citylauf-2027, ueckermuender-abendlauf-2027** – http://uer-laufcup.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 23.01.2027, 2027
-  - weg: –
-- **greifswalder-citylauf-2027** – https://www.citylauf-greifswald.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 1.dezember, anmeldung startet
-  - weg: 10.mai, 30.april
-- **herbstcross-eggesin-karpin-2027** – https://www.ksbv-g.de/
-  - neu: –
-  - weg: 27.november, 17:00
-- **oettinger-stadtlauf-2027** – https://running.life/de/termine/oettinger-stadtlauf
-  - neu: ausverkauft
-  - weg: –
-- **moritzberglauf-2027** – https://skiclub-lauf.de/ausdauersport/moritzberglauf/
-  - neu: –
-  - weg: 01.mai2025, 1.mai, €12, €3, 2025, nachmeldung, 09.00uhr, 1:10, 36:11, 42:45
-- **reischacher-holzlandlauf-2027** – https://holzlandlauf.tsv-reischach.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 10:35
-  - weg: 10:37
-- **schwarzenbacher-ausdauertag-2027** – https://www.runnersworld.de/laufkalender/schwarzenbacher-ausdauertag/
-  - neu: –
-  - weg: 31.oktober
-- **volkslauf-oberriexingen-2027** – https://www.tsv-oberriexingen.de
-  - neu: –
-  - weg: 15.05., 2026, 2027
-- **maiwaldlauf-freistett-2027** – http://www.sv-freistett.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 09.01.2027, 2027
-  - weg: 06.11.2026, 1.november2026, 13.11.2026
-- **gudensberger-crosslauf-2026, gudensberger-crosslauf-2027, darmstadt-cross-challenge-2026, darmstadt-cross-challenge-2027, lindenseelaufserie-ruesselsheim-2026, lindenseelaufserie-ruesselsheim-2027-11-20, adventlauf-skv-moerfelden-2026, silvesterlauf-floersheim-weilbach-2026, silvesterlauf-floersheim-weilbach-2027, volkslauf-hessisch-lichtenau-2027, volkslauf-wvc-kassel-2027, sechs-stundenlauf-skv-moerfelden-2027, wichtelhaeuser-volkslauf-2027, frankfurter-runden-2027, lsg-waldauer-wiesen-lauf-2027, freigerichter-benzinglauf-2027, wumbor-lauf-roedermark-2027, abendlauf-ippinghausen-2027, gederner-stadtlauf-2027, weinbergslauf-hochheim-2027, herkules-berglauf-kassel-2027, meissner-berglauf-2027, bessunger-merck-lauf-2027, werberun-waldeck-2027, bahama-laufcup-langen-2027, rund-um-den-kellerskopf-2027, volkslauf-sv-traisa-2027, kranlauf-offenbach-2027, lindenseelaufserie-ruesselsheim-2027, la-corsa-di-paolo-2027, sommernachtslauf-am-hufeisen-2027** – https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender  (nennt jetzt das Jahr des Laufs)
-  - neu: 17:22
-  - weg: 02.11.2025, 04.06.2026, 26.11.2026, 27.11.2026, 00:05, 12:30uhr, 22:00, 23:59
-- **nikolauslauf-crosslauf-meppen-2026** – https://www.laufen.de/laufkalender/details/nikolauslauf-crosslauf-2026  (nennt jetzt das Jahr des Laufs)
-  - neu: 27.11.2026, 2027
-  - weg: 03.05.2026
-- **drumlin-lauf-eberfing-2027** – https://www.laufen.de/laufkalender/details/1-drumlin-lauf  (nennt jetzt das Jahr des Laufs)
+  - weg: ausverkauft
+- **nikolaus-crosslauf-2026** – http://www.tg-neuss.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 04.12.
+  - weg: 11.november2026
+- **nikolauslauf-des-ruderclub-westfalen-herdecke-2026** – http://www.rc-herdecke.de/
   - neu: 2025
   - weg: –
-- **grossenhainer-rollmopslauf-2027** – https://www.laufen-im-kreis-meissen.de
-  - neu: 8.45uhr
-  - weg: 19.11., 17.00uhr
+- **koelner-nikolauslauf-2026** – http://www.koelner-nikolauslauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 26euro, 12:02
+  - weg: 05.12.2025, 05.dezember2025, 06.12.2025, 06.dezember2025, 07.12.2025, 07.dezember2025, 1.dezember2025, 20.november2026, 28.november2025, 10euro, nachmeldung, 07:45uhr, 10:00, 11:05uhr, 13:00uhr
+- **schnadegang-rund-um-ennepetal-2026** – https://running.life/de/termine/schnadegang-rund-um-ennepetal
+  - neu: 15euro
+  - weg: teilnehmerlimit
+- **winterlauf-2026** – http://www.winterlauf-aachen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 08.12., 11.12., startplätze, 18.30uhr
+  - weg: 14.dezember2025
+- **haus-vortlage-marathon-2026** – https://running.life/de/termine/haus-vortlage-marathon-lengerich/2026-12-15
+  - neu: –
+  - weg: ausverkauft
+- **rheine-kloster-schloss-bentlage-marathon-2026** – https://running.life/de/termine/rheine-klosterschloss-bentlage-marathon/2026-12-19
+  - neu: 20.dezember, anmeldeschluss, meldeschluss
+  - weg: 19.dezember2026
+- **weihnachtslauf-lipperreihe-2026** – http://www.lg-oerlinghausen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 27.11.2026, 19.00uhr
+- **vom-see-zum-schloss-ultramarathon-2026** – https://running.life/de/termine/vom-see-zum-schloss-ultramarathon/2026-12-25
+  - neu: –
+  - weg: ausverkauft
+- **active-laufshop-silvesterlauf-2026, active-laufshop-silvesterlauf-2027, zfs-muenster-city-run-2027** – https://www.lsf-muenster.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 28.november
+  - weg: 11.november2026, 8.november2026
+- **cvjm-silvesterlauf-2026** – https://www.cvjm-siegerland.de/website/de/sl  (nennt jetzt das Jahr des Laufs)
+  - neu: 12.12.2026, 13.12.2026, 14:00uhr
+  - weg: 16:00uhr
+- **tus-iserlohn-silvesterlauf-2026** – https://www.silvesterlauf.nrw/  (nennt jetzt das Jahr des Laufs)
+  - neu: 13:15uhr
+  - weg: 13:30uhr
+- **lengericher-ultratrail-2027** – https://running.life/de/termine/lengericher-ultratrail-am-neujahrstag/2027-01-01
+  - neu: –
+  - weg: ausverkauft
+- **do-it-fast-winter-edition-2027** – http://www.doitfast.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 07.02.2027, 24.01.2027, 29.08.2027, 2025, 2027, meldeschluss, 14:23, 15:05, 16:11, 16:22, 30:23, 30:57, 33:47, 34:07
+  - weg: –
+- **nobis-printen-cross-2027** – http://www.atg-aachen.de
+  - neu: 08.12., 11.12., startplätze, 18.30uhr
+  - weg: 7.juni, 9.juni2026
+- **im-schatten-der-huenenburg-ultra-2027** – https://running.life/de/termine/im-schatten-der-hunenburg-ultramarathon
+  - neu: teilnehmerlimit, wartelist
+  - weg: –
+- **strassenlauf-rund-um-das-bayer-kreuz-2027** – https://www.tsvbayer04-leichtathletik.de/
+  - neu: –
+  - weg: 30.oktober
+- **sonsbecker-fruehjahrscrosslauf-2027** – http://www.sv-sonsbeck.de/
+  - neu: 23:40
+  - weg: 2025
+- **internationaler-eschweiler-volkslauf-2027** – http://www.lsg-eschweiler.de/
+  - neu: 01.07.2025, 11.oktober2026, 12.juli2026, 13.september, 14.02.2025, 14.november2026, 19.september2026, 20.november2026, 20.september2026, 21.november2026, 21.oktober2026, 23.november2026, 25.september2026, 27.09.2026, 27.september
+  - weg: –
+- **exd-trailrun-2027** – https://www.e-xd.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 11.april2026, 14.mai2026, 25.august2026, 28.november2026, 3.april, 3.april2027, 2026, 2027
+  - weg: –
+- **duesseldorf-marathon-2027** – https://www.duesseldorfmarathon.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 22:26
+  - weg: 20:54
+- **lauf-aktiv-gegen-brustkrebs-bochum-laeuft-2027** – https://running.life/de/termine/lauf-aktiv-gegen-brustkrebs-bochum-lauft
+  - neu: –
+  - weg: 18.april2027, 25.03.2027
+- **neheimer-citylauf-2027** – http://www.tv-neheim.de
+  - neu: 19:25
+  - weg: 12.10.2026, 07:54
+- **mettmanner-bachlauf-2027** – http://www.me-sport.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 17.09.2026, 08:00uhr
+- **osterather-mailauf-2027** – https://otv1893.de/
+  - neu: 09:30, 10:10, 11:10, 11:30, 12:00, 12:10, 13:10, 16:00, 16:30, 16:45, 17:00, 17:30, 17:45, 18:00, 18:15
+  - weg: –
+- **spexarder-volkslauf-2027** – https://www.svspexard.de/
+  - neu: –
+  - weg: 08.10.2026, 17.30uhr
+- **rosellener-abendlauf-2027** – https://sv-rosellen.de/
+  - neu: –
+  - weg: 15.11.
+- **maria-hilf-lauf-2027** – https://www.mariahilf.de/
+  - neu: –
+  - weg: 14:00uhr
+- **langeneicker-pfingstlauf-2027** – https://www.langeneicke.de/
+  - neu: 3.dezember2026
+  - weg: –
+- **vfl-ahaus-stadtfestlauf-2027** – https://www.vflahaus.de/
+  - neu: 20:57uhr
+  - weg: 10:11uhr
+- **vogelsanger-mailauf-2027** – http://www.vogelsanger-mailauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 23.mai2027, 2026, 2027
+  - weg: –
+- **sternchenlauf-2027** – http://laufspass.swsende.de/
+  - neu: 12.12.2026, 29.november2025, 2025
+  - weg: 14.11.2026
+- **volkslauf-rund-um-koechel-2027** – http://sgsportfreunde69.de/
+  - neu: 01.03.2026, 13.dezember2026, 14.11.2026, 15.11.2026, 20.02.2026, 26.02.2026, 27.10.2026, 6.dezember2026, 2026
+  - weg: –
+- **koelner-leselauf-2027** – https://leselauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12.mai2027, 000euro, 500euro, 2025, 2026, 2027, 16:00uhr, 16:30uhr, 17:30uhr, 19:00uhr, 19:10uhr
+  - weg: –
+- **neusser-sommernachtslauf-2027** – http://www.neusser-sommernachtslauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 04.12.
+  - weg: 18.november2026
+- **bosselbachlauf-2027** – http://www.fc-germania-vossenack.de/
+  - neu: 01.januar, 01.mai
+  - weg: 05.august, 28.august
+- **oesterweger-feuerwehrlauf-2027** – https://www.versmold.de/
+  - neu: 08.12.2026
+  - weg: –
+- **hahner-kitzenhauslauf-2027** – http://www.indehahn.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12.dezember, 15.oktober2026, 16.november2026, 17.januar2027, 18.november2026, 19.mai2026, 20.oktober2026, 24.juni2026, 25.juni2026, 28.oktober2026, 3.november2026, 4.november2026, 7.mai2026, 7.oktober2026, 8.november
+  - weg: –
+- **rotary-benefizlauf-2027** – http://www.rotary-spendenlauf.de
+  - neu: 14.juni2026, 2026
+  - weg: –
+- **volksbank-stadtlauf-selm-2027** – http://www.fokus-selm.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 13.11.2027, 21.11.2027, 19:00
+  - weg: 05.09.2027, ausverkauft, 11.00uhr
+- **erftflitzer-lauf-2027** – http://www.sg-holzheim.de/
+  - neu: 02.04.2026, 18.04.2026, 21.06.2026, 23.03.2026, 2025, 2026, 20.15uhr
+  - weg: –
+- **cvjm-mittsommernachtslauf-wermelskirchen-dhuenn-2027** – https://cvjm-dhuenn.de/
+  - neu: –
+  - weg: 10:30
+- **oberhausener-kleeblatt-lauf-2027** – https://www.rwo1904.de/
+  - neu: –
+  - weg: 16.11.2026, 22.10.2026, 27.09.2026, 6.märz2027, 9,99euro, 14:30, 15:00uhr, 16:30uhr
+- **koelner-zoolauf-2027** – http://koelner-zoolauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12:51
+  - weg: 11:41
+- **urland-lauf-oerlinghausen-2027** – https://www.lg-oerlinghausen.de
+  - neu: –
+  - weg: 27.11.2026, 19.00uhr
+- **tus-hiltrup-halbmarathon-2027** – https://www.tus-hiltrup.de/
+  - neu: –
+  - weg: 24.11.2026
+- **lemgoer-hanselauf-2027** – http://www.tv-lemgo.de/
+  - neu: 505euro
+  - weg: 21.november2026, 24.november2026, 28.11.
+- **koelner-halbmarathon-die-generalprobe-2027** – http://www.koelner-halbmarathon.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12:52
+  - weg: 11:42
+- **do-it-fast-2027** – https://doitfast.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 07.02.2027, 24.01.2027, 29.08.2027, 2025, 2027, meldeschluss, 14:23, 15:05, 16:11, 16:22, 30:23, 30:57, 33:47, 34:07
+  - weg: –
+- **sparkassen-stadtlauf-wachtendonk-2027** – https://www.wachtendonk.de
+  - neu: –
+  - weg: 08:00uhr
+- **bergneustaedter-aggerenergie-und-sparkassen-nachtlauf-2027** – http://bergneustadt.de
+  - neu: 02.12.2026, 03.12.2026, 10:00, 11:00uhr
+  - weg: 27.11.2026, 18:00, 20:00uhr
+- **night-run-2027** – https://www.d-running.de/
+  - neu: 50:21
+  - weg: 48:10
+- **citylauf-erftstadt-2027** – https://www.citylauf-erftstadt.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 26.09.2027, 2026, 2027
+  - weg: –
+- **eper-michaelislauf-2027** – http://www.tv-westfalia07epe.de/
+  - neu: 27.09.2026, 2026
+  - weg: –
+- **rursee-marathon-2027** – http://www.rursee-marathon.de
+  - neu: 2026
+  - weg: –
+- **koelner-nikolauslauf-2027** – http://www.koelner-nikolauslauf.de
+  - neu: 26euro, 12:02
+  - weg: 05.12.2025, 05.dezember2025, 06.12.2025, 06.dezember2025, 07.12.2025, 07.dezember2025, 1.dezember2025, 20.november2026, 28.november2025, 10euro, nachmeldung, 07:45uhr, 10:00, 11:05uhr, 13:00uhr
+- **winterlauf-2027** – http://www.winterlauf-aachen.de
+  - neu: 08.12., 11.12., startplätze, 18.30uhr
+  - weg: 14.dezember2025
+- **roentgenlauf-remscheid-2027** – https://www.roentgenlauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 14.märz2027, 31.10.2027, 4.4., 2026, 2027
+  - weg: –
+- **goettinger-cross-serie-lauf-1-2026, goettinger-cross-serie-lauf-2-2026, goettinger-cross-serie-lauf-3-2027** – http://www.lggoettingen.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.mai2016, 02.oktober2014, 03.august2009, 03.november2008, 06.märz2017, 16.oktober2025, 25.juni2018, 2025
+  - weg: 02.august2009, 07.september2010, 09.juni2015, 10.januar2011, 15.september2026, 20.april2009, 26.juni2008, 27.april2015
+- **bad-gandersheimer-seeparklauf-2026** – http://www.gw-gan.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 03.10.2026
+- **st-pauli-x-mass-run-2026** – http://www.stpauli-x-mass-run.de
+  - neu: startplätze
+  - weg: –
+- **rossmann-nikolauslauf-2026, der-formtest-2027, adac-marathon-hannover-2027** – https://www.marathon-hannover.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 14.09.2026
+- **muehlenberger-nikolauslauf-2026** – https://www.muehlenberger-nikolauslauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 06.12.2026, 2026
+  - weg: –
+- **northeimer-heiligabend-marathon-2026** – https://running.life/de/termine/northeimer-heiligabend-marathon
+  - neu: 24.dezember2026, 0euro, anmeldeschluss, meldeschluss, startplätze
+  - weg: 18:00uhr
+- **winser-silvesterlauf-2026** – http://www.mtv-fichte.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 10.11.2026, 11.11.2026, 20.11.2026, 22.oktober2026, 23.11.2026, 24.11.2026, 25.11.2026, 31.dezember2026, 6.dezember2026, 9.november2026, 2026
+  - weg: –
+- **emder-silvesterlauf-2026** – http://www.emdersilvesterlauf.de
+  - neu: 05.10., 2026
+  - weg: –
+- **silvesterlauf-hannover-2026** – http://www.silvesterlauf-hannover.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 14.09.2026
+- **silvesterlauf-am-salzgittersee-2026** – https://www.silvesterlauf-salzgitter.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 14.12., 14.12.2026
+  - weg: –
+- **winterlauf-durch-den-georgengarten-2027** – https://www.dhc-hannover.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12.mai2026, 23.november2025, 5.november2024
+  - weg: 2.april2025, 29.april2023
+- **winterlauf-luechow-2027** – http://www.igaswendland.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 01.06., 02.06., 03.06., 1.mai, 10.januar, 10.juni2026, 10.mai2026, 11.februar2026, 11.januar2026, 11.oktober, 12.april, 12.april2026, 12.mai, 13.juli, 13.juni
+- **lac-crosslauf-61-silberseelauf-2027** – http://www.lac-langenhagen.de/
+  - neu: –
+  - weg: 27.09.2026, 3:10, 3:38, 3:47, 5:22
+- **glashauslauf-2027** – https://running.life/de/termine/glashauslauf
+  - neu: 14.02.2027
+  - weg: 10.februar2027, 14.februar2027, meldeschluss, nachmeldung
+- **vorfruehlings-crosslauf-worpswede-2027** – http://www.tsv-worpswede.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 10:30, 11:30uhr, 16:30, 17:30, 18:00, 18:30, 18:30uhr, 19:00, 19:15uhr, 19:30, 19:30uhr, 20:30uhr, 21:00uhr, 22:00uhr
+  - weg: –
+- **emder-berglauf-2027** – http://www.emder-lg.de/
+  - neu: 03.05.2026, 07.april, 11.09.2026, 11.april2026, 14.04.2026, 14.09.2025, 16.06.2026, 22.02.2026, 25.01.2026, 25.09.2025, 26.10.2025, 28.09.2025, 30.mai2026, 5.september, 2025
+  - weg: –
+- **laufzeit-wildeshauser-stadtlauf-2027** – https://www.auszeit-wildeshausen.de/
+  - neu: 04.12.2026, 09:28, 11:14, 17:04
+  - weg: 14.11.2026, 27.11.2026, 11:00, 11:29, 12:07, 15:00uhr, 18:00
+- **wustrower-stadt-und-friedenslauf-2027** – http://igaswendland.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 01.06., 02.06., 03.06., 1.mai, 10.januar, 10.juni2026, 10.mai2026, 11.februar2026, 11.januar2026, 11.oktober, 12.april, 12.april2026, 12.mai, 13.juli, 13.juni
+- **fun-run-2027** – https://psv-braunschweig.de/
+  - neu: 07.12.2026
+  - weg: –
+- **gesmolder-bifurkationslauf-2027** – http://www.laufen-os.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 30.november2025
+- **sparkassen-schlossparklauf-bueckeburg-2027** – https://vfl-bueckeburg.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 18.30uhr
+  - weg: 19.00uhr
+- **nordenhamer-umweltlauf-2027** – https://www.sv-nordenham.de/
+  - neu: 23:25, 25:10, 25:13
+  - weg: 01.11.2026, 31.10.2026, 12:25, 20:25, 25:15, 25:20, 25:22
+- **stadtwerke-soltau-lauf-2027** – http://www.mtv-soltau.de/
+  - neu: –
+  - weg: 22.november2026
+- **neustaedter-stadtlauf-2027** – http://www.tsv-neustadt.net/
+  - neu: –
+  - weg: 11.11., 14.11., 21.11., 28.11.
+- **deichlauf-2027** – http://www.tus-hohnstorf.de/
+  - neu: 10:00, 11:00, 14:00, 16:00, 18:00, 19:00, 19:30, 20:00, 22:00
+  - weg: –
+- **laatzen-leinelauf-2027** – http://www.leinelauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 18.06.2027, 19.06.2026, 2025, 2026, 2027, 02:00, 24:52, 36:22, 42:52
+  - weg: –
+- **osnabruecker-mittsommernachtslauf-2027, osnabruecker-6-stunden-lauf-2027** – https://www.laufen-os.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 30.november2025
+- **remmers-hasetal-marathon-2027** – http://www.remmers-hasetal-marathon.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 1.juli2026, 21.november2026, 26.06.2027, 26.juni2027, 2026, 2027
+  - weg: –
+- **benefizlauf-fuer-den-landkreis-helmstedt-jubilaeumslauf-2027** – http://www.stadt-helmstedt.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 06.12.2026, 12:00
+  - weg: 24.11.2026
+- **bergheide-cross-2027** – http://www.scb-langendamm.de/
+  - neu: 14.02., 30.07.
+  - weg: 09.08., 28.11., 16:00uhr
+- **lauf-um-und-am-gartower-see-2027** – http://www.sv-gartow.de/
+  - neu: 2.august2026, 24.april, 2026
+  - weg: –
+- **luechower-zehner-mit-km-2027** – https://www.igaswendland.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 01.06., 02.06., 03.06., 1.mai, 10.januar, 10.juni2026, 10.mai2026, 11.februar2026, 11.januar2026, 11.oktober, 12.april, 12.april2026, 12.mai, 13.juli, 13.juni
+- **wildkatzenlauf-2027** – http://www.bund-niedersachsen.de/
+  - neu: –
+  - weg: 05.november2026, 11.november2026
+- **dammer-stadtlauf-2027** – https://osc-damme.de/
+  - neu: –
+  - weg: 24.november2026, 25.september2026, 7.oktober2026
+- **rosengartenlauf-2027** – http://www.rosengartenlauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 22.august2027, 2025, 2026, 2027
+  - weg: –
+- **lammertsfehntjer-moorlauf-2027** – https://www.tsv-lammertsfehn.de/
+  - neu: 2026
+  - weg: –
+- **wardenburger-sommerlauf-2027** – http://www.wardenburger-sommerlauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 11.20uhr, 11.40uhr, 11:20uhr, 11:40uhr
+  - weg: 11.30uhr
+- **emder-sparkassen-delftlauf-2027** – https://emder-lg.de/
+  - neu: 03.05.2026, 07.april, 11.09.2026, 11.april2026, 14.04.2026, 14.09.2025, 16.06.2026, 22.02.2026, 25.01.2026, 25.09.2025, 26.10.2025, 28.09.2025, 30.mai2026, 5.september, 2025
+  - weg: –
+- **wunstorfer-citylauf-2027** – https://www.tus-wunstorf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.10.2026, 05.09.2026, 05.september2026, 08.02.2027, 12.9., 12.februar2027, 12.september2026, 13.9.2026, 13.september2025, 16.november2026, 16.september2026, 20.09.2026, 22.september2026, 23.08.2026, 24.10.2026
+  - weg: –
+- **volkslauf-tsv-adendorf-2027** – http://www.tsvadendorf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 02.10.2026, 08.oktober2026, 13.oktober, 21.oktober2026
+- **swb-marathon-bremen-2027** – https://swb-marathon.com/  (nennt jetzt das Jahr des Laufs)
+  - neu: 55:14
+  - weg: 29:14
+- **duemmerlauf-2027** – https://sw-osterfeine.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 04.12., 06.12., 10.01., 13.12., 18:30uhr, 20:00uhr, 38:20
+  - weg: 23.november2026, 26.11., 28.11., 15:00uhr, 16:00uhr, 19:00uhr
+- **l3-laatzen-leinwiesen-lauf-2027** – https://www.laatzen.de
+  - neu: 5.dezember2026
+  - weg: 14.00uhr
+- **h-21-hannover-2027** – https://www.halbmarathon-hannover.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 14.09.2026
+- **wendlandmarathon-2027** – http://www.igaswendland.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 01.06., 02.06., 03.06., 1.mai, 10.januar, 10.juni2026, 10.mai2026, 11.februar2026, 11.januar2026, 11.oktober, 12.april, 12.april2026, 12.mai, 13.juli, 13.juni
+- **ratzeburger-adventslauf-2026, ratzeburger-adventslauf-2027** – https://adventslauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.09.2027, 2027
+  - weg: 15euro, 20euro, 40euro, 2025, 11.05uhr, 11.15uhr
+- **zipfelmuetzen-nacht-im-stadtpark-norderstedt-2026** – https://norderstedt-weihnachten.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.09.2027, 04.12.2026, 05.09.2027, 12.09.2027, 17.06.2027, 28.08., 28.08.2027, 29.08.2027, 4.dezember, 2026, 2027
+  - weg: –
+- **silvesterlauf-moelln-2026, silvesterlauf-moelln-2027** – http://www.moellnersv.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 23.oktober2026
+  - weg: 26.november2026
+- **silvesterlauf-st-peter-ording-2026** – https://www.st-peter-ording.de/spo/  (nennt jetzt das Jahr des Laufs)
+  - neu: 11:11
+  - weg: 13:36
+- **der-reporter-lauf-2027** – https://www.der-reporter.de/startseite/  (nennt jetzt das Jahr des Laufs)
+  - neu: 840euro
+  - weg: 20.11.2026, 21.11.2026, 27.november, 27.november2026, 6.januar
+- **osterlauf-st-peter-ording-2027** – https://www.st-peter-ording.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 11:11
+  - weg: 13:36
+- **knicklauf-2027** – http://www.svschmalensee.de/
+  - neu: 07.12., 20:00
+  - weg: 12.12.
+- **huehnerbrueckenlauf-2027** – http://mtv-handball.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 07.05.2017, 28.11., 3.1., 16:45
+  - weg: 14.11.2026, 2.2., 21.11., 22.11., 24.11., 25.11., 27.06.2013, 4.2., 10:00, 18:00, 19:00, 19:45, 30:16
+- **itzehoer-stoerlauf-2027** – http://www.stoerlauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 11:55
+  - weg: 19.08.2026, 10:17
+- **barmstedter-stadtlauf-2027** – http://www.bmtv.de/
+  - neu: 13.02., 13.06., 17.01., 17.3., 30.01., 31.01., 2026, 08:00, 09:00, 09:30, 10:00, 11:30, 11:30uhr, 14:00, 16:00
+  - weg: –
+- **strassenlauf-rund-um-den-holtenauer-leuchtturm-2027** – https://www.tus-holtenau.de/
+  - neu: –
+  - weg: 20.10.2026
+- **hamburg-airport-abendlauf-2027** – https://norderstedt-abendlauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 03.12.2027, 05.09.2027, 1.september2027, 12.09.2027, 17.06.2027, 2.september2026, 28.08.2027, 28.märz2026, 29.08.2027, 5.09.2027, 2025, 2026, 2027, startplätze
+  - weg: –
+- **weddelbrooker-dorflauf-2027** – http://www.tsvweddelbrook.de
+  - neu: –
+  - weg: 22.11.2026
+- **wald-und-heidelauf-kremperheide-2027** – http://www.lauftreff-kremperheide.de/
+  - neu: –
+  - weg: 22.02.2025, 2025
+- **nebelseelauf-2026** – https://www.seehotel-ichlim.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.09., 01.11., 02.01., 02.04., 02.07., 03.01., 03.07., 03.10., 04.10., 05.10., 06.04., 08.03., 11.12., 12.oktober2026, 13.05.
+  - weg: –
+- **darss-marathon-2027** – http://www.darss-marathon.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 02.12.2026, 2.dezember2026, 25.04., 26.04., 28euro, 5,00eur, ausgebucht, startplätze
+  - weg: –
+- **moenkebuder-deichlauf-2027** – https://www.eggesin.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 04.12.2026, 05.12.2026, 06.12.2026, 08.12.2026
+  - weg: 27.11.2026, 28.11.2026
+- **baaber-heidelauf-2027** – http://laufteam-ruegen.de/
+  - neu: –
+  - weg: 21.11.2026
+- **herbstcross-eggesin-karpin-2027** – https://www.ksbv-g.de/
+  - neu: –
+  - weg: 11.september2026, 29.september2026, 4.november2026, 9.september2026
+- **moritzberglauf-2027** – https://skiclub-lauf.de/ausdauersport/moritzberglauf/
+  - neu: 01.mai2025, 1.mai, €12, €3, 2025, nachmeldung, 09.00uhr, 1:10, 36:11, 42:45
+  - weg: –
+- **reischacher-holzlandlauf-2027** – https://holzlandlauf.tsv-reischach.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 11:32
+  - weg: 10:35
+- **volkslauf-oberriexingen-2027** – https://www.tsv-oberriexingen.de
+  - neu: 15.05., 2026, 2027
+  - weg: –
+- **gudensberger-crosslauf-2026, gudensberger-crosslauf-2027, darmstadt-cross-challenge-2026, darmstadt-cross-challenge-2027, lindenseelaufserie-ruesselsheim-2026, lindenseelaufserie-ruesselsheim-2027-11-20, adventlauf-skv-moerfelden-2026, silvesterlauf-floersheim-weilbach-2026, silvesterlauf-floersheim-weilbach-2027, volkslauf-hessisch-lichtenau-2027, volkslauf-wvc-kassel-2027, sechs-stundenlauf-skv-moerfelden-2027, wichtelhaeuser-volkslauf-2027, frankfurter-runden-2027, lsg-waldauer-wiesen-lauf-2027, freigerichter-benzinglauf-2027, wumbor-lauf-roedermark-2027, abendlauf-ippinghausen-2027, gederner-stadtlauf-2027, weinbergslauf-hochheim-2027, herkules-berglauf-kassel-2027, meissner-berglauf-2027, bessunger-merck-lauf-2027, werberun-waldeck-2027, bahama-laufcup-langen-2027, rund-um-den-kellerskopf-2027, volkslauf-sv-traisa-2027, kranlauf-offenbach-2027, lindenseelaufserie-ruesselsheim-2027, la-corsa-di-paolo-2027, sommernachtslauf-am-hufeisen-2027** – https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 28.11.2026, 17:22
+- **100-km-berlin-2027** – https://www.lgnord.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 28.11.2026
+  - weg: 17.10.2026, 17.oktober, 22.10.2026
+- **nikolauslauf-crosslauf-meppen-2026** – https://www.laufen.de/laufkalender/details/nikolauslauf-crosslauf-2026  (nennt jetzt das Jahr des Laufs)
+  - neu: 02.12.2026, 04.12.2026, 05.12.2026, 06.12.2026, 08.11.2026
+  - weg: 14.11.2026, 21.11.2026, 25.11.2026, 27.11.2026
+- **wiedenbruecker-christkindllauf-2026, wiedenbruecker-christkindllauf-2027** – https://www.laufen.de/laufkalender/details/26V19000341360501  (nennt jetzt das Jahr des Laufs)
+  - neu: 06.12.2026, 09.01.2027, 2027
+  - weg: –
+- **drumlin-lauf-eberfing-2027** – https://www.laufen.de/laufkalender/details/1-drumlin-lauf  (nennt jetzt das Jahr des Laufs)
+  - neu: 28.november2026
+  - weg: –
 - **brocken-challenge-2027** – https://www.brocken-challenge.de/
-  - neu: –
-  - weg: 15.02.2026, 16.02.2026, 17.02.2026, 20.02.2026, 21.07.2026, 24.09.2026, 450euro, 2026, 2027
-- **fruehlingslauf-rot-an-der-rot-2027** – https://www.rcs-team-rot.de/Fruehlingslauf/
-  - neu: –
-  - weg: 24.04.2027, 2025, 2026, 2027
-- **12-h-lauf-freudenstadt-2027** – https://www.neckarlauf.com  (nennt jetzt das Jahr des Laufs)
-  - neu: 13.03.2027, 20.02.2027
+  - neu: 15.02.2026, 16.02.2026, 17.02.2026, 20.02.2026, 21.07.2026, 24.09.2026, 450euro, 2026, 2027
   - weg: –
+- **friedrichsgaber-6-stunden-lauf-2027** – https://svfriedrichsgabe.de/
+  - neu: 22.04.2026, 23.06.2026
+  - weg: 05.11.2026, 30.08.2026
+- **fruehlingslauf-rot-an-der-rot-2027** – https://www.rcs-team-rot.de/Fruehlingslauf/  (nennt jetzt das Jahr des Laufs)
+  - neu: 24.04.2027, 2025, 2026, 2027
+  - weg: –
+- **rennsteig-etappenlauf-april-2027, rennsteig-etappenlauf-august-2027** – https://www.rennsteiglauf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12:42
+  - weg: 11:42
 - **moschellauf-2027** – https://www.moschellauf.de/
-  - neu: –
-  - weg: 19.april2026, 2026, 10.00uhr
+  - neu: 19.april2026, 2026, 10.00uhr
+  - weg: –
+- **lucas-cranach-lauf-2027** – https://asc-marktrodach.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 9.dezember2026
+  - weg: –
+- **feilnbacher-oimlauf-2027** – https://www.bad-feilnbach.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 25.03.2027
+  - weg: 28.november
 - **nibelungenrun-grossmehring-2027** – https://nibelungenrun.de
-  - neu: –
-  - weg: 08.september2025, 10.februar2026, 17.april2026, 19.juni2025, 21.06.2026, 27.juni2025, 2025, 2026
+  - neu: 08.september2025, 10.februar2026, 17.april2026, 19.juni2025, 21.06.2026, 27.juni2025, 2025, 2026
+  - weg: –
 - **stadtlauf-sulzbach-rosenberg-2027** – https://www.suro.city/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 12.00uhr
+  - neu: 17.00uhr, 18.00uhr
+  - weg: 19.november
 - **lauf10-2027** – https://www.wolnzach.de/startseite
-  - neu: 14:00, 17:00, 18.00uhr, 18:00
+  - neu: 03.12.2026, 06.12.2026, 09.12.2026, 11.12.2026, 19:00
+  - weg: 28.11.2026, 13.30uhr, 18.00uhr
+- **immekather-lauf-2027** – https://ksb-altmarkwest.de
+  - neu: 2027
   - weg: –
-- **sechs-stunden-lauf-am-foerderturm-boenen-2027** – https://lauffreundeboenen.de/
-  - neu: –
-  - weg: 10:00, 16:00uhr
-- **schwarzwaldultra-backyard-mini-swub-2027, novemberlauf-2027** – https://neckarlauf.com/  (nennt jetzt das Jahr des Laufs)
-  - neu: 13.03.2027, 20.02.2027
-  - weg: –
-- **bondorflauf-2027** – https://www.radfreizeit.sv-bondorf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 17.04., 17.april2027, 24.april2027
-  - weg: 10.11.2026, 18.11.2026
 - **kreuzganglauf-feuchtwangen-2027** – https://www.feuchtwangen.de/
-  - neu: 07:56
-  - weg: 07:47, 16:25
-- **igensdorfer-adventslauf-2026** – https://fc-stoeckach.de/kurse-und-veranstaltungen/laufen-und-walken/21-adventslauf-fc-st%C3%B6ckach
-  - neu: –
-  - weg: 2026, anmeldeschluss, meldeschluss, 10:00uhr, 14:00uhr
-- **baiersdorfer-krenlauf-2027** – https://www.lauftreff-baiersdorf.de/
-  - neu: –
-  - weg: 15eur, 20eur, 2025, 2026, 18:00uhr, 18:30
-- **lauf-in-die-moenau-2027** – https://www.tv48-erlangen.de/de/Veranstaltungen-Geselligkeit/lauf-in-die-moenau/
+  - neu: 07:58
+  - weg: 07:49, 16:24
+- **konstanzer-altstadtlauf-kuscheltierlauf-2027** – https://konstanzer-laeufe.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 2026
+  - weg: –
+- **kauferinger-stauseelauf-2027** – https://www.vflkaufering.de/
   - neu: wartelist
   - weg: –
-- **run-for-europe-breisach-2027** – http://www.run-for-europe.eu
+- **baiersdorfer-krenlauf-2027** – https://www.lauftreff-baiersdorf.de/
+  - neu: 15eur, 20eur, 2025, 2026, 18:00uhr, 18:30
+  - weg: –
+- **e-con-lauf-memmingen-2027** – https://econ-ag.com/e-con-lauf/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 11.april2027, 2026, 2027, nachmeldung, teilnehmerlimit, 10:00uhr, 11:00uhr
+  - weg: 09.07.2027, 10.07.2027, 08.00uhr, 10.00uhr, 10:15uhr, 11:00uhr, 11:15uhr, 13.00uhr, 8:00uhr
+- **hohenburger-schlosslauf-2027** – https://skiclub-lenggries.de/
+  - neu: –
+  - weg: 3.november2026
+- **nightrun-kraichgau-2027** – https://www.bad-schoenborn.de
+  - neu: 2027
+  - weg: 2026
+- **run-for-europe-breisach-2027** – http://www.run-for-europe.eu  (nennt jetzt das Jahr des Laufs)
+  - neu: 11.april2027, 2026, 2027, nachmeldung, teilnehmerlimit, 10:00uhr, 11:00uhr
+  - weg: –
+- **halveraner-herbstlauf-2027** – https://www.lghs.de/
+  - neu: –
+  - weg: 21.juli2026
 - **hilskammlauf-delligsen-2027** – http://www.delligser-sport-club.de/
-  - neu: –
-  - weg: 00:00, 16:40
-- **torgelower-crosslauf-2027** – http://uer-laufcup.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 23.01.2027, 2027
+  - neu: 16:15, 17:00, 17:15, 18:00, 18:30, 19:00, 20:00, 20:30, 22:00
+  - weg: –
+- **sechs-stunden-lauf-seevetal-2027** – https://www.tusfleestedt.de/
+  - neu: 03.12.
+  - weg: 20.11., 13.30uhr
+- **ruhh-100-2026** – https://www.feinerlauf.de/05-12-2026-1-offizieller-rund-um-hamburg-100/  (nennt jetzt das Jahr des Laufs)
+  - neu: 6:40, 6:41uhr, 7:20uhr
+  - weg: 5:30uhr, 6:00uhr, 6:35uhr
+- **wildschuetz-klostermannlauf-lichtenau-2027** – https://www.vfl-lichtenau.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 19:30
   - weg: –
 - **sechs-stunden-urwaldlauf-2027** – https://running.life/de/termine/sechs-stunden-urwaldlauf
+  - neu: –
+  - weg: ausverkauft
+- **nachtlauf-fuehlinger-see-2027** – https://running.life/de/termine/nachtlauf-fuhlinger-see
+  - neu: –
+  - weg: 14.märz2027, 19.märz2027, nachmeldung
+- **x100-rund-um-muenster-ultramarathon-2027** – https://running.life/de/termine/x100-rund-um-munster-ultramarathon
+  - neu: –
+  - weg: ausverkauft
+- **alfsee-ultra-2027** – https://running.life/de/termine/alfsee-ultra-50k
+  - neu: –
+  - weg: startplätze
+- **asc-volkslauf-konstanz-2027** – http://asc-konstanz.de
   - neu: ausverkauft
   - weg: –
 
@@ -631,21 +880,17 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - https://isarstauseelauf.jimdosite.com – http 403
 - https://www.djk-falkenberg.de/ski – http 403
 - https://www.falkensteinlauf.de – http 404
-- https://www.wsv-viechtach.de/vejdacher-hidn-trail – http 403
 - https://seenland-events.com/eventreader/halloweenrun-brombachsee – http 404
 - https://rain.de/lauf-am-lech_id65798 – http 404
-- https://www.rueckenwindlauf.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - https://www.waldhaegenich-lauf.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
-- https://lg-geroldseck-lahr.com – http 403
+- https://heddesheimer-sl.iwebfree.de/ – fehler The read operation timed out
 - https://stuttgarter-silvesterlauf.de – fehler <urlopen error timed out>
 - https://www.pascal-schucker.de/Spendenaktionen/Spendenlauf-Broggingen – http 404
-- https://lsg-weiher.de/hawei50 – http 403
 - https://www.hohenlohe-geniesserlauf.de – fehler <urlopen error [Errno -2] Name or service not known>
-- https://www.eintracht-seekirch.com/backyard-for-charity – http 403
 - https://www.weinheimtrails.de – http 403
 - http://www.svbadbuchau.de/html/stadtlauf.html – http 404
 - https://www.neuenbuerg.de/freizeit-erlebnis/veranstaltungskalender/2199/schlosspark-run – http 404
-- https://www.lsg-weiher.de/hawei-by-night – http 403
+- https://gruettlauf.de – fehler <urlopen error timed out>
 - https://oepfinger-osterlauf.de – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - https://schoenbuch-cup.de/weil-der-stadt – http 403
 - https://stadtlauf-osterburken.jimdosite.com/ – http 403
@@ -653,15 +898,16 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - https://citylauf-leonberg.de – http 404
 - https://www.tsv-assamstadt.de/?page_id=11595 – http 404
 - https://www.lsg-ka.de/ausschreibung.html – http 404
-- http://www.salem-mittelstenweiler.de/ – http 403
+- https://sv-renquishausen.de/veranstaltungen/waldlauf/ – http 403
 - https://sommernachtslauf.net/ – http 403
 - https://www.tv-rheinau-mannheim.de/news – fehler <urlopen error [Errno -2] Name or service not known>
 - https://belchenberglauf.tus-schoenau.de – http 403
 - https://www.stuttgarter-lebenslauf.de/ – fehler <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>
 - https://www.stadtwerke-karlsruhe.de/de/miteinander/ausgaben/2025-2-sommer-engagement/news-volkslauf.php – http 404
 - https://www.schoenbuch-cup.de/kuppingen – http 403
-- https://www.sv-oberrimsingen.de/ – http 403
+- https://biberacher-geniesserlauf.de – http 500
 - https://www.tsg-salach.de/veranstaltungen/471-loewenlauf.html – http 404
+- https://schoenbuchlauf.de/ – fehler The read operation timed out
 - https://turnverein-dornstetten.de/adventslauf-2.html – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://www.tsv-reute.de – fehler <urlopen error [Errno -3] Temporary failure in name resolution>
 - https://laufwelt.de/laufwelt-extrem-cross-2026/ – http 404
@@ -670,20 +916,13 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - http://www.frühjahrslauf.eu/ – http 400
 - http://www.benefizlauf-königstein.de/ – http 404
 - https://www.rhoenenergie-challenge.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
-- https://www.ftsv-heckershausen.de – http 403
 - https://www.bründersen.de/ – http 400
 - http://lg-dill.de – http 444
 - http://www.ksv-baunatal.de/abteilungen/marathon/baunatal-rennt.html – http 404
-- https://www.ssvhommertshausen.de/auwaldlauf – http 403
-- https://www.tus-koenigshofen.de/ – http 403
 - https://www.eintracht-felsberg.de/ – http 403
 - https://www.vfl-eiterfeld.de/ – http 403
 - http://www.mpz-sport-bad-vilbel.de – http 403
 - http://www.hugenottenlauf.de/ – fehler <urlopen error timed out>
-- https://www.troialaufevents.de/ – http 403
-- http://www.saalfelder-lv.de/ – http 403
-- https://www.psvmeiningen.de/ – fehler <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>
-- http://www.saalfelder-lv.de – http 403
 - http://www.kyffhaeuser-berglauf.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
 - https://lobdeburglauf.jimdosite.com/ – http 403
 - https://www.kyffhaeuser-laufcup.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
@@ -691,7 +930,6 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - http://wickerstedter-crosslauf.jimdo.com – fehler <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)>
 - https://www.kyffhaeuser-berglauf.de – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
 - http://www.gymnasium-dingelstaedt.de/joomla/ – http 404
-- https://www.saalfelder-lv.de/ – http 403
 - http://www.leipziger-triathlon.de/site/index.php – http 404
 - https://www.sparkassen-paddle-run.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.triathlonchemnitz.de/ – http 403
@@ -701,131 +939,106 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - https://www.gassenlauf.com/ – http 403
 - http://www.doebelner-landschaftslauf.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.hoywojcitylauf.sportclub-hoyerswerda.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
-- https://www.poehl-trail.de/ – http 403
 - https://www.sparkassen-teichelauf.de/ – http 404
 - https://www.leichtathletik-scdhfk.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.gaensefurther-sportbewegung.de/ – http 403
-- http://www.hsvmedizin.de/ – http 403
 - https://www.sportverein-giersleben.com/laufsportgruppe/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://kvhs.salzlandkreis.de/ – fehler <urlopen error timed out>
 - http://www.magdeburg-marathon.eu/ – fehler <urlopen error [Errno 101] Network is unreachable>
-- https://www.ssv-hohen-neuendorf.club – http 403
 - https://www.caputher-sv.de/ – http 500
 - https://dreilinden-ultralauf.dielaufpartner.com/startseite/ – http 404
 - http://www.harri-schlegel.com/ – fehler <urlopen error timed out>
 - http://www.sg-rauen1951.de – http 403
-- https://www.kultur-sport-kemnitz.de/ – http 403
+- https://www.niederlausitzcup.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - http://www.temnitzer-heide-lauf.de/ – http 403
-- https://www.wandlitz-hier-laeufts.de – http 403
-- http://www.miteinander-gegen-krebs.de/ – http 403
+- https://niederlausitzcup.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
+- http://www.vfa-neunkirchen.de/ – fehler The read operation timed out
 - http://www.bisttal-runners.de – fehler <urlopen error [Errno -2] Name or service not known>
 - http://fc-selbach.de/lauftreff/start.html – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.baerenfelslauf.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.tus-moerschied.de – fehler <urlopen error [Errno -2] Name or service not known>
+- http://www.tus-waldboeckelheim.de – http 403
 - http://302510.webhosting47.1blu.de/nahecross/ – http 404
+- http://www.lauftreff-eisenberg.de/ – fehler <urlopen error timed out>
 - http://www.deichlauf.de/ – http 404
 - https://traylrunner.jimdosite.com/ – http 403
 - http://www.eifelmarathon.com/ – http 403
+- http://www.sv-gerolstein.de/sportevents/ – http 404
 - http://www.fc-neuhof.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.tus-platten.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.hsc-gamlen-eifel-coc.magix.net/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.damscheid.de/ – http 403
-- http://www.schwebebahn-lauf.de/home/ – fehler <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>
+- http://www.schwebebahn-lauf.de/home/ – http 404
+- https://www.karneval-marathon.de/ – http 429
 - https://lauftreff.viktoria-rietberg.de/ – fehler <urlopen error [Errno 111] Connection refused>
 - https://running.life/de/termine/sloopsteener-seenrunden-ultramarathon – http 404
 - http://veranstaltungen.sca-ausdauersport.de/index.php – fehler <urlopen error [Errno -2] Name or service not known>
-- http://koelner-silvesterlauf.de/ – http 403
 - https://lg-gm.de/ – http 403
 - https://silvestercrosslauf.my.canva.site/ – http 404
-- http://www.marathon-wesel.de/ – http 403
 - http://www.tv-vreden.de – http 403
 - https://www.alstaetter-sandhasenlauf.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.tg-werste.de/WWL.html – http 404
-- https://www.ibbenbuerener-klippenlauf.de/ – http 403
-- https://www.marathon-ibbenbueren.de/aaseelauf – http 403
-- http://www.tv1888-laz.de/ – http 403
 - http://www.lg-gummersbach.de/ – http 403
 - https://www.laufag.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>
-- https://www.scmuessingen.de/ – http 403
 - http://www.dauerlauf.de – fehler <urlopen error _ssl.c:1001: The handshake operation timed out>
-- http://www.radsportganser.de/ – http 403
 - https://www.bergstadtmarathon-ruethen.de/ – fehler <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>
 - http://www.tv-schwafheim.net/volkslauf – http 404
 - http://www.citylauf.borken.de/ – fehler <urlopen error [Errno -2] Name or service not known>
-- https://www.leverkusen-halbmarathon.de/home/ – http 404
+- https://www.leverkusen-halbmarathon.de/home/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>
 - http://www.horremer-abendlauf.de/index.html – http 404
 - https://www.runme.de/deutschland/Mittsommer-Lauf Düsseldorf/ – fehler URL can't contain control characters. '/deutschland/Mittsommer-Lauf Düsseldorf/' (found at least ' ')
 - https://www.benkhauser-schlosslauf.de – http 403
 - http://www.veltins-eisarena.de/bobbahnrun/ – http 404
 - https://www.svblatzheim.de/events/stoppelfeld-ultra-2027/ – http 404
-- http://www.frontrunners-cologne.de/ – fehler <urlopen error _ssl.c:1001: The handshake operation timed out>
 - https://www.gravel-run.com/events/ruhrgebiet-2026/ – http 404
 - http://www.parkrun.com.de/kemnadersee – http 405
 - http://info@tsv-viktoria.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.asv-koeln.de/events/bruckenlauf – http 404
-- http://www.lh-lauf.de/ – http 404
+- http://www.lh-lauf.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - http://www.leichtahtletik-in-engelskirchen.de – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.bickendorf-lauf.de/ – http 403
 - http://lg-gummersbach.de – http 403
 - http://www.karneval-marathon.de – http 429
 - https://www.pol-tuslinnich.de/index.php – http 403
-- https://jobst-von-palombini.webnode.page/ausschreibungen/ – http 410
 - https://kuhcross.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>
 - https://www.esv-eintracht-hameln.de/termine/136-20261121wls20262027.htm – http 404
 - https://tsvlelm.de – fehler <urlopen error [Errno 101] Network is unreachable>
-- http://www.silvesterlauf-an-der-leine.de/ – http 403
-- http://www.lg-ostfriesland.de/ – http 403
+- https://www.lav-zeven.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - http://www.mtv-lauftreff.de/index.php – http 403
-- https://www.tsvlippoldsberg.de – http 403
+- http://www.lav-zeven.de – fehler <urlopen error [Errno 101] Network is unreachable>
+- https://sv-herbrum.de/ – http 403
 - http://www.hvv-martfeld.de/index.php – http 404
-- http://meerlauf.de – http 403
-- http://www.sv-meinersen.de – http 403
 - https://tsg-bergedorf.de/bergedorfer-citylauf/ – http 404
 - http://www.tsv-hittfeld.de – http 403
-- https://www.mtv-rethmar.de/laufen/abend-kanallauf/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
+- http://www.emder-lg.de/matjeslauf – http 404
 - https://www.doehrener-abendlauf.de/ – http 403
-- https://tsv-lemke.de/ – http 403
-- http://loewenlauf.de/ – http 403
+- https://tsv-lemke.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://www.skigemeinschaft-nordschaumburg.de/kurparklauf/ – http 403
 - http://windmuehlenlauf.jimdo.com/ – fehler <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)>
-- https://www.eilenriederennen.de/fitrun – http 403
 - https://www.norderney-lauf.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)>
 - http://www.mottencastle.de – fehler <urlopen error [Errno 111] Connection refused>
 - https://www.ralfsmarathonseite.de – fehler <urlopen error [Errno -3] Temporary failure in name resolution>
-- https://www.lg-ostfriesland.de/ – http 403
-- https://www.eilenriederennen.de/ – http 403
 - http://www.deister-crossing.de/ – fehler <urlopen error [Errno -2] Name or service not known>
-- https://www.reservistenverband.de/niedersachsen/wilhelmshaven/ – fehler <urlopen error timed out>
-- http://www.mtv-lauftreff.de/ – http 403
 - http://www.tus-altwarmbüchen.de – http 400
-- https://www.ltvkiel-ost.de/ – http 403
+- https://flensburger-lauftreff.de/ – fehler The read operation timed out
 - https://ssc-hagen-ahrensburg.de – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - http://südenseelauf.de/ – http 400
-- https://www.businessrun-zippels.de/kiel/ – fehler <urlopen error [Errno 104] Connection reset by peer>
+- https://www.businessrun-zippels.de/kiel/ – http 404
 - http://www.stadtwerke-lauf-niebüll.de – fehler <urlopen error [Errno -2] Name or service not known>
-- http://www.ltvkiel-ost.de/ – http 403
-- https://www.klv-nordfriesland.de/ – http 403
-- http://www.tsv-breiholz.de/ – http 403
 - https://www.sachsenwaldlauf.de/ – http 403
 - https://ts-schenefeld.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
-- http://www.kiellauf.de/ – http 403
-- http://www.sc-wentorf.de/ – http 403
-- https://www.hdsports.org/laufen/lg-alsternord-herbstwaldlauf-norderstedt – http 520
 - https://www.sggreifswald.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.nb-silvesterlauf.de/ – fehler <urlopen error [Errno -2] Name or service not known>
-- https://www.hagenower-sv.de/ – fehler <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>
 - http://www.mein-moenchgut.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://www.fuenf-seen-lauf.de/ueber-uns/laufkalender/details?tx_news_pi1%5Baction%5D=detail&amp;tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5Bnews%5D=1&amp;cHash=da16ec58accef2c8fd08c8ae6cadf6d6 – http 404
 - https://www.schwerin-nachtlauf.de/ – fehler <urlopen error timed out>
-- http://www.ostseebad-prerow.de/ – http 403
 - https://www.messkirch-bewegt-sich.de – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - https://ultralauf-cottbus.de/ – fehler <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>
 - https://www.bilstein-marathon.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://katjas-laufzeit.de/maeschder-drehwurm-2027-ausschreibung/ – http 404
 - https://www.tlv-sport.de/breitensport/lauftermine/ – http 404
-- http://tv-niederstetten.de – http 403
+- http://meisterchip.de – fehler <urlopen error timed out>
 - https://www.laufen.de/laufkalender/details/lauf-gegen-gewalt-an-frauen-und-mädchen – fehler 'ascii' codec can't encode character '\xe4' in position 59: ordinal not in range(128)
-- https://www.laufen.de/laufkalender/details/11-mut-lauf – http 403
 - https://www.laufen.de/laufkalender/details/15-ews-volks-und-spendenlauf – http 522
 - https://www.laufen.de/laufkalender/details/sommercross-run – http 403
 - https://www.laufen.de/laufkalender/details/51-süderelbe-halbmarathon-durch-das-alte-land – fehler 'ascii' codec can't encode character '\xfc' in position 30: ordinal not in range(128)
@@ -840,11 +1053,10 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - https://www.laufen.de/laufkalender/details/39-möhnesee-pokal-lauf-mehr-als-eine-herausforderung – fehler 'ascii' codec can't encode character '\xf6' in position 30: ordinal not in range(128)
 - https://www.laufen.de/laufkalender/details/45-oeventroper-volks-und-straßenlauf – fehler 'ascii' codec can't encode character '\xdf' in position 55: ordinal not in range(128)
 - https://www.laufen.de/laufkalender/details/11-brückenlauf-wetter – fehler 'ascii' codec can't encode character '\xfc' in position 31: ordinal not in range(128)
-- https://www.goldenemeilenrunning.de/ – http 403
-- https://www.stefan-seibold.de/nord-sued – http 403
+- https://lg-illerschwaben.info/kellmuenzer-fruehjahrs-strassenlauf/ – http 403
 - https://katjas-laufzeit.de/westerwaelder-backyard-ultra-2026-ausschreibung/ – http 404
+- https://www.feinerlauf.de/bergischer-6-stunden-lauf/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://babenberger-volkslauf.de/ – http 503
-- https://www.sv-oberwolfach.de/trail-run – http 403
 - https://tvstammbach.de/silvesterlauf/ – fehler <urlopen error timed out>
 - https://www.sc-weissbach.de/ – http 500
 - https://www.hdsports.org/laufen/premberger-berglauf-teublitz – http 404
@@ -855,6 +1067,7 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - https://www.hdsports.org/laufen/herzog-georg-nachtlauf-meiningen – http 404
 - https://www.xn--ol-grlitz-07a.de/de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.hdsports.org/laufen/rhein-city-run – http 404
+- https://www.laufen-os.de/wettkaempfe/24-dinklager-adventslauf-2026 – http 404
 - https://www.hdsports.org/laufen/ems-dollart-winterlaufserie-logabirum – http 404
 - https://windmuehlenlauf.jimdo.com/ – fehler <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)>
 - https://www.hdsports.org/laufen/silvesterlauf-muehlen – http 404
@@ -877,7 +1090,6 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - https://elztaler-volkslauf-2026.racepedia.de/
 - https://www.offenburg.de
 - https://www.odenwaelderherbstlauf.de/
-- http://feldberglauf.tsg-oberursel.de/
 - http://www.silvesterlauf-tanna.de
 - https://toepfermarktlauf-buergel.de/toepfermarktlauf-uebersicht
 - http://www.hetz-run.de
@@ -900,10 +1112,13 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - http://www.syker-hachelauf.de
 - http://www.rw-wohldenberg.de/
 - https://www.ihk-oldenburg.de/
+- http://www.ostseelauf.com/
+- http://www.diekseelauf.de/
 - http://www.insel-sylt.de/jaehrliche-highlights/jaehrliche-highlights-sportveranstaltungen/run-ums-rantumbecken/
 - http://www.mueritzer-lsv04.de/
 - http://www.hospiz-nassau.de/
 - https://www.klosterparklauf.de/
+- http://www.laufkultur.de/roessleweg---runmob.html
 - http://raiba-altstadtlauf.com/
 - https://www.fun-run-juechen.de/
 - https://events.raceresult.com/_433891/
@@ -915,6 +1130,7 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 
 ## Termin noch geschätzt, Seite nennt aber schon das Jahr
 
+- ruhstorfer-gelaendelauf-2027 – https://www.laruhstorf.de/veranstaltungen/
 - dreiburgenland-marathon-2027 – https://www.hotel-schuerger.de
 - baerenlauf-grafenau-2027 – https://www.wsv-grafenau.de
 - gibacht-berglauf-furth-im-wald-2027 – https://www.skiclub-furth.de/
@@ -992,6 +1208,7 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - waldlauf-eckernworth-2027 – https://www.tvjahn-walsrode.de/
 - benefizlauf-fuer-den-landkreis-helmstedt-jubilaeumslauf-2027 – http://www.stadt-helmstedt.de/
 - middenmang-loop-2-emder-vielfaltslauf-2027 – http://www.obw-emden.de/
+- muenkeboer-festtagelauf-2027 – https://www.lg-ostfriesland.de/
 - auetal-oktoberlauf-2027 – http://www.tsvauetal.de/
 - ultra-bremerhaven-bremen-nord-2027 – https://www.runme.de/deutschland/ultra-bremen-nord/
 - warzer-esellauf-2027 – http://tsv-warzen.de/
@@ -1004,6 +1221,7 @@ Stand: 29.11.2026 10:54 · 3607 Seiten geprüft · 206 geändert · 3105 unverä
 - kieler-crosslauf-2027 – https://kieler-tb.de/
 - osterlauf-st-peter-ording-2027 – https://www.st-peter-ording.de/
 - balzburg-marathon-2027 – https://www.runme.de/deutschland/balzburg-marathon/
+- breiholzer-sportwochenlauf-2027 – http://www.tsv-breiholz.de/
 - idstedt-marathon-2027 – https://www.runme.de/deutschland/idstedt-marathon/
 - warnemuender-kuestenwaldlauf-2027 – https://www.kuestenwaldlauf.de/
 - frauenlauf-schwerin-2027 – http://www.fuenf-seen-lauf.de/
