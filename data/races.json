@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -1079,6 +1079,32 @@
    "reg_open": "2026-10-07"
   },
   {
+   "id": "grosskarolinenfelder-nikolauslauf-2027",
+   "type": "road",
+   "name": "Großkarolinenfelder Nikolauslauf",
+   "place": "Großkarolinenfeld",
+   "bezirk": "Oberbayern",
+   "kreis": "LK Rosenheim",
+   "lat": 47.89,
+   "lon": 12.087,
+   "distances": [
+    "10",
+    "6,6",
+    "3,3"
+   ],
+   "url": "https://www.karolauf.de/",
+   "date": "2027-11-27",
+   "confirmed": false,
+   "prev_date": "2026-11-28",
+   "source": "https://www.karolauf.de/",
+   "info": "10. Großkarolinenfelder Nikolauslauf laut Veranstalter voraussichtlich am 27.11.2027 (Stand 30.11.2026). Startgeld und Startzeit sind Werte von 2026",
+   "prev": {
+    "fee": "Hauptlauf/Hobbylauf/Nordic Walking 16 € (Nachmeldung 20 €), Staffel 48 € (Nachmeldung 60 €), Kinderlauf 5 € (Nachmeldung 8 €)",
+    "start_time": "15:15"
+   },
+   "checked": "2026-11-30"
+  },
+  {
    "id": "hainberglauf-2026",
    "type": "trail",
    "name": "Hainberglauf",
@@ -1357,7 +1383,7 @@
    "reg_close": "2026-12-04",
    "fee": "Nikolauslauf 10 km 20 € (bis 03.12.) · Nachmeldung 25 € · Nikolauslauf 5 km 15 € (bis 03.12.) · Nachmeldung 20 € · Bambinilauf 0 € · Schüler 400 m 5 € · Schüler 600 m 5 € · Schüler 800 m 5 €",
    "start_time": "13:00",
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "source": "https://my.raceresult.com/395909/info",
    "start_place": "Auwaldstadion Immenstadt",
    "aid": null,
@@ -1369,11 +1395,11 @@
    "profile": null,
    "gpx": null,
    "limit": null,
-   "sold_out": "Laut Anmeldeportal (27.11.2026) 5 km ausgebucht, 10 km nur noch 2 Plätze; der Veranstalter hatte zusätzliche Startplätze freigegeben (10 km: 30, 5 km: 11)",
+   "sold_out": true,
    "cutoff": null,
    "included": null,
    "late_reg": null,
-   "info": "Bambini 12:00, Schülerläufe 12:15, 5 und 10 km 13:00 (ggf. getrennte Starts je nach Meldezahl)",
+   "info": "Bambini 12:00, Schülerläufe 12:15, 5 und 10 km 13:00 (ggf. getrennte Starts je nach Meldezahl). Laut Anmeldeportal (30.11.2026) 5 km und 10 km ausgebucht, auch die zusätzlich freigegebenen Startplätze sind vergeben; nur bei den Schülerläufen noch einzelne Plätze",
    "bezirk": "Schwaben",
    "kreis": "LK Oberallgäu",
    "showers": "Duschen, Umkleiden und Toiletten"
@@ -1847,7 +1873,7 @@
    "reg_close": "2026-12-30",
    "fee": "5 km 29 € · 10 km 36 € · Schülerlauf 12 € · Kinderlauf 7 € (bis 31.10.: 25 €/32 €/10 €); Event-Shirt optional 19 €",
    "start_time": "11:30",
-   "checked": "2026-11-09",
+   "checked": "2026-11-30",
    "source": "https://www.mrrc-muenchen.de/de/silvesterlauf/infosSL/",
    "start_place": "Luz-Long-Ufer neben der Kleinen Olympiahalle, Olympiapark",
    "aid": "Kalte Getränke kostenlos im Ziel",
@@ -1860,11 +1886,11 @@
    "profile": null,
    "gpx": null,
    "limit": "4.500 Startplätze insgesamt, Kinderlauf max. 100",
-   "sold_out": null,
+   "sold_out": true,
    "cutoff": "5 km 12:15 Uhr, 10 km 14:00 Uhr",
    "included": "Medaille und Silvesterlauftasse im Ziel, kalte Getränke",
    "late_reg": "Nicht möglich",
-   "info": "Kinderlauf ca. 11:00, Schülerlauf 11:10, 5 km 11:30, 10 km 12:30; Startplatzumschreibung bis 20.12. 12 Uhr (10 €). Laut Anmeldeportal (Datasport) am 09.11.2026 beim 5-km-Lauf nur noch 11 freie Plätze, beim 10-km-Lauf noch 577; der Kinderlauf ist voll.",
+   "info": "Kinderlauf ca. 11:00, Schülerlauf 11:10, 5 km 11:30, 10 km 12:30; Startplatzumschreibung bis 20.12. 12 Uhr (10 €). Laut Anmeldeportal (Datasport, 30.11.2026) 10 km (Limit 3.100) und 5 km (Limit 1.150) ausgebucht, Startplätze nur noch über die Startplatzbörse; keine Nachmeldung vor Ort. Kinderlauf ebenfalls voll.",
    "bezirk": "Oberbayern",
    "kreis": "Stadt München",
    "showers": "Duschen/Umkleiden (begrenzt) und betreute Kleiderabgabe in der Kleinen Olympiahalle"
@@ -10804,15 +10830,16 @@
    "reg_close": "2027-04-02",
    "fee": "Vorjahr (2026): Halbmarathon 40 € Frühbucher bis 06.12.2025, danach 47 € bis 09.04.2026; Viertelmarathon 34 / 41 €; 5 km 26 / 32 €",
    "start_time": null,
-   "checked": "2026-11-09",
+   "checked": "2026-11-30",
    "source": "https://www.festivalsindeutschland.de/festival/maisels-funrun-bayreuth",
    "start_place": "Brauerei Gebr. Maisel, Hindenburgstraße 9, 95445 Bayreuth",
-   "info": "Der 22. Maisel’s FunRun findet laut Veranstalter am Sonntag, 02.05.2027 statt. Anmeldung ab 11.11.2026; Anmeldung bis 02.04.2027 laut Portal, sofern das Startplatzkontingent noch nicht ausgebucht ist. 2026 waren alle Läufe ausgebucht. Startgeld 2027 noch nicht veröffentlicht (Werte oben sind aus 2026)",
+   "info": "Der 22. Maisel’s FunRun findet laut Veranstalter am Sonntag, 02.05.2027 statt. Anmeldung ab 11.11.2026; Anmeldung bis 02.04.2027 laut Portal, sofern das Startplatzkontingent noch nicht ausgebucht ist. 2026 waren alle Läufe ausgebucht. Startgeld 2027 noch nicht veröffentlicht (Werte oben sind aus 2026). Laut Veranstalter (30.11.2026) alle Erwachsenenläufe bereits ausgebucht; am 13.01.2027 wird für alle Distanzen ein begrenztes Kontingent weiterer Startplätze freigeschaltet",
    "na": [],
    "bezirk": "Oberfranken",
    "kreis": "Stadt Bayreuth",
    "showers": "Duschen für die Läufer vorhanden",
-   "parking": "mehrere Parkplätze und Parkhäuser in der Bayreuther Innenstadt nahe der Brauerei"
+   "parking": "mehrere Parkplätze und Parkhäuser in der Bayreuther Innenstadt nahe der Brauerei",
+   "sold_out": true
   },
   {
    "id": "mainauenlauf-bayreuth-2027",
@@ -14688,6 +14715,75 @@
    "checked": "2026-11-21"
   },
   {
+   "id": "14h-run-freudenstadt-gruental-maerz-2027",
+   "type": "trail",
+   "name": "14h Run Freudenstadt-Grüntal (März)",
+   "place": "Freudenstadt",
+   "bezirk": "Karlsruhe",
+   "kreis": "LK Freudenstadt",
+   "lat": 48.467,
+   "lon": 8.414,
+   "distances": [
+    "14 h"
+   ],
+   "url": "https://neckarlauf.com/14h-run.html",
+   "date": "2027-03-13",
+   "confirmed": true,
+   "source": "https://neckarlauf.com/14h-run.html",
+   "fee": "45 € (Überweisung oder bar vor dem Start)",
+   "start_time": "08:00",
+   "start_place": "Haldenstraße 10, 72250 Freudenstadt-Grüntal",
+   "late_reg": "Anmeldung auch noch am Starttag möglich",
+   "info": "Laut Veranstalter: bis zu 14 Stunden auf einer 3,6 km langen Runde mit ca. 70 Höhenmetern; offizieller Start 8:00 Uhr, späterer Start erlaubt; gewertet werden nur volle Runden. Weitere Termine der Reihe: 30.01., 20.02. und 13.03.2027. Strecke teils unbeleuchtet, Lampe empfohlen; eigenen Becher für die Verpflegung mitbringen",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "14h-run-freudenstadt-gruental-februar-2027",
+   "type": "trail",
+   "name": "14h Run Freudenstadt-Grüntal (Februar)",
+   "place": "Freudenstadt",
+   "bezirk": "Karlsruhe",
+   "kreis": "LK Freudenstadt",
+   "lat": 48.467,
+   "lon": 8.414,
+   "distances": [
+    "14 h"
+   ],
+   "url": "https://neckarlauf.com/14h-run.html",
+   "date": "2027-02-20",
+   "confirmed": true,
+   "source": "https://neckarlauf.com/14h-run.html",
+   "fee": "45 € (Überweisung oder bar vor dem Start)",
+   "start_time": "08:00",
+   "start_place": "Haldenstraße 10, 72250 Freudenstadt-Grüntal",
+   "late_reg": "Anmeldung auch noch am Starttag möglich",
+   "info": "Laut Veranstalter: bis zu 14 Stunden auf einer 3,6 km langen Runde mit ca. 70 Höhenmetern; offizieller Start 8:00 Uhr, späterer Start erlaubt; gewertet werden nur volle Runden. Weitere Termine der Reihe: 30.01., 20.02. und 13.03.2027. Strecke teils unbeleuchtet, Lampe empfohlen; eigenen Becher für die Verpflegung mitbringen",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "14h-run-freudenstadt-gruental-januar-2027",
+   "type": "trail",
+   "name": "14h Run Freudenstadt-Grüntal (Januar)",
+   "place": "Freudenstadt",
+   "bezirk": "Karlsruhe",
+   "kreis": "LK Freudenstadt",
+   "lat": 48.467,
+   "lon": 8.414,
+   "distances": [
+    "14 h"
+   ],
+   "url": "https://neckarlauf.com/14h-run.html",
+   "date": "2027-01-30",
+   "confirmed": true,
+   "source": "https://neckarlauf.com/14h-run.html",
+   "fee": "45 € (Überweisung oder bar vor dem Start)",
+   "start_time": "08:00",
+   "start_place": "Haldenstraße 10, 72250 Freudenstadt-Grüntal",
+   "late_reg": "Anmeldung auch noch am Starttag möglich",
+   "info": "Laut Veranstalter: bis zu 14 Stunden auf einer 3,6 km langen Runde mit ca. 70 Höhenmetern; offizieller Start 8:00 Uhr, späterer Start erlaubt; gewertet werden nur volle Runden. Weitere Termine der Reihe: 30.01., 20.02. und 13.03.2027. Strecke teils unbeleuchtet, Lampe empfohlen; eigenen Becher für die Verpflegung mitbringen",
+   "checked": "2026-11-30"
+  },
+  {
    "id": "10h-12h-run-freudenstadt-gruental-dezember-2026",
    "type": "trail",
    "name": "10h / 12h Run Freudenstadt-Grüntal (Dezember)",
@@ -15022,8 +15118,8 @@
    "distances": [
     "HM"
    ],
-   "source": "https://haid.app/en/events/itdesign-nikolauslauf-tubingen-mrsn2j44",
-   "checked": "2026-11-14",
+   "source": "https://nikolauslauf-tuebingen.de/anmeldung/",
+   "checked": "2026-11-30",
    "url": "https://nikolauslauf-tuebingen.de",
    "lat": 48.527,
    "lon": 9.05,
@@ -15032,7 +15128,7 @@
    ],
    "sold_out": true,
    "start_place": "Tübingen, Schönbuch (Strecke durch den Naturpark)",
-   "info": "Termin und Meldeschluss laut Veranstalter und Anmeldeportal. Präsenzlauf ist der Halbmarathon (Start 10:00 Uhr, Meldeschluss 16.11.2026 oder bis zum Limit, laut Portal am 05.11.2026 ausgebucht); der 10-km-Wettbewerb wird nur virtuell angeboten (Meldeschluss 06.12.2026). Keine Nachmeldungen, nach Meldeschluss nur Tausch möglich. Halbmarathon ausgebucht, Startplatztausch möglich (Stand 08.11.2026)",
+   "info": "Termin und Meldeschluss laut Veranstalter und Anmeldeportal. Präsenzlauf ist der Halbmarathon (Start 10:00 Uhr, Meldeschluss 16.11.2026 oder bis zum Limit, laut Portal am 05.11.2026 ausgebucht); der 10-km-Wettbewerb wird nur virtuell angeboten (Meldeschluss 06.12.2026). Keine Nachmeldungen, nach Meldeschluss nur Tausch möglich. Halbmarathon ausgebucht, Startplatztausch möglich (Stand 08.11.2026). Laut Veranstalter (30.11.2026) Halbmarathon weiterhin ausgebucht, freie Plätze nur über den Startplatztausch",
    "start_time": "10:00",
    "reg_close": "2026-11-16",
    "late_reg": "keine Nachmeldung",
@@ -15081,28 +15177,29 @@
    "place": "Spiegelberg",
    "bezirk": "Stuttgart",
    "kreis": "Rems-Murr-Kreis",
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "confirmed": true,
    "distances": [
     "26",
     "57"
    ],
-   "source": "https://gotrail.run/de/termine/spiegelberger-rauberweglauf",
-   "checked": "2026-11-14",
+   "source": "https://ultras.prospectum.com/events/2026_06_raeuberweglauf/",
+   "checked": "2026-11-30",
    "url": "https://ultras.prospectum.com/events/2026_06_raeuberweglauf/",
    "fee": "kostenlos, Spendenkasse vor Ort",
-   "sold_out": true,
+   "sold_out": "57 km ausgebucht (nur Warteliste), 26 km noch Plätze frei (Stand 30.11.2026)",
    "elevation": [
     800,
     1600
    ],
    "start_place": "Gasthof Zum Goldenen Ritter, Schulstraße 5, 71579 Spiegelberg-Vorderbüchelberg",
-   "info": "UTMB-Kategorien 20K und 50K. Start 08:00 Uhr (Sonnenaufgang) beim Gasthof Zum Goldenen Ritter. Laut Veranstalterseite (14.11.2026) alle Startplätze vergeben: 57 km nur noch Warteliste (bis 10.12.), 26 km keine Anmeldung mehr",
+   "info": "UTMB-Kategorien 20K und 50K. Laut Veranstalterseite (30.11.2026): 26 km (Räuberwegläufchen) am Samstag, 12.12.2026, Start 08:30 Uhr; 57 km (Räuberweglauf) am Sonntag, 13.12.2026, Start 08:00 Uhr (Sonnenaufgang), jeweils beim Gasthof Zum Goldenen Ritter. 57 km ausgebucht (nur Warteliste), für 26 km Anmeldung bis 10.12. möglich, solange Plätze frei sind",
    "lat": 49.041,
    "lon": 9.444,
-   "start_time": "08:00",
+   "start_time": "08:30",
    "parking": "Begrenzt hinter dem Gasthaus Goldener Ritter, zusätzlich Wanderparkplätze Linde und Seewiese",
-   "limit": "max. 50 Teilnehmende"
+   "limit": "max. 50 Teilnehmende",
+   "end": "2026-12-13"
   },
   {
    "id": "crosslaufserie-oberschwaben-4-lauf-reute-bad-waldsee-2026",
@@ -22507,16 +22604,19 @@
    "kreis": "LK Tübingen",
    "lat": 48.537,
    "lon": 9.054,
-   "date": "2027-09-19",
+   "date": "2027-09-18",
    "confirmed": true,
    "prev_date": "2026-09-20",
    "distances": [
-    "10"
+    "10",
+    "5"
    ],
-   "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-11-04",
-   "info": "Termin 2027 noch nicht veröffentlicht, laut hdsports Prognose aus dem Vorjahr (2026: 20.09.). Strecken laut hdsports. Termin 19.09.2027 laut Veranstalterseite, 10K und 5K durch die Tübinger Altstadt",
-   "url": "https://tuebinger-erbe-lauf.de"
+   "source": "https://tuebinger-erbe-lauf.de",
+   "checked": "2026-11-30",
+   "info": "Strecken laut hdsports. 10K und 5K durch die Tübinger Altstadt. Tübinger Erbe Lauf 2027 an zwei Tagen, 18. und 19.09.2027, laut Veranstalter; Anmeldung seit 28.11.2026 geöffnet",
+   "url": "https://tuebinger-erbe-lauf.de",
+   "end": "2027-09-19",
+   "reg_open": "2026-11-28"
   },
   {
    "id": "volkslauf-der-stadtwerke-karlsruhe-2027",
@@ -36281,15 +36381,15 @@
    "lat": 50.717,
    "lon": 12.722,
    "date": "2027-06-20",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "http://www.lc-oelsnitz.de/",
-   "source": "https://www.runme.de/deutschland/oelsnitzer-lauftag/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME.",
-   "checked": "2026-11-06"
+   "source": "http://www.lc-oelsnitz.de/",
+   "info": "Strecken laut RUNME. 18. Oelsnitzer Lauftag am 20.06.2027 laut LC Oelsnitz",
+   "checked": "2026-11-30"
   },
   {
    "id": "stoermthaler-seelauf-2027",
@@ -72501,14 +72601,14 @@
    "lat": 53.235,
    "lon": 7.475,
    "date": "2027-04-27",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "11,2"
    ],
    "url": "https://www.ossiloop.eu/",
-   "source": "https://www.runme.de/deutschland/ossiloop-leer/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (11,2 km um 19:00 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.ossiloop.eu/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (11,2 km um 19:00 Uhr). Ossiloop 2027 „Vom Meer na Leer“ vom 27.04. bis 14.05.2027 laut Veranstalter (sechs Etappen, 1. Etappe Bensersiel–Dunum)",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "19:00"
    }
@@ -73234,14 +73334,14 @@
    "lat": 53.246,
    "lon": 7.572,
    "date": "2027-05-14",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "10,2"
    ],
    "url": "https://www.hdsports.org/laufen/ossiloop-ostfrieslandlauf-gut-nortmoor",
-   "source": "https://www.hdsports.org/laufen/ossiloop-ostfrieslandlauf-gut-nortmoor",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-11-05"
+   "source": "https://www.ossiloop.eu/",
+   "checked": "2026-11-30",
+   "info": "Schlussetappe Nortmoor–Leer am 14.05.2027 laut Veranstalter (Ossiloop 2027 vom 27.04. bis 14.05.2027)"
   },
   {
    "id": "bad-harzburger-bergmarathon-2027",
@@ -79791,8 +79891,9 @@
    "date": "2027-11-28",
    "confirmed": true,
    "source": "https://www.laufen.de/laufkalender/details/37-ratzeburger-adventslauf",
-   "info": "37. Ratzeburger Adventslauf am 28.11.2027 laut DLV-Laufkalender laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 18.11.2026)",
-   "checked": "2026-11-18"
+   "info": "37. Ratzeburger Adventslauf am 28.11.2027 laut DLV-Laufkalender laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 18.11.2026). Anmeldestart am 01.09.2027 laut Veranstalter (adventslauf.de)",
+   "checked": "2026-11-30",
+   "reg_open": "2027-09-01"
   },
   {
    "id": "zipfelmuetzen-nacht-im-stadtpark-norderstedt-2026",
