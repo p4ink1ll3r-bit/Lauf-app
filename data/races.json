@@ -8889,7 +8889,7 @@
    "lat": 48.433,
    "lon": 13.334,
    "date": "2027-09-26",
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-09-27",
    "distances": [
     "7,5"
@@ -8906,8 +8906,9 @@
     "start_place": "Parkplatz Niederbayernhalle, Badstraße 2, Ruhstorf"
    },
    "bezirk": "Niederbayern",
-   "checked": "2026-11-01",
-   "gear_open": "nicht geprüft (kurzer Lauf)"
+   "checked": "2026-11-30",
+   "gear_open": "nicht geprüft (kurzer Lauf)",
+   "info": "31. Ruhstorfer Geländelauf am 26.09.2027 laut BLV-Laufkalender (blv-sport.de, Stand 30.11.2026)"
   },
   {
    "id": "ile-gaeubodenlauf-2027",
@@ -10244,9 +10245,9 @@
    "place": "Altötting",
    "lat": 48.2267,
    "lon": 12.6767,
-   "date": "2027-09-19",
+   "date": "2027-09-12",
    "end": null,
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-09-20",
    "distances": [
     "1,3",
@@ -10260,10 +10261,10 @@
    "reg_close": null,
    "fee": "Halbmarathon 33–45 € (Fristen nicht angegeben)",
    "start_time": "11:00",
-   "checked": "2026-11-01",
+   "checked": "2026-11-30",
    "source": "https://www.hdsports.org/laufen/omv-halbmarathon",
    "start_place": "Burghauser Str. 28, Innenstadt Altötting",
-   "info": "Veranstalter: TopSport Altötting. Vorjahr 2026: HM 11:00, 6,3 km 11:15, 1,3 km 11:20. Online-Voranmeldung und Abholung am Wettkampftag vor Ort. 2025: 2.360 Finisher",
+   "info": "Veranstalter: TopSport Altötting. Vorjahr 2026: HM 11:00, 6,3 km 11:15, 1,3 km 11:20. Online-Voranmeldung und Abholung am Wettkampftag vor Ort. 2025: 2.360 Finisher. 36. Halbmarathon Altötting am 12.09.2027 laut BLV-Laufkalender (blv-sport.de, Stand 30.11.2026) und DLV-Laufkalender laufen.de (Veranstalterseite nennt noch die Ausgabe 2026)",
    "na": [
     "limit"
    ],
@@ -17537,13 +17538,13 @@
     "50"
    ],
    "source": "https://gotrail.run/de/termine/e2h10k-ultratrail-calw-100",
-   "checked": "2026-11-18",
+   "checked": "2026-11-30",
    "lat": 48.714,
    "lon": 8.74,
    "url": "https://e2h10k.simdif.com",
    "limit": "36 Teilnehmer, findet nur ab 15 Anmeldungen statt",
    "fee": "Frühbucher 10 € bis 31.12.2026, regulär 50 € Veranstaltergebühr (Beträge ab 2027 nicht angegeben)",
-   "info": "Privates Gemeinschaftslauf-Event ohne wirtschaftliches Interesse. 10 Runden à 10 km, Bambini-Kategorie bei Aufgabe nach mehr als 5 Runden. GPX per E-Mail/WhatsApp, Strecke nur teilweise markiert. Zahlung nur per PayPal Friends. Anmeldeschluss auf der Seite (25.09.2026) noch aus der Vorausgabe. Laut Veranstalter findet der 8. e2h10k am 10.07.2027 oder am 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026 (Stand 09.11.2026). Laut Veranstalter findet der 8. e2h10k 2027 am 10.07. oder 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026"
+   "info": "Privates Gemeinschaftslauf-Event ohne wirtschaftliches Interesse. 10 Runden à 10 km, Bambini-Kategorie bei Aufgabe nach mehr als 5 Runden. GPX per E-Mail/WhatsApp, Strecke nur teilweise markiert. Zahlung nur per PayPal Friends. Anmeldeschluss auf der Seite (25.09.2026) noch aus der Vorausgabe. Laut Veranstalter findet der 8. e2h10k am 10.07.2027 oder am 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026 (Stand 09.11.2026). Laut Veranstalter findet der 8. e2h10k 2027 am 10.07. oder 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026. Laut Veranstalter findet der 8. e2h10k 2027 am 10.07.2027 oder am 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026 (Stand 30.11.2026)"
   },
   {
    "id": "trailrun21-zell-am-harmersbach-2027",
@@ -25102,8 +25103,8 @@
     "fee": "Halbmarathon 20 €, 10 km 15 € (Ausgabe 2026)",
     "start_time": "10:20"
    },
-   "info": "33. Insellauf am 20.09.2026 auf der Insel Reichenau (Weltkulturerbe): Halbmarathon (drei verkürzte Runden), 10 km (eine Runde), Staffel 3 × 7 km, Jugendlauf 1.600 m und Kinderlauf 900 m, flacher Rundkurs. Termin laut HDsports vom Veranstalter bestätigt (Stand 10.11.2026).",
-   "checked": "2026-11-10"
+   "info": "33. Insellauf am 20.09.2026 auf der Insel Reichenau (Weltkulturerbe): Halbmarathon (drei verkürzte Runden), 10 km (eine Runde), Staffel 3 × 7 km, Jugendlauf 1.600 m und Kinderlauf 900 m, flacher Rundkurs. Termin laut HDsports vom Veranstalter bestätigt (Stand 10.11.2026). Der Laufkalender des Badischen Leichtathletik-Verbands nennt abweichend Samstag, 18.09.2027 (Stand 30.11.2026); der Verein selbst hat 2027 noch nichts veröffentlicht",
+   "checked": "2026-11-30"
   },
   {
    "id": "24h-lauf-reichenau-2027",
@@ -31475,20 +31476,22 @@
    "lat": 51.502,
    "lon": 10.796,
    "date": "2027-02-27",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "7,2",
     "14,4"
    ],
    "url": "https://www.albert-kuntz-lauf.de/",
-   "source": "https://www.runme.de/deutschland/albert-kuntz-lauf-nordhausen/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Ausgabe 2026: Meldeschluss 21.02.2026, Online-Nachmeldung bis zum Wettkampftag gegen 5 € Zuschlag; Rundkurs bis 14,4 km; Termin 2027 noch nicht veröffentlicht. Startzeit der letzten Ausgabe laut RUNME (7,2 km um 10:00 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.albert-kuntz-lauf.de/",
+   "info": "Strecken laut RUNME. Ausgabe 2026: Meldeschluss 21.02.2026, Online-Nachmeldung bis zum Wettkampftag gegen 5 € Zuschlag; Rundkurs bis 14,4 km; Startzeit der letzten Ausgabe laut RUNME (7,2 km um 10:00 Uhr). Albert-Kuntz-Lauf am Samstag, 27.02.2027 im Albert-Kuntz-Sportpark Nordhausen laut Ausschreibung (erste Wettbewerbe ab 9:30 Uhr); Meldeschluss 22.02.2027, Online-Nachmeldung vom 22. bis 26.02.2027 gegen 5 € Aufschlag",
+   "checked": "2026-11-30",
    "start_place": "Albert-Kuntz-Sportpark, Nordhausen",
    "prev": {
     "fee": "Lauf für Jedermann 3 €, Schüler 4 €, Jugend 5 €, Erwachsene 7 € (Ausgabe 2026)",
     "start_time": "10:00"
-   }
+   },
+   "reg_close": "2027-02-22",
+   "late_reg": "Online-Nachmeldung vom 22. bis 26.02.2027 (+5 €)"
   },
   {
    "id": "hofwiesenparklauf-1-osterland-cross-2027",
@@ -32848,11 +32851,20 @@
    "distances": [
     "10,2"
    ],
-   "url": "https://laufvereinkoenigsee.de/",
-   "source": "https://www.runme.de/deutschland/barigauer-turmlauf/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10,2 km um 10:20 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "10:20"
+   "url": "https://laufvereinkoenigsee.de/barigauerturmlauf",
+   "source": "https://laufvereinkoenigsee.de/barigauerturmlauf",
+   "info": "9. BarigauerTurmLauf am Sonntag, 04.07.2027 laut SV Thuringia Königsee (Wertungslauf im Sparkassencup Saalfeld-Rudolstadt und TLV-Laufcup); 10,2 km mit 310 Höhenmetern, Start 10:20 Uhr, Zeitnahme per Einweg-Transponder (GO-timing)",
+   "checked": "2026-11-30",
+   "start_time": "10:20",
+   "elevation": [
+    310
+   ],
+   "fee": "Hauptlauf und Nordic Walking 12 € (Vorkasse), Kinder- und Jugendlauf 5 €; Nachmeldung am Lauftag +5 €",
+   "reg_close": "2027-06-30",
+   "late_reg": "Nachmeldung am Lauftag möglich (+5 €)",
+   "start_place": "Barigauer Turm, Barigau 32, 07426 Königsee OT Oberhain",
+   "pickup": "Lauftag 8:45 bis 9:45 Uhr am Start",
+   "aid": "Verpflegung auf der Hauptstrecke und im Ziel"
   },
   {
    "id": "vogelberglauf-bleicherode-2027",
@@ -34710,15 +34722,15 @@
    "lat": 51.364,
    "lon": 14.946,
    "date": "2026-12-26",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "6",
     "12"
    ],
    "url": "http://speckweglauf.com/",
-   "source": "https://www.runme.de/deutschland/speck-weg-lauf-rothenburg/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Ausgabe laut Veranstalterseite: Kids-Run 1 km um 17:45 Uhr, danach 1, 3, 6 und 12 km Lauf oder Walk ab 18:00 Uhr, Start und Ziel vor dem Rathaus Rothenburg/OL",
-   "checked": "2026-11-08",
+   "source": "http://speckweglauf.com/",
+   "info": "Strecken laut RUNME. Ausgabe laut Veranstalterseite: Kids-Run 1 km um 17:45 Uhr, danach 1, 3, 6 und 12 km Lauf oder Walk ab 18:00 Uhr, Start und Ziel vor dem Rathaus Rothenburg/OL. Speckweglauf am 26.12.2026 in Rothenburg/O.L. laut Veranstalter (Spendenlauf, alle Startgebühren werden gespendet); Online-Anmeldung vom 01.12. bis 24.12.2026 über RaceResult",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "18:00",
     "fee": "6 km 6 €, 12 km 12 € (Ausgabe laut Veranstalterseite, Nachmeldung vor Ort +5 €)"
@@ -34726,7 +34738,9 @@
    "showers": "Umkleiden vorhanden, keine Dusche",
    "parking": "Ausreichend Parkplätze direkt auf der Görlitzer Straße und auf dem Parkplatz am Start",
    "late_reg": "Nachmeldung am Veranstaltungstag ab 16:30 Uhr bis 15 Minuten vor dem Start (Ausgabe 2026: Nachmeldegebühr 5 €)",
-   "charity": "Spendenlauf: alle Startgebühren, Spenden und Sponsorengelder gehen an ein regionales Projekt (zuletzt Eissport Weißwasser e.V. – Jungfüchse)"
+   "charity": "Spendenlauf: alle Startgebühren, Spenden und Sponsorengelder gehen an ein regionales Projekt (zuletzt Eissport Weißwasser e.V. – Jungfüchse)",
+   "reg_open": "2026-12-01",
+   "reg_close": "2026-12-24"
   },
   {
    "id": "silvesterlauf-des-lc-auensee-leipzig-2026",
@@ -34946,8 +34960,13 @@
    ],
    "url": "https://www.remse-radsport.de/",
    "source": "https://www.remse-radsport.de/",
-   "info": "Strecken laut RUNME. Termin 17.01.2027 laut Veranstalterseite SV Remse Radsport (Crosslauf Remse, 2. Lauf der Mitteldeutschen Crosslaufserie), Anmeldung freigeschaltet",
-   "checked": "2026-11-18"
+   "info": "Strecken laut RUNME. Termin 17.01.2027 laut Veranstalterseite SV Remse Radsport (Crosslauf Remse, 2. Lauf der Mitteldeutschen Crosslaufserie), Anmeldung freigeschaltet. Laut Ausschreibung der Mitteldeutschen Crosslaufserie 2027 (radsport-werdau.de): Hauptrennen 8 km um 11:40 Uhr, Schülerrennen ab 9:30 Uhr, Voranmeldung per E-Mail bis 13.01.2027",
+   "checked": "2026-11-30",
+   "fee": "8 km 10 € je Lauf (U17 bis Ü40), Schülerrennen 5 €; Serienrabatt bei Meldung für alle fünf Läufe bis zum 1. Lauf",
+   "start_time": "11:40",
+   "start_place": "Grundschule Remse, Pestalozzistraße 7, 08373 Remse",
+   "reg_close": "2027-01-13",
+   "late_reg": "Bis eine halbe Stunde vor dem Start"
   },
   {
    "id": "winterlauf-des-tsv-1893-leipzig-wahren-e-v-2027",
@@ -38304,15 +38323,15 @@
    "lat": 52.688,
    "lon": 11.954,
    "date": "2026-12-31",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "https://www.altmark-triathlon.com/",
-   "source": "https://www.runme.de/deutschland/hasseler-silvesterlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.altmark-triathlon.com/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). 22. Hasseler Silvesterlauf am 31.12.2026 laut Veranstalter (altmark-triathlon.com)",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "10:00"
    }
@@ -38397,16 +38416,16 @@
    "lat": 52.394,
    "lon": 11.786,
    "date": "2027-02-28",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5,8",
     "10",
     "HM"
    ],
    "url": "http://www.elbe-ohre-cup.de/",
-   "source": "https://www.runme.de/deutschland/sueppling-cross/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (21,0975 km um 10:15 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.elbe-ohre-cup.de",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (21,0975 km um 10:15 Uhr). 14. Süppling-Cross in Demker am 28.02.2027 laut Elbe-Ohre-Cup (Auftakt der Laufserie)",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "10:15"
    }
@@ -41748,16 +41767,16 @@
    "kreis": "LK Barnim",
    "lat": 52.682,
    "lon": 13.597,
-   "date": "2027-03-21",
-   "confirmed": false,
+   "date": "2027-01-24",
+   "confirmed": true,
    "distances": [
     "9",
     "6"
    ],
-   "url": "https://www.hdsports.org/laufen/barnimer-winterlaufserie-5-lauf",
-   "source": "https://www.hdsports.org/laufen/barnimer-winterlaufserie-5-lauf",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-11-05"
+   "url": "https://bernauer-lauffreunde.de/",
+   "source": "https://bernauer-lauffreunde.de/",
+   "checked": "2026-11-30",
+   "info": "Bernauer Winterlauf 2027 am 24.01.2027 laut Bernauer Lauffreunde (Strecken 1,7 km, 3 km, 6 km und 9 km; Wertung im Barnimer Sparkassen Lauf-Cup)"
   },
   {
    "id": "neuruppiner-stadtparklauf-2027",
@@ -55324,6 +55343,26 @@
    "start_time": "15:00"
   },
   {
+   "id": "bonner-nikolauslauf-2027",
+   "type": "road",
+   "name": "Bonner Nikolauslauf",
+   "place": "Bonn",
+   "bezirk": "Köln",
+   "kreis": "Stadt Bonn",
+   "lat": 50.697,
+   "lon": 7.142,
+   "distances": [
+    "6,7",
+    "10"
+   ],
+   "url": "https://www.pulsschlag.de/",
+   "date": "2027-12-05",
+   "confirmed": true,
+   "source": "https://www.hdsports.org/laufen/bonner-nikolauslauf",
+   "info": "Nächste Ausgabe am 05.12.2027 laut HDsports (vom Veranstalter bestätigt, Stand 30.11.2026)",
+   "checked": "2026-11-30"
+  },
+  {
    "id": "rietberger-adventslauf-2026",
    "type": "road",
    "name": "Rietberger Adventslauf",
@@ -55586,6 +55625,25 @@
    "reg_close": "2026-12-14"
   },
   {
+   "id": "haus-vortlage-marathon-2027",
+   "type": "road",
+   "name": "Haus Vortlage Marathon",
+   "place": "Lengerich",
+   "bezirk": "Münster",
+   "kreis": "LK Steinfurt",
+   "lat": 52.1822998,
+   "lon": 7.8626385,
+   "distances": [
+    "7,33"
+   ],
+   "url": "https://running.life/de/termine/haus-vortlage-marathon-lengerich/2027-01-17",
+   "date": "2027-01-17",
+   "confirmed": true,
+   "source": "https://my.raceresult.com/437403/",
+   "info": "Nächste Ausgabe am 17.01.2027 laut running.life mit eigenem Anmeldeportal (RaceResult): Marathon und Halbmarathon auf einem flachen Rundkurs von etwa 7,33 km, begrenzte Startplätze, keine Startgebühr",
+   "checked": "2026-11-30"
+  },
+  {
    "id": "bergischer-wupperlauf-2026",
    "type": "road",
    "name": "Bergischer-Wupperlauf",
@@ -55690,6 +55748,31 @@
    "fee": "Kostenlos (0 €)",
    "reg_close": "2026-12-19",
    "reg_open": "2026-09-20"
+  },
+  {
+   "id": "essener-rhein-herne-kanal-marathon-2027-dezember",
+   "type": "road",
+   "name": "Essener Rhein-Herne-Kanal Marathon (Dezember)",
+   "place": "Essen",
+   "bezirk": "Düsseldorf",
+   "kreis": "Stadt Essen",
+   "lat": 51.4556432,
+   "lon": 7.0115552,
+   "distances": [
+    "7,1",
+    "14,2",
+    "HM",
+    "28,4",
+    "35,5",
+    "M",
+    "50"
+   ],
+   "url": "https://running.life/de/termine/essener-rhein-herne-kanal-marathon/2027-12-19",
+   "date": "2027-12-19",
+   "confirmed": true,
+   "source": "https://my.raceresult.com/435938/",
+   "info": "30. Essener Rhein-Herne-Kanal Marathon am 19.12.2027 laut running.life und HDsports (eigenes Anmeldeportal bei RaceResult): Strecken von 7,1 km bis 50 km, dazu Walking",
+   "checked": "2026-11-30"
   },
   {
    "id": "essener-rhein-herne-kanal-marathon-2027",
@@ -56421,6 +56504,25 @@
    "start_time": "08:15",
    "fee": "Ultramarathon 5 €, 3/4 Marathon 5 €, Halbmarathon 5 €",
    "reg_close": "2026-12-30"
+  },
+  {
+   "id": "emsauen-rheine-ultramarathon-2027",
+   "type": "trail",
+   "name": "Emsauen Rheine Ultramarathon",
+   "place": "Rheine",
+   "bezirk": "Münster",
+   "kreis": "LK Steinfurt",
+   "lat": 52.2815691,
+   "lon": 7.4434092,
+   "distances": [
+    "45,6"
+   ],
+   "url": "https://running.life/de/termine/emsauen-rheine-ultramarathon/2027-01-24",
+   "date": "2027-01-24",
+   "confirmed": true,
+   "source": "https://my.raceresult.com/437490/",
+   "info": "Nächste Ausgabe am 24.01.2027 laut DUV-Ultrakalender und running.life (Anmeldung über RaceResult): vier flache Runden à 11,4 km, 36 Startplätze, Selbstverpflegung, manuelle Zeitnahme",
+   "checked": "2026-11-30"
   },
   {
    "id": "herner-silvesterlauf-2026",
@@ -65353,21 +65455,22 @@
    "kreis": "Stadt Duisburg",
    "lat": 51.403,
    "lon": 6.77,
-   "date": "2027-09-11",
-   "confirmed": false,
+   "date": "2027-09-18",
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "http://www.lichterlauf.bunert.de/",
    "source": "https://www.runme.de/deutschland/bunerts-lichterlauf-duisburg/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 18:30 Uhr).",
-   "checked": "2026-11-05",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 18:30 Uhr). 25. Lichterlauf Duisburg am 18.09.2027 laut Veranstalter („Save the date“); Meldeschluss 05.09.2027, 24 Uhr, nur Online-Voranmeldung",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "18:30"
    },
    "showers": "Umkleiden und Duschen im Schwimmstadion Duisburg",
-   "start_place": "Kruppstraße an der Regattabahn Duisburg, Eventfläche und Wettkampfbüro auf der Klönnewiese"
+   "start_place": "Kruppstraße an der Regattabahn Duisburg, Eventfläche und Wettkampfbüro auf der Klönnewiese",
+   "reg_close": "2027-09-05"
   },
   {
    "id": "panoramaweglauf-2027",
@@ -68008,6 +68111,27 @@
    "start_place": "Sporthalle, 31171 Nordstemmen-Adensen",
    "showers": "Umkleideräume, Gepäckaufbewahrung, Duschen und Toiletten im Start- und Zielbereich",
    "parking": "Parkplätze werden eingewiesen (Start/Ziel an der Sporthalle in Nordstemmen-Adensen)."
+  },
+  {
+   "id": "schloss-marienburg-marathon-2027",
+   "type": "road",
+   "name": "Schloss Marienburg Marathon",
+   "place": "Nordstemmen-Adensen",
+   "bezirk": "Hannover",
+   "kreis": "LK Hildesheim",
+   "lat": 52.162,
+   "lon": 9.784,
+   "distances": [
+    "HM",
+    "31,7",
+    "M"
+   ],
+   "url": "http://www.schloss-marienburg-marathon.de/",
+   "date": "2027-11-20",
+   "confirmed": true,
+   "source": "https://www.hdsports.org/laufen/schloss-marienburg-marathon-marathon",
+   "info": "Nächste Ausgabe am 20.11.2027 laut HDsports (vom Veranstalter bestätigt, Stand 30.11.2026)",
+   "checked": "2026-11-30"
   },
   {
    "id": "winterlauf-cross-serie-hameln-2026",
@@ -71741,19 +71865,20 @@
    "kreis": "Stadt Hamburg",
    "lat": 53.5502,
    "lon": 10.0013,
-   "date": "2027-04-05",
-   "confirmed": false,
+   "date": "2027-03-29",
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "https://www.hsv-la.de/",
    "source": "https://www.runme.de/deutschland/hamburger-osterlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:30 Uhr).",
-   "checked": "2026-11-05",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:30 Uhr). Hamburger Osterlauf am Ostermontag, 29.03.2027 im Hamburger Stadtpark laut Veranstalter; Online-Anmeldung bis 14.03.2027, 23:59 Uhr, Meldegeld steigt ab 01.01. und 15.03.2027",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "10:30"
-   }
+   },
+   "reg_close": "2027-03-14"
   },
   {
    "id": "adac-marathon-hannover-2027",
@@ -78656,15 +78781,15 @@
    "lat": 53.285,
    "lon": 10.161,
    "date": "2027-10-03",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5,5",
     "10,5"
    ],
    "url": "http://www.tsvauetal.de/",
-   "source": "https://www.runme.de/deutschland/auetal-oktoberlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10,5 km um 10:00 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.tsvauetal.de/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10,5 km um 10:00 Uhr). Auetal-Oktoberlauf am Sonntag, 03.10.2027 um 10:00 Uhr am Sportplatz Auetalhalle laut TSV Auetal",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "10:00"
    }
@@ -83315,6 +83440,26 @@
    "reg_close": "2026-11-12"
   },
   {
+   "id": "graal-mueritzer-schneckenlauf-2027",
+   "type": "road",
+   "name": "Graal-Müritzer Schneckenlauf",
+   "place": "Graal-Müritz",
+   "bezirk": "Rostock",
+   "kreis": "LK Rostock",
+   "lat": 54.251,
+   "lon": 12.251,
+   "distances": [
+    "5",
+    "10"
+   ],
+   "url": "https://www.laufen.de/laufkalender/details/31-graal-müritzer-schneckenlauf",
+   "date": "2027-11-13",
+   "confirmed": true,
+   "source": "https://www.laufen.de/laufkalender/details/31-graal-müritzer-schneckenlauf",
+   "info": "31. Graal-Müritzer Schneckenlauf am 13.11.2027 laut DLV-Laufkalender laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 30.11.2026)",
+   "checked": "2026-11-30"
+  },
+  {
    "id": "nebelseelauf-2026",
    "type": "road",
    "name": "Nebelseelauf",
@@ -83875,15 +84020,15 @@
    "lat": 54.083,
    "lon": 12.133,
    "date": "2027-04-24",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "7,5",
     "10"
    ],
    "url": "https://www.kuestenwaldlauf.de/",
-   "source": "https://www.runme.de/deutschland/warnemuender-stoltera-kuestenwaldlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (7,5 km um 09:45 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.kuestenwaldlauf.de/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (7,5 km um 09:45 Uhr). 44. Warnemünder Küstenwaldlauf am 24.04.2027 laut Veranstalter (Ausrichter im Auftrag des Leichtathletik-Verbands MV)",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "09:45"
    }
@@ -84282,21 +84427,23 @@
    "lat": 53.797,
    "lon": 12.173,
    "date": "2027-06-05",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "https://www.trifun.de/",
-   "source": "https://www.runme.de/deutschland/inselseelauf-guestrow/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.trifun.de/events/inselseelauf/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). 49. Inselseelauf am 05.06.2027 laut Veranstalter (Wertungslauf im Laufcup MV); Online-Anmeldung bis 04.06.2027, 22:00 Uhr, personalisierte Startnummer bei Anmeldung bis 28.05.",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "10:00",
     "fee": "1,2 km 4 €, 2,4 km 6 €, 5 km 8 €, 10 km 12 € (bis 29.05.2026), danach 7 € / 9 € / 11 € / 15 €"
    },
    "showers": "Duschen und WCs am Wettkampfort",
-   "late_reg": "Nachmeldungen am Wettkampftag nicht möglich (Ausgabe 2026)"
+   "late_reg": "Nachmeldungen am Wettkampftag nicht möglich (Ausgabe 2026)",
+   "reg_close": "2027-06-04",
+   "fee": "bis 28.05.2027: 5 km 11 €, 10 km 12 €, 1,2 km 7 €; danach 3 € Nachmeldegebühr (10 km 15 €)"
   },
   {
    "id": "usedom-beach-marathon-2027",
@@ -93094,6 +93241,25 @@
    "start_place": "Wanderparkplatz Schloss Tatenhausen"
   },
   {
+   "id": "schloss-tatenhausen-ultramarathon-2027",
+   "type": "trail",
+   "name": "Schloss Tatenhausen Ultramarathon",
+   "place": "Halle",
+   "bezirk": "Detmold",
+   "kreis": "LK Gütersloh",
+   "lat": 52.06,
+   "lon": 8.361,
+   "distances": [
+    "45,6"
+   ],
+   "date": "2027-06-26",
+   "confirmed": true,
+   "url": "https://running.life/de/termine/schloss-tatenhausen-ultramarathon/2027-06-26",
+   "source": "https://my.raceresult.com/436952/",
+   "info": "Nächste Ausgabe am 26.06.2027 laut DUV-Ultrakalender und running.life (Anmeldung über RaceResult): 45,6 km im Tatenhauser Forst bei Halle, begrenzte Teilnehmerzahl, Selbstverpflegung, manuelle Zeitnahme",
+   "checked": "2026-11-30"
+  },
+  {
    "id": "silvesterlauf-estenfeld-2026",
    "type": "road",
    "name": "Silvesterlauf Estenfeld",
@@ -93812,14 +93978,14 @@
    "name": "Fockeberglauf",
    "place": "Fockestraße",
    "date": "2027-03-06",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "6",
     "12"
    ],
-   "source": "https://www.hdsports.org/laufen/fockeberglauf",
-   "checked": "2026-11-21",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 07.03.). Veranstalter laut hdsports: Leipziger Triathlon e.V.. Wertungslauf: Stadtrangliste Leipzig. Der Fockeberglauf findet zweimal im Jahr statt (Anfang März und Anfang November); die Frühjahrsausgabe war jeweils am ersten Samstag im März (2024: 02.03., 2025: 01.03., 2026: 07.03.)",
+   "source": "https://www.leipziger-triathlon.de/",
+   "checked": "2026-11-30",
+   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 07.03.). Veranstalter laut hdsports: Leipziger Triathlon e.V.. Wertungslauf: Stadtrangliste Leipzig. Der Fockeberglauf findet zweimal im Jahr statt (Anfang März und Anfang November); die Frühjahrsausgabe war jeweils am ersten Samstag im März (2024: 02.03., 2025: 01.03., 2026: 07.03.). 70. Fockeberglauf am 06.03.2027 laut Veranstalter (Leipziger Triathlon): Start 10:00 Uhr, Online-Voranmeldung ab 23.01.2027, Anmeldung und Startnummern vor Ort 8:00 bis 9:45 Uhr",
    "prev_date": "2026-03-07",
    "url": "https://www.leipziger-triathlon.de/ergebnisse/fockeberglauf/",
    "prev": {
@@ -93828,7 +93994,10 @@
    "bezirk": "Leipzig",
    "kreis": "Stadt Leipzig",
    "lat": 51.367,
-   "lon": 12.383
+   "lon": 12.383,
+   "start_time": "10:00",
+   "reg_open": "2027-01-23",
+   "pickup": "Lauftag 8:00 bis 9:45 Uhr vor Ort"
   },
   {
    "id": "fockeberglauf-november-2027",
@@ -93938,14 +94107,14 @@
    "type": "road",
    "name": "Avenida Stauseelauf Hohenfelden",
    "place": "Hohenfelden",
-   "date": "2027-03-13",
-   "confirmed": false,
+   "date": "2027-03-06",
+   "confirmed": true,
    "distances": [
     "22"
    ],
    "source": "https://www.hdsports.org/laufen/avenida-stauseelauf-2022",
-   "checked": "2026-11-09",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 14.03.). Veranstalter laut hdsports: Kranichläufer. Angaben der letzten Ausgabe laut Veranstalterseite (Stand 09.11.2026). Nachmeldung vor Ort +10 € (begrenztes Kontingent).",
+   "checked": "2026-11-30",
+   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 14.03.). Veranstalter laut hdsports: Kranichläufer. Angaben der letzten Ausgabe laut Veranstalterseite (Stand 09.11.2026). Nachmeldung vor Ort +10 € (begrenztes Kontingent). Avenida Stauseelauf am 06.03.2027 laut Kranichfelder Sportverein (Beitrag vom 26.11.2026, Anmeldung folgt)",
    "prev_date": "2026-03-14",
    "url": "https://sportfreunde-kranichfeld.de/",
    "prev": {
@@ -96022,14 +96191,14 @@
    "name": "Bad Kohlgruber Schluchtlauf",
    "place": "Bad Kohlgrub",
    "date": "2027-06-13",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
-   "source": "https://www.hdsports.org/laufen/schluchtlauf",
-   "checked": "2026-11-09",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 14.06.). Veranstalter laut hdsports: bestätigt) Start 09:00 Uhr Termin 2027 13.06.2027 (Termin NICHT fixiert. Prognose aufgrund des letzten Termins.) Ort Land Deutschland Bundesland Bayern Ort Bad Kohlgrub PLZ 82433 Strecke, Programm & I.",
+   "source": "https://www.skiclub-bad-kohlgrub.de/",
+   "checked": "2026-11-30",
+   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 14.06.). Veranstalter laut hdsports: bestätigt) Start 09:00 Uhr Termin 2027 13.06.2027 (Termin NICHT fixiert. Prognose aufgrund des letzten Termins.) Ort Land Deutschland Bundesland Bayern Ort Bad Kohlgrub PLZ 82433 Strecke, Programm & I. 42. Schluchtlauf am 13.06.2027, Start 9:00 Uhr am Sportplatz Bad Kohlgrub laut Skiclub Bad Kohlgrub; Meldeschluss 11.06.2027, 18 Uhr",
    "prev_date": "2026-06-14",
    "url": "https://www.skiclub-bad-kohlgrub.de/",
    "prev": {
@@ -96038,7 +96207,9 @@
    "bezirk": "Oberbayern",
    "kreis": "LK Garmisch-Partenkirchen",
    "lat": 47.667,
-   "lon": 11.05
+   "lon": 11.05,
+   "start_time": "09:00",
+   "reg_close": "2027-06-11"
   },
   {
    "id": "loerracher-stadtlauf-2027",
@@ -100213,8 +100384,8 @@
    "kreis": "LK Würzburg",
    "lat": 49.76,
    "lon": 9.983,
-   "date": "2027-07-04",
-   "confirmed": false,
+   "date": "2027-06-27",
+   "confirmed": true,
    "prev_date": "2026-07-05",
    "distances": [
     "4",
@@ -100222,11 +100393,12 @@
    ],
    "url": "https://laufgruppe-rundersacker.de/",
    "source": "https://www.hdsports.org/laufen/weinbergrun",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 05.07., vom Veranstalter bestätigt). Veranstalter Laufgruppe RUNdersacker.",
-   "checked": "2026-11-11",
+   "info": "Veranstalter Laufgruppe RUNdersacker. 4. WeinbergRUN am 27.06.2027 laut Laufgruppe Randersacker („Save the Date“, Anmeldefenster öffnet bald); Startnummernausgabe Samstag 26.06. 16–17 Uhr und Sonntag ab 8:00 Uhr im Rathaushof",
+   "checked": "2026-11-30",
    "prev": {
     "start_time": "10:15"
-   }
+   },
+   "pickup": "Samstag, 26.06.2027, 16–17 Uhr und Sonntag, 27.06.2027 ab 8:00 Uhr im Rathaushof"
   },
   {
    "id": "laufrausch-am-buehl-2027",
@@ -104370,6 +104542,321 @@
    "fee": "Einzellauf 5 km oder 10 km 6 € · Serie 15 € · jeweils 5 € Pfand für die Startnummer",
    "start_place": "Freibad Berka/Werra",
    "reg_open": "2026-12-01"
+  },
+  {
+   "id": "karlskroner-nikolauslauf-2026",
+   "type": "trail",
+   "name": "Karlskroner Nikolauslauf",
+   "place": "Karlskron",
+   "bezirk": "Oberbayern",
+   "kreis": "LK Neuburg-Schrobenhausen",
+   "lat": 48.683,
+   "lon": 11.417,
+   "date": "2026-12-06",
+   "confirmed": true,
+   "distances": [
+    "6"
+   ],
+   "url": "https://www.laufen.de/laufkalender/details/1-karlskroner-nikolauslauf",
+   "source": "https://www.laufen.de/laufkalender/details/1-karlskroner-nikolauslauf",
+   "info": "1. Karlskroner Nikolauslauf des SV Karlskron am 06.12.2026 laut BLV-Laufkalender (blv-sport.de, Stand 30.11.2026) und DLV-Laufkalender laufen.de (beim Verband genehmigter Lauf): Crosslauf mit Hauptlauf über ca. 6 km, dazu Kinderläufe über 400 m, 800 m und 1,2 km (erste Ausgabe, laut running.life als Testlauf). Startzeit und Startgeld noch nicht gefunden",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "3-taeler-lauf-mettingen-2027",
+   "type": "road",
+   "name": "3-Täler-Lauf Mettingen",
+   "place": "Mettingen",
+   "bezirk": "Münster",
+   "kreis": "LK Steinfurt",
+   "lat": 52.317,
+   "lon": 7.783,
+   "date": "2027-09-25",
+   "confirmed": true,
+   "distances": [
+    "14,1",
+    "8,3"
+   ],
+   "url": "https://www.laufen-os.de/wettkaempfe/3-taeler-lauf-mettingen-2027",
+   "source": "https://www.laufen-os.de/wettkaempfe/3-taeler-lauf-mettingen-2027",
+   "info": "3-Täler-Lauf des TV Mettingen am Samstag, 25.09.2027 laut Ausschreibung auf LaufenOS: 3-Täler-Lauf 14,1 km um 14:00 Uhr, 2-Täler-Lauf 8,3 km um 14:15 Uhr, dazu Nordic Walking 8 km und Kinder-/Jugendläufe; Zeitnahme per Einweg-Chip",
+   "checked": "2026-11-30",
+   "fee": "14,1 km 16 €, 8,3 km 12 €, Nordic Walking 12 €, Jugend- und Kinderläufe 2–4 €",
+   "start_time": "14:00",
+   "reg_open": "2027-01-01",
+   "reg_close": "2027-09-11",
+   "late_reg": "Bis 1 Stunde vor dem Start gegen 5 € Gebühr, nur solange das Teilnehmerfeld nicht voll ist",
+   "limit": "Starterfeld begrenzt",
+   "start_place": "Ludgeri-Schule, Kolpingstraße 18, 49497 Mettingen"
+  },
+  {
+   "id": "silvesterlauf-kab-bottrop-grafenwald-2026",
+   "type": "road",
+   "name": "Silvesterlauf der KAB Bottrop-Grafenwald",
+   "place": "Bottrop-Grafenwald",
+   "bezirk": "Münster",
+   "kreis": "Stadt Bottrop",
+   "lat": 51.606,
+   "lon": 6.915,
+   "date": "2026-12-31",
+   "confirmed": false,
+   "distances": [
+    "6",
+    "8,5"
+   ],
+   "url": "https://www.runme.de/deutschland/silvesterlauf-bottrop-grafenwald/",
+   "source": "https://www.runme.de/deutschland/silvesterlauf-bottrop-grafenwald/",
+   "info": "Termin und Strecken (6 km und 8,5 km, hügelige Strecke) laut RUNME; beim Veranstalter (KAB Grafenwald) noch nichts zur Ausgabe 2026 gefunden",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "ultratrail-am-nassen-dreieck-2027",
+   "type": "trail",
+   "name": "UltraTrail am Nassen Dreieck",
+   "place": "Hörstel-Bevergern",
+   "bezirk": "Münster",
+   "kreis": "LK Steinfurt",
+   "lat": 52.298,
+   "lon": 7.584,
+   "date": "2027-01-10",
+   "confirmed": true,
+   "distances": [
+    "HM",
+    "46"
+   ],
+   "url": "https://running.life/de/termine/marathon-am-nassen-dreieck/2027-01-10",
+   "source": "https://my.raceresult.com/437427/",
+   "info": "UltraTrail am 10.01.2027 laut Anmeldeportal (RaceResult, Anmeldung bis 09.01., 18:00 Uhr): rund 46 km auf einem ca. 11,6 km langen achtförmigen Rundkurs am Nassen Dreieck (vier Runden, je ca. 190 Höhenmeter), dazu Halbmarathon; begrenzt auf 30 Teilnehmende (laut running.life und DUV)",
+   "checked": "2026-11-30",
+   "reg_close": "2027-01-09",
+   "limit": "max. 30 Teilnehmende"
+  },
+  {
+   "id": "leberbluemchenweg-marathon-2027",
+   "type": "trail",
+   "name": "Leberblümchenweg Marathon",
+   "place": "Steinhagen",
+   "bezirk": "Detmold",
+   "kreis": "LK Gütersloh",
+   "lat": 52.0,
+   "lon": 8.4,
+   "date": "2027-02-13",
+   "confirmed": true,
+   "distances": [
+    "M"
+   ],
+   "url": "https://running.life/de/termine/leberblumchenweg-marathon",
+   "source": "https://my.raceresult.com/436950/",
+   "info": "5. Leberblümchenweg Marathon am 13.02.2027 laut Anmeldeportal (RaceResult, Anmeldung bis 12.02., 19:00 Uhr): elf Runden auf dem Leberblümchenweg bei Steinhagen, Selbstverpflegung, begrenzt auf 20 Teilnehmende (laut running.life)",
+   "checked": "2026-11-30",
+   "reg_close": "2027-02-12",
+   "limit": "max. 20 Teilnehmende"
+  },
+  {
+   "id": "alfsee-halbmarathon-2027",
+   "type": "road",
+   "name": "Alfsee Halbmarathon",
+   "place": "Rieste",
+   "bezirk": "Weser-Ems",
+   "kreis": "LK Osnabrück",
+   "lat": 52.483,
+   "lon": 8.017,
+   "date": "2027-10-16",
+   "confirmed": true,
+   "distances": [
+    "HM"
+   ],
+   "url": "https://www.laufen-os.de/wettkaempfe/alfsee-halbmarathon-2027",
+   "source": "https://www.laufen-os.de/wettkaempfe/alfsee-halbmarathon-2027",
+   "info": "Alfsee Halbmarathon am Samstag, 16.10.2027 laut LaufenOS („Save the Date“): Start 11:00 Uhr im Alfsee Ferien- und Erlebnispark, kostenloser Bambini- und Kinderlauf um 11:20 Uhr; Anmeldung auf LaufenOS in Kürze",
+   "checked": "2026-11-30",
+   "fee": "15 €",
+   "start_time": "11:00",
+   "limit": "max. 500 Teilnehmende",
+   "start_place": "Alfsee Ferien- und Erlebnispark, Am Campingpark 10, 49597 Rieste"
+  },
+  {
+   "id": "marathon-hollager-bombentrichter-2026",
+   "type": "trail",
+   "name": "Marathon durch den Hollager Bombentrichter",
+   "place": "Wallenhorst-Hollage",
+   "bezirk": "Weser-Ems",
+   "kreis": "LK Osnabrück",
+   "lat": 52.35,
+   "lon": 8.017,
+   "date": "2026-12-09",
+   "confirmed": true,
+   "distances": [
+    "HM",
+    "M"
+   ],
+   "url": "https://running.life/de/termine/marathon-durch-den-hollager-bombentrichter/2026-12-09",
+   "source": "https://my.raceresult.com/436876/",
+   "info": "Marathon am 09.12.2026 laut Anmeldeportal (RaceResult, Anmeldung bis 08.12., 18:00 Uhr): 42,3 km in sechs Runden durch den Hollager Bombentrichter, dazu Halbmarathon; begrenztes Teilnehmerfeld, keine Verpflegung und keine Umkleiden (laut running.life)",
+   "checked": "2026-11-30",
+   "reg_close": "2026-12-08",
+   "limit": "begrenztes Teilnehmerfeld"
+  },
+  {
+   "id": "mitteldeutsche-crosslaufserie-1-lauf-werdau-2027",
+   "type": "trail",
+   "name": "Mitteldeutsche Crosslaufserie, 1. Lauf",
+   "place": "Werdau",
+   "bezirk": "Chemnitz",
+   "kreis": "LK Zwickau",
+   "lat": 50.736,
+   "lon": 12.375,
+   "date": "2027-01-10",
+   "confirmed": true,
+   "distances": [
+    "8"
+   ],
+   "url": "https://radsport-werdau.de/event_3.html",
+   "source": "https://radsport-werdau.de/docs/crosslauf.pdf",
+   "info": "Mitteldeutsche Crosslaufserie 2027 (ADREIKA-Team-Cup) laut Ausschreibung: fünf Crossläufe auf typischer Crossstrecke mit Hindernissen und wechselndem Untergrund, Hauptrennen 8 km um 11:40 Uhr (U17 bis Ü40), vorher Schülerrennen über 0,5 bis 4 km ab 9:30 Uhr; Punkte für die Gesamtwertung. Voranmeldung per E-Mail erwünscht, Nachmeldung bis eine halbe Stunde vor dem Start. 1. Lauf am 10.01.2027, Voranmeldung bis 06.01.",
+   "checked": "2026-11-30",
+   "fee": "8 km 10 € je Lauf (U17 bis Ü40), Schülerrennen 5 €; wer bis zum 1. Lauf für alle fünf Läufe meldet und zahlt, zahlt nur vier",
+   "start_time": "11:40",
+   "start_place": "Stadion im Landwehrgrund, An den Teichen 1a, 08412 Werdau",
+   "reg_close": "2027-01-06",
+   "late_reg": "Bis eine halbe Stunde vor dem Start"
+  },
+  {
+   "id": "mitteldeutsche-crosslaufserie-3-lauf-dieskau-2027",
+   "type": "trail",
+   "name": "Mitteldeutsche Crosslaufserie, 3. Lauf",
+   "place": "Dieskau",
+   "bezirk": "Halle",
+   "kreis": "Saalekreis",
+   "lat": 51.431,
+   "lon": 12.116,
+   "date": "2027-01-31",
+   "confirmed": true,
+   "distances": [
+    "8"
+   ],
+   "url": "https://radsport-werdau.de/event_3.html",
+   "source": "https://radsport-werdau.de/docs/crosslauf.pdf",
+   "info": "Mitteldeutsche Crosslaufserie 2027 (ADREIKA-Team-Cup) laut Ausschreibung: fünf Crossläufe auf typischer Crossstrecke mit Hindernissen und wechselndem Untergrund, Hauptrennen 8 km um 11:40 Uhr (U17 bis Ü40), vorher Schülerrennen über 0,5 bis 4 km ab 9:30 Uhr; Punkte für die Gesamtwertung. Voranmeldung per E-Mail erwünscht, Nachmeldung bis eine halbe Stunde vor dem Start. 3. Lauf am 31.01.2027, Voranmeldung bis 27.01.",
+   "checked": "2026-11-30",
+   "fee": "8 km 10 € je Lauf (U17 bis Ü40), Schülerrennen 5 €; wer bis zum 1. Lauf für alle fünf Läufe meldet und zahlt, zahlt nur vier",
+   "start_time": "11:40",
+   "start_place": "Motocrossgelände MSV Dieskau, Döllnitzer Straße, 06184 Dieskau",
+   "reg_close": "2027-01-27",
+   "late_reg": "Bis eine halbe Stunde vor dem Start"
+  },
+  {
+   "id": "mitteldeutsche-crosslaufserie-4-lauf-gruenhain-beierfeld-2027",
+   "type": "trail",
+   "name": "Mitteldeutsche Crosslaufserie, 4. Lauf",
+   "place": "Grünhain-Beierfeld",
+   "bezirk": "Chemnitz",
+   "kreis": "Erzgebirgskreis",
+   "lat": 50.58,
+   "lon": 12.807,
+   "date": "2027-02-28",
+   "confirmed": true,
+   "distances": [
+    "8"
+   ],
+   "url": "https://radsport-werdau.de/event_3.html",
+   "source": "https://radsport-werdau.de/docs/crosslauf.pdf",
+   "info": "Mitteldeutsche Crosslaufserie 2027 (ADREIKA-Team-Cup) laut Ausschreibung: fünf Crossläufe auf typischer Crossstrecke mit Hindernissen und wechselndem Untergrund, Hauptrennen 8 km um 11:40 Uhr (U17 bis Ü40), vorher Schülerrennen über 0,5 bis 4 km ab 9:30 Uhr; Punkte für die Gesamtwertung. Voranmeldung per E-Mail erwünscht, Nachmeldung bis eine halbe Stunde vor dem Start. 4. Lauf am 28.02.2027, Voranmeldung bis 24.02.",
+   "checked": "2026-11-30",
+   "fee": "8 km 10 € je Lauf (U17 bis Ü40), Schülerrennen 5 €; wer bis zum 1. Lauf für alle fünf Läufe meldet und zahlt, zahlt nur vier",
+   "start_time": "11:40",
+   "start_place": "König-Albert-Turm, Alte Bernsbacher Straße, 08344 Grünhain-Beierfeld",
+   "reg_close": "2027-02-24",
+   "late_reg": "Bis eine halbe Stunde vor dem Start"
+  },
+  {
+   "id": "mitteldeutsche-crosslaufserie-5-lauf-niederwiesa-2027",
+   "type": "trail",
+   "name": "Mitteldeutsche Crosslaufserie, 5. Lauf",
+   "place": "Niederwiesa",
+   "bezirk": "Chemnitz",
+   "kreis": "LK Mittelsachsen",
+   "lat": 50.867,
+   "lon": 13.017,
+   "date": "2027-03-07",
+   "confirmed": true,
+   "distances": [
+    "8"
+   ],
+   "url": "https://radsport-werdau.de/event_3.html",
+   "source": "https://radsport-werdau.de/docs/crosslauf.pdf",
+   "info": "Mitteldeutsche Crosslaufserie 2027 (ADREIKA-Team-Cup) laut Ausschreibung: fünf Crossläufe auf typischer Crossstrecke mit Hindernissen und wechselndem Untergrund, Hauptrennen 8 km um 11:40 Uhr (U17 bis Ü40), vorher Schülerrennen über 0,5 bis 4 km ab 9:30 Uhr; Punkte für die Gesamtwertung. Voranmeldung per E-Mail erwünscht, Nachmeldung bis eine halbe Stunde vor dem Start. 5. Lauf am 07.03.2027, Voranmeldung bis 03.03.",
+   "checked": "2026-11-30",
+   "fee": "8 km 10 € je Lauf (U17 bis Ü40), Schülerrennen 5 €; wer bis zum 1. Lauf für alle fünf Läufe meldet und zahlt, zahlt nur vier",
+   "start_time": "11:40",
+   "start_place": "Naturbad Niederwiesa, Zum Naturbad 35, 09577 Niederwiesa",
+   "reg_close": "2027-03-03",
+   "late_reg": "Bis eine halbe Stunde vor dem Start"
+  },
+  {
+   "id": "crosslauf-goettin-2027",
+   "type": "trail",
+   "name": "Crosslauf Göttin",
+   "place": "Brandenburg-Göttin",
+   "bezirk": "Havelland-Fläming",
+   "kreis": "Stadt Brandenburg an der Havel",
+   "lat": 52.415,
+   "lon": 12.611,
+   "date": "2027-02-27",
+   "confirmed": true,
+   "distances": [
+    "8"
+   ],
+   "url": "https://vfl-brandenburg.de/veranstaltungen/crosslauf-goettin-2027",
+   "source": "https://vfl-brandenburg.de/veranstaltungen/crosslauf-goettin-2027",
+   "info": "Crosslauf des VfL Brandenburg in der Kiesgrube Göttin am Samstag, 27.02.2027 laut Veranstalter: 4 km (eine Runde) oder 8 km (zwei Runden) durch Gelände, Wald und Kieshang, Start 10:00 Uhr; keine Sanitäranlagen vor Ort",
+   "checked": "2026-11-30",
+   "start_time": "10:00",
+   "pickup": "Lauftag ab 9:00 Uhr (auch Nachmeldungen)",
+   "late_reg": "Nachmeldung am Lauftag ab 9:00 Uhr"
+  },
+  {
+   "id": "marienberg-backyard-challenge-2027",
+   "type": "trail",
+   "name": "Marienberg Backyard Challenge",
+   "place": "Brandenburg an der Havel",
+   "bezirk": "Havelland-Fläming",
+   "kreis": "Stadt Brandenburg an der Havel",
+   "lat": 52.419,
+   "lon": 12.523,
+   "date": "2027-09-05",
+   "confirmed": true,
+   "distances": [
+    "Backyard"
+   ],
+   "url": "https://vfl-brandenburg.de/veranstaltungen/marienberg-backyard-challenge-2027",
+   "source": "https://vfl-brandenburg.de/veranstaltungen/marienberg-backyard-challenge-2027",
+   "info": "Backyard Challenge des VfL Brandenburg auf dem Marienberg am Sonntag, 05.09.2027 laut Veranstalter: alle 20 Minuten ein gemeinsamer Start, je Start zwei Runden à 1,1 km, höchstens 20 Starts (bis 44 km); erster Start 9:00 Uhr, letzter 15:20 Uhr. Startgeld und Teilnehmerlimit noch in Planung, VfL-Mitglieder frei, Nachmeldung vor Ort +5 €",
+   "checked": "2026-11-30",
+   "start_time": "09:00",
+   "start_place": "Friedenswarte auf dem Marienberg, Brandenburg an der Havel",
+   "pickup": "Lauftag ab 8:15 Uhr, Begrüßung 8:50 Uhr",
+   "aid": "Wasser und kleine Snacks während des Events"
+  },
+  {
+   "id": "horster-loewenlauf-2027",
+   "type": "road",
+   "name": "Horster Löwenlauf",
+   "place": "Gelsenkirchen-Horst",
+   "bezirk": "Münster",
+   "kreis": "Stadt Gelsenkirchen",
+   "lat": 51.538,
+   "lon": 7.032,
+   "date": "2027-09-19",
+   "confirmed": false,
+   "prev_date": "2026-09-20",
+   "distances": [
+    "10"
+   ],
+   "url": "https://www.zukunfthorst.de/de/blog/jetzt-anmelden-2-horster-loewenlauf-am-20-09-2026",
+   "source": "https://running.life/de/termine/horster-lowenlauf",
+   "info": "Termin noch nicht bestätigt, laut running.life Prognose nach der Ausgabe 2026. Die 2. Ausgabe fand am 20.09.2026 im Schlosspark Schloss Horst statt, mit Strecken von 500 m bis 10 km (Anmeldung bis 11.09.2026)",
+   "checked": "2026-11-30"
   }
  ]
 }
