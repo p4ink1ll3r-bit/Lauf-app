@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -83346,9 +83346,10 @@
    ],
    "url": "https://running.life/de/termine/monchguter-brennereilauf",
    "anmeldung_url": "https://my.raceresult.com/372700/",
-   "source": "https://running.life/de/termine/monchguter-brennereilauf",
-   "info": "Termin und Strecken laut running.life/gotrail.run.",
-   "checked": "2026-11-05"
+   "source": "https://my.raceresult.com/372700/",
+   "info": "Termin und Strecken laut running.life/gotrail.run. Laut Anmeldeportal reiner Spaßlauf ohne Zeitnahme („Shot oder Squat“: an jedem Kilometer eine Spirituose der Störtebeker Brennerei oder 10 Kniebeugen); 10 km Walking 12:15 Uhr, 10 km Lauf und 5 km Walking 13:00 Uhr, 5 km Lauf 13:30 Uhr",
+   "checked": "2026-12-01",
+   "start_time": "13:00"
   },
   {
    "id": "slc-weihnachtslauf-2026",
