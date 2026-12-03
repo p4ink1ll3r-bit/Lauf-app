@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -25092,8 +25092,8 @@
     "fee": "5 km 10 €, 10 km 13 €, Walking 10 €, Schüler 8 €, Kinder und Bambini 6 €",
     "start_time": "13:30"
    },
-   "info": "Teil der Laufreihe der Stadtwerke Schwäbisch Hall. 5 und 10 km und Walking starten um 13:30 Uhr, davor Kinder- und Schülerläufe. 8. Michelfelder Frühlingslauf des TSV Michelfeld am 07.03.2027 an der Steinäckerhalle laut WLV-Laufkalender (Stand 02.12.2026): 10-km-Hauptlauf, 5 km, 5 km Walking, Schüler-, Kinder- und Bambiniläufe",
-   "checked": "2026-12-02"
+   "info": "Teil der Laufreihe der Stadtwerke Schwäbisch Hall. 5 und 10 km und Walking starten um 13:30 Uhr, davor Kinder- und Schülerläufe. 8. Michelfelder Frühlingslauf des TSV Michelfeld am 07.03.2027 an der Steinäckerhalle laut WLV-Laufkalender (Stand 02.12.2026): 10-km-Hauptlauf, 5 km, 5 km Walking, Schüler-, Kinder- und Bambiniläufe. Startgeld und Startzeit der letzten Ausgabe laut Stadtwerke Schwäbisch Hall (Laufreihe): 5 km und 10 km um 13:30 Uhr",
+   "checked": "2026-12-03"
   },
   {
    "id": "sport-weiss-lauf-koenigsfeld-2027",
@@ -34579,6 +34579,30 @@
    "charity": "Benefizlauf laut Veranstalter: Spenden (mind. 1 €) für Schwimmkurse benachteiligter Kinder der AWO Weißwasser („Wir lernen schwimmen!“)"
   },
   {
+   "id": "braunsteichlauf-weisswasser-2027",
+   "type": "road",
+   "name": "Braunsteichlauf Weißwasser",
+   "place": "Weißwasser",
+   "bezirk": "Dresden",
+   "kreis": "LK Görlitz",
+   "lat": 51.4,
+   "lon": 14.567,
+   "distances": [
+    "5",
+    "10"
+   ],
+   "url": "https://laufbewegung-wsw.de/braunsteichlauf-weisswasser/",
+   "date": "2027-11-20",
+   "confirmed": false,
+   "prev_date": "2026-11-21",
+   "source": "https://niederlausitzcup.de/",
+   "info": "31. Spendenlauf am Braunsteich in Weißwasser laut vorläufiger Terminvorschau 2027 des Niederlausitz-Cups am 20.11.2027 (Stand 23.11.2026), noch nicht vom Veranstalter bestätigt",
+   "prev": {
+    "start_time": "10:20"
+   },
+   "checked": "2026-12-03"
+  },
+  {
    "id": "freiberger-adventslauf-2026",
    "type": "road",
    "name": "Freiberger Adventslauf",
@@ -35131,8 +35155,8 @@
    ],
    "url": "https://laufbewegung-wsw.de/",
    "source": "https://www.runme.de/deutschland/schlossparklauf-bad-muskau/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:20 Uhr). Ausgabe 2026: Voranmeldung über Baer-Service, Nachmeldung vor Ort 6 €. Ausgabe 2026: Online-Voranmeldung über Baer-Service bis 06.03.2026, 23:59 Uhr. Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de).",
-   "checked": "2026-11-08",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:20 Uhr). Ausgabe 2026: Voranmeldung über Baer-Service, Nachmeldung vor Ort 6 €. Ausgabe 2026: Online-Voranmeldung über Baer-Service bis 06.03.2026, 23:59 Uhr. Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de). Termin auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups (Stand 23.11.2026)",
+   "checked": "2026-12-03",
    "prev": {
     "start_time": "10:20"
    },
@@ -36062,8 +36086,8 @@
    ],
    "url": "https://laufbewegung-wsw.de/",
    "source": "https://www.runme.de/deutschland/kromlauer-pfingstlauf-kromlau-gablenz/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10,8 km um 09:45 Uhr). Ausgabe 2026 (16. Kromlauer Pfingstlauf) laut Baer-Service: 10,8 km 09:45 Uhr, 5,4 km 09:55 Uhr, Kinder 1,6 km 09:30 Uhr. Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de).",
-   "checked": "2026-11-08",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10,8 km um 09:45 Uhr). Ausgabe 2026 (16. Kromlauer Pfingstlauf) laut Baer-Service: 10,8 km 09:45 Uhr, 5,4 km 09:55 Uhr, Kinder 1,6 km 09:30 Uhr. Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de). Termin auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups (Stand 23.11.2026)",
+   "checked": "2026-12-03",
    "prev": {
     "start_time": "09:45",
     "fee": "10,8 km 16 € bei Anmeldung bis 21.05.2026, danach 22 €; 5,4 km 10 € bzw. 16 €; Kinderlauf 1,6 km 7 € bzw. 13 € (Ausgabe 2026 laut Baer-Service, damals ausgebucht)"
@@ -37351,8 +37375,8 @@
    ],
    "url": "https://laufbewegung-wsw.de/",
    "source": "https://www.runme.de/deutschland/kristall-lauf-weisswasser/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:10 Uhr). Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de).",
-   "checked": "2026-11-08",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:10 Uhr). Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de). Termin auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups (Stand 23.11.2026)",
+   "checked": "2026-12-03",
    "prev": {
     "start_time": "10:10"
    }
@@ -41035,6 +41059,27 @@
    "checked": "2026-11-05"
   },
   {
+   "id": "ritter-wormlitz-lauf-wormlage-2027",
+   "type": "road",
+   "name": "Ritter-Wormlitz-Lauf Wormlage",
+   "place": "Großräschen",
+   "bezirk": "Lausitz-Spreewald",
+   "kreis": "LK Oberspreewald-Lausitz",
+   "lat": 51.5907452,
+   "lon": 14.0085563,
+   "distances": [
+    "16",
+    "8"
+   ],
+   "url": "https://www.wormlage-online.de/seite/246210/ritter-wormlitz-lauf.html",
+   "date": "2027-11-07",
+   "confirmed": false,
+   "prev_date": "2026-11-08",
+   "source": "https://niederlausitzcup.de/",
+   "info": "12. Ritter-Wormlitz-Lauf in Großräschen-Wormlage laut vorläufiger Terminvorschau 2027 des Niederlausitz-Cups am 07.11.2027 (Stand 23.11.2026), noch nicht vom Veranstalter bestätigt",
+   "checked": "2026-12-03"
+  },
+  {
    "id": "potsdamer-cross-2026",
    "type": "trail",
    "name": "Potsdamer Cross",
@@ -42618,8 +42663,8 @@
    ],
    "url": "https://www.hdsports.org/laufen/naturparklauf-friedersdorf",
    "source": "https://www.hdsports.org/laufen/naturparklauf-friedersdorf",
-   "info": "Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de).",
-   "checked": "2026-11-08"
+   "info": "Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de). Termin auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups (Stand 23.11.2026)",
+   "checked": "2026-12-03"
   },
   {
    "id": "stechlinseelauf-2027",
@@ -42958,8 +43003,8 @@
    ],
    "url": "http://www.lscgrosskoschen.de",
    "source": "https://www.runme.de/deutschland/seelauf-um-den-senftenberger-see/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,4 km um 09:00 Uhr). 50. Lauf Rund um den Senftenberger See am Samstag, 19.06.2027 (RUNME nannte als Prognose den 12.06.): 9:00 Uhr 17,7, 10 und 5,4 km, 9:05 Uhr 3,2 km (Termine laut Lausitz-Laufserie (lausitzer-sportevents.de)). Ausgabe 2026 (13.06.2026): Online-Nachmeldung von Freitag 18:00 Uhr bis Samstag 9:00 Uhr, Nachmeldegebühr 2 €. Termin laut Terminliste der Lausitzer Sportevents/Lausitz-Laufserie (Stand 08.11.2026).",
-   "checked": "2026-11-08",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,4 km um 09:00 Uhr). 50. Lauf Rund um den Senftenberger See am Samstag, 19.06.2027 (RUNME nannte als Prognose den 12.06.): 9:00 Uhr 17,7, 10 und 5,4 km, 9:05 Uhr 3,2 km (Termine laut Lausitz-Laufserie (lausitzer-sportevents.de)). Ausgabe 2026 (13.06.2026): Online-Nachmeldung von Freitag 18:00 Uhr bis Samstag 9:00 Uhr, Nachmeldegebühr 2 €. Termin laut Terminliste der Lausitzer Sportevents/Lausitz-Laufserie (Stand 08.11.2026). Die vorläufige Terminvorschau 2027 des Niederlausitz-Cups nennt den 12.06.2027; die Anmeldung beim Veranstalter den 19.06.2027",
+   "checked": "2026-12-03",
    "prev": {
     "start_time": "09:00"
    },
@@ -43497,8 +43542,8 @@
    ],
    "url": "https://www.niederlausitzcup.de/",
    "source": "https://www.runme.de/deutschland/staupitzer-waldlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (21 km um 09:35 Uhr).",
-   "checked": "2026-11-05",
+   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (21 km um 09:35 Uhr). Termin auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups (Stand 23.11.2026)",
+   "checked": "2026-12-03",
    "prev": {
     "start_time": "09:35"
    }
@@ -43589,8 +43634,8 @@
    ],
    "url": "https://www.hdsports.org/laufen/peitz-bewegt-sich",
    "source": "https://www.hdsports.org/laufen/peitz-bewegt-sich",
-   "info": "Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de).",
-   "checked": "2026-11-08"
+   "info": "Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de). Termin auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups (Stand 23.11.2026)",
+   "checked": "2026-12-03"
   },
   {
    "id": "rund-um-den-weinberg-2027",
@@ -43756,8 +43801,8 @@
    ],
    "url": "https://www.niederlausitzcup.de/",
    "source": "https://www.runme.de/deutschland/senftenberger-citylauf/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de).",
-   "checked": "2026-11-08",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de). Termin auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups (Stand 23.11.2026)",
+   "checked": "2026-12-03",
    "prev": {
     "start_time": "10:00"
    }
@@ -44570,8 +44615,8 @@
    ],
    "url": "https://niederlausitzcup.de/",
    "source": "https://www.runme.de/deutschland/herbstlauf-finsterwalde/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (8,6 km um 10:10 Uhr). Ausgabe 2026 am 11.10.2026: 10:10 Uhr 8,6 und 16,5 km (Termine laut Lausitz-Laufserie (lausitzer-sportevents.de)). Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de).",
-   "checked": "2026-11-08",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (8,6 km um 10:10 Uhr). Ausgabe 2026 am 11.10.2026: 10:10 Uhr 8,6 und 16,5 km (Termine laut Lausitz-Laufserie (lausitzer-sportevents.de)). Termin noch nicht endgültig: so in der vorläufigen Terminvorschau des Niederlausitz-Cups 2027 (niederlausitzcup.de). Termin auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups (Stand 23.11.2026)",
+   "checked": "2026-12-03",
    "prev": {
     "start_time": "10:10"
    },
@@ -48579,7 +48624,6 @@
    "confirmed": true,
    "prev_date": "2026-12-24",
    "source": "https://www.laufen.de/laufkalender/details/25-bärenfels-heiligabend-lauf-trail-marathon-42km-neu-20-meilen-32km-mit-10-meilen-16km-und-hauptlauf-8km",
-   "prev": null,
    "info": "Laut laufen.de: 25.BÄRENFELS HEILIGABEND -LAUF Trail Marathon 42km -neu 20 Meilen (32km) mit 10-Meilen (16km) und Hauptlauf 8km. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 10.11.2026).",
    "checked": "2026-11-10"
   },
@@ -86061,7 +86105,6 @@
    "confirmed": true,
    "prev_date": "2026-11-21",
    "source": "https://www.hdsports.org/laufen/kunstweglauf-rednitzhembach",
-   "prev": null,
    "info": "Termin 13.11.2027 laut hdsports als fixiert gekennzeichnet (Stand 12.11.2026). Ausgabe 2026 am 21.11.2026; Angaben zu Startgeld und Startzeit stammen von 2026.",
    "checked": "2026-11-12"
   },
@@ -88180,7 +88223,6 @@
    "confirmed": true,
    "prev_date": "2026-12-19",
    "source": "https://www.laufen.de/laufkalender/details/51-seligenstädter-winterlaufserie-lauf-2",
-   "prev": null,
    "info": "Laut laufen.de: 51. Seligenstädter Winterlaufserie, Lauf 2. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 10.11.2026).",
    "checked": "2026-11-10"
   },
@@ -91381,7 +91423,6 @@
    "confirmed": true,
    "prev_date": "2026-11-14",
    "source": "https://www.laufen.de/laufkalender/details/landesoffener-crosslauf-des-klv-segeberg",
-   "prev": null,
    "info": "Laut laufen.de: Landesoffener Crosslauf des KLV Segeberg. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
    "checked": "2026-11-10"
   },
@@ -92510,7 +92551,6 @@
    "confirmed": true,
    "prev_date": "2026-11-14",
    "source": "https://www.laufen.de/laufkalender/details/16-bokeler-6-stundenlauf",
-   "prev": null,
    "info": "Laut laufen.de: 16. Bokeler 6 Stundenlauf. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
    "checked": "2026-11-10"
   },
