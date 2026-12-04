@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -5579,7 +5579,7 @@
    "reg_close": "2027-02-02",
    "fee": "HM 47 €, 10,8 km 37 €, 4,4 km 27 €; Schülerläufe 12 €, Bambini 8 €",
    "start_time": "14:00",
-   "checked": "2026-11-07",
+   "checked": "2026-12-04",
    "source": "https://www.weltkulturerbelauf.de/informationen/ausschreibung/",
    "start_place": "Start Markusplatz, Ziel Maximiliansplatz",
    "aid": "Wasser an der Strecke, Zielverpflegung",
@@ -5592,11 +5592,11 @@
    "profile": null,
    "gpx": null,
    "limit": null,
-   "sold_out": "Sparkassen-Lauf (21,1 km), Wieland-Lauf und Pflaum Logistik-Lauf (4,4 km) sind laut Veranstalter ausgebucht, eine Startplatzbörse gibt es (Stand 02.11.2026).",
+   "sold_out": true,
    "cutoff": null,
    "included": null,
    "late_reg": null,
-   "info": "Anmeldung über Davengo, Schluss 02.02.2027 (oft schnell voll). Die Anmeldung für Schüler- und Bambinilauf startet am 09.11.2026",
+   "info": "Anmeldung über Davengo, Schluss 02.02.2027 (oft schnell voll). Die Anmeldung für Schüler- und Bambinilauf startet am 09.11.2026. Bei Davengo ist die Anmeldung für alle Läufe geschlossen, die Startplatzbörse ist für alle Läufe geöffnet (Stand 04.12.2026). Startzeiten laut Davengo: 4,4 km 14:00 Uhr, 10,8 km 14:30 Uhr, Halbmarathon 15:30 Uhr",
    "bezirk": "Oberfranken",
    "kreis": "Stadt Bamberg",
    "showers": "Umkleiden und Duschen in der Georgendamm-Sporthalle, Georgendamm 2a (beim Parkhaus Zentrum Nord)"
@@ -20060,15 +20060,15 @@
    "kreis": "Schwarzwald-Baar-Kreis",
    "lat": 48.052,
    "lon": 8.207,
-   "date": "2027-05-16",
-   "confirmed": false,
+   "date": "2027-06-06",
+   "confirmed": true,
    "prev_date": "2026-05-17",
    "distances": [
     "10"
    ],
-   "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-11-04",
-   "info": "Termin 2027 noch nicht veröffentlicht, laut hdsports Prognose aus dem Vorjahr (2026: 17.05.). Strecken laut hdsports. 2. Auflage war 2026 (Skizunft Brend), Teil des Intersport-Denzer-Cups.",
+   "source": "https://skizunft-brend.de/termine/",
+   "checked": "2026-12-04",
+   "info": "Strecken laut hdsports. 2. Auflage war 2026 (Skizunft Brend), Teil des Intersport-Denzer-Cups. 3. Wälderlauf (Intersport Denzer Cup) laut Skizunft Brend am 06.06.2027 in Neukirch bei der Schwarzwaldhalle; Ausschreibung folgt im Frühjahr (Stand 04.12.2026)",
    "url": "https://skizunft-brend.de/termine/",
    "start_place": "Schwarzwaldhalle Neukirch (Furtwangen)"
   },
@@ -31255,12 +31255,12 @@
    "url": "https://erfurtersilvesterlauf.de/",
    "source": "https://www.runme.de/deutschland/erfurter-silvesterlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden). Startzeit laut RUNME (10 km um 08:45 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-08",
+   "checked": "2026-12-04",
    "pickup": "Mittwoch 30.12.2026 von 16:00 bis 18:00 Uhr und am Lauftag ab 7:30 Uhr bis spätestens 30 Minuten vor dem jeweiligen Start",
    "parking": "Keine offiziellen Parkplätze am Eventgelände, großer Parkplatz in der Werner-Seelenbinder-Straße gegenüber der Thüringenhalle",
    "limit": "Teilnehmerzahl limitiert",
    "fee": "12 € bis 25 € je nach Strecke",
-   "late_reg": "Nachmeldung vor Ort in bar, ab 01.12.2026 zusätzlich 5 € Nachmeldegebühr",
+   "late_reg": "Nachmeldung vor Ort in bar möglich; die für 01.12.2026 geplante Nachmeldegebühr von 5 € wurde verschoben, der neue Stichtag wird noch bekannt gegeben (Stand 04.12.2026)",
    "start_time": "08:45",
    "showers": "Umkleiden (Tribüne) und Duschen in begrenztem Umfang in der Leichtathletikhalle"
   },
@@ -33798,7 +33798,7 @@
    "lat": 51.302,
    "lon": 11.218,
    "date": "2027-09-25",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "6",
     "15",
@@ -33806,9 +33806,9 @@
     "M"
    ],
    "url": "https://www.hohe-schrecke-waldlauf.com/",
-   "source": "https://www.runme.de/deutschland/hohe-schrecke-waldlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Ausgabe 2026 am Samstag 26.09.: Meldung laut Veranstalter kostenfrei über die Homepage bis 24.09.2026, Zeitmessung durch GO-Timing; Termin 2027 noch nicht veröffentlicht. Startzeit der letzten Ausgabe laut RUNME (42,2 km um 08:20 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.hohe-schrecke-waldlauf.com/",
+   "info": "Strecken laut RUNME. Ausgabe 2026 am Samstag 26.09.: Meldung laut Veranstalter kostenfrei über die Homepage bis 24.09.2026, Zeitmessung durch GO-Timing. Startzeit der letzten Ausgabe laut RUNME (42,2 km um 08:20 Uhr). 3. Hohe Schrecke Waldlauf laut Veranstalter am 25.09.2027, Start und Ziel Sportplatz Oberheldrungen; die Anmeldung öffnet mit der Ausschreibung 2027 (Stand 04.12.2026)",
+   "checked": "2026-12-04",
    "start_place": "Sportplatz Oberheldrungen",
    "pickup": "Ausgabe 2026: Freitag von 16 bis 19 Uhr und Samstag ab 7 Uhr",
    "late_reg": "Ausgabe 2026: Nachmeldung am Freitag von 16 bis 19 Uhr",
@@ -41098,11 +41098,11 @@
    ],
    "url": "https://www.wormlage-online.de/seite/246210/ritter-wormlitz-lauf.html",
    "date": "2027-11-07",
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-11-08",
-   "source": "https://niederlausitzcup.de/",
-   "info": "12. Ritter-Wormlitz-Lauf in Großräschen-Wormlage laut vorläufiger Terminvorschau 2027 des Niederlausitz-Cups am 07.11.2027 (Stand 23.11.2026), noch nicht vom Veranstalter bestätigt",
-   "checked": "2026-12-03"
+   "source": "https://www.wormlage-online.de/seite/246210/ritter-wormlitz-lauf.html",
+   "info": "Laut Veranstalter findet der 12. Ritter-Wormlitz-Lauf in Großräschen-Wormlage am 7. November 2027 statt (Stand 04.12.2026); auch in der vorläufigen Terminvorschau 2027 des Niederlausitz-Cups",
+   "checked": "2026-12-04"
   },
   {
    "id": "potsdamer-cross-2026",
@@ -41376,7 +41376,7 @@
    "url": "https://www.hdsports.org/laufen/neujahrslauf-bad-liebenwerda",
    "source": "https://www.elsterlauf.de/laufserie-elbe-elster/",
    "info": "Ausgabe 2026 (01.01.2026): Strecken 8 km, 5 km und 3 km, Start 11:00 Uhr. Termin laut Laufserie Elbe-Elster: Freitag 01.01.2027, 11 Uhr im Kurpark Bad Liebenwerda (3, 5 und 11 km).",
-   "checked": "2026-11-08",
+   "checked": "2026-12-04",
    "prev": {
     "fee": "3 € Teilnahmegebühr, Anmeldung auch am Wettkampftag vor Ort",
     "start_time": "11:00"
@@ -70141,7 +70141,7 @@
    ],
    "url": "https://www.hdsports.org/laufen/sgh-lauf-langfoerden-rund-um-den-bomhof",
    "source": "https://www.laufen-os.de/volksbanken-laufcup",
-   "checked": "2026-11-19",
+   "checked": "2026-12-04",
    "prev": {
     "start_time": "14:00"
    },
@@ -70397,14 +70397,18 @@
    ],
    "url": "https://www.ultralaufteam.de/neujahrslauf",
    "source": "https://portal.run-timing.de/1053/registration",
-   "info": "Strecken laut RUNME. running.life nennt dafür den 2027-01-31. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). Braunschweiger Neujahrslauf am 31.01.2027 laut Anmeldeportal des Veranstalters sportTREND Ultralaufteam Braunschweig (Stand 03.12.2026)",
-   "checked": "2026-12-03",
+   "info": "Strecken laut RUNME. running.life nennt dafür den 2027-01-31. Braunschweiger Neujahrslauf am 31.01.2027 laut Anmeldeportal des Veranstalters sportTREND Ultralaufteam Braunschweig (Stand 03.12.2026). Laut Veranstalter: 5 km 10:00 Uhr, Halbmarathon 10:40 Uhr, 10 km 11:00 Uhr; Online-Anmeldung bis 23.01. um 14 Uhr",
+   "checked": "2026-12-04",
    "prev": {
     "start_time": "10:00",
     "fee": "5 km 10 €, 10 km 15 €, Halbmarathon 20 €",
     "start_place": "Naturfreundeheim Braunschweig (Parken: Kennelparkplatz)"
    },
-   "anmeldung_url": "https://portal.run-timing.de/1053/registration"
+   "anmeldung_url": "https://portal.run-timing.de/1053/registration",
+   "fee": "5 km 10 €, 10 km 15 €, Halbmarathon 20 €",
+   "start_time": "10:00",
+   "reg_close": "2027-01-23",
+   "late_reg": "Nachmeldung am Wettkampftag ab 9 Uhr für alle Läufe (auch online ausgebuchte), ab 01.01. Nachmeldegebühr 5 €"
   },
   {
    "id": "oldendorfer-winterlauf-2027",
@@ -87597,8 +87601,8 @@
    ],
    "url": "https://schorndorf-altstadtlauf.de/",
    "source": "https://www.wlv-sport.de/home/breitensport/laufveranstaltungen/veranstaltungstermine",
-   "info": "14. Altstadtlauf der SG Schorndorf: 10-km-Hauptlauf, 5-km-Gassensprint, 4 x 2,5 km Staffel, Jugend-, Kinder- und Bambinilauf. Termin laut WLV-Laufkalender (Stand 08.11.2026).",
-   "checked": "2026-11-08",
+   "info": "14. Altstadtlauf der SG Schorndorf: 10-km-Hauptlauf, 5-km-Gassensprint, 4 x 2,5 km Staffel, Jugend-, Kinder- und Bambinilauf. Termin laut WLV-Laufkalender (Stand 08.11.2026). Anmeldung laut Veranstalter geöffnet: Early Bird bis 31.12.2026, regulär 01.01. bis 14.03.2027, danach Endspurt solange Startplätze frei sind; die letzten beiden Jahre war der Lauf ausgebucht (Stand 04.12.2026)",
+   "checked": "2026-12-04",
    "start_place": "Marktplatz Schorndorf"
   },
   {
