@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Race Hunt nutzt deinen Standort nur auf deinem Gerät, um die Entfernung zu den Läufen zu berechnen. Er wird nicht gesendet.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Race Hunt nutzt deinen Standort nur auf deinem Gerät, um die Entfernung zu den Läufen zu berechnen. Er wird nicht gesendet.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>

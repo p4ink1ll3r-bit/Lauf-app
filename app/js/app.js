@@ -1,9 +1,16 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v86"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v87"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 const WEB_URL="https://p4ink1ll3r-bit.github.io/Lauf-app/";
+// iPhone-Bausteine (Capacitor): nur in der App vorhanden, auf der Website null
+const PL=n=>NATIVE&&window.Capacitor.Plugins&&window.Capacitor.Plugins[n]||null;
+// Zuletzt geladene Laufdaten auf dem Gerät (nur iPhone-App): sofort zeigen, im Hintergrund erneuern
+function idb(){return new Promise((ok,no)=>{const q=indexedDB.open("racehunt",1);q.onupgradeneeded=()=>q.result.createObjectStore("kv");q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})}
+async function cacheGet(k){try{const db=await idb();return await new Promise(ok=>{const q=db.transaction("kv").objectStore("kv").get(k);q.onsuccess=()=>ok(q.result||null);q.onerror=()=>ok(null)})}catch(e){return null}}
+async function cachePut(k,v){try{const db=await idb();await new Promise(ok=>{const t=db.transaction("kv","readwrite");t.objectStore("kv").put(v,k);t.oncomplete=t.onerror=t.onabort=()=>ok()})}catch(e){}}
+async function mitZeit(u,ms){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);try{return await fetch(u,{cache:"no-cache",signal:c.signal})}finally{clearTimeout(t)}}
 const DATA_DIR="data/";
 const ICS_DIR=(NATIVE?WEB_URL:"")+"ics/";
 async function holeDaten(name,opt){if(NATIVE){try{const r=await fetch(WEB_URL+"data/"+name,{cache:"no-cache"});if(r.ok)return r}catch(e){}}return fetch(DATA_DIR+name,opt)}
@@ -89,9 +96,15 @@ function heil(){const A=a=>Array.isArray(a)?a.filter(x=>typeof x==="string"):[];
   const p=state.packed,q={};if(p&&typeof p==="object"&&!Array.isArray(p))Object.keys(p).forEach(k=>{if(Array.isArray(p[k]))q[k]=p[k].filter(Number.isInteger)});state.packed=q;
   const h=state.home;if(!(h&&typeof h==="object"&&typeof h.lat==="number"&&typeof h.lon==="number"&&typeof h.name==="string"))state.home=null;
   state.radius=+state.radius>=10&&+state.radius<=200?+state.radius:100;
-  if(!["road","trail","fav"].includes(state.tab))state.tab="road";if(!["list","cal"].includes(state.view))state.view="list"}
+  if(!["road","trail","fav"].includes(state.tab))state.tab="road";if(!["list","cal"].includes(state.view))state.view="list";if(typeof state.push!=="boolean")delete state.push}
 heil();
-function save(){try{localStorage.setItem("strail2",JSON.stringify(state))}catch(e){}}
+function save(){const v=JSON.stringify(state);try{localStorage.setItem("strail2",v)}catch(e){}
+  const P=PL("Preferences");if(P)P.set({key:"strail2",value:v}).catch(()=>{});planePush()}
+// iPhone-App: Einstellungen liegen zusätzlich im App-Speicher; fehlt der Browser-Speicher (vom System geleert), kommen sie von dort zurück
+async function zustandAusApp(){const P=PL("Preferences");if(!P)return;
+  try{if(localStorage.getItem("strail2"))return;const v=await P.get({key:"strail2"});if(!v||!v.value)return;
+    Object.assign(state,JSON.parse(v.value));heil();if(["road","trail","fav"].includes(state.start))state.tab=state.start;
+    try{localStorage.setItem("strail2",v.value)}catch(e){}applyTheme()}catch(e){}}
 if(["road","trail","fav"].includes(state.start))state.tab=state.start;   // Einstellung „Startseite beim Öffnen“
 const SEL=["time","stat","hm","gz"];
 const DNAME={"5":"5 km","10":"10 km","hm":"Halbmarathon","m":"Marathon","ultra":"Ultra","o":"Andere Strecken"};
@@ -376,14 +389,43 @@ function closeDetail(){const d=$("detail");if(d.hidden||d.classList.contains("le
   if(!MOTION){finish();return}
   d.classList.add("leaving");let done=false;const go=()=>{if(!done){done=true;finish()}};
   d.addEventListener("animationend",go,{once:true});setTimeout(go,320)}
-function toggleFav(id){const i=state.favs.indexOf(id);if(i<0)state.favs.push(id);else{state.favs.splice(i,1);state.reg=state.reg.filter(x=>x!==id)}save()}
+function toggleFav(id){const i=state.favs.indexOf(id);if(i<0)state.favs.push(id);else{state.favs.splice(i,1);state.reg=state.reg.filter(x=>x!==id)}save();if(i<0)pushFragen()}
+// Mitteilungen (nur iPhone-App): bei gemerkten Läufen Anmeldestart und Meldeschluss, bei angemeldeten der Vorabend; geplant wird nur auf dem Gerät
+const PUSH_INFO="Race Hunt erinnert dich bei gemerkten Läufen an den Anmeldestart und den Meldeschluss (so viele Tage vorher wie oben eingestellt, mindestens 3, und am letzten Tag) und am Vorabend deiner angemeldeten Läufe. Die Erinnerungen werden nur auf deinem iPhone geplant.";
+const PUSH_AUS="Mitteilungen sind für Race Hunt ausgeschaltet. Du kannst sie in den iPhone-Einstellungen unter Race Hunt → Mitteilungen erlauben.";
+function pushId(k){let h=7;for(let i=0;i<k.length;i++)h=(h*31+k.charCodeAt(i))|0;return(h>>>0)%2147483646+1}
+function pushPlan(){const out=[],lim=Date.now()+60000,days=Math.max(3,+state.remind||0);
+  const at=(iso,h,minus)=>{const d=dt(iso);d.setDate(d.getDate()-(minus||0));d.setHours(h,0,0,0);return d};
+  R.forEach(r=>{if(!state.favs.includes(r.id))return;const reg=state.reg.includes(r.id);
+    if(!reg&&r.ro)out.push({r,k:"ro",when:at(r.ro,9),title:"Anmeldung offen",body:r.n+": Ab heute kannst du dich anmelden."});
+    if(!reg&&r.rc){out.push({r,k:"rc"+days,when:at(r.rc,18,days),title:"Meldeschluss in "+days+" Tagen",body:r.n+": Letzter Tag zur Anmeldung ist "+longDate(r.rc)+"."});
+      out.push({r,k:"rc0",when:at(r.rc,9),title:"Heute ist Meldeschluss",body:r.n+": Heute ist der letzte Tag zur Anmeldung."})}
+    if(reg&&r.ok)out.push({r,k:"eve",when:at(r.d,18,1),title:"Morgen: "+r.n,body:(r.st?"Start um "+r.st+" Uhr":"Startzeit siehe App")+" in "+r.o+". Wetter und Packliste findest du in Race Hunt."})});
+  return out.filter(x=>x.when.getTime()>lim).sort((a,b)=>a.when-b.when).slice(0,60)}
+var pushT=0,pushOpen=null;
+function planePush(){if(!PL("LocalNotifications"))return;clearTimeout(pushT);pushT=setTimeout(pushJetzt,800)}
+async function pushJetzt(){const N=PL("LocalNotifications");if(!N||!R.length)return;
+  try{const pend=await N.getPending();if(pend&&pend.notifications&&pend.notifications.length)await N.cancel({notifications:pend.notifications.map(n=>({id:n.id}))});
+    const p=await N.checkPermissions();if(p.display!=="granted"||state.push===false)return;
+    const list=pushPlan().map(x=>({id:pushId(x.r.id+"|"+x.k),title:x.title,body:x.body,schedule:{at:x.when,allowWhileIdle:true},extra:{id:x.r.id}}));
+    if(list.length)await N.schedule({notifications:list})}catch(e){}}
+async function pushWeg(){const N=PL("LocalNotifications");if(!N)return;try{const pend=await N.getPending();if(pend&&pend.notifications&&pend.notifications.length)await N.cancel({notifications:pend.notifications.map(n=>({id:n.id}))})}catch(e){}}
+// Beim ersten Merken oder Anmelden fragt das iPhone einmal, ob Race Hunt Mitteilungen schicken darf
+async function pushFragen(){const N=PL("LocalNotifications");if(!N||typeof state.push==="boolean")return;
+  try{let p=await N.checkPermissions();if(p.display!=="granted"&&p.display!=="denied")p=await N.requestPermissions();state.push=p.display==="granted";save()}catch(e){}}
+async function syncPush(){const g=$("pushgrp"),N=PL("LocalNotifications");if(!g)return;if(!N){g.hidden=true;return}g.hidden=false;
+  let p={};try{p=await N.checkPermissions()}catch(e){}const on=state.push!==false&&p.display==="granted";
+  document.querySelectorAll("[data-push]").forEach(b=>b.setAttribute("aria-checked",(b.dataset.push==="1")===on));
+  $("pushinfo").textContent=p.display==="denied"?PUSH_AUS:PUSH_INFO}
+if(PL("LocalNotifications"))try{PL("LocalNotifications").addListener("localNotificationActionPerformed",ev=>{const id=ev&&ev.notification&&ev.notification.extra&&ev.notification.extra.id;
+  if(!id)return;if(R.some(r=>r.id===id))openDetail(id);else pushOpen=id})}catch(e){}
 function syncHeart(b,id){const on=state.favs.includes(id);b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",on?"Aus Meine Läufe entfernen":"Merken")}
 $("detail").addEventListener("click",e=>{if(e.target.closest("[data-close]")){closeDetail();return}
   const sh=e.target.closest("[data-share]");if(sh){shareRace(sh.dataset.share);return}  const ca=e.target.closest("[data-copyaddr]");if(ca){const txt=ca.textContent;
     (navigator.clipboard?navigator.clipboard.writeText(ca.dataset.copyaddr):Promise.reject()).then(()=>{ca.textContent="Kopiert ✓"}).catch(()=>{ca.textContent="Nicht möglich, bitte markieren und kopieren"}).finally(()=>setTimeout(()=>{ca.textContent=txt},2000));return}
   const rp=e.target.closest("[data-report]");if(rp){openReport(rp.dataset.report,rp.dataset.kind);return}
   const rg=e.target.closest("[data-reg]");if(rg){const id=rg.dataset.reg,i=state.reg.indexOf(id);
-    if(i<0){state.reg.push(id);if(!state.favs.includes(id))state.favs.push(id)}else state.reg.splice(i,1);save();
+    if(i<0){state.reg.push(id);if(!state.favs.includes(id))state.favs.push(id)}else state.reg.splice(i,1);save();if(i<0)pushFragen();
     const on=state.reg.includes(id);rg.setAttribute("aria-pressed",on);rg.textContent=on?"✓ Angemeldet":"Ich bin angemeldet";
     toast(on?"Als angemeldet markiert ✓":"Anmeldung wieder entfernt");
     const h=$("detail").querySelector(".heart");if(h)syncHeart(h,id);return}
@@ -438,6 +480,11 @@ $("bl-done").addEventListener("click",closeSheets);
 $("sbtn").addEventListener("click",()=>{$("field").hidden=false;$("q").focus()});
 $("q").addEventListener("blur",()=>setTimeout(()=>{if(!$("q").value.trim())$("field").hidden=true},250));
 $("set-done").addEventListener("click",closeSheets);
+$("gear").addEventListener("click",syncPush);
+$("setsheet").addEventListener("click",async e=>{const b=e.target.closest("[data-push]");if(!b)return;const N=PL("LocalNotifications");if(!N)return;
+  if(b.dataset.push==="1"){let p={};try{p=await N.checkPermissions();if(p.display!=="granted"&&p.display!=="denied")p=await N.requestPermissions()}catch(err){}state.push=p.display==="granted"}
+  else state.push=false;save();syncPush()});
+if(NATIVE&&$("rm-src"))$("rm-src").textContent="Oben in der App steht „Bald dran“, wenn bei gemerkten Läufen der Anmeldestart oder der Meldeschluss in so vielen Tagen naht, und eine Woche vor dem Lauf.";
 // Platzhalter: Punkte, die noch nicht fertig sind, und die Rechtstexte (Inhalt folgt vor dem öffentlichen Start)
 $("setsheet").addEventListener("click",e=>{
   const s=e.target.closest("[data-soon]");if(s){toast(s.dataset.soon+" kommt bald");return}
@@ -472,7 +519,8 @@ $("da-done").addEventListener("click",()=>{$("datasheet").hidden=true;$("setshee
 let resetArmed=0;
 $("set-reset").addEventListener("click",()=>{const em=$("reset-em");
   if(!resetArmed){resetArmed=setTimeout(()=>{resetArmed=0;em.textContent="löschen"},4000);em.textContent="nochmal tippen";return}
-  clearTimeout(resetArmed);try{localStorage.removeItem("strail2")}catch(e){}location.reload()});
+  clearTimeout(resetArmed);try{localStorage.removeItem("strail2")}catch(e){}
+  const P=PL("Preferences");Promise.all([P?P.remove({key:"strail2"}).catch(()=>{}):0,pushWeg()]).finally(()=>location.reload())});
 // Feedback geben: gleiche Sammelstelle wie die Fehlermeldungen, Art „feedback“
 function openFeedback(){const el=$("report");reportFocus=document.activeElement;closeSheets();
   el.innerHTML='<div class="in"><button class="back" type="button" data-rclose>← Zurück</button><h2 id="rp-title" class="rph">Feedback geben</h2>'+
@@ -484,7 +532,7 @@ function openFeedback(){const el=$("report");reportFocus=document.activeElement;
 $("set-feedback").addEventListener("click",openFeedback);
 
 // Angemeldet? Nach „Zur Anmeldung“ fragt die App beim Zurückkommen nach
-function setReg(id){if(!state.reg.includes(id))state.reg.push(id);if(!state.favs.includes(id))state.favs.push(id);save();toast("Als angemeldet gespeichert ✓");
+function setReg(id){if(!state.reg.includes(id))state.reg.push(id);if(!state.favs.includes(id))state.favs.push(id);save();pushFragen();toast("Als angemeldet gespeichert ✓");
   const rg=$("detail").querySelector('[data-reg="'+id+'"]');if(rg){rg.setAttribute("aria-pressed","true");rg.textContent="✓ Angemeldet";const h=$("detail").querySelector(".heart");if(h)syncHeart(h,id)}}
 document.addEventListener("click",e=>{const a=e.target.closest("[data-goreg]");if(a&&!state.reg.includes(a.dataset.goreg)){state.pendingReg={id:a.dataset.goreg,t:Date.now()};save()}});
 function askReg(){const p=state.pendingReg;if(!p||!R.length||!$("asksheet").hidden)return;
@@ -503,9 +551,11 @@ $("asksheet").addEventListener("click",e=>{const y=e.target.closest("[data-askye
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")setTimeout(askReg,400)});
 window.addEventListener("focus",()=>setTimeout(askReg,400));
 
-// Teilen: System-Teilen (in der echten App), sonst WhatsApp oder Text kopieren
+// Teilen: in der iPhone-App das Teilen-Menü des iPhones, sonst System-Teilen des Browsers, sonst WhatsApp oder Text kopieren
+async function teileNativ(o){const S=PL("Share");if(!S)return false;try{await S.share(o);return true}catch(e){return /cancel/i.test(String(e&&(e.message||e)))}}
 function shareText(r){return r.n+" – "+longDate(r.d)+" in "+r.o+" ("+r.k.map(lab).join(", ")+")."+(r.u?" Infos: "+r.u:"")}
 async function shareRace(id){const r=R.find(x=>x.id===id);if(!r)return;const link=APP_URL+"#"+r.id,txt=shareText(r);
+  if(await teileNativ({title:r.n,text:txt,url:link,dialogTitle:"Lauf teilen"}))return;
   if(navigator.share){try{await navigator.share({title:r.n,text:txt,url:link});return}catch(e){if(e&&e.name==="AbortError")return}}
   const full=txt+"\nIn der App: "+link;
   $("sharesheet").innerHTML='<div class="in"><div class="grip"></div><h2 id="sh-h">Lauf teilen</h2><p class="src">'+esc(r.n)+' · '+fmt(r.d)+'</p><div class="shareopts">'+
@@ -515,6 +565,7 @@ async function shareRace(id){const r=R.find(x=>x.id===id);if(!r)return;const lin
   openSheet("sharesheet")}
 // App weiterempfehlen (Einstellungen): gleiche Wege wie beim Lauf teilen
 async function shareApp(){const txt="Race Hunt: alle Straßen- und Trailläufe in Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, dem Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein und Mecklenburg-Vorpommern mit Terminen, Startgeld und Meldeschluss. Kostenlos, ohne Anmeldung.";
+  if(await teileNativ({title:"Race Hunt",text:txt,url:APP_URL,dialogTitle:"App weiterempfehlen"}))return;
   if(navigator.share){try{await navigator.share({title:"Race Hunt",text:txt,url:APP_URL});return}catch(e){if(e&&e.name==="AbortError")return}}
   const full=txt+"\n"+APP_URL;$("setsheet").hidden=true;
   $("sharesheet").innerHTML='<div class="in"><div class="grip"></div><h2 id="sh-h">App weiterempfehlen</h2><p class="src">Schick die App an Freunde und Lauftreff.</p><div class="shareopts">'+
@@ -733,7 +784,21 @@ function nearestPlace(la,lo){const c=Math.cos(la*Math.PI/180),near=[];
   if(!near.length)return null;const cnt={};near.forEach(x=>cnt[x.e.p]=(cnt[x.e.p]||0)+1);
   return near.find(x=>cnt[x.e.p]===Math.max(...Object.values(cnt))).e}
 function geoFail(msg){$("geo").removeAttribute("aria-busy");const s=$("startinfo");s.classList.add("err");s.textContent=msg}
+function setzeStandort(la,lo){$("geo").removeAttribute("aria-busy");const n=nearestPlace(la,lo);
+  state.home={name:"Mein Standort"+(n?" (bei "+n.p+")":""),lat:la,lon:lo};$("startinfo").classList.remove("err");$("startinfo").textContent="";save();showHome();render();toast("Startpunkt: "+state.home.name)}
+// iPhone-App: Standort direkt über iOS (eine Abfrage mit dem Text aus der App, iOS merkt sich die Antwort)
+async function standortNativ(g){const G=PL("Geolocation"),s=$("startinfo");
+  const AUS="Der Standort ist für Race Hunt ausgeschaltet. Du kannst ihn in den iPhone-Einstellungen unter Race Hunt → Standort erlauben. Oder gib PLZ oder Ort ein.";
+  g.setAttribute("aria-busy","true");s.classList.remove("err");s.textContent="Standort wird abgefragt …";
+  try{let p=await G.checkPermissions();if(p.location==="denied"){geoFail(AUS);return}
+    if(p.location!=="granted"){p=await G.requestPermissions({permissions:["location"]});if(p.location==="denied"){geoFail(AUS);return}}
+    let pos;try{pos=await G.getCurrentPosition({enableHighAccuracy:false,timeout:12000,maximumAge:600000})}
+    catch(e){if(/denied|permission|authori/i.test(String(e&&(e.message||e))))throw e;s.textContent="Suche mit GPS … das kann einen Moment dauern.";pos=await G.getCurrentPosition({enableHighAccuracy:true,timeout:30000,maximumAge:0})}
+    setzeStandort(pos.coords.latitude,pos.coords.longitude)}
+  catch(e){const m=String(e&&(e.message||e));
+    geoFail(/denied|permission|authori/i.test(m)?AUS:/disabled|services|not enabled/i.test(m)?"Die Ortungsdienste deines iPhones sind aus. Du findest sie unter Einstellungen → Datenschutz & Sicherheit → Ortungsdienste. Oder gib PLZ oder Ort ein.":"Dein Standort konnte gerade nicht ermittelt werden. Versuch es noch einmal, am besten im Freien, oder gib PLZ oder Ort ein.")}}
 $("geo").addEventListener("click",()=>{const g=$("geo");
+  if(PL("Geolocation")){standortNativ(g);return}
   if(!("geolocation" in navigator)){geoFail("Dein Gerät kann den Standort hier nicht teilen. Gib PLZ oder Ort ein.");return}
   g.setAttribute("aria-busy","true");$("startinfo").classList.remove("err");$("startinfo").textContent="Standort wird abgefragt …";
   const HILFE="Erlaube den Standort für diese Seite in den Einstellungen deines Browsers (zum Beispiel über das Schloss- oder Einstellungs-Symbol neben der Adresse) und tippe dann noch einmal. Oder gib PLZ oder Ort ein.";
@@ -741,9 +806,7 @@ $("geo").addEventListener("click",()=>{const g=$("geo");
   const hint=setTimeout(()=>{if(g.getAttribute("aria-busy")==="true")$("startinfo").textContent="Warte auf die Freigabe. Erscheint kein Fenster, erlaube den Standort in den Browser-Einstellungen für diese Seite."},6000);
   const stop=()=>{clearTimeout(hint)};
   // Erst schnell über das Netz; liefert das nichts, ein zweiter Versuch mit GPS (genauer, aber langsamer)
-  const fragen=hoch=>{try{navigator.geolocation.getCurrentPosition(p=>{stop();g.removeAttribute("aria-busy");
-      const la=p.coords.latitude,lo=p.coords.longitude,n=nearestPlace(la,lo);
-      state.home={name:"Mein Standort"+(n?" (bei "+n.p+")":""),lat:la,lon:lo};$("startinfo").classList.remove("err");$("startinfo").textContent="";save();showHome();render();toast("Startpunkt: "+state.home.name)},
+  const fragen=hoch=>{try{navigator.geolocation.getCurrentPosition(p=>{stop();setzeStandort(p.coords.latitude,p.coords.longitude)},
     err=>{if(err&&err.code!==1&&!hoch){$("startinfo").textContent="Suche mit GPS … das kann einen Moment dauern.";fragen(true);return}
       stop();geoFail(!err||err.code===1?"Der Standort ist für diese Seite nicht freigegeben. "+HILFE:
       err.code===2?"Dein Handy liefert keinen Standort. Prüfe, ob die Ortung (GPS) eingeschaltet und für deinen Browser erlaubt ist, oder gib PLZ oder Ort ein.":
@@ -756,12 +819,27 @@ $("geo").addEventListener("click",()=>{const g=$("geo");
 
 buildFilters();applyTheme();
 $("out").innerHTML='<div class="empty"><strong>Läufe werden geladen …</strong>Einen Moment.</div>';
+function gutStand(j){return !!j&&Array.isArray(j.races)&&j.races.length>0&&typeof j.updated==="string"}
+function zeigeLaeufe(j){META=j;prepare(j.races);$("stand").textContent="Läufe-Stand: "+fmt(j.updated)+" · "+R.length+" Läufe. "}
+// iPhone-App: frische Daten von der Website holen (höchstens 20 Sekunden), speichern und nur bei Änderungen neu zeichnen
+async function auffrischen(len){try{const res=await mitZeit(WEB_URL+"data/races.json",20000);if(!res.ok)return;const t=await res.text(),j=JSON.parse(t);if(!gutStand(j))return;
+  await cachePut("races",t);if(t.length!==len||j.updated!==META.updated){zeigeLaeufe(j);render();planePush()}}catch(e){}}
 (async()=>{
-  try{const res=await holeDaten("races.json",{cache:"no-cache"});if(!res.ok)throw 0;const j=await res.json();META=j;prepare(j.races||[]);
-    $("stand").textContent="Läufe-Stand: "+fmt(j.updated)+" · "+(j.races||[]).length+" Läufe. ";render();
+  if(NATIVE)await zustandAusApp();
+  let len=0;
+  try{let j=null;
+    if(NATIVE){const [c,b]=await Promise.all([cacheGet("races"),fetch(DATA_DIR+"races.json").then(r=>r.ok?r.text():null).catch(()=>null)]);
+      const k=[c,b].map(t=>{try{return t?{t,j:JSON.parse(t)}:null}catch(e){return null}}).filter(x=>x&&gutStand(x.j)).sort((a,b)=>a.j.updated<b.j.updated?1:a.j.updated>b.j.updated?-1:0);
+      if(k.length){j=k[0].j;len=k[0].t.length}}
+    if(!j){const res=await holeDaten("races.json",{cache:"no-cache"});if(!res.ok)throw 0;j=await res.json()}
+    if(!gutStand(j))throw 0;
+    zeigeLaeufe(j);render();
     const h=decodeURIComponent((location.hash||"").slice(1));if(h&&R.some(r=>r.id===h))openDetail(h);
-    if(!state.onboarded&&!h)openWelcome();else setTimeout(askReg,800)}
+    if(pushOpen&&R.some(r=>r.id===pushOpen)){openDetail(pushOpen);pushOpen=null}
+    else if(!state.onboarded&&!h)openWelcome();else setTimeout(askReg,800);
+    planePush()}
   catch(e){$("out").innerHTML='<div class="empty"><strong>Läufe konnten nicht geladen werden</strong>Prüf deine Verbindung und lade die Seite neu.</div>'}
-  try{const res=await holeDaten("plz.json");const j=await res.json();PLZ=j.map(a=>({z:a[0],p:a[1],la:a[2],lo:a[3],n:norm(a[1])}))}
+  if(NATIVE)auffrischen(len);
+  try{const res=await fetch(DATA_DIR+"plz.json");const j=await res.json();PLZ=j.map(a=>({z:a[0],p:a[1],la:a[2],lo:a[3],n:norm(a[1])}))}
   catch(e){$("start").placeholder="Ortssuche gerade nicht verfügbar"}
 })();

@@ -139,7 +139,14 @@
       <button type="button" role="radio" data-remind="7">7 Tage</button>
       <button type="button" role="radio" data-remind="14">14 Tage</button>
     </div>
-    <span class="src">Oben in der App steht „Bald dran“, wenn bei gemerkten Läufen der Anmeldestart oder der Meldeschluss in so vielen Tagen naht, und eine Woche vor dem Lauf. Mitteilungen aufs Handy erhältst du über den Kalender-Knopf auf der Laufseite oder unter „Meine Läufe“.</span>
+    <span class="src" id="rm-src">Oben in der App steht „Bald dran“, wenn bei gemerkten Läufen der Anmeldestart oder der Meldeschluss in so vielen Tagen naht, und eine Woche vor dem Lauf. Mitteilungen aufs Handy erhältst du über den Kalender-Knopf auf der Laufseite oder unter „Meine Läufe“.</span>
+  </div>
+  <div class="setgrp" id="pushgrp" hidden><span class="lbl" id="pu-l">Mitteilungen aufs iPhone</span>
+    <div class="seg seg2" role="radiogroup" aria-labelledby="pu-l">
+      <button type="button" role="radio" data-push="1">An</button>
+      <button type="button" role="radio" data-push="0">Aus</button>
+    </div>
+    <span class="src" id="pushinfo"></span>
   </div>
   <div class="setgrp"><span class="lbl">Meine Daten</span>
     <div class="srows">

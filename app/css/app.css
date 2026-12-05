@@ -609,7 +609,7 @@ details.more .kv{margin-top:6px}
 .emptyfav .cta{width:auto;padding:11px 22px;margin-top:6px}
 
 /* Hinweise in den Einstellungen */
-.seg.seg4{grid-template-columns:repeat(4,1fr)}
+.seg.seg4{grid-template-columns:repeat(4,1fr)}.seg.seg2{grid-template-columns:repeat(2,1fr)}
 a.soonrow{text-decoration:none;color:inherit}
 .remind{margin:0 0 12px}
 .srows{display:flex;flex-direction:column;width:100%;background:var(--sunk);border-radius:14px;overflow:hidden}
