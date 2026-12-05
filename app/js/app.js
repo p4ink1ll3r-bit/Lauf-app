@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v91"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v92"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 const WEB_URL="https://p4ink1ll3r-bit.github.io/Lauf-app/";
@@ -97,6 +97,8 @@ function heil(){const A=a=>Array.isArray(a)?a.filter(x=>typeof x==="string"):[];
   const h=state.home;if(!(h&&typeof h==="object"&&typeof h.lat==="number"&&typeof h.lon==="number"&&typeof h.name==="string"))state.home=null;
   state.radius=+state.radius>=10&&+state.radius<=200?+state.radius:100;
   const ISOD=/^\d{4}-\d{2}-\d{2}$/;if(!ISOD.test(state.tFrom||"")||!ISOD.test(state.tTo||"")){delete state.tFrom;delete state.tTo;if(state.time==="custom")state.time="all"}
+  else{const t0=new Date();t0.setHours(0,0,0,0);if(new Date(state.tTo+"T00:00:00")<t0){delete state.tFrom;delete state.tTo;delete state.calAnchor;if(state.time==="custom")state.time="all"}}   // abgelaufener eigener Zeitraum
+  state.stat="all";if(!["all","yes","free","silvester","advent","night","cross","hours","women"].includes(state.gz))state.gz="all";
   if(!["road","trail","fav"].includes(state.tab))state.tab="road";if(!["list","cal"].includes(state.view))state.view="list";if(typeof state.push!=="boolean")delete state.push}
 heil();
 function save(){const v=JSON.stringify(state);try{localStorage.setItem("strail2",v)}catch(e){}
@@ -107,7 +109,7 @@ async function zustandAusApp(){const P=PL("Preferences");if(!P)return;
     Object.assign(state,JSON.parse(v.value));heil();if(["road","trail","fav"].includes(state.start))state.tab=state.start;
     try{localStorage.setItem("strail2",v.value)}catch(e){}applyTheme()}catch(e){}}
 if(["road","trail","fav"].includes(state.start))state.tab=state.start;   // Einstellung „Startseite beim Öffnen“
-const SEL=["time","stat","hm","gz"];
+const SEL=["time","hm","gz"];
 const DNAME={"5":"5 km","10":"10 km","hm":"Halbmarathon","m":"Marathon","ultra":"Ultra","o":"Andere Strecken"};
 const DORDER=["5","10","hm","m","ultra","o"];
 function isoD(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
@@ -117,7 +119,7 @@ function buildFilters(){SEL.forEach(k=>$("f-"+k).addEventListener("change",e=>{s
     save();animNext=true;render()}));
   ["t-from","t-to"].forEach(id=>$(id).addEventListener("change",e=>{const v=e.target.value;if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return;
     if(id==="t-from"){state.tFrom=v;if(!state.tTo||state.tTo<v)state.tTo=v}else{state.tTo=v;if(!state.tFrom||state.tFrom>v)state.tFrom=v}
-    state.time="custom";save();animNext=true;render()}))}
+    state.time="custom";delete state.calAnchor;state.cal=state.tFrom.slice(0,7);save();animNext=true;render()}))}
 function syncFilters(){
   SEL.forEach(k=>{const el=$("f-"+k);el.value=state[k];el.classList.toggle("on",state[k]!=="all")});
   $("w-hm").hidden=state.tab!=="trail";$("filters").hidden=state.tab==="fav"||!state.moreF;
@@ -126,7 +128,7 @@ function syncFilters(){
 // Schnellauswahl über der Liste: Sortierung, häufige Filter, „Mehr Filter“ klappt die Dropdowns auf
 // Zeile über der Liste: welche Strecken gelten ("x von y Läufen"), „Mehr Filter“ klappt die Dropdowns auf
 function renderQuick(shown,total){const q=$("quick"),show=state.tab!=="fav"&&state.view!=="cal";q.hidden=!show;if(!show)return;
-  const adv=(state.time!=="all"?1:0)+(state.stat!=="all"?1:0)+(state.gz!=="all"?1:0)+(state.tab==="trail"&&state.hm!=="all"?1:0),ds=DORDER.filter(k=>state.dists.includes(k));
+  const adv=(state.time!=="all"?1:0)+(state.gz!=="all"?1:0)+(state.tab==="trail"&&state.hm!=="all"?1:0),ds=DORDER.filter(k=>state.dists.includes(k));
   const info=ds.length?'<b>'+shown+'</b> von '+total+(total===1?" Lauf":" Läufen")+' · '+ds.map(k=>DNAME[k]).join(", ")+' <button type="button" class="qlink" data-alld>Alle Strecken zeigen</button>':
     'Alle Strecken <button type="button" class="qlink" data-dsel>Strecke wählen</button>';
   q.innerHTML='<span class="qinfo">'+info+'</span><button type="button" class="qchip more" data-more aria-pressed="'+!!state.moreF+'">Mehr Filter'+(adv?" ("+adv+")":"")+'</button>'+(adv?'<button type="button" class="qlink qreset" data-reset>Zurücksetzen</button>':"")}
@@ -143,15 +145,17 @@ function weekendRange(){const sat=new Date(TODAY),wd=sat.getDay();if(wd!==0&&wd!
 // Karten-Zusatzzeile: kurze Hinweise ja, Daten-Anmerkungen („Ausschreibung nennt …“) gehören nur auf die Detailseite
 const NOTE_HIDE=/Ausschreibung nennt|beim Veranstalter prüfen|widerspr|nicht abrufbar|Quelle/i;
 function cardNote(r){return r.note&&!NOTE_HIDE.test(r.note)?'<div class="meta note">'+esc(r.note)+'</div>':""}
-function passFilters(r,skipDist){
+// „Besonderes“: Guter Zweck und Kostenlos aus den geprüften Feldern, die übrigen Arten am Namen des Laufs erkannt
+const SPECIAL={silvester:/silvester|neujahr/i,advent:/nikolaus|advent|weihnacht|x-?mas|christkind/i,night:/(^|[^h])nacht|abendlauf|night|mondschein|fackel/i,cross:/cross/i,hours:/backyard|stundenlauf|\b(?:6|12|24) ?h\b/i,women:/frauen|women|ladies/i};
+function isSpecial(r,k){if(k==="yes")return!!r.gz;if(k==="free"){const p=priceFrom(r.fee);return!!(p&&p.free)}const rx=SPECIAL[k];return!!(rx&&rx.test(r.n||""))}
+function passFilters(r,skipDist,skipTime){
   if(!skipDist&&state.dists.length&&!state.dists.some(k=>r.cls.has(k)))return false;
-  if(state.time==="weekend"){const[a,b]=weekendRange();if(!(dt(r.d)<=b&&dt(r.e||r.d)>=a))return false}
+  if(skipTime){}
+  else if(state.time==="weekend"){const[a,b]=weekendRange();if(!(dt(r.d)<=b&&dt(r.e||r.d)>=a))return false}
   else if(state.time==="custom"){if(state.tFrom&&state.tTo&&!(dt(r.d)<=dt(state.tTo)&&dt(r.e||r.d)>=dt(state.tFrom)))return false}
   else if(state.time!=="all"){const lim=new Date(TODAY);if(state.time==="month")lim.setDate(lim.getDate()+30);else if(state.time==="q")lim.setMonth(lim.getMonth()+3);else lim.setFullYear(lim.getFullYear()+1);if(dt(r.d)>lim)return false}
   if(r.t==="trail"&&state.hm!=="all"&&!r.profs.has(state.hm))return false;
-  if(state.gz==="yes"&&!r.gz)return false;
-  if(state.stat==="ok"&&!r.ok)return false;
-  if(state.stat==="open"&&r.ok)return false;
+  if(state.gz!=="all"&&!isSpecial(r,state.gz))return false;
   return true;}
 
 // Anmeldestatus: kurz für Karten und Kacheln
@@ -645,20 +649,32 @@ $("q").addEventListener("blur",()=>setTimeout(()=>{$("qsugg").hidden=true;$("q")
 $("next").addEventListener("click",()=>{if($("next").dataset.id)openDetail($("next").dataset.id)});
 document.querySelectorAll(".vb").forEach(b=>b.addEventListener("click",()=>{state.view=b.dataset.v;save();animNext=true;render()}));
 function calMonth(){const t=TODAY;return state.cal||(t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0"))}
-function shiftMonth(k){const [Y,M]=calMonth().split("-").map(Number),d=new Date(Y,M-1+k,1);state.cal=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");state.calDay=null;save()}
-function calHTML(list,favView){
+function shiftMonth(k){const [Y,M]=calMonth().split("-").map(Number),d=new Date(Y,M-1+k,1);state.cal=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");save()}
+let calJump=false;
+// Kalender: Tag antippen = Läufe dieses Tages (Samstag = ganzes Wochenende), danach späteren Tag = Zeitraum bis dahin; gleicher Tag nochmal = aufheben.
+// Die Auswahl ist derselbe „Eigene Zeitraum“ wie im Filter.
+function calPick(iso){const cu=state.time==="custom"&&state.tFrom&&state.tTo;
+  if(cu&&state.calAnchor&&iso>state.calAnchor){state.tTo=iso;delete state.calAnchor}
+  else if(cu&&state.calAnchor===iso){state.time="all";delete state.tFrom;delete state.tTo;delete state.calAnchor;save();render();return}
+  else{const d=dt(iso),e=new Date(d);if(d.getDay()===6)e.setDate(e.getDate()+1);state.time="custom";state.tFrom=iso;state.tTo=isoD(e);state.calAnchor=iso}
+  save();calJump=true;render()}
+function calHTML(grid,list,favView){
   const [Y,M]=calMonth().split("-").map(Number),first=new Date(Y,M-1,1),nd=new Date(Y,M,0).getDate(),off=(first.getDay()+6)%7,byDay={};
-  list.forEach(r=>{const d=dt(r.d),e=r.e?dt(r.e):d;for(let x=new Date(d);x<=e;x.setDate(x.getDate()+1))if(x.getFullYear()===Y&&x.getMonth()===M-1)(byDay[x.getDate()]=byDay[x.getDate()]||[]).push(r)});
-  if(state.calDay&&!byDay[state.calDay])state.calDay=null;
+  grid.forEach(r=>{const d=dt(r.d),e=r.e?dt(r.e):d;for(let x=new Date(d);x<=e;x.setDate(x.getDate()+1))if(x.getFullYear()===Y&&x.getMonth()===M-1)(byDay[x.getDate()]=byDay[x.getDate()]||[]).push(r)});
+  const cu=state.time==="custom"&&state.tFrom&&state.tTo,A=cu?state.tFrom:"",B=cu?state.tTo:"",p2=n=>String(n).padStart(2,"0");
   let g='<div class="cal"><div class="calhead"><button type="button" class="calnav" data-cal="-1" aria-label="Vorheriger Monat">‹</button><strong>'+MON[M-1]+' '+Y+'</strong><button type="button" class="calnav" data-cal="1" aria-label="Nächster Monat">›</button></div><div class="calgrid">';
   ["Mo","Di","Mi","Do","Fr","Sa","So"].forEach(w=>g+='<span class="cwd">'+w+'</span>');
   for(let i=0;i<off;i++)g+='<span></span>';
-  for(let d=1;d<=nd;d++){const rs=byDay[d]||[],isT=Y===TODAY.getFullYear()&&M-1===TODAY.getMonth()&&d===TODAY.getDate();
-    g+='<button type="button" class="cday'+(rs.length?" has":"")+(isT?" today":"")+(state.calDay===d?" sel":"")+'" data-day="'+d+'"'+(rs.length?' aria-pressed="'+(state.calDay===d)+'"':' disabled')+' aria-label="'+d+'. '+MON[M-1]+(rs.length?", "+rs.length+(rs.length>1?" Läufe":" Lauf"):"")+'"><span class="n">'+d+'</span><span class="dots">'+rs.slice(0,3).map(r=>'<i class="'+r.t+(state.reg.includes(r.id)?" reg":"")+'"></i>').join("")+'</span></button>'}
-  g+='</div><div class="calkey"><span><i></i>Straße</span><span><i class="trail"></i>Trail</span><span>Grüner Ring = angemeldet</span></div></div>';
-  const sel=state.calDay?byDay[state.calDay]:null,shown=sel||list.filter(r=>{const d=dt(r.d),e=r.e?dt(r.e):d;return (d.getFullYear()===Y&&d.getMonth()===M-1)||(e.getFullYear()===Y&&e.getMonth()===M-1)});
-  g+='<h2 class="month">'+(sel?state.calDay+". "+MON[M-1]:MON[M-1]+" "+Y+" · "+shown.length+(shown.length===1?" Lauf":" Läufe"))+'</h2>';
-  return g+(shown.length?shown.map(r=>card(r,favView)).join(""):'<div class="empty"><strong>Keine Läufe in diesem Monat</strong>Blättere mit den Pfeilen weiter'+(favView?".":" oder vergrößere den Umkreis.")+'</div>')}
+  for(let d=1;d<=nd;d++){const rs=byDay[d]||[],iso=Y+"-"+p2(M)+"-"+p2(d),isT=Y===TODAY.getFullYear()&&M-1===TODAY.getMonth()&&d===TODAY.getDate(),inr=cu&&iso>=A&&iso<=B;
+    g+='<button type="button" class="cday'+(rs.length?" has":"")+(isT?" today":"")+(inr?" inr":"")+(iso===A?" rs":"")+(iso===B?" re":"")+'" data-day="'+iso+'" aria-pressed="'+inr+'" aria-label="'+d+'. '+MON[M-1]+(rs.length?", "+rs.length+(rs.length>1?" Läufe":" Lauf"):", kein Lauf")+'"><span class="n">'+d+'</span><span class="dots">'+rs.slice(0,3).map(r=>'<i class="'+r.t+(state.reg.includes(r.id)?" reg":"")+'"></i>').join("")+'</span></button>'}
+  g+='</div><div class="calkey"><span><i></i>Straße</span><span><i class="trail"></i>Trail</span><span><i class="regk"></i>angemeldet</span></div>';
+  g+='<p class="calhint">'+(cu&&state.calAnchor?"Für einen Zeitraum jetzt einen späteren Tag antippen.":"Tag antippen zeigt seine Läufe, Samstag das ganze Wochenende. Danach einen späteren Tag antippen für einen Zeitraum.")+'</p></div>';
+  const inMonth=r=>{const d=dt(r.d),e=r.e?dt(r.e):d;return (d.getFullYear()===Y&&d.getMonth()===M-1)||(e.getFullYear()===Y&&e.getMonth()===M-1)};
+  const ov=r=>dt(r.d)<=dt(B)&&dt(r.e||r.d)>=dt(A);
+  const shown=cu?(favView?list.filter(ov):list):grid.filter(inMonth);
+  const lab=A===B?Number(A.slice(8))+". "+MON[Number(A.slice(5,7))-1]:fmtRange(A,B);
+  g+='<h2 class="month" id="calres">'+(cu?lab+" · "+shown.length+(shown.length===1?" Lauf":" Läufe")+' <button type="button" class="qlink qreset" data-calclear aria-label="Auswahl aufheben">✕ aufheben</button>':MON[M-1]+" "+Y+" · "+shown.length+(shown.length===1?" Lauf":" Läufe"))+'</h2>';
+  return g+(shown.length?shown.map(r=>card(r,favView)).join(""):'<div class="empty"><strong>'+(cu?"Keine Läufe in diesem Zeitraum":"Keine Läufe in diesem Monat")+'</strong>'+(cu?"Wähle einen anderen Tag oder vergrößere den Umkreis.":"Blättere mit den Pfeilen weiter"+(favView?".":" oder vergrößere den Umkreis."))+'</div>')}
 function soonBox(list){
   const soon=list.map(r=>r.ro&&daysTo(r.ro)>=0&&daysTo(r.ro)<=30?{r,k:daysTo(r.ro),t:"Anmeldung öffnet"}:r.rc&&daysTo(r.rc)>=0&&daysTo(r.rc)<=30?{r,k:daysTo(r.rc),t:"Meldeschluss"}:null).filter(Boolean).sort((a,b)=>a.k-b.k);
   return'<section class="soon" aria-label="Fristen"><span class="lbl">Fristen in den nächsten 30 Tagen</span>'+(soon.length?soon.map(x=>'<button type="button" class="soonrow" data-open="'+x.r.id+'"><span>'+x.t+': <b>'+esc(x.r.n)+'</b></span><span class="'+urg(x.k)+'">'+whenTxt(x.k)+'</span></button>').join(""):'<span class="src">Bei deinen gemerkten Läufen steht gerade keine Frist an.</span>')+'</section>'}
@@ -712,7 +728,7 @@ function render(){
   document.querySelector(".nav .in").dataset.i=["road","trail","fav"].indexOf(state.tab);
   syncFilters();
   document.body.className="mode-"+state.tab+($("detail").hidden&&$("report").hidden&&$("backdrop").hidden?"":" locked");
-  const active=["time","stat","gz"].filter(k=>state[k]!=="all").length+(state.tab==="trail"&&state.hm!=="all"?1:0);
+  const active=["time","gz"].filter(k=>state[k]!=="all").length+(state.tab==="trail"&&state.hm!=="all"?1:0);
   let list,favView=state.tab==="fav";
   if(favView)list=live.filter(r=>state.favs.includes(r.id));
   else list=near.filter(r=>r.t===state.tab);
@@ -722,7 +738,8 @@ function render(){
   const hc=t=>'<span class="hchip">'+t+'</span>';
   $("sub").innerHTML=favView?hc("<b>"+state.reg.length+"</b> angemeldet")+hc("<b>"+(state.favs.length-state.reg.length)+"</b> gemerkt"):
     hc("<b>"+list.length+"</b> "+(list.length===1?"Lauf":"Läufe"))+hc(H?"im Umkreis "+state.radius+" km":"16 Bundesländer")+(active||state.dists.length?hc("gefiltert"):"");
-  if(state.view==="cal"){$("out").innerHTML=calHTML(list,favView);if(anim)riseIn($("out"));return}
+  if(state.view==="cal"){const grid=favView?list:live.filter(r=>r.t===state.tab&&inRadius(r)&&passFilters(r,false,true));
+    $("out").innerHTML=calHTML(grid,list,favView);if(anim)riseIn($("out"));if(calJump){calJump=false;requestAnimationFrame(()=>setTimeout(()=>{const h=$("calres");if(!h)return;const y=h.getBoundingClientRect().top+window.scrollY-12;window.scrollTo({top:y,behavior:RM?"auto":"smooth"});setTimeout(()=>{if(Math.abs(window.scrollY-y)>40)window.scrollTo(0,y)},700)},30))}return}
   if(!list.length){
     const nearest=H?Math.min(...live.map(r=>r.dist)):0;let msg;
     if(favView){$("out").innerHTML='<div class="empty emptyfav">'+HEART+'<strong>Noch nichts gemerkt</strong><p>Tippe bei einem Lauf auf das Herz, dann steht er hier mit Fristen und Countdown.</p><button type="button" class="cta" data-goto="road">Läufe ansehen</button></div>';return}
@@ -747,7 +764,8 @@ $("out").addEventListener("click",e=>{
   const gt=e.target.closest("[data-goto]");if(gt){state.tab=gt.dataset.goto;save();animNext=true;render();window.scrollTo({top:0,behavior:RM?"auto":"smooth"});return}
   const rq=e.target.closest("[data-regq]");if(rq){setReg(rq.dataset.regq);render();return}
   const cn=e.target.closest("[data-cal]");if(cn){shiftMonth(+cn.dataset.cal);render();return}
-  const dy=e.target.closest("[data-day]");if(dy){const d=+dy.dataset.day;state.calDay=state.calDay===d?null:d;save();render();return}
+  const dy=e.target.closest("[data-day]");if(dy){calPick(dy.dataset.day);return}
+  if(e.target.closest("[data-calclear]")){state.time="all";delete state.tFrom;delete state.tTo;delete state.calAnchor;save();render();return}
   if(e.target.closest("a"))return;
   let o=e.target.closest("[data-open]");if(!o){const c=e.target.closest(".card");if(c)o=c.querySelector("[data-open]")}
   if(o)openDetail(o.dataset.open)});
@@ -849,9 +867,14 @@ async function auffrischen(len){try{const res=await mitZeit(WEB_URL+"data/races.
     else if(!state.onboarded&&!h)openWelcome();else setTimeout(askReg,800);
     planePush()}
   catch(e){$("out").innerHTML='<div class="empty"><strong>Läufe konnten nicht geladen werden</strong>Prüf deine Verbindung und lade die Seite neu.</div>'}
+  // iPhone-App: Startbild (Race-Hunt-Schriftzug) erst ausblenden, wenn die Läufe da sind (sonst kurz weiß); spätestens nach 4 s blendet es sich selbst aus
+  if(NATIVE){const S=PL("SplashScreen");if(S)requestAnimationFrame(()=>setTimeout(()=>S.hide({fadeOutDuration:250}).catch(()=>{}),60))}
   if(NATIVE)auffrischen(len);
   try{const res=await fetch(DATA_DIR+"plz.json");const j=await res.json();PLZ=j.map(a=>({z:a[0],p:a[1],la:a[2],lo:a[3],n:norm(a[1])}))}
   catch(e){$("start").placeholder="Ortssuche gerade nicht verfügbar"}
 })();
+// iPhone-App: Kalenderdateien im Safari-Fenster der App öffnen; die Kalender-App direkt würde daraus ein Abo machen (ohne Erinnerungen)
+if(NATIVE)document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href$=".ics"]'),B=PL("Browser");if(!a||!B)return;e.preventDefault();e.stopPropagation();
+  B.open({url:a.href,presentationStyle:"popover"}).catch(()=>{location.href=a.href})},true);
 // Offline-Betrieb der Website (in der iPhone-App nicht nötig)
 if("serviceWorker" in navigator&&!NATIVE)addEventListener("load",()=>navigator.serviceWorker.register("service-worker.js").catch(()=>{}));
