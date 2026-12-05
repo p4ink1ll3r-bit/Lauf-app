@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v85"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v86"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 const WEB_URL="https://p4ink1ll3r-bit.github.io/Lauf-app/";
@@ -24,6 +24,9 @@ function lab(k){return k==="HM"?"Halbmarathon":k==="M"?"Marathon":/^[\d,]+$/.tes
 function labS(k){return k==="HM"?"HM":k==="M"?"M":/^[\d,]+$/.test(k)?k:k}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function daysTo(s){return Math.round((dt(s)-TODAY)/864e5)}
+function okUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?u:""}
+const ISO=/^\d{4}-\d\d-\d\d$/;
+function gutLauf(x){return !!x&&typeof x.id==="string"&&/^[a-z0-9-]+$/.test(x.id)&&typeof x.name==="string"&&ISO.test(x.date||"")&&typeof x.lat==="number"&&typeof x.lon==="number"}
 function host(u){try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return u}}
 const norm=s=>s.toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss");
 
@@ -50,7 +53,7 @@ const IC={
 const HEART=IC.heart;
 
 // Läufe-Datei in das interne Format übersetzen und Merkmale ableiten
-function prepare(list){const x0={};list.forEach(x=>x0[x.id]=x);R=list.map(x=>({id:x.id,t:x.type,n:x.name,o:x.place,la:x.lat,lo:x.lon,d:x.date,e:x.end,ok:x.confirmed,prev:x.prev_date,k:x.distances||[],hm:x.elevation,note:x.note,u:x.url,checked:x.checked,fee:x.fee,ro:x.reg_open,rc:x.reg_close,st:x.start_time,info:x.info,src:x.source,sp:x.start_place,pick:x.pickup,park:x.parking,aid:x.aid,course:x.course,extras:x.extras,showers:x.showers,gear:x.gear,gearNote:x.gear_note,gl:x.gear_levels,gs:x.gear_stand,gw:x.gear_warn,prof:x.profile,gpx:x.gpx,limit:x.limit,soldout:x.sold_out===true,soldPart:typeof x.sold_out==="string"?x.sold_out:"",cutoff:x.cutoff,incl:x.included,late:x.late_reg,gz:x.charity||""}));
+function prepare(list){list=(Array.isArray(list)?list:[]).filter(gutLauf);const x0={};list.forEach(x=>x0[x.id]=x);R=list.map(x=>({id:x.id,t:x.type,n:x.name,o:x.place,la:x.lat,lo:x.lon,d:x.date,e:ISO.test(x.end||"")&&x.end>x.date?x.end:undefined,ok:x.confirmed,prev:x.prev_date,k:Array.isArray(x.distances)?x.distances.map(String):[],hm:x.elevation,note:x.note,u:okUrl(x.url),checked:x.checked,fee:x.fee,ro:x.reg_open,rc:x.reg_close,st:x.start_time,info:x.info,src:x.source,sp:x.start_place,pick:x.pickup,park:x.parking,aid:x.aid,course:x.course,extras:x.extras,showers:x.showers,gear:x.gear,gearNote:x.gear_note,gl:x.gear_levels,gs:x.gear_stand,gw:x.gear_warn,prof:x.profile,gpx:okUrl(x.gpx),limit:x.limit,soldout:x.sold_out===true,soldPart:typeof x.sold_out==="string"?x.sold_out:"",cutoff:x.cutoff,incl:x.included,late:x.late_reg,gz:x.charity||""}));
 R.forEach(r=>{
   r.oldId=r.n.toLowerCase().replace(/[^a-z0-9äöüß]+/g,"-")+"-"+r.d.slice(0,4);
   const kms=r.k.map(k=>k==="HM"||/bis HM/.test(k)?21.1:k==="M"?42.2:k==="Backyard"?60:parseFloat(String(k).replace(",",".")));
@@ -82,6 +85,12 @@ let state={tab:"road",radius:100,home:null,dists:[],time:"all",hm:"all",stat:"al
 try{const s=JSON.parse(localStorage.getItem("strail2")||"{}");Object.assign(state,s)}catch(e){}
 if(state.dist&&state.dist!=="all"&&!state.dists.length)state.dists=[state.dist];delete state.dist;   // alte Einzelauswahl der Strecke übernehmen
 try{const o=JSON.parse(localStorage.getItem("strail")||"{}");if(Array.isArray(o.favs)&&!state.favs.length)state.favs=o.favs}catch(e){}
+function heil(){const A=a=>Array.isArray(a)?a.filter(x=>typeof x==="string"):[];state.favs=A(state.favs);state.reg=A(state.reg);state.dists=A(state.dists);
+  const p=state.packed,q={};if(p&&typeof p==="object"&&!Array.isArray(p))Object.keys(p).forEach(k=>{if(Array.isArray(p[k]))q[k]=p[k].filter(Number.isInteger)});state.packed=q;
+  const h=state.home;if(!(h&&typeof h==="object"&&typeof h.lat==="number"&&typeof h.lon==="number"&&typeof h.name==="string"))state.home=null;
+  state.radius=+state.radius>=10&&+state.radius<=200?+state.radius:100;
+  if(!["road","trail","fav"].includes(state.tab))state.tab="road";if(!["list","cal"].includes(state.view))state.view="list"}
+heil();
 function save(){try{localStorage.setItem("strail2",JSON.stringify(state))}catch(e){}}
 if(["road","trail","fav"].includes(state.start))state.tab=state.start;   // Einstellung „Startseite beim Öffnen“
 const SEL=["time","stat","hm","gz"];
@@ -134,8 +143,11 @@ function regInfo0(r){
   if(r.ro)return{c:"ok",t:"Anmeldung offen",s:"offen"};
   return null}
 
+// Mehrtägige Läufe: im selben Monat „14–16“, über einen Monatswechsel Starttag und „bis 12.12.“
+function spanne(r){const d=dt(r.d),end=r.e?dt(r.e):null,xm=!!end&&(end.getMonth()!==d.getMonth()||end.getFullYear()!==d.getFullYear()),rng=!!end&&!xm;
+  return{d,end,xm,rng,day:rng?d.getDate()+"–"+end.getDate():d.getDate(),wd:xm?"bis "+fmtS(r.e):rng?WD[d.getDay()]+"–"+WD[end.getDay()]:WD[d.getDay()]}}
 function card(r,favView){
-  const d=dt(r.d),end=r.e?dt(r.e):null,day=end?d.getDate()+"–"+end.getDate():d.getDate();
+  const sp=spanne(r),d=sp.d,end=sp.end,day=sp.day;
   const chips=r.k.map((k,i)=>'<span class="chip'+(r.t==="trail"?" trail":"")+'">'+esc(lab(k))+(r.hm&&r.hm[i]?' <small>· '+r.hm[i].toLocaleString("de-DE")+' Hm</small>':"")+"</span>").join("");
   const fav=state.favs.includes(r.id),reg=state.reg.includes(r.id),days=daysTo(r.d),ri=regInfo(r);
   let pills="";
@@ -144,12 +156,12 @@ function card(r,favView){
   else if(ri)pills+='<span class="pill '+ri.c+'">'+ri.t+'</span>';
   if(!r.ok)pills+='<span class="pill open" title="Termin geschätzt nach dem Vorjahr">Termin offen</span>';
   const right=r.price?(r.price.free?'<span class="price">kostenlos</span>':'<span class="price"><small>'+(r.price.prev?"ca. ":"ab ")+'</small>'+r.price.v+' €</span>'):"";
-  const mon=MON[d.getMonth()].slice(0,3),wd=end?WD[d.getDay()]+"–"+WD[end.getDay()]:WD[d.getDay()];
+  const mon=MON[d.getMonth()].slice(0,3),wd=sp.wd;
   let dateBox;
   if(favView){const C=2*Math.PI*25,f=days<=0?1:Math.max(.06,Math.min(1,1-days/90));
     dateBox='<div class="ringd '+r.t+'"><div class="rg"><svg viewBox="0 0 58 58" aria-hidden="true"><circle class="bgc" cx="29" cy="29" r="25"/><circle class="fgc" cx="29" cy="29" r="25" stroke-dasharray="'+(C*f).toFixed(1)+' '+C.toFixed(1)+'"/></svg>'+
-      '<span class="in"><span class="d'+(end?" range":"")+'">'+day+'</span><span class="m">'+mon+'</span></span></div><span class="left'+(days<=14?" near":"")+'">'+(days<=0?"Heute":days===1?"morgen":"noch "+days+" T.")+'</span></div>'}
-  else dateBox='<div class="leaf '+r.t+(r.ok?"":" est")+'"><span class="m">'+mon+(d.getFullYear()!==TODAY.getFullYear()?" "+String(d.getFullYear()).slice(2):"")+'</span><span class="d'+(end?" range":"")+'">'+day+'</span><span class="w">'+wd+'</span></div>';
+      '<span class="in"><span class="d'+(sp.rng||sp.xm?" range":"")+'">'+(sp.xm?fmtS(r.d):day)+'</span><span class="m'+(sp.xm?" x":"")+'">'+(sp.xm?"–"+fmtS(r.e):mon)+'</span></span></div><span class="left'+(days<=14?" near":"")+'">'+(days<0?"läuft":days===0?"Heute":days===1?"morgen":"noch "+days+" T.")+'</span></div>'}
+  else dateBox='<div class="leaf '+r.t+(r.ok?"":" est")+'"><span class="m">'+mon+(d.getFullYear()!==TODAY.getFullYear()?" "+String(d.getFullYear()).slice(2):"")+'</span><span class="d'+(sp.rng?" range":"")+'">'+day+'</span><span class="w'+(sp.xm?" x":"")+'">'+wd+'</span></div>';
   return '<article class="card'+(r.t==="trail"?" trail":"")+(r.gz?" gz":"")+'" data-card="'+r.id+'">'+(r.gz?'<span class="gzband" title="'+esc(r.gz)+'">Guter Zweck</span>':"")+dateBox+
     '<div class="info"><h3><button class="open" type="button" data-open="'+r.id+'">'+esc(r.n)+'</button></h3>'+
     '<div class="meta"><span>'+esc(r.o)+'</span>'+(r.dist==null?"":'<span><b>'+r.dist+' km</b> entfernt</span>')+'</div>'+
@@ -157,8 +169,8 @@ function card(r,favView){
     ((pills||right)?'<div class="row"><span class="pills">'+pills+'</span>'+right+'</div>':"")+'</div>'+
     '<button class="heart" type="button" data-id="'+r.id+'" aria-pressed="'+fav+'" aria-label="'+(fav?"Aus Meine Läufe entfernen":"Merken")+'">'+HEART+'</button></article>';}
 
-function leafHTML(r){const d=dt(r.d),end=r.e?dt(r.e):null,day=end?d.getDate()+"–"+end.getDate():d.getDate();
-  return '<div class="leaf '+r.t+(r.ok?"":" est")+'"><span class="m">'+MON[d.getMonth()].slice(0,3)+(d.getFullYear()!==TODAY.getFullYear()?" "+String(d.getFullYear()).slice(2):"")+'</span><span class="d'+(end?" range":"")+'">'+day+'</span><span class="w">'+(end?WD[d.getDay()]+"–"+WD[end.getDay()]:WD[d.getDay()])+'</span></div>'}
+function leafHTML(r){const sp=spanne(r),d=sp.d,day=sp.day;
+  return '<div class="leaf '+r.t+(r.ok?"":" est")+'"><span class="m">'+MON[d.getMonth()].slice(0,3)+(d.getFullYear()!==TODAY.getFullYear()?" "+String(d.getFullYear()).slice(2):"")+'</span><span class="d'+(sp.rng?" range":"")+'">'+day+'</span><span class="w'+(sp.xm?" x":"")+'">'+sp.wd+'</span></div>'}
 // Kalender-Links (Google, Outlook)
 function ymd(d){return d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")}
 function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
@@ -451,7 +463,7 @@ function restoreCode(c){let o;try{c=c.trim();if(!c.startsWith("PH1:"))throw 0;o=
   if(["auto","light","dark"].includes(o.theme))state.theme=o.theme;
   if([0,3,7,14].includes(+o.remind))state.remind=+o.remind;
   if(["last","road","trail","fav"].includes(o.start))state.start=o.start;
-  save();applyTheme();syncRemind();syncStart();render();return"Wiederhergestellt: "+state.favs.length+" gemerkte Läufe, davon "+state.reg.length+" angemeldet."}
+  heil();save();applyTheme();syncRemind();syncStart();render();return"Wiederhergestellt: "+state.favs.length+" gemerkte Läufe, davon "+state.reg.length+" angemeldet."}
 $("set-backup").addEventListener("click",()=>{$("da-code").value=backupCode();$("da-in").value="";$("da-msg").textContent="";$("setsheet").hidden=true;$("datasheet").hidden=false;$("da-done").focus()});
 $("da-copy").addEventListener("click",async()=>{const t=$("da-code");try{await navigator.clipboard.writeText(t.value);$("da-msg").textContent="Kopiert ✓ Jetzt in einer Notiz ablegen."}catch(err){t.focus();t.select();$("da-msg").textContent="Code markiert – jetzt kopieren (lange tippen)."}});
 $("da-restore").addEventListener("click",()=>{const v=$("da-in").value;$("da-msg").textContent=v.trim()?restoreCode(v):"Füge zuerst den Code ein."});
@@ -619,7 +631,7 @@ function render(){
   state.favs=state.favs.filter(id=>R.some(r=>r.id===id));state.reg=(state.reg||[]).filter(id=>state.favs.includes(id));
   const regs=live.filter(r=>state.reg.includes(r.id)).sort((a,b)=>a.d.localeCompare(b.d)),nx=$("next");
   if(regs.length){const r=regs[0],k=daysTo(r.d);nx.dataset.id=r.id;
-    nx.innerHTML='<span class="lbl">Dein nächster Lauf</span><strong>'+esc(r.n)+'</strong><span class="big">'+(k<=0?"Heute":k+"<small>"+(k===1?"Tag":"Tage")+"</small>")+'</span><span class="sub">'+longDate(r.d)+' · '+esc(r.o)+(regs.length>1?' · +'+(regs.length-1)+' weitere':"")+'</span>';nx.hidden=false;if(anim&&k>1)countUp(nx.querySelector(".big"),k)}
+    nx.innerHTML='<span class="lbl">Dein nächster Lauf</span><strong>'+esc(r.n)+'</strong><span class="big">'+(k<0?"Läuft":k===0?"Heute":k+"<small>"+(k===1?"Tag":"Tage")+"</small>")+'</span><span class="sub">'+longDate(r.d)+' · '+esc(r.o)+(regs.length>1?' · +'+(regs.length-1)+' weitere':"")+'</span>';nx.hidden=false;if(anim&&k>1)countUp(nx.querySelector(".big"),k)}
   else{nx.hidden=true;nx.dataset.id=""}
   const rAll=remindItems(),rm=$("remind"),ri2=state.tab==="fav"?[]:rAll.filter(x=>x.k<=3).slice(0,6),bl=$("bell");
   if(ri2.length){rm.innerHTML=ri2.map(x=>'<button type="button" class="sc '+urg(x.k)+'" data-open="'+x.r.id+'"><b>'+whenTxt(x.k)+'</b><span>'+x.t+' · '+esc(x.r.n)+'</span></button>').join("");rm.hidden=false}
