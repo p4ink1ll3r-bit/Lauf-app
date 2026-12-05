@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v89"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v90"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 const WEB_URL="https://p4ink1ll3r-bit.github.io/Lauf-app/";
@@ -334,7 +334,7 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
   const legs=r.k.map((k,i)=>{const h=r.hm&&r.hm[i];return'<div class="leg'+(r.t==="trail"?" trail":"")+'"><span>'+esc(lab(k))+'</span>'+(h?'<span class="bar2" style="max-width:'+Math.max(12,Math.min(160,h/20))+'px"></span><span>'+h.toLocaleString("de-DE")+' Hm</span>':"")+'</div>'}).join("");
   const when=longDate(r.d)+(r.e?" bis "+longDate(r.e):"");
   const tile=(label,v,sub)=>'<div class="stat"><span class="lbl">'+label+'</span><span class="v'+(v?"":" dim")+'">'+(v||"offen")+'</span>'+(sub?'<span class="s">'+sub+'</span>':"")+'</div>';
-  const kmMax=r.k.length?lab(r.k[r.k.length-1]):"";
+  const kmNum=k=>k==="HM"?21.1:k==="M"?42.2:/^[\d,]+$/.test(k)?parseFloat(k.replace(",",".")):-1,kmTop=r.k.reduce((x,k)=>x==null||kmNum(k)>kmNum(x)?k:x,null),kmMax=kmTop==null?"":lab(kmTop);
   const tiles=tile("Strecken",r.k.length===1?esc(lab(r.k[0])):r.k.length+" Strecken",r.k.length>1?"bis "+esc(kmMax):"")+
     (r.t==="trail"?tile("Höhenmeter",r.hmMax?"bis "+r.hmMax.toLocaleString("de-DE"):"",r.hmMax?"Hm":""):tile("Startzeit",r.st?esc(r.st):"",r.st?(r.prevF.has("st")?"Uhr · Vorjahr":"Uhr"):""))+
     tile("Startgeld",r.price?priceTxt(r.price):(r.fee?"siehe unten":""),r.price&&r.price.prev?"Vorjahrespreis":"")+
@@ -356,7 +356,7 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
      '<button class="rb heart" type="button" data-id="'+r.id+'" aria-pressed="'+fav+'" aria-label="'+(fav?"Aus Meine Läufe entfernen":"Merken")+'">'+HEART+'</button></div></div>'+
      '<div class="top">'+leafHTML(r)+'<div class="tt"><span class="kick">'+(r.t==="trail"?"Trail":"Straße")+' · '+esc(r.o)+'</span><h2 id="d-title">'+esc(r.n)+'</h2><span class="when">'+when+'</span></div></div>'+
      '<div class="pills">'+(r.ok?'<span class="pill ok">Termin bestätigt</span>':'<span class="pill open">Termin offen'+(r.prev?' · Vorjahr '+fmt(r.prev):'')+'</span>')+
-     (reg?'<span class="pill reg">Angemeldet ✓</span>':"")+'<span class="hchip">'+(days<=0?"Heute":"noch <b>"+days+"</b> Tage")+'</span>'+(r.dist==null?"":'<span class="hchip"><b>'+r.dist+'</b> km entfernt</span>')+'</div></div>'+
+     (reg?'<span class="pill reg">Angemeldet ✓</span>':"")+'<span class="hchip">'+(days<=0?"Heute":(days===1?"morgen":"noch <b>"+days+"</b> Tage"))+'</span>'+(r.dist==null?"":'<span class="hchip"><b>'+r.dist+'</b> km entfernt</span>')+'</div></div>'+
    '<div class="regbar'+(r.u?"":" solo")+'" role="group" aria-label="Anmeldung">'+statusBanner(r)+
      (r.u?'<a class="cta" href="'+esc(r.u)+'" target="_blank" rel="noopener" data-goreg="'+r.id+'">Zur Anmeldung '+IC.ext.replace('<svg','<svg width="16" height="16"')+'</a>':"")+
      '<button type="button" class="regbtn" data-reg="'+r.id+'" aria-pressed="'+reg+'">'+(reg?"✓ Angemeldet":"Ich bin angemeldet")+'</button>'+
