@@ -50,7 +50,8 @@ In Xcode oben ein iPhone-Simulator (z. B. „iPhone 16“) auswählen und auf �
 - Name: Race Hunt · Untertitel: „find your next race“
 - Kategorie: Sport (zweite: Gesundheit & Fitness oder Reisen)
 - Datenschutz-URL: https://p4ink1ll3r-bit.github.io/Lauf-app/datenschutz.html
-- Support-URL: kommt in Schritt 4 (eigene Support-Seite); bis dahin https://p4ink1ll3r-bit.github.io/Lauf-app/impressum.html
+- Support-URL: https://p4ink1ll3r-bit.github.io/Lauf-app/support.html (Hilfe & Kontakt)
+- Alle weiteren Texte (Beschreibung, Schlüsselwörter, Altersfreigabe, Datenschutzangaben, Prüfer-Hinweis): `docs/APP_STORE_TEXTE.md` (liegt nur lokal bzw. im privaten Abgleich)
 - App-Datenschutz („Datenschutzangaben“): keine Erfassung für Tracking; erfasst werden nur Texte, die Nutzer in Meldungen/Feedback selbst schreiben („Sonstige vom Nutzer erstellte Inhalte“, nicht mit der Person verknüpft, Zweck: App-Funktionalität)
 - Händlerangaben (EU, Digital Services Act): Anschrift, Telefonnummer, E-Mail – werden öffentlich angezeigt
 - Screenshots: 6,9-Zoll-iPhone (z. B. iPhone 16 Pro Max im Simulator, Cmd+S speichert ein Bildschirmfoto)

@@ -1,6 +1,6 @@
 // Offline-Betrieb: App-Gerüst wird beim ersten Start gespeichert, Läufe-Daten kommen bevorzugt frisch aus dem Netz.
 // Bei jeder Änderung an der App VERSION hochzählen, damit alte Dateien ersetzt werden.
-const VERSION = "v88";
+const VERSION = "v89";
 const SHELL = `pacehunt-shell-${VERSION}`;
 const DATA = `pacehunt-data-${VERSION}`;
 const SHELL_FILES = [
@@ -13,6 +13,7 @@ const SHELL_FILES = [
   "js/legal-seite.js",
   "datenschutz.html",
   "impressum.html",
+  "support.html",
   "fonts/barlow-400-latin.woff2",
   "fonts/barlow-400-latin-ext.woff2",
   "fonts/barlow-500-latin.woff2",
