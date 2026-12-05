@@ -43,6 +43,7 @@ In Xcode oben ein iPhone-Simulator (z. B. „iPhone 16“) auswählen und auf �
 5. **Teilen:** auf einer Laufseite „Teilen“ → das iPhone-Teilen-Menü erscheint (AirDrop, Nachrichten, WhatsApp …). Abbrechen schließt es ohne weiteres Fenster.
 6. **Offline:** App einmal mit Netz öffnen, dann Flugmodus an, App ganz schließen und neu öffnen → Läufe sind sofort da.
 7. **Gemerkte Läufe bleiben:** ein paar Läufe merken, App schließen, neu öffnen → alles noch da. „Alles zurücksetzen“ in den Einstellungen löscht sie wirklich (auch die geplanten Mitteilungen).
+8. **Schutzregel (seit v88):** Läufe erscheinen, auf einer Laufseite der nächsten Tage lädt das Wetter, „Teilen“ und „Fehler melden“ funktionieren. Bleibt die App leer oder reagiert etwas nicht, liegt es wahrscheinlich an der Schutzregel (Content-Security-Policy in `app/index.html`) – dann Claude Bescheid geben.
 
 ## Für den Store-Eintrag (App Store Connect)
 

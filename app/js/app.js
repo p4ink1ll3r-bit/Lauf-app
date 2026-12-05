@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v87"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v88"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 const WEB_URL="https://p4ink1ll3r-bit.github.io/Lauf-app/";
@@ -609,7 +609,7 @@ $("report").addEventListener("submit",async e=>{e.preventDefault();const f=e.tar
   let ok=false;try{if(REPORT_URL){const res=await fetch(REPORT_URL,{method:"POST",headers:{"Content-Type":"application/json",apikey:REPORT_KEY,Prefer:"return=minimal"},body:JSON.stringify(rec)});ok=res.ok}}catch(err){}
   if(ok){f.innerHTML='<div class="empty"><strong>Danke für deine Meldung!</strong>Sie wird geprüft und eingearbeitet.</div><button class="back" type="button" data-rclose>Schließen</button>'}
   else{const txt="Race-Hunt-Meldung"+(r?" zu "+r.n+" ("+fmt(r.d)+")":" – Lauf fehlt")+": "+Object.values(o).join(" · ");
-    msg.innerHTML='Die Meldung konnte nicht direkt gesendet werden. Kopier den Text und schick ihn ans Team:<textarea readonly rows="3" class="copy">'+esc(txt)+'</textarea><button type="button" class="back" data-copy>Text kopieren</button>';btn.disabled=false}});
+    msg.innerHTML='Die Meldung konnte nicht direkt gesendet werden. Schick sie uns bitte per E-Mail an <a href="mailto:race-hunt@web.de?subject='+encodeURIComponent("Race-Hunt-Meldung")+'&amp;body='+encodeURIComponent(txt)+'">race-hunt@web.de</a> (antippen öffnet dein Mailprogramm) oder kopier den Text:<textarea readonly rows="3" class="copy">'+esc(txt)+'</textarea><button type="button" class="back" data-copy>Text kopieren</button>';btn.disabled=false}});
 
 // Lauf-Suche
 function findRaces(q){const n=norm(q.trim());if(n.length<2)return[];const live=R.filter(r=>dt(r.e||r.d)>=TODAY),a=[],b=[];
@@ -843,3 +843,5 @@ async function auffrischen(len){try{const res=await mitZeit(WEB_URL+"data/races.
   try{const res=await fetch(DATA_DIR+"plz.json");const j=await res.json();PLZ=j.map(a=>({z:a[0],p:a[1],la:a[2],lo:a[3],n:norm(a[1])}))}
   catch(e){$("start").placeholder="Ortssuche gerade nicht verfügbar"}
 })();
+// Offline-Betrieb der Website (in der iPhone-App nicht nötig)
+if("serviceWorker" in navigator&&!NATIVE)addEventListener("load",()=>navigator.serviceWorker.register("service-worker.js").catch(()=>{}));

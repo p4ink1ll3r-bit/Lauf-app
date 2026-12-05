@@ -34,9 +34,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ANZAHL: ${{ steps.lesen.outputs.neu }}
+          VIEL: ${{ steps.lesen.outputs.viel }}
         run: |
+          TITEL="Race Hunt: ${ANZAHL} neue Meldung(en) in der App"
+          if [ "$VIEL" = "1" ]; then TITEL="Achtung: ${ANZAHL} Meldungen in 26 Stunden, möglicherweise Spam"; fi
           gh issue create --repo "${{ github.repository }}" \
-            --title "Race Hunt: ${ANZAHL} neue Meldung(en) in der App" \
+            --title "$TITEL" \
             --body "Schau in Supabase unter Table Editor, Tabelle reports. Hier steht absichtlich kein Inhalt, weil dieses Repo öffentlich ist. Eintrag danach einfach schließen."
       - name: Sicherung als privates Artefakt ablegen
         if: hashFiles('meldungen-sicherung/meldungen.json') != ''

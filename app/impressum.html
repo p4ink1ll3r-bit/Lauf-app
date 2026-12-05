@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Impressum – Race Hunt</title>
 <meta name="robots" content="index,follow">
@@ -22,13 +23,13 @@ ul{padding-left:1.2em}
 li{margin:.25em 0}
 </style>
 </head>
-<body>
+<body data-legal="Impressum">
 <main>
 <div class="top"><a href="./">&larr; Zur App</a><a href="datenschutz.html">Datenschutz</a></div>
 <h1>Impressum</h1>
 <div class="box" id="txt"></div>
 </main>
 <script src="js/legal.js"></script>
-<script>document.getElementById("txt").innerHTML = LEGAL["Impressum"];</script>
+<script src="js/legal-seite.js"></script>
 </body>
 </html>
