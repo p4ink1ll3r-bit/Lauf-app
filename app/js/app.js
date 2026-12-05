@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v90"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v91"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 const WEB_URL="https://p4ink1ll3r-bit.github.io/Lauf-app/";
@@ -96,6 +96,7 @@ function heil(){const A=a=>Array.isArray(a)?a.filter(x=>typeof x==="string"):[];
   const p=state.packed,q={};if(p&&typeof p==="object"&&!Array.isArray(p))Object.keys(p).forEach(k=>{if(Array.isArray(p[k]))q[k]=p[k].filter(Number.isInteger)});state.packed=q;
   const h=state.home;if(!(h&&typeof h==="object"&&typeof h.lat==="number"&&typeof h.lon==="number"&&typeof h.name==="string"))state.home=null;
   state.radius=+state.radius>=10&&+state.radius<=200?+state.radius:100;
+  const ISOD=/^\d{4}-\d{2}-\d{2}$/;if(!ISOD.test(state.tFrom||"")||!ISOD.test(state.tTo||"")){delete state.tFrom;delete state.tTo;if(state.time==="custom")state.time="all"}
   if(!["road","trail","fav"].includes(state.tab))state.tab="road";if(!["list","cal"].includes(state.view))state.view="list";if(typeof state.push!=="boolean")delete state.push}
 heil();
 function save(){const v=JSON.stringify(state);try{localStorage.setItem("strail2",v)}catch(e){}
@@ -109,19 +110,29 @@ if(["road","trail","fav"].includes(state.start))state.tab=state.start;   // Eins
 const SEL=["time","stat","hm","gz"];
 const DNAME={"5":"5 km","10":"10 km","hm":"Halbmarathon","m":"Marathon","ultra":"Ultra","o":"Andere Strecken"};
 const DORDER=["5","10","hm","m","ultra","o"];
-function buildFilters(){SEL.forEach(k=>$("f-"+k).addEventListener("change",e=>{state[k]=e.target.value;save();animNext=true;render()}))}
+function isoD(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function fmtRange(a,b){const x=dt(a),y=dt(b),p=n=>String(n).padStart(2,"0");return a===b?p(x.getDate())+"."+p(x.getMonth()+1)+"."+x.getFullYear():p(x.getDate())+"."+p(x.getMonth()+1)+".–"+p(y.getDate())+"."+p(y.getMonth()+1)+"."+y.getFullYear()}
+function buildFilters(){SEL.forEach(k=>$("f-"+k).addEventListener("change",e=>{state[k]=e.target.value;
+    if(k==="time"&&state.time==="custom"&&!(state.tFrom&&state.tTo)){const b=new Date(TODAY);b.setDate(b.getDate()+14);state.tFrom=isoD(TODAY);state.tTo=isoD(b)}
+    save();animNext=true;render()}));
+  ["t-from","t-to"].forEach(id=>$(id).addEventListener("change",e=>{const v=e.target.value;if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return;
+    if(id==="t-from"){state.tFrom=v;if(!state.tTo||state.tTo<v)state.tTo=v}else{state.tTo=v;if(!state.tFrom||state.tFrom>v)state.tFrom=v}
+    state.time="custom";save();animNext=true;render()}))}
 function syncFilters(){
   SEL.forEach(k=>{const el=$("f-"+k);el.value=state[k];el.classList.toggle("on",state[k]!=="all")});
-  $("w-hm").hidden=state.tab!=="trail";$("filters").hidden=state.tab==="fav"||!state.moreF;}
+  $("w-hm").hidden=state.tab!=="trail";$("filters").hidden=state.tab==="fav"||!state.moreF;
+  const cu=state.time==="custom"&&state.tFrom&&state.tTo;$("f-time").querySelector("[value=custom]").textContent=cu?fmtRange(state.tFrom,state.tTo):"Eigener Zeitraum …";
+  $("trange").hidden=!cu||$("filters").hidden;if(cu){$("t-from").value=state.tFrom;$("t-to").value=state.tTo;$("t-to").min=state.tFrom}}
 // Schnellauswahl über der Liste: Sortierung, häufige Filter, „Mehr Filter“ klappt die Dropdowns auf
 // Zeile über der Liste: welche Strecken gelten ("x von y Läufen"), „Mehr Filter“ klappt die Dropdowns auf
 function renderQuick(shown,total){const q=$("quick"),show=state.tab!=="fav"&&state.view!=="cal";q.hidden=!show;if(!show)return;
   const adv=(state.time!=="all"?1:0)+(state.stat!=="all"?1:0)+(state.gz!=="all"?1:0)+(state.tab==="trail"&&state.hm!=="all"?1:0),ds=DORDER.filter(k=>state.dists.includes(k));
   const info=ds.length?'<b>'+shown+'</b> von '+total+(total===1?" Lauf":" Läufen")+' · '+ds.map(k=>DNAME[k]).join(", ")+' <button type="button" class="qlink" data-alld>Alle Strecken zeigen</button>':
     'Alle Strecken <button type="button" class="qlink" data-dsel>Strecke wählen</button>';
-  q.innerHTML='<span class="qinfo">'+info+'</span><button type="button" class="qchip more" data-more aria-pressed="'+!!state.moreF+'">Mehr Filter'+(adv?" ("+adv+")":"")+'</button>'}
+  q.innerHTML='<span class="qinfo">'+info+'</span><button type="button" class="qchip more" data-more aria-pressed="'+!!state.moreF+'">Mehr Filter'+(adv?" ("+adv+")":"")+'</button>'+(adv?'<button type="button" class="qlink qreset" data-reset>Zurücksetzen</button>':"")}
 $("quick").addEventListener("click",e=>{
   if(e.target.closest("[data-more]")){state.moreF=!state.moreF;save();render();return}
+  if(e.target.closest("[data-reset]")){SEL.forEach(k=>state[k]="all");delete state.tFrom;delete state.tTo;save();animNext=true;render();return}
   if(e.target.closest("[data-alld]")){state.dists=[];save();animNext=true;render();return}
   if(e.target.closest("[data-dsel]")){$("loc").click()}});
 // Kurze Rückmeldung unten („Gemerkt“, „Startpunkt gesetzt“ …)
@@ -135,6 +146,7 @@ function cardNote(r){return r.note&&!NOTE_HIDE.test(r.note)?'<div class="meta no
 function passFilters(r,skipDist){
   if(!skipDist&&state.dists.length&&!state.dists.some(k=>r.cls.has(k)))return false;
   if(state.time==="weekend"){const[a,b]=weekendRange();if(!(dt(r.d)<=b&&dt(r.e||r.d)>=a))return false}
+  else if(state.time==="custom"){if(state.tFrom&&state.tTo&&!(dt(r.d)<=dt(state.tTo)&&dt(r.e||r.d)>=dt(state.tFrom)))return false}
   else if(state.time!=="all"){const lim=new Date(TODAY);if(state.time==="month")lim.setDate(lim.getDate()+30);else if(state.time==="q")lim.setMonth(lim.getMonth()+3);else lim.setFullYear(lim.getFullYear()+1);if(dt(r.d)>lim)return false}
   if(r.t==="trail"&&state.hm!=="all"&&!r.profs.has(state.hm))return false;
   if(state.gz==="yes"&&!r.gz)return false;
@@ -701,7 +713,6 @@ function render(){
   syncFilters();
   document.body.className="mode-"+state.tab+($("detail").hidden&&$("report").hidden&&$("backdrop").hidden?"":" locked");
   const active=["time","stat","gz"].filter(k=>state[k]!=="all").length+(state.tab==="trail"&&state.hm!=="all"?1:0);
-  $("reset").hidden=!active;
   let list,favView=state.tab==="fav";
   if(favView)list=live.filter(r=>state.favs.includes(r.id));
   else list=near.filter(r=>r.t===state.tab);
@@ -742,7 +753,6 @@ $("out").addEventListener("click",e=>{
   if(o)openDetail(o.dataset.open)});
 $("radius").addEventListener("input",e=>{state.radius=+e.target.value;save();render()});
 $("rchips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;state.radius=+b.dataset.k;save();render()});
-$("reset").addEventListener("click",()=>{SEL.forEach(k=>state[k]="all");save();render()});
 $("dchips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k,i=state.dists.indexOf(k);
   if(i<0)state.dists.push(k);else state.dists.splice(i,1);save();animNext=true;render()});
 $("wsearch").addEventListener("click",()=>{closeSheets();$("field").hidden=false;setTimeout(()=>$("q").focus(),80)});
