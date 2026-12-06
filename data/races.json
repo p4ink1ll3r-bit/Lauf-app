@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -22333,21 +22333,25 @@
    "lat": 47.994,
    "lon": 7.847,
    "date": "2027-09-11",
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-09-12",
    "distances": [
     "5",
     "10"
    ],
-   "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-11-04",
-   "info": "Termin 2027 noch nicht veröffentlicht, laut hdsports Prognose aus dem Vorjahr (2026: 12.09.). Strecken laut hdsports. Veranstalter Ahmadiyya Muslim Jamaat. 2026 (8. Auflage) am Samstag 12.09., 10 bis 14 Uhr: 10 km, 5 km, 5 km Walking, 800-m-Kinderlauf. Erlös zu 80 % an den Förderverein für krebskranke Kinder Freiburg, 20 % an Humanity First",
+   "source": "https://charity-walk.de/veranstaltungsorte/freiburg/",
+   "checked": "2026-12-06",
+   "info": "Strecken laut hdsports. Veranstalter laut Seite 2027: Ahmadiyya Muslim Jugendorganisation. 2026 (8. Auflage) am Samstag 12.09., 10 bis 14 Uhr: 10 km, 5 km, 5 km Walking, 800-m-Kinderlauf. Erlös zu 80 % an den Förderverein für krebskranke Kinder Freiburg, 20 % an Humanity First. Laut Veranstalter 9. Charity Walk & Run Freiburg am Samstag 11.09.2027 im Seepark (Stand 06.12.2026). Ablauf laut Veranstalter: 10:00 Uhr Anmeldung, 11:30 Uhr 800-m-Kinderlauf, 12:00 Uhr 5 km Walking, 5 km und 10 km Lauf; Startgelder zu 100 % an den Förderverein für krebskranke Kinder Freiburg (80 %) und Humanity First (20 %)",
    "url": "https://charity-walk.de/veranstaltungsorte/freiburg/",
    "prev": {
     "fee": "Erwachsene 15 € plus 5 € Pfand für den Transponder, Kinder bis 12 Jahre frei (Ausgabe 2026)"
    },
    "start_place": "Seepark, Freiburg",
-   "charity": "Erlös an den Förderverein für krebskranke Kinder Freiburg und Humanity First"
+   "charity": "Erlös an den Förderverein für krebskranke Kinder Freiburg und Humanity First",
+   "start_time": "12:00",
+   "fee": "Erwachsene 15 € (Startgeld = Spende); Kinder bis 12 Jahre kostenlos; dazu 5 € Pfand für den Transponder (vor Ort)",
+   "pickup": "Vor Ort im Anmeldungszelt ab 10:00 Uhr bis 15 Minuten vor dem Lauf",
+   "late_reg": "Anmeldung vor Ort im Anmeldungszelt bis 15 Minuten vor dem Lauf möglich, Online-Anmeldung erwünscht"
   },
   {
    "id": "lauf-mit-isingen-2027",
