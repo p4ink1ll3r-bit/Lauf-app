@@ -1914,7 +1914,8 @@
    "info": "Kinderlauf ca. 11:00, Schülerlauf 11:10, 5 km 11:30, 10 km 12:30; Startplatzumschreibung bis 20.12. 12 Uhr (10 €). Laut Anmeldeportal (Datasport, 30.11.2026) 10 km (Limit 3.100) und 5 km (Limit 1.150) ausgebucht, Startplätze nur noch über die Startplatzbörse; keine Nachmeldung vor Ort. Kinderlauf ebenfalls voll.",
    "bezirk": "Oberbayern",
    "kreis": "Stadt München",
-   "showers": "Duschen/Umkleiden (begrenzt) und betreute Kleiderabgabe in der Kleinen Olympiahalle"
+   "showers": "Duschen/Umkleiden (begrenzt) und betreute Kleiderabgabe in der Kleinen Olympiahalle",
+   "sold_out_auto": true
   },
   {
    "id": "silvesterlauf-munchen-2027",
