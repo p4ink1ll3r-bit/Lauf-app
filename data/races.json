@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -562,6 +562,32 @@
    "kreis": "LK Erlangen-Höchstadt",
    "gear_open": "nicht geprüft (kurzer Lauf)",
    "showers": "Duschen und Umkleiden im Start-/Zielbereich"
+  },
+  {
+   "id": "herzowerketrail-2027",
+   "type": "trail",
+   "name": "HerzoWerkeTrail",
+   "place": "Herzogenaurach",
+   "bezirk": "Mittelfranken",
+   "kreis": "LK Erlangen-Höchstadt",
+   "lat": 49.57,
+   "lon": 10.88,
+   "distances": [
+    "4",
+    "8",
+    "16"
+   ],
+   "url": "https://www.tsherzogenaurach.de/own_pages/view/275",
+   "date": "2027-11-13",
+   "confirmed": true,
+   "source": "https://www.laufen.de/laufkalender/details/4-herzowerke-trail-2027",
+   "info": "4. HerzoWerke-Trail am 13.11.2027 laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 11.12.2026). Startzeit und Startgeld noch nicht veröffentlicht, Werte von 2026 als Vorjahr",
+   "prev": {
+    "start_time": "14:00",
+    "fee": "Speed-Trail 8 km 10–20 €, Trail 16 km 15–25 € je nach Anmeldezeitpunkt (Ausgabe 2026)"
+   },
+   "prev_date": "2026-11-14",
+   "checked": "2026-12-11"
   },
   {
    "id": "lauf-ich-lauf-mit-gegen-gewalt-2026",
@@ -1172,6 +1198,33 @@
    "showers": "Duschen und Umkleiden in der Halle"
   },
   {
+   "id": "hainberglauf-2027",
+   "type": "trail",
+   "name": "Hainberglauf",
+   "place": "Stadtsteinach",
+   "bezirk": "Oberfranken",
+   "kreis": "LK Kulmbach",
+   "lat": 50.164,
+   "lon": 11.505,
+   "distances": [
+    "4,8"
+   ],
+   "elevation": [
+    250
+   ],
+   "url": "http://www.steinachtallauf.de/hainberglauf/",
+   "date": "2027-11-27",
+   "confirmed": true,
+   "source": "https://www.laufen.de/laufkalender/details/22-hainberglauf",
+   "info": "22. Hainberglauf am 27.11.2027 laut DLV-Laufkalender auf laufen.de (Stand 11.12.2026). 2026: Start 13:00 Uhr an der Steinachtalhalle, keine Startgebühr",
+   "prev": {
+    "start_time": "13:00",
+    "fee": "Keine Startgebühr (Spenden willkommen)"
+   },
+   "prev_date": "2026-11-28",
+   "checked": "2026-12-11"
+  },
+  {
    "id": "kuhsee-marathon-2026",
    "type": "road",
    "name": "Kuhsee Marathon",
@@ -1334,6 +1387,41 @@
    "gear_stand": "Veranstalterseite 2026",
    "gear_warn": "Ohne Pflichtausrüstung gibt es keine Wertung, Ausschluss vom Start ist möglich.",
    "showers": "Umkleiden"
+  },
+  {
+   "id": "mountainman-nikolaus-trail-2027",
+   "type": "trail",
+   "name": "Mountainman Nikolaus-Trail",
+   "place": "Pommelsbrunn",
+   "bezirk": "Mittelfranken",
+   "kreis": "LK Nürnberger Land",
+   "lat": 49.5,
+   "lon": 11.51,
+   "distances": [
+    "5",
+    "12",
+    "17",
+    "32",
+    "43"
+   ],
+   "elevation": [
+    130,
+    370,
+    530,
+    1050,
+    1320
+   ],
+   "url": "https://mountainman.de/trailrunning-events/hills/nikolaustrail-pommelsbrunn/",
+   "date": "2027-12-04",
+   "confirmed": true,
+   "source": "https://www.hdsports.org/laufen/mountainman-community-trail-pommelsbrunn",
+   "info": "Nächste Ausgabe am 04.12.2027 laut HDsports als fixiert gekennzeichnet (Stand 11.12.2026). Startgeld und Startzeit stammen von 2026",
+   "prev": {
+    "start_time": "08:00",
+    "fee": "XL 95 €, L 85 €, M 65 €, S 50 €, Wichtel-Trail 35 € (Ausgabe 2026)"
+   },
+   "prev_date": "2026-12-05",
+   "checked": "2026-12-11"
   },
   {
    "id": "nikolaus-waldlauf-weissenbrunn-2026",
@@ -13124,32 +13212,6 @@
    "checked": "2026-11-03"
   },
   {
-   "id": "erbarun-2027",
-   "type": "road",
-   "name": "Erbarun",
-   "place": "Bamberg",
-   "lat": 49.892,
-   "lon": 10.887,
-   "date": "2027-05-09",
-   "end": null,
-   "confirmed": false,
-   "prev_date": null,
-   "distances": [
-    "5",
-    "10"
-   ],
-   "url": "https://www.hdsports.org/laufen/kramprun",
-   "source": "https://www.hdsports.org/laufen/kramprun",
-   "kreis": "Stadt Bamberg",
-   "start_place": "Gaustadter Hauptstraße 81, 96049 Bamberg (Adresse laut hdsports)",
-   "prev": {
-    "start_time": "14:15"
-   },
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports); Startgeld, Anmeldung und Zeiten folgen, sobald der Veranstalter sie veröffentlicht. Laut HDsports letzte belegte Austragung 2024; beim Abruf am 03.12.2026 war für 2027 nichts bestätigt",
-   "bezirk": "Oberfranken",
-   "checked": "2026-12-03"
-  },
-  {
    "id": "wesslinger-seelauf-2027",
    "type": "road",
    "name": "Weßlinger Seelauf",
@@ -13530,33 +13592,6 @@
    "gear_open": "nicht geprüft",
    "bezirk": "Mittelfranken",
    "checked": "2026-11-08"
-  },
-  {
-   "id": "jura-trail-schesslitz-2027",
-   "type": "trail",
-   "name": "Jura Trail Scheßlitz",
-   "place": "Scheßlitz",
-   "lat": 49.982,
-   "lon": 11.045,
-   "date": "2027-07-25",
-   "end": null,
-   "confirmed": false,
-   "prev_date": null,
-   "distances": [
-    "16"
-   ],
-   "url": "https://www.hdsports.org/laufen/jura-trail-schesslitz",
-   "source": "https://www.hdsports.org/laufen/jura-trail-schesslitz",
-   "kreis": "LK Bamberg",
-   "start_place": "Peulendorfer Straße, 96110 Scheßlitz (Adresse laut hdsports)",
-   "prev": {
-    "start_time": "09:00",
-    "fee": "€ 15"
-   },
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports); Startgeld, Anmeldung und Zeiten folgen, sobald der Veranstalter sie veröffentlicht. Laut HDsports letzte belegte Austragung 2024; beim Abruf am 03.12.2026 war für 2027 nichts bestätigt",
-   "gear_open": "nicht geprüft",
-   "bezirk": "Oberfranken",
-   "checked": "2026-12-03"
   },
   {
    "id": "oscheffer-tsg-lauf-mainaschaff-2027",
@@ -14401,6 +14436,31 @@
     "fee": "Rohrwangmeile 1,6 km 5 €, 5,4 km 10 € (Jahrgang 2006–2011 6 €), 10 km 10 € (Ausgabe 2025)"
    },
    "fee": "1,6 km Rohrwangmeile 5 €; 5,4 km und 10 km je 10 € (Jugend Jahrgang 2007 bis 2012 über 5,4 km 6 €)"
+  },
+  {
+   "id": "rohrwanglauf-2027",
+   "type": "road",
+   "name": "Rohrwanglauf",
+   "place": "Aalen",
+   "bezirk": "Stuttgart",
+   "kreis": "Ostalbkreis",
+   "lat": 48.839,
+   "lon": 10.092,
+   "distances": [
+    "5,4",
+    "10"
+   ],
+   "url": "https://rohrwanglauf.de",
+   "date": "2027-11-06",
+   "confirmed": true,
+   "source": "https://www.wlv-sport.de/",
+   "info": "42. Rohrwanglauf am Samstag, 06.11.2027 laut Laufkalender des Württembergischen Leichtathletik-Verbands (Stand 11.12.2026): 10 km und 5,4 km, dazu Rohrwangmeile für Schüler; Start und Ziel am Rohrwang-Stadion. Veranstalter Aalener Sportallianz",
+   "prev": {
+    "fee": "1,6 km Rohrwangmeile 5 €; 5,4 km und 10 km je 10 € (Ausgabe 2026)",
+    "start_time": "11:00"
+   },
+   "prev_date": "2026-11-07",
+   "checked": "2026-12-11"
   },
   {
    "id": "waldhaegenich-lauf-2026",
@@ -20106,20 +20166,21 @@
    "kreis": "Ortenaukreis",
    "lat": 48.541,
    "lon": 7.893,
-   "date": "2027-05-21",
-   "confirmed": false,
+   "date": "2027-05-14",
+   "confirmed": true,
    "prev_date": "2026-05-22",
    "distances": [
     "5",
     "10"
    ],
-   "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-11-04",
-   "info": "Termin 2027 noch nicht veröffentlicht, laut hdsports Prognose aus dem Vorjahr (2026: 22.05.). Strecken laut hdsports. Veranstalter Running Team Ortenau (Willstätt-Sand). 2026 am Freitag 22.05. mit den Baden-Württembergischen Straßenlaufmeisterschaften über 10 km (Start 19:30 Uhr), 10 km und 5 km. Keine eigene Veranstalterseite gefunden",
+   "source": "https://www.blv-online.de/laeufe/veranstaltungstermine",
+   "checked": "2026-12-11",
+   "info": "Strecken laut hdsports. Veranstalter Running Team Ortenau (Willstätt-Sand). 2026 am Freitag 22.05. mit den Baden-Württembergischen Straßenlaufmeisterschaften über 10 km (Start 19:30 Uhr), 10 km und 5 km. Keine eigene Veranstalterseite gefunden. 13. Ortenauer Laufnacht am Freitag, 14.05.2027 in Willstätt laut Veranstaltungsterminen des Badischen Leichtathletik-Verbands (Stand 11.12.2026): 10 km und 5 km, Start und Ziel am Rathaus",
    "prev": {
     "start_time": "19:30"
    },
-   "url": "https://running-team-ortenau.de/"
+   "url": "https://running-team-ortenau.de/",
+   "start_place": "Rathaus Willstätt"
   },
   {
    "id": "elpersheimer-pfingstlauf-um-den-energiezentrum-cup-2027",
@@ -26495,9 +26556,9 @@
     "HM"
    ],
    "source": "https://www.runme.de/deutschland/wallernhaeuser-cross-winterlauf-nidda-wallernhausen/",
-   "checked": "2026-11-30",
+   "checked": "2026-12-11",
    "url": "http://www.llt-wallernhausen.de",
-   "info": "Termin laut RUNME und Veranstalter. Strecken laut RUNME. Startzeit laut RUNME (10 km um 09:00 Uhr, frühester Lauf ab 5 km).",
+   "info": "Termin laut RUNME und Veranstalter. Strecken laut RUNME. Startzeit laut RUNME (10 km um 09:00 Uhr, frühester Lauf ab 5 km). Laut Veranstalter Voranmeldung bis 19.02.2027, Nachmeldung am Lauftag (+3 €)",
    "start_time": "09:00",
    "reg_close": "2027-02-19",
    "late_reg": "Nachmeldung am Lauftag (+3 €)"
@@ -26518,10 +26579,11 @@
     "8,7"
    ],
    "source": "https://www.runme.de/deutschland/altweilnauer-wald-crosslauf-weilrod-altweilnau/",
-   "checked": "2026-11-04",
+   "checked": "2026-12-11",
    "url": "https://www.tusweilnau.de/",
-   "info": "Termin laut RUNME und Veranstalter. Strecken laut RUNME. Startzeit laut RUNME (8,7 km um 14:30 Uhr, frühester Lauf ab 5 km).",
-   "start_time": "14:30"
+   "info": "Termin laut RUNME und Veranstalter. Strecken laut RUNME. Startzeit laut RUNME (8,7 km um 14:30 Uhr, frühester Lauf ab 5 km). 28. Altweilnauer Wald-Crosslauf am Samstag, 27.02.2027 laut TuS Weilnau (Save the date): Lang- und Kurzstrecke um 14:30 Uhr, Zielschluss nach 1:20 Stunden",
+   "start_time": "14:30",
+   "fee": "M/W 20–70: 10 €, Jugend U20: 7 €"
   },
   {
    "id": "lahntallauf-marburg-2027",
@@ -28650,16 +28712,16 @@
    "kreis": "LK Bergstraße",
    "lat": 49.641,
    "lon": 8.637,
-   "date": "2027-06-18",
-   "confirmed": false,
+   "date": "2027-05-21",
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
-   "source": "https://www.runme.de/deutschland/altstadtlauf-heppenheim/",
-   "checked": "2026-11-04",
+   "source": "https://www.altstadtlauf-heppenheim.com/",
+   "checked": "2026-12-11",
    "url": "https://altstadtlauf-heppenheim.com/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 19:30 Uhr).",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 19:30 Uhr). Laut Veranstalter Altstadtlauf Heppenheim am 21. Mai 2027 ab 16:30 Uhr (Stand 11.12.2026)",
    "prev": {
     "start_time": "19:30"
    }
@@ -31572,15 +31634,17 @@
    ],
    "url": "https://www.albert-kuntz-lauf.de/",
    "source": "https://www.albert-kuntz-lauf.de/",
-   "info": "Strecken laut RUNME. Ausgabe 2026: Meldeschluss 21.02.2026, Online-Nachmeldung bis zum Wettkampftag gegen 5 € Zuschlag; Rundkurs bis 14,4 km; Startzeit der letzten Ausgabe laut RUNME (7,2 km um 10:00 Uhr). Albert-Kuntz-Lauf am Samstag, 27.02.2027 im Albert-Kuntz-Sportpark Nordhausen laut Ausschreibung (erste Wettbewerbe ab 9:30 Uhr); Meldeschluss 22.02.2027, Online-Nachmeldung vom 22. bis 26.02.2027 gegen 5 € Aufschlag",
-   "checked": "2026-11-30",
+   "info": "Strecken laut RUNME. Ausgabe 2026: Meldeschluss 21.02.2026, Online-Nachmeldung bis zum Wettkampftag gegen 5 € Zuschlag; Rundkurs bis 14,4 km; Startzeit der letzten Ausgabe laut RUNME (7,2 km um 10:00 Uhr). Albert-Kuntz-Lauf am Samstag, 27.02.2027 im Albert-Kuntz-Sportpark Nordhausen laut Ausschreibung (erste Wettbewerbe ab 9:30 Uhr); Meldeschluss 22.02.2027, Online-Nachmeldung vom 22. bis 26.02.2027 gegen 5 € Aufschlag. Laut Ausschreibung: Samstag, 27.02.2027, Wertungsläufe 7,2 und 14,4 km um 10:00 Uhr, Jedermannlauf 2 km um 9:30 Uhr; Meldeschluss 22.02.2027, Online-Nachmeldung bis 26.02.2027",
+   "checked": "2026-12-11",
    "start_place": "Albert-Kuntz-Sportpark, Nordhausen",
    "prev": {
     "fee": "Lauf für Jedermann 3 €, Schüler 4 €, Jugend 5 €, Erwachsene 7 € (Ausgabe 2026)",
     "start_time": "10:00"
    },
    "reg_close": "2027-02-22",
-   "late_reg": "Online-Nachmeldung vom 22. bis 26.02.2027 (+5 €)"
+   "late_reg": "Online-Nachmeldung vom 22. bis 26.02.2027 (+5 €)",
+   "start_time": "10:00",
+   "fee": "Erwachsene 7 €, Jugend 5 €; Nachmeldung (22.–26.02.2027) +5 €"
   },
   {
    "id": "hofwiesenparklauf-1-osterland-cross-2027",
@@ -34326,7 +34390,7 @@
    "kreis": "Stadt Dresden",
    "lat": 51.05,
    "lon": 13.75,
-   "date": "2026-12-05",
+   "date": "2027-01-09",
    "confirmed": true,
    "distances": [
     "10",
@@ -34336,8 +34400,8 @@
    ],
    "url": "https://www.vfl-dresden-buehlau.de/",
    "source": "https://www.runme.de/deutschland/buehlauer-winterlaufserie-dresden/",
-   "info": "Fünf Termine in der Dresdner Heide (07.11.2026, 05.12.2026, 09.01., 06.02. und 06.03.2027) mit 10-km-Runden und Varianten bis 40 km, Anmeldung am Start, Urkunden für kumulierte Kilometer; als ein Eintrag mit dem jeweils nächsten Termin geführt. Startzeit laut RUNME (10 km um 08:00 Uhr, frühester Lauf ab 5 km). Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden) Termine laut laufsportladen.de/buehlauer-winterlaufserie (Stand 09.11.2026).",
-   "checked": "2026-11-09",
+   "info": "Fünf Termine in der Dresdner Heide (07.11.2026, 05.12.2026, 09.01., 06.02. und 06.03.2027) mit 10-km-Runden und Varianten bis 40 km, Anmeldung am Start, Urkunden für kumulierte Kilometer; als ein Eintrag mit dem jeweils nächsten Termin geführt. Startzeit laut RUNME (10 km um 08:00 Uhr, frühester Lauf ab 5 km). Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden) Termine laut laufsportladen.de/buehlauer-winterlaufserie (Stand 09.11.2026). Termin auf den nächsten Lauf der Serie am 09.01.2027 gesetzt (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "start_time": "08:00",
    "fee": "2,50 € pro Starttag, Kinder bis 14 Jahre 1 €"
   },
@@ -34918,9 +34982,11 @@
    ],
    "url": "https://sv-bad-dueben.de/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-bad-dueben/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10 km um 10:00 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-06",
-   "start_time": "10:00"
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10 km um 10:00 Uhr, frühester Lauf ab 5 km). Laut SV Bad Düben: 10 km um 10:00 Uhr, 5 km und Walking 10:05 Uhr, Meldebüro ab 8:15 Uhr, Startgeld bis 29.12.2026 überweisen, begrenzte Nachmeldung am Lauftag; keine Duschen",
+   "checked": "2026-12-11",
+   "start_time": "10:00",
+   "fee": "10 km 10 €, 5 km 10 €, 5 km Walking 10 €; Nachmeldung am Lauftag +5 €",
+   "start_place": "Parkstr. 1 an der Obermühle, Bad Düben"
   },
   {
    "id": "bautzener-silvesterlauf-2026",
@@ -34983,8 +35049,8 @@
    ],
    "url": "https://vsv77-borna.de/",
    "source": "https://www.runme.de/deutschland/bornaer-neujahrslauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 11:00 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
+   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 11:00 Uhr). Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "11:00"
    }
@@ -35071,18 +35137,19 @@
    "lat": 51.372,
    "lon": 12.332,
    "date": "2027-01-30",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "https://www.tsv-1893-leipzig-wahren.de/",
-   "source": "https://www.runme.de/deutschland/winterlauf-leipzig/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:30 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
-   "prev": {
-    "start_time": "10:30"
-   }
+   "source": "https://baer-service.de/veranstaltung/WLL/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:30 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. 29. Winterlauf des TSV 1893 Leipzig-Wahren am Samstag, 30.01.2027 laut Anmeldeseite des Zeitnehmers Baer-Service: ca. 5 km und ca. 10 km um 10:30 Uhr, Kinderlauf 1,7 km um 10:00 Uhr, Start am Auensee; Meldeschluss 31.12.2026, 23:59 Uhr, Nachmeldung +4 €",
+   "checked": "2026-12-11",
+   "start_time": "10:30",
+   "fee": "5 km und 10 km je 11 € (Nachmeldung +4 €), Kinderlauf 6 €",
+   "reg_close": "2026-12-31",
+   "start_place": "Auensee, An der Elster 35, Leipzig"
   },
   {
    "id": "goerlitzer-winterseelauf-2027",
@@ -36392,15 +36459,15 @@
    "lat": 51.56,
    "lon": 12.996,
    "date": "2027-06-11",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "6",
     "10"
    ],
    "url": "https://www.ksb-nordsachsen.de/veranstaltungen/torgauer-city-nachtlauf",
-   "source": "https://www.runme.de/deutschland/city-nachtlauf-torgau/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (6 km um 20:00 Uhr).",
-   "checked": "2026-11-06",
+   "source": "https://www.ksb-nordsachsen.de/veranstaltungen/torgauer-city-nachtlauf",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (6 km um 20:00 Uhr). Laut Kreissportbund Nordsachsen findet der nächste Torgauer City Nachtlauf am 11.06.2027 statt (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "20:00"
    }
@@ -38448,8 +38515,8 @@
    ],
    "url": "https://www.kreissportbund-saalekreis.de/",
    "source": "https://www.runme.de/deutschland/merseburger-neujahrslauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,1 km um 11:00 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
+   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,1 km um 11:00 Uhr). Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "11:00"
    }
@@ -40519,18 +40586,19 @@
    "lat": 51.799,
    "lon": 12.406,
    "date": "2027-01-10",
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-01-11",
    "distances": [
     "10"
    ],
-   "url": "https://www.hdsports.org/laufen/silvesterlauf-oranienbaum",
-   "source": "https://www.hdsports.org/laufen/silvesterlauf-oranienbaum",
-   "info": "Termin und Strecken laut HDsports (Termin 2027 noch nicht bestätigt, Prognose aus dem letzten Termin am 11.01.2026). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
+   "url": "https://www.svhellas09oranienbaum.de/",
+   "source": "https://my.raceresult.com/427506/",
+   "info": "Termin und Strecken laut HDsports (Termin 2027 noch nicht bestätigt, Prognose aus dem letzten Termin am 11.01.2026). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. 45. Oranienbaumer Silvesterlauf am 10.01.2027 laut SV Hellas 09 Oranienbaum („startet am 10.01.2027“, Anmeldung seit 01.12.2026) und Anmeldeportal RaceResult",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "10:15"
-   }
+   },
+   "reg_open": "2026-12-01"
   },
   {
    "id": "heidelauf-halle-1-lauf-2027",
@@ -41355,13 +41423,14 @@
    ],
    "url": "http://www.ltsv.de",
    "source": "https://www.runme.de/deutschland/forster-neujahrslauf-forst-lausitz-/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,4 km um 10:30 Uhr). Termin laut Veranstalterseite (Stand 09.11.2026): 46. Forster Neujahrslauf am 01.01.2027 um 10:30 Uhr, eine Runde 2,7 km oder zwei Runden 5,4 km.",
-   "checked": "2026-11-09",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,4 km um 10:30 Uhr). Termin laut Veranstalterseite (Stand 09.11.2026): 46. Forster Neujahrslauf am 01.01.2027 um 10:30 Uhr, eine Runde 2,7 km oder zwei Runden 5,4 km. Laut LTSV Forst: 46. Forster Neujahrslauf am 01.01.2027 um 10:30 Uhr, 5,4 km und 2,7 km ohne Startgeld, keine Anmeldung nötig",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "10:30"
    },
    "start_time": "10:30",
-   "start_place": "Forst (Lausitz), Kreuzung C.-A.-Groeschke-Straße/Badestraße"
+   "start_place": "Forst (Lausitz), Kreuzung C.-A.-Groeschke-Straße/Badestraße",
+   "fee": "ohne Startgeld"
   },
   {
    "id": "neujahrslauf-bad-liebenwerda-2027",
@@ -41375,17 +41444,19 @@
    "date": "2027-01-01",
    "confirmed": true,
    "distances": [
-    "8",
-    "5"
+    "5",
+    "11"
    ],
    "url": "https://www.hdsports.org/laufen/neujahrslauf-bad-liebenwerda",
    "source": "https://www.elsterlauf.de/laufserie-elbe-elster/",
-   "info": "Ausgabe 2026 (01.01.2026): Strecken 8 km, 5 km und 3 km, Start 11:00 Uhr. Termin laut Laufserie Elbe-Elster: Freitag 01.01.2027, 11 Uhr im Kurpark Bad Liebenwerda (3, 5 und 11 km).",
-   "checked": "2026-12-04",
+   "info": "Ausgabe 2026 (01.01.2026): Strecken 8 km, 5 km und 3 km, Start 11:00 Uhr. Termin laut Laufserie Elbe-Elster: Freitag 01.01.2027, 11 Uhr im Kurpark Bad Liebenwerda (3, 5 und 11 km). Laut Laufserie Elbe-Elster (Stand 11.12.2026) 2027 mit 3, 5 und 11 km, Start 11 Uhr im Kurpark",
+   "checked": "2026-12-11",
    "prev": {
     "fee": "3 € Teilnahmegebühr, Anmeldung auch am Wettkampftag vor Ort",
     "start_time": "11:00"
-   }
+   },
+   "start_time": "11:00",
+   "start_place": "Kurpark Bad Liebenwerda"
   },
   {
    "id": "caputher-seelauf-2027",
@@ -41470,16 +41541,16 @@
    "kreis": "LK Teltow-Fläming",
    "lat": 52.09,
    "lon": 13.168,
-   "date": "2027-02-14",
-   "confirmed": false,
+   "date": "2027-02-21",
+   "confirmed": true,
    "distances": [
     "9,3",
     "5"
    ],
    "url": "https://www.hdsports.org/laufen/luckenwalder-crosslaufserie",
-   "source": "https://www.hdsports.org/laufen/luckenwalder-crosslaufserie",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-11-05"
+   "source": "http://www.llg-luckenwalde.de/veranstaltungen/3016305/2027/02/21/43.crosslaufserie-2027",
+   "checked": "2026-12-11",
+   "info": "43. Luckenwalder Crosslaufserie, Lauf 1 am 21.02.2027 laut Volkslaufkalender des LV Brandenburg (Stand 11.12.2026); die LLG Luckenwalde nennt den 21.02.2027 als Beginn der Serie"
   },
   {
    "id": "luckenwalder-crosslaufserie-4-lauf-2027",
@@ -41495,12 +41566,12 @@
     "8,6"
    ],
    "url": "https://www.hdsports.org/laufen/luckenwalder-crosslaufserie",
-   "date": "2027-03-07",
-   "confirmed": false,
+   "date": "2027-03-14",
+   "confirmed": true,
    "prev_date": "2026-03-08",
-   "source": "https://www.hdsports.org/laufen/luckenwalder-crosslaufserie-4-lauf",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports, 2026 am 08.03.). Strecken laut hdsports.",
-   "checked": "2026-11-12"
+   "source": "http://www.llg-luckenwalde.de/veranstaltungen/3016305/2027/02/21/43.crosslaufserie-2027",
+   "info": "Strecken laut hdsports. 43. Luckenwalder Crosslaufserie, Lauf 4 am 14.03.2027 laut Volkslaufkalender des LV Brandenburg (Stand 11.12.2026); die LLG Luckenwalde nennt den 21.02.2027 als Beginn der Serie",
+   "checked": "2026-12-11"
   },
   {
    "id": "luckenwalder-crosslaufserie-3-lauf-2027",
@@ -41516,12 +41587,12 @@
     "10,1"
    ],
    "url": "https://www.hdsports.org/laufen/luckenwalder-crosslaufserie",
-   "date": "2027-02-28",
-   "confirmed": false,
+   "date": "2027-03-07",
+   "confirmed": true,
    "prev_date": "2026-03-01",
-   "source": "https://www.hdsports.org/laufen/luckenwalder-crosslaufserie-3-lauf",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports, 2026 am 01.03.). Strecken laut hdsports.",
-   "checked": "2026-11-12"
+   "source": "http://www.llg-luckenwalde.de/veranstaltungen/3016305/2027/02/21/43.crosslaufserie-2027",
+   "info": "Strecken laut hdsports. 43. Luckenwalder Crosslaufserie, Lauf 3 am 07.03.2027 laut Volkslaufkalender des LV Brandenburg (Stand 11.12.2026); die LLG Luckenwalde nennt den 21.02.2027 als Beginn der Serie",
+   "checked": "2026-12-11"
   },
   {
    "id": "luckenwalder-crosslaufserie-2-lauf-2027",
@@ -41537,12 +41608,12 @@
     "11,1"
    ],
    "url": "https://www.hdsports.org/laufen/luckenwalder-crosslaufserie",
-   "date": "2027-02-21",
-   "confirmed": false,
+   "date": "2027-02-28",
+   "confirmed": true,
    "prev_date": "2026-02-22",
-   "source": "https://www.hdsports.org/laufen/luckenwalder-crosslaufserie-2-lauf",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports, 2026 am 22.02.). Strecken laut hdsports.",
-   "checked": "2026-11-12"
+   "source": "http://www.llg-luckenwalde.de/veranstaltungen/3016305/2027/02/21/43.crosslaufserie-2027",
+   "info": "Strecken laut hdsports. 43. Luckenwalder Crosslaufserie, Lauf 2 am 28.02.2027 laut Volkslaufkalender des LV Brandenburg (Stand 11.12.2026); die LLG Luckenwalde nennt den 21.02.2027 als Beginn der Serie",
+   "checked": "2026-12-11"
   },
   {
    "id": "forster-gewichtslauf-2027",
@@ -42342,14 +42413,14 @@
    "lat": 52.304,
    "lon": 13.697,
    "date": "2027-04-25",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "10"
    ],
    "url": "https://www.suedstern-senzig.de/",
-   "source": "https://www.runme.de/deutschland/senziger-heidelauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:50 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.leichtathletikverband-brandenburg.de/volkslaeufe/termine-volkslaeufe",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:50 Uhr). Senziger Heidelauf am 25.04.2027 in Senzig laut Volkslaufkalender des LV Brandenburg (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "10:50"
    }
@@ -42475,7 +42546,7 @@
    "kreis": "LK Barnim",
    "lat": 52.858,
    "lon": 13.758,
-   "date": "2027-05-08",
+   "date": "2027-05-01",
    "confirmed": true,
    "distances": [
     "6",
@@ -42484,8 +42555,8 @@
    ],
    "url": "https://werbellinseelauf.de/",
    "source": "https://www.runme.de/deutschland/werbellinseelauf-altenhof/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (28 km um 09:30 Uhr). Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
-   "checked": "2026-11-08",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (28 km um 09:30 Uhr). 46. Werbellinseelauf am Samstag, 01.05.2027 in Altenhof (Schorfheide) laut Volkslaufkalender des LV Brandenburg und DLV-Laufkalender auf laufen.de (Stand 11.12.2026; 2026 am 02.05.)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "09:30"
    }
@@ -43053,14 +43124,14 @@
    "lat": 52.186,
    "lon": 13.29,
    "date": "2027-06-12",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "10"
    ],
    "url": "http://www.llg-luckenwalde.de",
-   "source": "https://www.runme.de/deutschland/luckenwalder-turmfestlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 16:00 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.leichtathletikverband-brandenburg.de/volkslaeufe/termine-volkslaeufe",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 16:00 Uhr). 32. Luckenwalder Turmfestlauf am 12.06.2027 laut Volkslaufkalender des LV Brandenburg (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "16:00"
    }
@@ -43298,15 +43369,15 @@
    "lat": 52.225,
    "lon": 13.659,
    "date": "2027-06-20",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "7,5",
     "16"
    ],
    "url": "http://www.bestensee.de",
-   "source": "https://www.runme.de/deutschland/bestenseer-seenlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (16 km um 09:30 Uhr).",
-   "checked": "2026-11-05",
+   "source": "https://www.leichtathletikverband-brandenburg.de/volkslaeufe/termine-volkslaeufe",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (16 km um 09:30 Uhr). Bestenseer Seenlauf am 20.06.2027 laut Volkslaufkalender des LV Brandenburg (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "09:30"
    }
@@ -45234,8 +45305,8 @@
    ],
    "url": "https://www.abczb.de/",
    "source": "https://www.runme.de/deutschland/plaenterwaldlauf-berlin/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). Termin laut Terminliste der Lausitzer Sportevents (Zeitnehmer): 94. Plänterwaldlauf am Sonntag 14.02.2027 um 10 Uhr, Anmeldung bis 07.02.2027, nur begrenzte Startplätze. Online-Anmeldung bis 31.01.2027, 23:59 Uhr; Stornierung bis dahin gegen 5 € möglich laut Veranstalter (Stand 30.11.2026)",
-   "checked": "2026-11-30",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). Termin laut Terminliste der Lausitzer Sportevents (Zeitnehmer): 94. Plänterwaldlauf am Sonntag 14.02.2027 um 10 Uhr, Anmeldung bis 07.02.2027, nur begrenzte Startplätze. Online-Anmeldung bis 31.01.2027, 23:59 Uhr; Stornierung bis dahin gegen 5 € möglich laut Veranstalter (Stand 30.11.2026). Online-Anmeldung bis 31.01.2027, 23:59 Uhr laut Veranstalter (Startgeld per Lastschrift über ziel-zeit)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "10:00"
    },
@@ -46696,10 +46767,9 @@
     "6",
     "10"
    ],
-   "url": "http://www.ltf-theeltal.de/",
    "source": "https://www.runme.de/deutschland/crosslauf-lebach/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (6 km um 12:50 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
+   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (6 km um 12:50 Uhr). Die LTF Theeltal ist nur Teilnehmer, nicht Veranstalter; der Veranstalter ist noch nicht bekannt (Stand 11.12.2026). Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "12:50"
    }
@@ -48889,10 +48959,11 @@
    ],
    "url": "http://www.lcschifferstadt.de",
    "source": "https://www.runme.de/deutschland/silvesterlauf-schifferstadt/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 14:07 Uhr, frühester Lauf ab 5 km). Beginn laut Terminliste des LV Pfalz.",
-   "checked": "2026-11-08",
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 14:07 Uhr, frühester Lauf ab 5 km). Beginn laut Terminliste des LV Pfalz. Startgeld laut Ausschreibung des LC Schifferstadt (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "start_time": "14:07",
-   "showers": "Duschen in der alten Kreissporthalle (begrenzt, je eine für Frauen reserviert)"
+   "showers": "Duschen in der alten Kreissporthalle (begrenzt, je eine für Frauen reserviert)",
+   "fee": "5 km 9 € (Jugend bis Jg. 2008 6 €), 10 km 10 € (Jugend 7 €), Walking 7 €; je 1 € Becherpfand"
   },
   {
    "id": "silvesterlauf-schifferstadt-2027",
@@ -48928,18 +48999,20 @@
    "lat": 49.8,
    "lon": 7.75,
    "date": "2026-12-31",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "http://www.tus-waldboeckelheim.de",
-   "source": "https://www.runme.de/deutschland/waldboeckelheimer-silvesterlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 12:46 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
+   "source": "https://tus-waldboeckelheim.de/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 12:46 Uhr). Laut Veranstalter 48. Waldböckelheimer Silvesterlauf am Donnerstag 31.12.2026 ab 12:30 Uhr am Sportplatz, Strecken von Bambini bis 10 km, Meldeschluss 27.12. (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "12:46"
-   }
+   },
+   "reg_close": "2026-12-27",
+   "start_place": "Sportplatz Waldböckelheim"
   },
   {
    "id": "eifellauf-oberweis-baustert-2027",
@@ -49020,17 +49093,18 @@
    "lat": 49.481,
    "lon": 8.435,
    "date": "2027-01-09",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "6,2"
    ],
-   "url": "http://neujahrslauf-ludwigshafen.de/",
-   "source": "https://www.runme.de/deutschland/ludwigshafener-neujahrslauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (6,2 km um 15:20 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
-   "prev": {
-    "start_time": "15:20"
-   }
+   "url": "https://runtix.com/sts/10021/3239",
+   "source": "https://runtix.com/sts/10021/3239",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (6,2 km um 15:20 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. 8. Neujahrslauf am Samstag, 09.01.2027 an der Bruchfesthalle Maudach laut Ausschreibung der Sandbox Warriors LG (runtix): Neujahrslauf 6,2 km um 15:20 Uhr, Kidz-Run 0,8 km um 15:00 Uhr, Walking 15:25 Uhr; Online-Anmeldung bis 06.01.2027, 23:59 Uhr, Nachmeldung +2 €",
+   "checked": "2026-12-11",
+   "start_time": "15:20",
+   "fee": "Neujahrslauf 6,2 km 13 € (Nachmeldung +2 €)",
+   "reg_close": "2027-01-06",
+   "start_place": "Bruchfesthalle Ludwigshafen-Maudach"
   },
   {
    "id": "oie-nahe-crosslaufserie-2027",
@@ -49266,17 +49340,18 @@
    "lat": 49.507,
    "lon": 8.212,
    "date": "2027-01-24",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "10"
    ],
-   "url": "https://www.hdsports.org/laufen/freinsheimer-volkslauf-rund-um-den-oschelkopf",
-   "source": "https://www.hdsports.org/laufen/freinsheimer-volkslauf-rund-um-den-oschelkopf",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
-   "prev": {
-    "start_time": "09:30"
-   }
+   "url": "https://runtix.com/sts/10021/3252",
+   "source": "https://runtix.com/sts/10021/3252",
+   "info": "Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. 15. Freinsheimer Volkslauf am Sonntag, 24.01.2027 laut Ausschreibung des FV 1924 Freinsheim (runtix): 10 km um 9:30 Uhr, Startnummern ab 8:15 Uhr an der Vereinsgaststätte „Harmonie“; Online-Anmeldung bis Samstag vor dem Lauf, 20 Uhr, Nachmeldung +4 €",
+   "checked": "2026-12-11",
+   "start_time": "09:30",
+   "fee": "8 € (Nachmeldung +4 €)",
+   "reg_close": "2027-01-23",
+   "start_place": "Vereinsgaststätte „Harmonie“, Dackenheimer Str. 40, Freinsheim"
   },
   {
    "id": "eifellauf-ralingen-2027",
@@ -57104,8 +57179,8 @@
    ],
    "url": "http://www.helmuturbach.de/winterlaufserie.html",
    "source": "http://www.helmuturbach.de/winterlaufserie.html",
-   "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut running.life. Serie mit drei Läufen am 17.01., 31.01. und 14.02.2027, Meldeschluss je Lauf 13.01., 27.01. und 10.02.2027. 42. Winterserie laut laufen.de mit drei Läufen: 17.01., 31.01. und 14.02.2027. Laut Ausschreibung der Winterlaufserie (helmuturbach.de, Stand 09.11.2026): 1. Winterlauf am 17.01.2027 mit 5 km um 11:00 Uhr und 10 km um 12:00 Uhr, dazu 5 km Walking (10:20 Uhr) und 1 km Schülerlauf (10:35 Uhr); Meldeschluss 13.01.2027.",
-   "checked": "2026-11-30",
+   "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut running.life. Serie mit drei Läufen am 17.01., 31.01. und 14.02.2027, Meldeschluss je Lauf 13.01., 27.01. und 10.02.2027. 42. Winterserie laut laufen.de mit drei Läufen: 17.01., 31.01. und 14.02.2027. Laut Ausschreibung der Winterlaufserie (helmuturbach.de, Stand 09.11.2026): 1. Winterlauf am 17.01.2027 mit 5 km um 11:00 Uhr und 10 km um 12:00 Uhr, dazu 5 km Walking (10:20 Uhr) und 1 km Schülerlauf (10:35 Uhr); Meldeschluss 13.01.2027. Meldeschluss laut Ausschreibung 13.01.2027 (2. Lauf 27.01., 3. Lauf 10.02.2027), Nachmeldung am Veranstaltungstag",
+   "checked": "2026-12-11",
    "reg_close": "2027-01-13",
    "late_reg": "Nachmeldung am Veranstaltungstag gegen 2 € Nachmeldegebühr",
    "parking": "Parkplätze am Hirschgraben und am Mauspfad",
@@ -57418,10 +57493,10 @@
    "distances": [
     "7,9"
    ],
-   "url": "https://www.hdsports.org/laufen/pokal-crosslauf",
+   "url": "https://lf-luechtringen.de/",
    "source": "https://www.hdsports.org/laufen/pokal-crosslauf",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr). Laut HDsports letzte belegte Austragung 2024; beim Abruf am 03.12.2026 war für 2027 nichts bestätigt",
-   "checked": "2026-12-03"
+   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr). Laut HDsports letzte belegte Austragung 2024; beim Abruf am 03.12.2026 war für 2027 nichts bestätigt. Der 44. PokalCross am 01.02.2026 wurde laut LF Lüchtringen wegen der Witterung abgesagt; Termin 2027 noch offen",
+   "checked": "2026-12-11"
   },
   {
    "id": "sparkassen-winterlaufserie-2027",
@@ -60282,17 +60357,18 @@
    "lat": 51.962,
    "lon": 8.228,
    "date": "2027-05-12",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
-    "7,2"
+    "7,5"
    ],
    "url": "http://volksbanken-nightcup.de/",
-   "source": "https://www.runme.de/deutschland/klosterlauf-marienfeld/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (7,2 km um 19:30 Uhr).",
-   "checked": "2026-11-05",
+   "source": "http://volksbanken-nightcup.de/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (7,2 km um 19:30 Uhr). Laut Terminliste der Volksbanken-Nightcup-Serie 2027: Klosterlauf Marienfeld am 12. Mai 2027, 7,5 km, Start 19:30 Uhr; dort steht auch „Meldeschluss: 4. Mai 2027“ (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "19:30"
-   }
+   },
+   "start_time": "19:30"
   },
   {
    "id": "friedewalder-muehlenlauf-2027",
@@ -62111,8 +62187,9 @@
    ],
    "url": "https://www.leverkusen-halbmarathon.de/home/",
    "source": "https://lvnordrhein.de/wettkaempfe/veranstaltungskalender/event/27V10003011760001",
-   "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (Anmeldung beim Verband). Strecken noch nicht geprüft.",
-   "checked": "2026-11-05"
+   "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (Anmeldung beim Verband). Strecken noch nicht geprüft. 25. EVL-Halbmarathon Leverkusen am 13.06.2027; die Anmeldung öffnet laut laufen-im-rheinland.de am 13.12.2026 um 9:00 Uhr",
+   "checked": "2026-12-11",
+   "reg_open": "2026-12-13"
   },
   {
    "id": "bochum-urban-run-2027",
@@ -70106,8 +70183,8 @@
    ],
    "url": "https://www.thomasburgersv.com/leichtathletik/punschlauf/",
    "source": "https://running.life/de/termine/thomasburger-punschlauf",
-   "info": "Termin und Strecken laut running.life/gotrail.run. Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03"
+   "info": "Termin und Strecken laut running.life/gotrail.run. Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11"
   },
   {
    "id": "goettinger-cross-serie-lauf-3-2027",
@@ -70280,18 +70357,19 @@
    "lat": 52.414,
    "lon": 9.66,
    "date": "2027-01-17",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
-    "4,5",
-    "7,7"
+    "5",
+    "10"
    ],
-   "url": "https://www.dhc-hannover.de/",
-   "source": "https://www.runme.de/deutschland/winterlauf-durch-den-georgengarten/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (7,7 km um 13:00 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03",
-   "prev": {
-    "start_time": "13:00"
-   }
+   "url": "https://www.sg74.de/",
+   "source": "https://my.raceresult.com/435072/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (7,7 km um 13:00 Uhr). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. Winterlauf durch den Georgengarten am Sonntag, 17.01.2027 laut Anmeldeportal (RaceResult) der SG Hannover-Herrenhausen: 2027 mit neuen Strecken, Kinderlauf 1,3 km um 11:30 Uhr, 5 km um 12:00 Uhr, Hauptlauf 10 km um 13:00 Uhr; Start und Ziel Sportplatz DJK TuS Marathon, Am Großen Garten 5; Anmeldung bis 17.01.2027, 11 Uhr, ab 11.01. +3 € Nachmeldung; Startunterlagen auch am 16.01. von 14 bis 16 Uhr",
+   "checked": "2026-12-11",
+   "start_time": "13:00",
+   "fee": "Erwachsene 10 € (5 km), 12 € (10 km); ab 11.01.2027 +3 € Nachmeldung",
+   "reg_close": "2027-01-17",
+   "start_place": "Sportplatz DJK TuS Marathon, Am Großen Garten 5, Hannover"
   },
   {
    "id": "winterlaufserie-beverstedt-wellen-3-lauf-2027",
@@ -70489,10 +70567,11 @@
    ],
    "url": "http://www.lg-ostfriesland.de/",
    "source": "http://www.lg-ostfriesland.de/",
-   "info": "31. Auricher Crosslauf am 30.01.2027 laut LG Ostfriesland: geplante Startzeiten 5 km 14:00 Uhr, 10 km 14:45 Uhr. Anmeldung über RaceResult ab Ende Dezember",
-   "checked": "2026-11-21",
+   "info": "31. Auricher Crosslauf am 30.01.2027 laut LG Ostfriesland: geplante Startzeiten 5 km 14:00 Uhr, 10 km 14:45 Uhr. Anmeldung über RaceResult ab Ende Dezember. Laut LG Ostfriesland (Stand 11.12.2026): 5 km um 14:00 Uhr, 10 km um 14:45 Uhr auf dem Trimmpfad Aurich-Wallinghausen; Online-Anmeldung bis Donnerstag, 28.01.2027, 18:00 Uhr, Nachmeldung am Lauftag bis 30 Minuten vor dem Start",
+   "checked": "2026-12-11",
    "start_time": "14:00",
-   "start_place": "Trimmpfad Aurich-Wallinghausen"
+   "start_place": "Trimmpfad Aurich-Wallinghausen",
+   "fee": "5 km und 10 km: Erwachsene (bis Jg. 2007) 8 €, Jugendliche 5 €; Schülerläufe 3 €, Bambinilauf kostenlos"
   },
   {
    "id": "vier-tuerme-hamme-ultra-2027",
@@ -70794,9 +70873,10 @@
    ],
    "url": "http://www.lt-schafhauserwald.de",
    "source": "https://www.runme.de/deutschland/harlingerland-cross-waldlauf/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (9,6 km um 14:30 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "14:30"
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (9,6 km um 14:30 Uhr, frühester Lauf ab 5 km). Laut LT Schafhauser Wald: Samstag, 20.02.2027 am Spielplatz im Schafhauser Wald (Moorweg bei Esens), Anmeldeschluss Freitag, 19.02.2027, 17 Uhr",
+   "checked": "2026-12-11",
+   "start_time": "14:30",
+   "reg_close": "2027-02-19"
   },
   {
    "id": "bothfelder-crosslauf-hannover-2027",
@@ -75138,9 +75218,10 @@
    ],
    "url": "https://gorch-fock-lauf.de/",
    "source": "https://www.runme.de/deutschland/gorch-fock-lauf/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 11:15 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "11:15"
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 11:15 Uhr, frühester Lauf ab 5 km). Das Anmeldeportal öffnet laut Veranstalter am 15.12.2026",
+   "checked": "2026-12-11",
+   "start_time": "11:15",
+   "reg_open": "2026-12-15"
   },
   {
    "id": "rvb-harlingerland-volkslauf-2027",
@@ -76095,18 +76176,17 @@
    "lat": 53.5502,
    "lon": 10.0013,
    "date": "2027-08-07",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "10"
    ],
    "url": "http://www.nachtderzehner.de/",
-   "source": "https://www.runme.de/deutschland/nach-der-10k/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 15:00 Uhr).",
-   "checked": "2026-11-05",
-   "prev": {
-    "start_time": "15:00",
-    "fee": "18 € (bis 02.08.2026), 25 € (ab 03.08.2026)"
-   }
+   "source": "https://www.nachtderzehner.de/ausschreibung/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 15:00 Uhr). Nacht der Zehner am Sonnabend, 07.08.2027 im Hammer Park Stadion Hamburg laut Ausschreibung (Hamburg Running e.V.): 10.000 m auf der Bahn in Leistungsläufen, möglicher Zeitplan ab 14:30 Uhr (sub 60′) bis in den Abend; Anmeldeschluss online 31.07.2027, 23:59 Uhr, danach Nachmeldung",
+   "checked": "2026-12-11",
+   "start_time": "14:30",
+   "fee": "18 € (bis 31.07.2027), 25 € (Nachmeldung ab 01.08.2027)",
+   "start_place": "Hammer Park Stadion, Bei der Vogelstange, 20535 Hamburg"
   },
   {
    "id": "dorflauf-negenbargen-jackstede-2027",
@@ -80435,8 +80515,8 @@
    "url": "https://www.runme.de/deutschland/cross-und-waldlaufserie-kreisforst-weddingstedt/",
    "anmeldung_url": "https://ladv.de/ausschreibung/detail/45977/1.-Crosslauf-Cross-und-Waldlaufserie-2026-Weddingstedt.htm",
    "source": "https://www.runme.de/deutschland/cross-und-waldlaufserie-kreisforst-weddingstedt/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (8,4 km um 15:00 Uhr).",
-   "checked": "2026-11-08",
+   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (8,4 km um 15:00 Uhr). Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "15:00"
    }
@@ -84313,7 +84393,7 @@
    "lat": 54.436,
    "lon": 12.689,
    "date": "2027-06-12",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "HM",
     "10",
@@ -84321,8 +84401,9 @@
    ],
    "url": "https://www.hdsports.org/laufen/zingster-deichlauf",
    "source": "https://www.hdsports.org/laufen/zingster-deichlauf",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-11-05"
+   "checked": "2026-12-11",
+   "info": "43. Zingster Deichlauf 2.0 am 12.06.2027 ab 9:30 Uhr laut Laufkalender des Leichtathletik-Verbands Mecklenburg-Vorpommern (Stand 11.12.2026); Meldung über laufen-barth.de, Meldeschluss am Lauftag",
+   "start_time": "09:30"
   },
   {
    "id": "ludwigsluster-schlossgartenlauf-2027",
@@ -85221,16 +85302,16 @@
    "kreis": "Vorpommern-Rügen",
    "lat": 54.404,
    "lon": 13.013,
-   "date": "2027-09-18",
-   "confirmed": false,
+   "date": "2027-09-11",
+   "confirmed": true,
    "distances": [
     "10",
     "15"
    ],
    "url": "http://www.klausdorfer-sc.de/",
-   "source": "https://www.runme.de/deutschland/klausdorfer-kranichlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:00 Uhr).",
-   "checked": "2026-11-05",
+   "source": "http://www.klausdorfer-sc.de/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:00 Uhr). Laut Klausdorfer SC Kranichlauf am 11. September 2027, Lauf- und Walkingstrecken von 4,2 km bis 15 km (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "10:00"
    }
@@ -91226,8 +91307,8 @@
    ],
    "url": "http://www.helmuturbach.de/winterlaufserie.html",
    "source": "http://www.helmuturbach.de/winterlaufserie.html",
-   "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut running.life. Serie mit drei Läufen am 17.01., 31.01. und 14.02.2027, Meldeschluss je Lauf 13.01., 27.01. und 10.02.2027. 42. Winterserie laut laufen.de mit drei Läufen: 17.01., 31.01. und 14.02.2027. Laut Ausschreibung der Winterlaufserie (helmuturbach.de, Stand 09.11.2026): 2. Winterlauf am 31.01.2027 mit 5 km um 11:00 Uhr, 10 km um 11:25 Uhr und 15 km um 12:20 Uhr; Meldeschluss 27.01.2027.",
-   "checked": "2026-11-30",
+   "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut running.life. Serie mit drei Läufen am 17.01., 31.01. und 14.02.2027, Meldeschluss je Lauf 13.01., 27.01. und 10.02.2027. 42. Winterserie laut laufen.de mit drei Läufen: 17.01., 31.01. und 14.02.2027. Laut Ausschreibung der Winterlaufserie (helmuturbach.de, Stand 09.11.2026): 2. Winterlauf am 31.01.2027 mit 5 km um 11:00 Uhr, 10 km um 11:25 Uhr und 15 km um 12:20 Uhr; Meldeschluss 27.01.2027. Meldeschluss laut Ausschreibung 27.01.2027, Nachmeldung am Veranstaltungstag",
+   "checked": "2026-12-11",
    "late_reg": "Nachmeldung am Veranstaltungstag gegen 2 € Nachmeldegebühr",
    "parking": "Parkplätze am Hirschgraben und am Mauspfad",
    "showers": "Umkleide vor Ort im Zelt.",
@@ -92735,16 +92816,15 @@
    "url": "https://www.erlangenmarathon.de",
    "date": "2026-12-20",
    "confirmed": true,
-   "start_time": "08:00",
+   "start_time": "09:00",
    "fee": "keine Startgebühr",
    "limit": "20 Teilnehmende (mindestens 3)",
    "cutoff": "7 Stunden",
-   "sold_out": true,
    "start_place": "Nordwestliche Ecke des Großparkplatzes vor der A73-Unterführung (gegenüber Gerberei 17b, Erlangen)",
    "late_reg": "keine Nachmeldung am Veranstaltungstag",
    "source": "https://www.erlangenmarathon.de",
-   "info": "4. Erlangen Marathon und Ultramarathon laut Veranstalterseite; Teilnehmerlimit erreicht (Stand 11.11.2026). Gruppenstart 8:00 Uhr.",
-   "checked": "2026-11-13",
+   "info": "4. Erlangen Marathon und Ultramarathon laut Veranstalterseite; Am 11.11.2026 stand dort „Teilnehmerlimit erreicht“; am 11.12.2026 heißt es wieder „Anmeldung ab sofort bis zum Erreichen des Teilnehmerlimits“ (20, mindestens 3), per E-Mail bis zum Vorabend 18 Uhr. Gruppenstart laut Seite jetzt 9:00 Uhr.",
+   "checked": "2026-12-11",
    "parking": "Großparkplatz Feld P4 direkt am Start-/Zielbereich; vom Westausgang Bahnhof Erlangen 500 m zu Fuß"
   },
   {
@@ -93256,21 +93336,21 @@
    "name": "Silvesterlauf Lüneburg",
    "place": "Lüneburg",
    "date": "2026-12-31",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
-   "source": "https://www.hdsports.org/laufen/silvesterlauf-lueneburg",
-   "checked": "2026-12-03",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr. Veranstalter laut hdsports: MTV Treubund Lüneburg. Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "prev": {
-    "start_time": "10:00"
-   },
+   "source": "https://mtv-treubund.de/termine-und-aenderungen/",
+   "checked": "2026-12-11",
+   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.Veranstalter laut hdsports: MTV Treubund Lüneburg. Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. Silvesterlauf des MTV Treubund Lüneburg am 31.12.2026 um 10:00 Uhr am Sportpark Uelzener Straße laut Terminliste des Vereins (Stand 11.12.2026): 5 oder 10 km, laut Verein ohne Zeitnahme und ohne Wettkampfwertung; Anmeldung per E-Mail oder Telefon beim Verein",
    "bezirk": "Lüneburg",
    "kreis": "LK Lüneburg",
    "lat": 53.233,
-   "lon": 10.408
+   "lon": 10.408,
+   "url": "https://mtv-treubund.de/termine-und-aenderungen/",
+   "start_time": "10:00",
+   "start_place": "Sportpark Uelzener Straße, Lüneburg"
   },
   {
    "id": "silvesterlauf-schwabmuenchen-2026",
@@ -93355,8 +93435,8 @@
     "13"
    ],
    "source": "https://www.hdsports.org/laufen/silvesterlauf-unna",
-   "checked": "2026-12-03",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr. Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11",
+   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr. Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
    "prev": {
     "start_time": "14:00"
    },
@@ -93396,8 +93476,8 @@
     "13"
    ],
    "source": "https://www.hdsports.org/laufen/schoenecker-neujahrslauf-auftakt-ins-hessische-sportjahr",
-   "checked": "2026-12-03",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr. 2026 fand der Lauf laut hdsports nicht statt. Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. Laut HDsports gab es 2026 keine Austragung",
+   "checked": "2026-12-11",
+   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr. 2026 fand der Lauf laut hdsports nicht statt. Laut HDsports gab es 2026 keine Austragung. Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
    "prev": {
     "start_time": "10:00"
    },
@@ -93461,8 +93541,8 @@
     "9,5"
    ],
    "source": "https://www.runme.de/deutschland/ellwanger-kuttellauf/",
-   "checked": "2026-12-03",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut RUNME-Prognose aus dem Vorjahr. Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11",
+   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut RUNME-Prognose aus dem Vorjahr. Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
    "url": "http://www.leichtathletik-ellwangen.de/",
    "prev": {
     "start_time": "12:00"
@@ -93582,8 +93662,8 @@
     "20"
    ],
    "source": "https://www.hdsports.org/laufen/forster-neisse-winterlauf",
-   "checked": "2026-12-03",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 24.01.). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11",
+   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 24.01.). Veranstalter LTSV Forst; dort steht am 11.12.2026 noch die Ausgabe 2026 (24.01.2026, 10:00 Uhr, 20/10/5 km). Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
    "prev_date": "2026-01-24",
    "prev": {
     "start_time": "10:00"
@@ -93591,7 +93671,8 @@
    "bezirk": "Lausitz-Spreewald",
    "kreis": "LK Spree-Neiße",
    "lat": 51.73,
-   "lon": 14.598
+   "lon": 14.598,
+   "url": "http://ltsv.de/termine/forster-neisse-winterlauf/"
   },
   {
    "id": "kahler-wald-und-crosslauf-2027",
@@ -95468,28 +95549,6 @@
    "url": "https://tv-weissenstein.de/"
   },
   {
-   "id": "kreischaer-berglauf-thalheim-2027",
-   "type": "trail",
-   "name": "Kreischaer Berglauf Thalheim",
-   "place": "Oschatz",
-   "date": "2027-05-15",
-   "confirmed": false,
-   "distances": [
-    "9,5"
-   ],
-   "source": "https://www.hdsports.org/laufen/kreischaer-berglauf-thalheim",
-   "checked": "2026-11-09",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 16.05.). Veranstalter laut hdsports: Veranstalter: Heimatverein Thalheim e.V.. Wertungslauf: Mittelsächsische Lauftour.",
-   "prev_date": "2026-05-16",
-   "prev": {
-    "start_time": "10:30"
-   },
-   "bezirk": "Leipzig",
-   "kreis": "LK Nordsachsen",
-   "lat": 51.3,
-   "lon": 13.11
-  },
-  {
    "id": "lafferde-loop-challenge-2027",
    "type": "trail",
    "name": "Lafferde Loop Challenge",
@@ -96983,28 +97042,6 @@
    "lat": 48.962,
    "lon": 9.259,
    "url": "https://www.bottwartal-marathon.de/"
-  },
-  {
-   "id": "berglauf-brodenbach-2027",
-   "type": "trail",
-   "name": "Berglauf Brodenbach",
-   "place": "Brodenbach",
-   "date": "2027-08-07",
-   "confirmed": false,
-   "distances": [
-    "5,92"
-   ],
-   "source": "https://www.hdsports.org/laufen/brodenbacher-berglauf",
-   "checked": "2026-12-03",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr. Veranstalter laut hdsports: Freiw. Feuerwehr Brodenbach. 2026 fand der Lauf laut hdsports nicht statt; zuletzt Hauptlauf um 19:00 Uhr. Laut HDsports letzte belegte Austragung 2024; beim Abruf am 03.12.2026 war für 2027 nichts bestätigt",
-   "prev": {
-    "start_time": "19:00",
-    "start_place": "Feuerwehrhaus Brodenbach"
-   },
-   "bezirk": "Koblenz",
-   "kreis": "LK Mayen-Koblenz",
-   "lat": 50.233,
-   "lon": 7.45
   },
   {
    "id": "die-24-stunden-van-halen-2027",
@@ -99338,19 +99375,22 @@
    "name": "Bergedorfer Crosslauf",
    "place": "Hamburg-Bergedorf",
    "date": "2027-01-03",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "6",
     "10,2"
    ],
-   "source": "https://www.runme.de/deutschland/cross-von-bergedorf-hamburg/",
-   "checked": "2026-12-03",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut RUNME-Prognose aus dem Vorjahr. Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "source": "https://hhlv.de/wp-content/uploads/20270103_TSG-Crosslauf_Ausschreibung.pdf",
+   "checked": "2026-12-11",
+   "info": "Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. 61. Bergedorfer Crosslauf am Sonntag, 03.01.2027 laut Ausschreibung der TSG Bergedorf (mit Hamburger Meisterschaften): Männer-Mittelstrecke 3.100 m um 10:30 Uhr, Bernd-Looft-Memorial-Race 10.200 m um 11:55 Uhr, Frauen-Hauptlauf 5.980 m um 11:56 Uhr, dazu Jugend- und Schülerläufe; Anmeldung online über RaceResult, ab 27.12.2026 Nachmeldegebühr",
    "url": "https://tsg-bergedorf.de/",
    "bezirk": "Hamburg",
    "kreis": "Stadt Hamburg",
    "lat": 53.483,
-   "lon": 10.221
+   "lon": 10.221,
+   "start_time": "11:55",
+   "fee": "Erwachsene 18 € (bis 26.12.2026), danach 2 € Nachmeldegebühr",
+   "start_place": "Rodelbahn Doktorbahn, Reinbeker Weg 76, Hamburg-Bergedorf"
   },
   {
    "id": "winterlaufserie-wilhelmsburg-2027",
@@ -99747,8 +99787,8 @@
    ],
    "url": "https://www.tsv-waging.de/abteilungen/leichtathletik/strassenlauf",
    "source": "https://www.hdsports.org/laufen/lauftag-am-waginger-see",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports). 2026 als 40. Waginger Straßenlauf am 12.04.",
-   "checked": "2026-11-11"
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports). 2026 als 40. Waginger Straßenlauf am 12.04. 40. Waginger Straßenlauf lief am 12.04.2026 laut TSV Waging; Termin 2027 noch nicht veröffentlicht (Stand 11.12.2026)",
+   "checked": "2026-12-11"
   },
   {
    "id": "baiersdorfer-krenlauf-2027",
@@ -100105,10 +100145,9 @@
     "26",
     "72"
    ],
-   "url": "https://www.hdsports.org/laufen/runfellows-sommer-nacht-trail",
    "source": "https://www.hdsports.org/laufen/runfellows-sommer-nacht-trail",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 27.06.). Nachttrail mit Start am Abend.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 27.06.). Nachttrail mit Start am Abend. Die bisherige Veranstalterseite ist nicht mehr erreichbar bzw. leer (Stand 11.12.2026); Termin 2027 unbestätigt",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "21:30"
    }
@@ -100424,8 +100463,8 @@
    ],
    "url": "https://www.tv48-erlangen.de/de/Veranstaltungen-Geselligkeit/lauf-in-die-moenau/",
    "source": "https://www.hdsports.org/laufen/erlangen-lauf-in-die-moenau",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 39. Lauf in die Mönau am Samstag, 19.09.). Start am TV-48-Sportgelände am Europakanal.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 39. Lauf in die Mönau am Samstag, 19.09.). Start am TV-48-Sportgelände am Europakanal. 39. Lauf in die Mönau lief am 19.09.2026 laut TV 48 Erlangen; Termin 2027 noch nicht veröffentlicht",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "15:00"
    }
@@ -100614,8 +100653,8 @@
    ],
    "url": "https://sc-ostheim.de/",
    "source": "https://www.hdsports.org/laufen/ostheimer-burgentrail",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 03.10., mit Unterfränkischer Traillaufmeisterschaft). Veranstalter SC Ostheim/Rhön.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 03.10., mit Unterfränkischer Traillaufmeisterschaft). Veranstalter SC Ostheim/Rhön. Lief zuletzt am 03.10.2026 (Unterfränkische Traillaufmeisterschaft) laut SC Ostheim; Termin 2027 noch offen",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "11:00"
    }
@@ -100754,8 +100793,8 @@
    ],
    "url": "https://tsvfeldkirchen.de/strassenlauf",
    "source": "https://www.hdsports.org/laufen/feldkirchner-strassenlauf-stadtlauf",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 24.10., vom Verband bestätigt). Veranstalter TSV Feldkirchen bei München.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 24.10., vom Verband bestätigt). Veranstalter TSV Feldkirchen bei München. Die Vereinsseite (tsvfeldkirchen.de/strassenlauf) ist veraltet und zeigt noch Angaben von 2020/2022 (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "10:00"
    }
@@ -100937,10 +100976,10 @@
     "4",
     "12"
    ],
-   "url": "https://www.hdsports.org/laufen/herzog-georg-nachtlauf-meiningen",
+   "url": "http://www.hgl-meiningen.de/",
    "source": "https://www.hdsports.org/laufen/herzog-georg-nachtlauf-meiningen",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 06.06.). Nachtlauf mit Start um 22 Uhr.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 06.06.). Nachtlauf mit Start um 22 Uhr. Veranstalterseite hgl-meiningen.de zeigt am 11.12.2026 noch die Infos 2026",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "22:00"
    }
@@ -101300,7 +101339,7 @@
    "kreis": "LK Düren",
    "lat": 50.717,
    "lon": 6.367,
-   "date": "2027-05-19",
+   "date": "2027-05-12",
    "confirmed": false,
    "prev_date": "2026-05-20",
    "distances": [
@@ -101308,8 +101347,8 @@
    ],
    "url": "https://www.grenzwacht.de/",
    "source": "https://www.hdsports.org/laufen/grenzwachtlauf-huertgen",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 20.05., vom Veranstalter bestätigt). 9,5 km mit 170 Höhenmetern, Abendlauf.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 20.05., vom Veranstalter bestätigt). 9,5 km mit 170 Höhenmetern, Abendlauf. Laut Veranstalter findet der Grenzwachtlauf alljährlich am letzten Mittwoch vor Pfingsten statt; Pfingsten 2027 ist am 16.05., daher geschätzt Mittwoch, 12.05.2027 (noch nicht bestätigt, Infos kommen laut Veranstalter etwa 4 Wochen vorher)",
+   "checked": "2026-12-11",
    "elevation": [
     170
    ],
@@ -101405,8 +101444,8 @@
    ],
    "url": "http://www.bc23.de/",
    "source": "https://www.hdsports.org/laufen/eggelauf-egge-lauf-meerhof",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 27.06.). Veranstalter BC 23 Meerhof.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 27.06.). Veranstalter BC 23 Meerhof. Der 44. Internationale Eggelauf am 27.06.2026 wurde laut BC 23 Meerhof wegen Extremhitze abgesagt; Termin 2027 noch offen",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "15:00"
    }
@@ -101427,10 +101466,9 @@
     "6",
     "10"
    ],
-   "url": "https://www.fun-run-juechen.de/",
    "source": "https://www.hdsports.org/laufen/fun-run-juechen",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 05.07., vom Veranstalter bestätigt). Dazu 3-km-Lauf und Walking.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 05.07., vom Veranstalter bestätigt). Dazu 3-km-Lauf und Walking. Die bisherige Veranstalterseite ist nicht mehr erreichbar bzw. leer (Stand 11.12.2026); Termin 2027 unbestätigt",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "11:30"
    }
@@ -101528,8 +101566,8 @@
    ],
    "url": "https://www.stadtlauf-juechen.de/",
    "source": "https://www.hdsports.org/laufen/stadtlauf-juechen",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 8. Stadtlauf am 13.09., vom Veranstalter bestätigt).",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 8. Stadtlauf am 13.09., vom Veranstalter bestätigt). 8. Stadtlauf Jüchen lief am 13.09.2026 laut Veranstalter (Ergebnisse 2026); Termin 2027 dort noch nicht veröffentlicht (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "15:00"
    }
@@ -101598,8 +101636,8 @@
    ],
    "url": "https://www.lghs.de/",
    "source": "https://www.hdsports.org/laufen/halveraner-herbstlauf",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 13. Herbstlauf am 26.09., Abendlauf). Veranstalter LG Halver-Schalksmühle.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 13. Herbstlauf am 26.09., Abendlauf). Veranstalter LG Halver-Schalksmühle. In der Wettkampfliste der LG Halver-Schalksmühle ist zuletzt der Herbstlauf am 27.09.2025 verzeichnet, eine Ausgabe 2026 ist nicht belegt (Stand 11.12.2026)",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "20:00"
    }
@@ -101663,19 +101701,20 @@
    "kreis": "Stadt Düsseldorf",
    "lat": 51.27,
    "lon": 6.748,
-   "date": "2027-10-24",
-   "confirmed": false,
+   "date": "2027-10-17",
+   "confirmed": true,
    "prev_date": "2026-10-25",
    "distances": [
     "HM"
    ],
-   "url": "https://www.hdsports.org/laufen/rhein-city-run",
-   "source": "https://www.hdsports.org/laufen/rhein-city-run",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 25.10., vom Veranstalter bestätigt).",
-   "checked": "2026-11-11",
+   "url": "https://www.rhein-city-run.de/",
+   "source": "https://www.rhein-city-run.de/",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "09:15"
-   }
+   },
+   "info": "10. Rhein City Run am Sonntag, 17.10.2027 laut Veranstalter; Anmeldung läuft (Stand 02.11.2026: noch 500 Startplätze zu 60 €). 2026 am 25.10.",
+   "fee": "60 € (Kontingent laut Veranstalter, Stand 02.11.2026)"
   },
   {
    "id": "lippeultratrail-2027",
@@ -101769,8 +101808,8 @@
    ],
    "url": "https://mtr.stkg.de/",
    "source": "https://www.hdsports.org/laufen/naerrische-nacht-von-steinheim",
-   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 31.10., Start um 19:11 Uhr). Veranstalter Steinheimer Karnevalsgesellschaft.",
-   "checked": "2026-11-11",
+   "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 31.10., Start um 19:11 Uhr). Veranstalter Steinheimer Karnevalsgesellschaft. Lief am 31.10.2026 laut Veranstalter; laut Veranstalter immer elf Nächte vor dem 11.11., Termin 2027 noch nicht veröffentlicht",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "19:11"
    }
@@ -102211,8 +102250,8 @@
   {
    "id": "silvesterlauf-steinfeld-muehlen-2026",
    "type": "road",
-   "name": "Silvesterlauf Steinfeld/Mühlen",
-   "place": "Steinfeld (Oldenburg)",
+   "name": "Mühlener Silvesterlauf",
+   "place": "Steinfeld-Mühlen",
    "bezirk": "Weser-Ems",
    "kreis": "LK Vechta",
    "lat": 52.586,
@@ -102223,11 +102262,16 @@
     "6,5",
     "10"
    ],
-   "url": "https://www.hdsports.org/laufen/silvesterlauf-muehlen",
-   "source": "https://www.hdsports.org/laufen/silvesterlauf-muehlen",
-   "info": "Termin laut hdsports (Termin laut Webseite des Veranstalters). 10 km, 6,5 km und 3 km.",
-   "checked": "2026-11-11",
-   "start_time": "14:00"
+   "url": "http://www.gw-muehlen.de/",
+   "source": "https://portal.run-timing.de/1074/announcement",
+   "info": "37. Mühlener Silvesterlauf am Donnerstag, 31.12.2026 laut Ausschreibung des SV Grün-Weiss Mühlen (Anmeldeportal RUNTIMING): 10 km um 14:00 Uhr, 3 km und 6,5 km (auch Nordic Walking) und Wanderstrecke um 14:10 Uhr; Start und Ziel Schützenplatz Mühlen. Online-Anmeldung bis 31.12.2026, 13 Uhr; Startnummern am Silvestertag 10:30–13:30 Uhr; Nettozeitmessung, Siegerehrung 16 Uhr. Umkleiden und Duschen im Münsterlandstadion (ca. 200 m)",
+   "checked": "2026-12-11",
+   "start_time": "14:00",
+   "fee": "Erwachsene mindestens 12 €, Jugend unter 18 Jahren 10 €",
+   "reg_close": "2026-12-31",
+   "start_place": "Schützenplatz Mühlen, Schützenstraße, 49439 Steinfeld-Mühlen",
+   "pickup": "Silvestertag 10:30–13:30 Uhr",
+   "charity": "Erlös als Spende an die Initiative „Sportler gegen Hunger“"
   },
   {
    "id": "osnabruecker-6-stunden-lauf-2027",
@@ -103398,8 +103442,9 @@
    ],
    "url": "https://www.laufen-os.de/volksbanken-laufcup",
    "source": "https://www.laufen-os.de/volksbanken-laufcup",
-   "info": "2. Bürgerlauf Visbek am Samstag, 12.06.2027 laut Terminkalender des Volksbanken-Laufcups 2027 (laufen-os.de, Stand 12.11.2026): 5 km und 10 km. Ausgabe 2026 war am 13.06.",
-   "checked": "2026-11-12"
+   "info": "2. Bürgerlauf Visbek am Samstag, 12.06.2027 laut Terminkalender des Volksbanken-Laufcups 2027 (laufen-os.de, Stand 12.11.2026): 5 km und 10 km. Ausgabe 2026 war am 13.06. Online-Anmeldung auf laufen-os.de bis 14.05.2027, 23:59 Uhr, Nachmeldung möglich (Stand 11.12.2026)",
+   "checked": "2026-12-11",
+   "reg_close": "2027-05-14"
   },
   {
    "id": "brockdorfer-volkslauf-2027",
@@ -104350,8 +104395,8 @@
    ],
    "url": "https://www.runme.de/deutschland/silvesterlauf-bottrop-grafenwald/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-bottrop-grafenwald/",
-   "info": "Termin und Strecken (6 km und 8,5 km, hügelige Strecke) laut RUNME; beim Veranstalter (KAB Grafenwald) noch nichts zur Ausgabe 2026 gefunden. Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-03"
+   "info": "Termin und Strecken (6 km und 8,5 km, hügelige Strecke) laut RUNME; beim Veranstalter (KAB Grafenwald) noch nichts zur Ausgabe 2026 gefunden. Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11"
   },
   {
    "id": "ultratrail-am-nassen-dreieck-2027",
@@ -105419,12 +105464,207 @@
    ],
    "url": "https://www.vflbokel.de/alg/termine/jan-feb/",
    "source": "https://www.vflbokel.de/alg/termine/jan-feb/",
-   "info": "Termin 2027 noch nicht bestätigt (geschätzt nach der Ausgabe 2026). Der 66. Lübecker Unilauf (Crosslauf über 7,6 km, Veranstalter Hochschulsport der Universität Lübeck) fand am 25.01.2026 um 14 Uhr statt, laut Lauftermin-Liste des VfL Bokel; im SHLV-Laufkalender 2027 steht er nicht",
-   "checked": "2026-12-03",
+   "info": "Termin 2027 noch nicht bestätigt (geschätzt nach der Ausgabe 2026). Der 66. Lübecker Unilauf (Crosslauf über 7,6 km, Veranstalter Hochschulsport der Universität Lübeck) fand am 25.01.2026 um 14 Uhr statt, laut Lauftermin-Liste des VfL Bokel; im SHLV-Laufkalender 2027 steht er nicht. Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-11",
    "prev": {
     "start_time": "14:00",
     "fee": "5 €"
    }
+  },
+  {
+   "id": "fleiner-cross-serie-1-lauf-2027",
+   "type": "trail",
+   "name": "Fleiner Cross-Serie, 1. Lauf",
+   "place": "Flein",
+   "bezirk": "Stuttgart",
+   "kreis": "LK Heilbronn",
+   "lat": 49.103,
+   "lon": 9.211,
+   "date": "2027-01-17",
+   "confirmed": true,
+   "distances": [
+    "6,45",
+    "3,2"
+   ],
+   "url": "http://www.tvflein-leichtathletik.de",
+   "source": "https://www.wlv-sport.de/",
+   "info": "59. Fleiner Cross-Serie 2027, 1. Lauf am 17.01.2027. TV Flein Leichtathletik, laut Laufkalender des Württembergischen Leichtathletik-Verbands (Stand 11.12.2026): Crosslauf am Haigern mit 6.450 m (ab U18, Erwachsene), 3.225 m und Schülerstrecken",
+   "checked": "2026-12-11",
+   "start_place": "Haigern, Flein"
+  },
+  {
+   "id": "fleiner-cross-serie-2-lauf-2027",
+   "type": "trail",
+   "name": "Fleiner Cross-Serie, 2. Lauf",
+   "place": "Flein",
+   "bezirk": "Stuttgart",
+   "kreis": "LK Heilbronn",
+   "lat": 49.103,
+   "lon": 9.211,
+   "date": "2027-02-28",
+   "confirmed": true,
+   "distances": [
+    "6,45",
+    "3,2"
+   ],
+   "url": "http://www.tvflein-leichtathletik.de",
+   "source": "https://www.wlv-sport.de/",
+   "info": "59. Fleiner Cross-Serie 2027, 2. Lauf am 28.02.2027. TV Flein Leichtathletik, laut Laufkalender des Württembergischen Leichtathletik-Verbands (Stand 11.12.2026): Crosslauf am Haigern mit 6.450 m (ab U18, Erwachsene), 3.225 m und Schülerstrecken",
+   "checked": "2026-12-11",
+   "start_place": "Haigern, Flein"
+  },
+  {
+   "id": "fleiner-cross-serie-3-lauf-2027",
+   "type": "trail",
+   "name": "Fleiner Cross-Serie, 3. Lauf",
+   "place": "Flein",
+   "bezirk": "Stuttgart",
+   "kreis": "LK Heilbronn",
+   "lat": 49.103,
+   "lon": 9.211,
+   "date": "2027-03-21",
+   "confirmed": true,
+   "distances": [
+    "6,45",
+    "3,2"
+   ],
+   "url": "http://www.tvflein-leichtathletik.de",
+   "source": "https://www.wlv-sport.de/",
+   "info": "59. Fleiner Cross-Serie 2027, 3. Lauf am 21.03.2027. TV Flein Leichtathletik, laut Laufkalender des Württembergischen Leichtathletik-Verbands (Stand 11.12.2026): Crosslauf am Haigern mit 6.450 m (ab U18, Erwachsene), 3.225 m und Schülerstrecken",
+   "checked": "2026-12-11",
+   "start_place": "Haigern, Flein"
+  },
+  {
+   "id": "bw-forstsportlauf-schoenbuch-2027",
+   "type": "trail",
+   "name": "BW Forstsportlauf im Naturpark Schönbuch",
+   "place": "Tübingen-Bebenhausen",
+   "bezirk": "Tübingen",
+   "kreis": "LK Tübingen",
+   "lat": 48.531,
+   "lon": 9.07,
+   "date": "2027-10-24",
+   "confirmed": true,
+   "distances": [
+    "9"
+   ],
+   "url": "https://www.tsv-lustnau.de/",
+   "source": "https://www.wlv-sport.de/",
+   "info": "35. BW Forstsportlauf im Naturpark Schönbuch am 24.10.2027 laut Laufkalender des Württembergischen Leichtathletik-Verbands (Stand 11.12.2026): Hauptlauf 9 km mit Gesamtwertung und eigener Forstwertung, Start am Kloster Bebenhausen. Veranstalter TSV Lustnau",
+   "checked": "2026-12-11",
+   "start_place": "Kloster Bebenhausen"
+  },
+  {
+   "id": "hettemer-pfingstlauf-2027",
+   "type": "road",
+   "name": "Hettemer Pfingstlauf",
+   "place": "Buchen-Hettingen",
+   "bezirk": "Karlsruhe",
+   "kreis": "Neckar-Odenwald-Kreis",
+   "lat": 49.52,
+   "lon": 9.324,
+   "date": "2027-05-15",
+   "confirmed": true,
+   "distances": [
+    "5",
+    "10"
+   ],
+   "url": "https://www.blv-online.de/laeufe/veranstaltungstermine",
+   "source": "https://www.blv-online.de/laeufe/veranstaltungstermine",
+   "info": "1. Hettemer Pfingstlauf am Pfingstsamstag, 15.05.2027 laut Veranstaltungsterminen des Badischen Leichtathletik-Verbands (Stand 11.12.2026): 10-km-Hauptlauf und 5 km, Start Jahnstraße in Hettingen. Veranstalter FC Viktoria Hettingen (erste Austragung)",
+   "checked": "2026-12-11",
+   "start_place": "Jahnstraße, Buchen-Hettingen"
+  },
+  {
+   "id": "volkslauf-rund-um-den-perfstausee-2027",
+   "type": "road",
+   "name": "Volkslauf „Rund um den Perfstausee“",
+   "place": "Biedenkopf-Breidenstein",
+   "bezirk": "Gießen",
+   "kreis": "LK Marburg-Biedenkopf",
+   "lat": 50.911,
+   "lon": 8.53,
+   "date": "2027-07-17",
+   "confirmed": true,
+   "distances": [
+    "5,2",
+    "10,4"
+   ],
+   "url": "https://www.hlv.de/",
+   "source": "https://www.hlv.de/",
+   "info": "26. Volkslauf „Rund um den Perfstausee“ am Samstag, 17.07.2027 um 15:30 Uhr laut HLV-Laufkalender (Stand 11.12.2026): 10,4 km und 5,2 km am Perfstausee (B 253) bei Breidenstein. Veranstalter ASC 1990 Breidenbach",
+   "checked": "2026-12-11",
+   "start_time": "15:30",
+   "start_place": "Perfstausee, B 253, Breidenstein"
+  },
+  {
+   "id": "malicrew-winterlaufserie-1-lauf-2027",
+   "type": "road",
+   "name": "MaliCrew Winterlaufserie, Part 1",
+   "place": "Bayreuth",
+   "bezirk": "Oberfranken",
+   "kreis": "Stadt Bayreuth",
+   "lat": 49.946,
+   "lon": 11.576,
+   "date": "2027-01-17",
+   "confirmed": true,
+   "distances": [
+    "5",
+    "10"
+   ],
+   "url": "https://my.raceresult.com/438244/",
+   "source": "https://my.raceresult.com/438244/",
+   "info": "Part 1 der MaliCrew Winterlaufserie am 17.01.2027 laut Anmeldeportal (RaceResult): 5 km, 10 km und Kidslauf, Teilnahme kostenlos, Online-Anmeldung vom 01.12.2026 bis 16.01.2027, 12 Uhr. Veranstalter MaliCrew e.V. (Mainauenlauf). Laut running.life folgen Part 2 am 21.02.2027 (5, 10, 15 km) und Part 3 am 14.03.2027 (bis 20 km); Startort noch nicht genannt",
+   "checked": "2026-12-11",
+   "fee": "kostenlos",
+   "reg_open": "2026-12-01",
+   "reg_close": "2027-01-16"
+  },
+  {
+   "id": "tuebingen-fast-10k-2027",
+   "type": "road",
+   "name": "Tübingen fast 10K",
+   "place": "Tübingen-Lustnau",
+   "bezirk": "Tübingen",
+   "kreis": "LK Tübingen",
+   "lat": 48.531,
+   "lon": 9.07,
+   "date": "2027-03-07",
+   "confirmed": true,
+   "distances": [
+    "10"
+   ],
+   "url": "https://lav-tuebingen.com/events/tuebingen-fast-10k",
+   "source": "https://lav-tuebingen.com/events/tuebingen-fast-10k",
+   "info": "Tübingen fast 10K am Sonntag, 07.03.2027 in Tübingen-Lustnau (Bismarckstraße) laut LAV Tübingen, zusammen mit den Deutschen Meisterschaften 10 km Straße: flache Strecke (ca. 10 Hm, 1 kleine und 3 große Runden), erster Start 10:00 Uhr. Online-Anmeldung bis 21.02.2027, Nachmeldung online bis eine Stunde vor dem Lauf (+5 €). Startunterlagen Samstag, 06.03.2027, 12–18 Uhr im Neuen Kunstmuseum Tübingen und am Lauftag ab 7:30 Uhr",
+   "checked": "2026-12-11",
+   "start_time": "10:00",
+   "fee": "25 € (DM-Lauf 34 €, U20/U18 29 €); Nachmeldung +5 €",
+   "reg_close": "2027-02-21",
+   "start_place": "Bismarckstraße, Tübingen-Lustnau",
+   "pickup": "Samstag, 06.03.2027, 12–18 Uhr, Neues Kunstmuseum Tübingen, Schaffhausenstraße 123; am Lauftag ab 7:30 Uhr"
+  },
+  {
+   "id": "radebeuler-backyard-ultra-2027",
+   "type": "trail",
+   "name": "Radebeuler Backyard Ultra",
+   "place": "Radebeul",
+   "bezirk": "Dresden",
+   "kreis": "LK Meißen",
+   "lat": 51.106,
+   "lon": 13.661,
+   "date": "2027-05-01",
+   "confirmed": true,
+   "distances": [
+    "Backyard"
+   ],
+   "url": "https://my.raceresult.com/438343/",
+   "source": "https://my.raceresult.com/438343/",
+   "info": "2. Radebeuler Backyard Ultra am Samstag, 01.05.2027 laut Anmeldeportal (RaceResult): Backyard-Format (Runde von rund 6,7 km jede volle Stunde, bis nur noch eine Person übrig ist); Online-Anmeldung vom 01.12.2026 bis 31.03.2027. Startort noch nicht genannt",
+   "checked": "2026-12-11",
+   "fee": "60 €",
+   "reg_open": "2026-12-01",
+   "reg_close": "2027-03-31"
   }
  ]
 }
