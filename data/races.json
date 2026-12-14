@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -10548,9 +10548,9 @@
    "place": "Riedering (Moosen)",
    "lat": 47.915,
    "lon": 12.225,
-   "date": "2027-10-23",
+   "date": "2027-10-16",
    "end": null,
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-10-24",
    "distances": [
     "HM"
@@ -10562,10 +10562,10 @@
    "reg_close": null,
    "fee": null,
    "start_time": null,
-   "checked": "2026-11-01",
+   "checked": "2026-12-12",
    "source": "https://www.runnersworld.de/laufkalender/simssee-halbmarathon-riedering/",
    "start_place": "Moosen, 83083 Riedering",
-   "info": "Veranstalter: PTSV Rosenheim (simsseelauf@ptsv-rosenheim.de). 2026 war die 18. Auflage mit ca. 700 Läufern, Mix aus Asphalt und Naturwegen (lt. haid.app). Nächster Termin laut Runner's World noch nicht bekannt; Datum geschätzt aus 24.10.2026",
+   "info": "Veranstalter: PTSV Rosenheim (simsseelauf@ptsv-rosenheim.de). 2026 war die 18. Auflage mit ca. 700 Läufern, Mix aus Asphalt und Naturwegen (lt. haid.app). Nächster Termin laut Runner's World noch nicht bekannt; Datum geschätzt aus 24.10.2026. 19. Simssee Halbmarathon am Samstag, 16.10.2027 laut Veranstalter (simsseelauf.de, Stand 11.12.2026)",
    "na": [],
    "bezirk": "Oberbayern",
    "kreis": "LK Rosenheim"
@@ -19271,16 +19271,16 @@
    "kreis": "LK Heidenheim",
    "lat": 48.678,
    "lon": 10.141,
-   "date": "2027-04-24",
-   "confirmed": false,
+   "date": "2027-04-17",
+   "confirmed": true,
    "prev_date": "2026-04-25",
    "distances": [
     "5",
     "10"
    ],
    "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-11-04",
-   "info": "Termin 2027 noch nicht veröffentlicht, laut hdsports Prognose aus dem Vorjahr (2026: 25.04.). Strecken laut hdsports.",
+   "checked": "2026-12-12",
+   "info": "Strecken laut hdsports. Nächster Frühlingslauf am 17.04.2027 auf dem Moldenberg laut TSG Heidenheim (Stand 07.12.2026)",
    "url": "https://tsg-leichtathletik-rasenkraftsport.heidenheim.com/"
   },
   {
@@ -26498,7 +26498,7 @@
    "id": "winterlaufserie-lg-dornburg-2027",
    "type": "road",
    "name": "Winterlaufserie LG Dornburg, 1. Lauf",
-   "place": "Dornburg-Frickhofen",
+   "place": "Dornburg-Wilsenroth",
    "bezirk": "Gießen",
    "kreis": "LK Limburg-Weilburg",
    "lat": 50.517,
@@ -26509,15 +26509,18 @@
     "5",
     "10"
    ],
-   "source": "https://www.runme.de/deutschland/winterlaufserie-lg-dornburg-frickhofen/",
-   "checked": "2026-11-08",
+   "source": "https://lg-dornburg.de/?page_id=449",
+   "checked": "2026-12-14",
    "url": "http://www.lg-dornburg.de",
-   "info": "Strecken laut RUNME. Termine der Serie: 30.01.2027, 20.02.2027, 06.03.2027. Startzeit der letzten Ausgabe laut RUNME (5 km um 14:15 Uhr). Termin laut HLV-Laufkalender (Stand 08.11.2026).",
-   "late_reg": "Nachmeldung bis etwa 1 Stunde vor dem Start gegen 2 € Gebühr",
-   "prev": {
-    "start_time": "14:15"
-   },
-   "start_place": "Sportzentrum Dornburg-Frickhofen, Sportplatzweg 1"
+   "late_reg": "Bis 1 Stunde vor dem Start, 3 € Nachmeldegebühr",
+   "start_place": "Kindergarten Dornburg-Wilsenroth, Rheinstraße (Anmeldung, Umkleiden, Duschen und Siegerehrung in der Mehrzweckhalle)",
+   "info": "36. Winterlaufserie der LG Dornburg, 1. Lauf am 30.01.2027 in Wilsenroth laut Ausschreibung des Veranstalters (Reihenfolge der Orte 2027 geändert: Wilsenroth, Langendernbach, Frickhofen). Startgeld 5 km 6 €, 10 km 8 €. Startzeiten 5 km 14:15 Uhr, 10 km (Hauptlauf) 15:15 Uhr. Anmeldung bis 2 Tage vor dem Lauf, Nachmeldung bis 1 Stunde vor dem Start (+3 €). Serienwertung über alle drei Läufe (gleiche Distanz). Getränke und Imbiss vor Ort",
+   "fee": "5 km 6 €, 10 km 8 €",
+   "start_time": "14:15",
+   "reg_open": "2026-12-12",
+   "reg_close": "2027-01-28",
+   "aid": "Getränke (Tee u. a.) und Imbiss",
+   "showers": "Umkleiden und Duschen in der Mehrzweckhalle Wilsenroth"
   },
   {
    "id": "halbmarathon-moerfelden-2027",
@@ -40589,16 +40592,22 @@
    "confirmed": true,
    "prev_date": "2026-01-11",
    "distances": [
+    "5",
     "10"
    ],
    "url": "https://www.svhellas09oranienbaum.de/",
-   "source": "https://my.raceresult.com/427506/",
-   "info": "Termin und Strecken laut HDsports (Termin 2027 noch nicht bestätigt, Prognose aus dem letzten Termin am 11.01.2026). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. 45. Oranienbaumer Silvesterlauf am 10.01.2027 laut SV Hellas 09 Oranienbaum („startet am 10.01.2027“, Anmeldung seit 01.12.2026) und Anmeldeportal RaceResult",
-   "checked": "2026-12-11",
+   "source": "https://www.svhellas09oranienbaum.de/news/1376-ausschreibung-zum-45-silvesterlauf",
+   "info": "Termin und Strecken laut HDsports (Termin 2027 noch nicht bestätigt, Prognose aus dem letzten Termin am 11.01.2026). Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. 45. Oranienbaumer Silvesterlauf am 10.01.2027 laut SV Hellas 09 Oranienbaum („startet am 10.01.2027“, Anmeldung seit 01.12.2026) und Anmeldeportal RaceResult. Laut Ausschreibung (Bild auf der Vereinsseite): Sonntag, 10.01.2027, Startbüro 8:30–9:30 Uhr, 10-km-Pokallauf um 10:15 Uhr, 5 km um 10:20 Uhr, dazu 2,5 km, Nordic Walking und Staffel; Runde 2,5 km überwiegend auf Waldwegen um das „Alte Forsthaus“; Finisher-Medaille für alle; Wertung der Ranglistenserie LK Wittenberg; Meldeschluss 08.01.2027, Nachmeldung am Wettkampftag nicht möglich; Startunterlagen per E-Mail, beheiztes Festzelt im Start-/Zielbereich",
+   "checked": "2026-12-12",
    "prev": {
     "start_time": "10:15"
    },
-   "reg_open": "2026-12-01"
+   "reg_open": "2026-12-01",
+   "start_time": "10:15",
+   "fee": "5 km und 10 km 15 €",
+   "reg_close": "2027-01-08",
+   "start_place": "Sportplatzanlage „Am Waldhaus“, Am Waldhaus 3b, 06785 Oranienbaum-Wörlitz",
+   "late_reg": "Keine Nach- oder Ummeldung am Wettkampftag"
   },
   {
    "id": "heidelauf-halle-1-lauf-2027",
@@ -41266,6 +41275,32 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 10:30 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
    "start_time": "10:30"
+  },
+  {
+   "id": "lauf-in-die-tropen-2027",
+   "type": "road",
+   "name": "Lauf in die Tropen",
+   "place": "Krausnick",
+   "bezirk": "Lausitz-Spreewald",
+   "kreis": "LK Dahme-Spreewald",
+   "lat": 52.133,
+   "lon": 13.95,
+   "distances": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "url": "https://lauf-in-die-tropen.de",
+   "date": "2027-11-14",
+   "confirmed": true,
+   "source": "https://sctf-events.de/",
+   "info": "Lauf in die Tropen am 14.11.2027 laut Veranstaltungsübersicht des Veranstalters SC TF (Stand 11.12.2026). Startzeit und Strecken wie 2026 (10:30 Uhr, 5 bis 20 km), noch nicht neu veröffentlicht",
+   "prev": {
+    "start_time": "10:30"
+   },
+   "prev_date": "2026-11-22",
+   "checked": "2026-12-12"
   },
   {
    "id": "schwaerzeseelauf-2026",
@@ -45030,6 +45065,31 @@
    "start_time": "12:00"
   },
   {
+   "id": "saegerserie-3-lauf-2027",
+   "type": "trail",
+   "name": "Sägerserie (3. Lauf 2027)",
+   "place": "Berlin-Hermsdorf",
+   "bezirk": "Berlin",
+   "kreis": "Stadt Berlin",
+   "lat": 52.617,
+   "lon": 13.307,
+   "distances": [
+    "10,8",
+    "14,4",
+    "18"
+   ],
+   "url": "https://saegerserie-berlin.de/",
+   "date": "2027-10-30",
+   "confirmed": true,
+   "source": "https://sctf-events.de/",
+   "info": "3. Lauf der Sägerserie 2027 am 30.10.2027 laut Veranstalter SC TF (Stand 11.12.2026); Strecken und Startzeit wie 2026 (10,8 / 14,4 / 18 km, 12:00 Uhr), für 2027 noch nicht veröffentlicht",
+   "prev": {
+    "start_time": "12:00"
+   },
+   "prev_date": "2026-11-07",
+   "checked": "2026-12-12"
+  },
+  {
    "id": "crosslauf-des-rc-tegel-2026",
    "type": "trail",
    "name": "Crosslauf des RC Tegel",
@@ -45114,11 +45174,11 @@
    ],
    "url": "http://www.sctf-events.de/",
    "date": "2027-11-28",
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-11-29",
-   "source": "https://www.hdsports.org/laufen/herbstwaldlauf",
-   "info": "Herbstwaldlauf des SC Tegeler Forst (Gunni-Sachs-Gedenklauf). Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 29.11.). Strecken 2026: 11 km, 6 km sowie 3,8 und 1,9 km.",
-   "checked": "2026-11-12"
+   "source": "https://sctf-events.de/",
+   "info": "Herbstwaldlauf des SC Tegeler Forst (Gunni-Sachs-Gedenklauf). Strecken 2026: 11 km, 6 km sowie 3,8 und 1,9 km. Herbstwaldlauf am 28.11.2027 laut Veranstaltungsübersicht des Veranstalters SC TF (Stand 11.12.2026)",
+   "checked": "2026-12-12"
   },
   {
    "id": "berliner-nikolauslauf-2026",
@@ -45394,16 +45454,16 @@
    "kreis": "Stadt Berlin",
    "lat": 52.55,
    "lon": 13.383,
-   "date": "2027-03-21",
+   "date": "2027-04-11",
    "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "https://frohnaulauf.de/",
-   "source": "https://www.runme.de/deutschland/frohnaulauf/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 10:45 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
+   "source": "https://sctf-events.de/",
+   "info": "Strecken laut RUNME. Startzeit laut RUNME (5 km um 10:45 Uhr, frühester Lauf ab 5 km). Frohnaulauf am Sonntag, 11.04.2027 laut Veranstaltungsübersicht des Veranstalters SC TF (sctf-events.de, Stand 11.12.2026), Anmeldung offen; 2026 am 22.03.",
+   "checked": "2026-12-12",
    "start_time": "10:45",
    "pickup": "Startnummernausgabe am Veranstaltungstag ab 8:30 Uhr (Ausgabe 2026)",
    "late_reg": "Nachmeldung vor Ort bis 9:00 Uhr, außer das Teilnehmerlimit ist erreicht (Ausgabe 2026)",
@@ -46266,16 +46326,16 @@
    "kreis": "Stadt Berlin",
    "lat": 52.617,
    "lon": 13.307,
-   "date": "2027-10-09",
-   "confirmed": false,
+   "date": "2027-10-02",
+   "confirmed": true,
    "distances": [
     "7,2",
     "10,8"
    ],
    "url": "https://www.hdsports.org/laufen/saegerserie",
-   "source": "https://www.hdsports.org/laufen/saegerserie",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-11-05"
+   "source": "https://sctf-events.de/",
+   "checked": "2026-12-12",
+   "info": "Sägerserie 2027 im Tegeler Forst laut Veranstalter SC TF: Läufe am 02., 16. und 30.10.2027 (Stand 11.12.2026)"
   },
   {
    "id": "great-10k-berlin-2027",
@@ -70825,14 +70885,17 @@
    "date": "2027-02-14",
    "confirmed": true,
    "distances": [
+    "5",
     "10"
    ],
    "url": "https://running.life/de/termine/glashauslauf",
    "anmeldung_url": "https://my.raceresult.com/426652/info",
    "source": "https://running.life/de/termine/glashauslauf",
-   "info": "Termin und Strecken laut running.life/gotrail.run. Start 13:30 Uhr 5 km Jedermannlauf, 15:00 Uhr 10 km Hauptlauf; Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
-   "checked": "2026-11-08",
-   "fee": "5 km 10 €, 10 km 12 €"
+   "info": "Termin und Strecken laut running.life/gotrail.run. Start 13:30 Uhr 5 km Jedermannlauf, 15:00 Uhr 10 km Hauptlauf; Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026). Online-Anmeldung über RaceResult vom 01.10.2026 bis 10.02.2027 (Anmeldeportal, 14.12.2026)",
+   "checked": "2026-12-14",
+   "fee": "5 km 10 €, 10 km 12 €",
+   "reg_open": "2026-10-01",
+   "reg_close": "2027-02-10"
   },
   {
    "id": "winterlaufserie-tsv-wellen-2027",
@@ -79173,15 +79236,15 @@
    "kreis": "Region Hannover",
    "lat": 52.374,
    "lon": 9.737,
-   "date": "2027-10-10",
+   "date": "2027-10-09",
    "confirmed": true,
    "distances": [
     "HM"
    ],
    "url": "https://www.halbmarathon-hannover.de/",
-   "source": "https://www.runme.de/deutschland/h-21/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (21,0975 km um 17:00 Uhr). Online-Anmeldung ab 15.11.2026 geöffnet, Termin 10.10.2027 laut Veranstalterseite. Termin laut Veranstalterseite bestätigt (Stand 08.11.2026).",
-   "checked": "2026-11-08",
+   "source": "https://www.halbmarathon-hannover.de/",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (21,0975 km um 17:00 Uhr). Neuauflage des H/21 am Samstag, 09.10.2027 laut Veranstalter (Meldung vom 13.12.2026), Online-Anmeldung geöffnet",
+   "checked": "2026-12-14",
    "prev": {
     "start_time": "17:00"
    },
@@ -88722,7 +88785,7 @@
    "id": "winterlaufserie-lg-dornburg-2-lauf-2027",
    "type": "road",
    "name": "Winterlaufserie LG Dornburg, 2. Lauf",
-   "place": "Dornburg-Frickhofen",
+   "place": "Dornburg-Langendernbach",
    "bezirk": "Gießen",
    "kreis": "LK Limburg-Weilburg",
    "lat": 50.517,
@@ -88733,12 +88796,17 @@
     "5",
     "10"
    ],
-   "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-11-08",
+   "source": "https://lg-dornburg.de/?page_id=449",
+   "checked": "2026-12-14",
    "url": "http://www.lg-dornburg.de",
-   "info": "2. Lauf der Serie. Termin laut HLV-Laufkalender (Stand 08.11.2026).",
-   "late_reg": "Nachmeldung bis etwa 1 Stunde vor dem Start gegen 2 € Gebühr",
-   "start_place": "Mehrzweckhalle Dornburg-Langendernbach, Ostring"
+   "late_reg": "Bis 1 Stunde vor dem Start, 3 € Nachmeldegebühr",
+   "start_place": "Mehrzweckhalle Dornburg-Langendernbach, Ostring",
+   "info": "36. Winterlaufserie der LG Dornburg, 2. Lauf am 13.02.2027 in Langendernbach laut Ausschreibung des Veranstalters (Reihenfolge der Orte 2027 geändert: Wilsenroth, Langendernbach, Frickhofen). Startgeld 5 km 6 €, 10 km 8 €. Startzeiten 5 km 14:15 Uhr, 10 km (Hauptlauf) 15:15 Uhr. Anmeldung bis 2 Tage vor dem Lauf, Nachmeldung bis 1 Stunde vor dem Start (+3 €). Serienwertung über alle drei Läufe (gleiche Distanz). Getränke und Imbiss vor Ort",
+   "fee": "5 km 6 €, 10 km 8 €",
+   "start_time": "14:15",
+   "reg_open": "2026-12-12",
+   "reg_close": "2027-02-11",
+   "aid": "Getränke (Tee u. a.) und Imbiss"
   },
   {
    "id": "winterlaufserie-lg-dornburg-3-lauf-2027",
@@ -88755,12 +88823,17 @@
     "5",
     "10"
    ],
-   "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-11-08",
+   "source": "https://lg-dornburg.de/?page_id=449",
+   "checked": "2026-12-14",
    "url": "http://www.lg-dornburg.de",
-   "info": "3. Lauf der Serie. Termin laut HLV-Laufkalender (Stand 08.11.2026).",
-   "late_reg": "Nachmeldung bis etwa 1 Stunde vor dem Start gegen 2 € Gebühr",
-   "start_place": "Kindergarten Dornburg-Wilsenroth, Rheinstraße"
+   "late_reg": "Bis 1 Stunde vor dem Start, 3 € Nachmeldegebühr",
+   "start_place": "Sportzentrum Dornburg-Frickhofen, Sportplatzweg 1",
+   "info": "36. Winterlaufserie der LG Dornburg, 3. Lauf am 27.02.2027 in Frickhofen laut Ausschreibung des Veranstalters (Reihenfolge der Orte 2027 geändert: Wilsenroth, Langendernbach, Frickhofen). Startgeld 5 km 6 €, 10 km 8 €. Startzeiten 5 km 14:15 Uhr, 10 km (Hauptlauf) 15:15 Uhr. Anmeldung bis 2 Tage vor dem Lauf, Nachmeldung bis 1 Stunde vor dem Start (+3 €). Serienwertung über alle drei Läufe (gleiche Distanz). Getränke und Imbiss vor Ort",
+   "fee": "5 km 6 €, 10 km 8 €",
+   "start_time": "14:15",
+   "reg_open": "2026-12-12",
+   "reg_close": "2027-02-25",
+   "aid": "Getränke (Tee u. a.) und Imbiss"
   },
   {
    "id": "winterlaufserie-ahnatal-3-lauf-2027",
@@ -93808,29 +93881,6 @@
    "fee": "Einzellauf ab 28 €, Serie ab 79 €"
   },
   {
-   "id": "marathon-vohburg-2027",
-   "type": "road",
-   "name": "Marathon Vohburg",
-   "place": "Vohburg an der Donau",
-   "date": "2027-02-20",
-   "confirmed": false,
-   "distances": [
-    "22",
-    "M"
-   ],
-   "source": "https://www.runme.de/deutschland/marathon-vohburg/",
-   "checked": "2026-11-09",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut RUNME-Prognose aus dem Vorjahr.",
-   "url": "https://www.lg-marathon-vohburg.de/",
-   "prev": {
-    "start_time": "14:00"
-   },
-   "bezirk": "Oberbayern",
-   "kreis": "LK Pfaffenhofen a.d.Ilm",
-   "lat": 48.77,
-   "lon": 11.618
-  },
-  {
    "id": "paul-park-ultralauf-bad-muskau-cottbus-2027",
    "type": "trail",
    "name": "PaUL - Park-Ultralauf Bad Muskau - Cottbus",
@@ -97997,27 +98047,36 @@
    "type": "trail",
    "name": "Bibert-Trail",
    "place": "Großhabersdorf",
-   "date": "2027-07-25",
-   "confirmed": false,
+   "date": "2027-09-19",
+   "confirmed": true,
    "distances": [
     "10",
     "15"
    ],
-   "source": "https://www.runme.de/deutschland/bibert-trail/",
-   "checked": "2026-11-09",
-   "info": "Termin 2027 noch nicht veröffentlicht. Laut Veranstalterseite fand der Bibert-Trail 2026 im Juli statt (10 km am Samstag, 25.07., 15 km am Sonntag, 26.07.2026); Datum deshalb nach dem Vorjahr geschätzt (RUNME nannte den 19.09.2027). Nachmeldung bis 9:30 Uhr (+5 €).",
+   "source": "https://www.sv-grosshabersdorf.de/sportangebot/lauftreff/bibert-trail/",
+   "checked": "2026-12-14",
    "url": "https://www.sv-grosshabersdorf.de/sportangebot/lauftreff/bibert-trail/",
-   "prev": {
-    "start_time": "10:15",
-    "limit": "200 Läufer",
-    "start_place": "Vereinsgelände des SV Großhabersdorf"
-   },
    "bezirk": "Mittelfranken",
    "kreis": "LK Fürth",
    "lat": 49.4,
    "lon": 10.783,
-   "prev_date": "2026-07-26",
-   "showers": "Duschen, Umkleiden, Toiletten und Gepäckaufbewahrung"
+   "showers": "Duschen, Umkleiden, Toiletten und Gepäckaufbewahrung",
+   "info": "4. Bibert-Trail am Sonntag, 19.09.2027 laut SV Großhabersdorf: 15 km Trail (270 Hm) um 10:00 Uhr, 10 km Trail (160 Hm) um 10:15 Uhr, Siegerehrung 12:15 Uhr mit Tombola. Startgeld 10 km 15 €, 15 km 21 €. Online-Anmeldung über RaceResult vom 04.04. bis 17.09.2027, danach nur am Lauftag von 8:30 bis 9:30 Uhr mit 5 € Nachmeldegebühr. Insgesamt höchstens 200 Läufer",
+   "start_time": "10:00",
+   "fee": "10 km 15 €, 15 km 21 €",
+   "reg_open": "2027-04-04",
+   "reg_close": "2027-09-17",
+   "late_reg": "Am Lauftag von 8:30 bis 9:30 Uhr vor Ort, 5 € Nachmeldegebühr (solange das Limit nicht erreicht ist)",
+   "limit": "200 Läufer insgesamt",
+   "elevation": [
+    160,
+    270
+   ],
+   "start_place": "Vereinsgelände des SV Großhabersdorf, Fernabrünster Str. 10, 90613 Großhabersdorf",
+   "pickup": "Am Lauftag ab 8:30 Uhr auf dem Vereinsgelände des SV Großhabersdorf",
+   "parking": "Am SV Großhabersdorf, Fernabrünster Str. 10",
+   "aid": "Verpflegung an der Strecke und im Ziel",
+   "included": "Erinnerungspräsent, Startnummer mit Vorname, Zeitmessung (RaceResult), Verpflegung, Online-Urkunde, Teilnahme an der Tombola"
   },
   {
    "id": "fleckenberger-herbstlauf-2027",
@@ -105488,8 +105547,8 @@
    ],
    "url": "http://www.tvflein-leichtathletik.de",
    "source": "https://www.wlv-sport.de/",
-   "info": "59. Fleiner Cross-Serie 2027, 1. Lauf am 17.01.2027. TV Flein Leichtathletik, laut Laufkalender des Württembergischen Leichtathletik-Verbands (Stand 11.12.2026): Crosslauf am Haigern mit 6.450 m (ab U18, Erwachsene), 3.225 m und Schülerstrecken",
-   "checked": "2026-12-11",
+   "info": "59. Fleiner Cross-Serie 2027, 1. Lauf am 17.01.2027. TV Flein Leichtathletik, laut Laufkalender des Württembergischen Leichtathletik-Verbands (Stand 11.12.2026): Crosslauf am Haigern mit 6.450 m (ab U18, Erwachsene), 3.225 m und Schülerstrecken. Der TV Flein nennt die drei Termine 17.01., 28.02. und 21.03.2027 ebenfalls (Ausschreibung folgt, Stand 12.12.2026)",
+   "checked": "2026-12-12",
    "start_place": "Haigern, Flein"
   },
   {
