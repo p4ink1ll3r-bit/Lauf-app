@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -1413,15 +1413,16 @@
    ],
    "url": "https://mountainman.de/trailrunning-events/hills/nikolaustrail-pommelsbrunn/",
    "date": "2027-12-04",
-   "confirmed": true,
+   "confirmed": false,
    "source": "https://www.hdsports.org/laufen/mountainman-community-trail-pommelsbrunn",
-   "info": "Nächste Ausgabe am 04.12.2027 laut HDsports als fixiert gekennzeichnet (Stand 11.12.2026). Startgeld und Startzeit stammen von 2026",
+   "info": "Laut Veranstalter voraussichtlich am 4./5.12.2027, noch nicht fest (Stand 15.12.2026). Startgeld und Startzeit stammen von 2026; 2026 liefen XL und L am Samstag, M und S am Sonntag",
    "prev": {
     "start_time": "08:00",
     "fee": "XL 95 €, L 85 €, M 65 €, S 50 €, Wichtel-Trail 35 € (Ausgabe 2026)"
    },
    "prev_date": "2026-12-05",
-   "checked": "2026-12-11"
+   "checked": "2026-12-15",
+   "end": "2027-12-05"
   },
   {
    "id": "nikolaus-waldlauf-weissenbrunn-2026",
@@ -6606,11 +6607,11 @@
    "elevation": null,
    "note": null,
    "url": "https://metropolmarathon.de/",
-   "reg_open": null,
+   "reg_open": "2027-02-01",
    "reg_close": null,
    "fee": null,
    "start_time": null,
-   "checked": "2026-11-10",
+   "checked": "2026-12-15",
    "source": "https://metropolmarathon.de/faq/",
    "start_place": null,
    "aid": "Verpflegungsstellen an der Strecke und im Zielbereich",
@@ -6627,7 +6628,7 @@
    "cutoff": null,
    "included": "Startunterlagen, Streckensperrung, Verpflegung an Strecke und Ziel, Pacemaker (HM/M), Zeitnahme, Finisher-Medaille, Urkunde zum Download, medizinische Versorgung, Umkleiden und Duschen",
    "late_reg": null,
-   "info": "Rund 11.500 Teilnehmende, mehrere Wettbewerbe. Laut Veranstalter (Startseite und FAQ, Stand 10.11.2026) Sparkassen Metropolmarathon am 20.06.2027 „Von der Kaiserburg zum Kleeblatt“; Startunterlagenversand bis 25.04.2027 buchbar.",
+   "info": "Rund 11.500 Teilnehmende, mehrere Wettbewerbe. Laut Veranstalter (Startseite und FAQ, Stand 10.11.2026) Sparkassen Metropolmarathon am 20.06.2027 „Von der Kaiserburg zum Kleeblatt“; Startunterlagenversand bis 25.04.2027 buchbar. Alle Wettbewerbe verteilen sich laut Veranstalter auf den 19. und 20.06.2027, Anmeldung ab 01.02.2027 (Stand 15.12.2026)",
    "bezirk": "Mittelfranken",
    "kreis": "Stadt Fürth",
    "showers": "Umkleiden und Duschen"
@@ -18637,21 +18638,21 @@
    "lon": 8.738,
    "date": "2027-01-06",
    "confirmed": true,
-   "prev_date": "2026-01-06",
    "distances": [
     "3,4",
     "10"
    ],
-   "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-11-04",
-   "info": "Termin 2027 noch nicht veröffentlicht, laut hdsports Prognose aus dem Vorjahr (2026: 06.01.). Strecken laut hdsports. 53. Dreikönigslauf am 06.01.2027 laut Ausschreibung: 10 km Hauptlauf um 09:30 Uhr auf asphaltiertem Radweg (18 Hm), dazu Jedermannlauf. Anmeldung über RaceResult, Startnummern ab 1. Dezember im Marathon Shop Wiesloch",
+   "source": "https://www.tv-dielheim.eu/index.php?id=264",
+   "checked": "2026-12-15",
    "url": "https://www.tv-dielheim.eu/index.php?id=264",
    "start_time": "09:30",
    "start_place": "Sportpark Dielheim",
-   "late_reg": "Nachmeldung am Veranstaltungstag in der Kulturhalle",
-   "prev": {
-    "fee": "10 km Volkslauf 10 € (Nachmeldung 12 €), Jedermannlauf 3,4 km 6 € (Nachmeldung 7 €) (Ausgabe 2026)"
-   }
+   "late_reg": "Am Lauftag in der Kulturhalle: 10 km 12 €, 3,4 km 6 €",
+   "info": "53. Dreikönigslauf am 06.01.2027 laut TV Dielheim: 10 km Volkslauf um 9:30 Uhr auf flacher Asphaltstrecke, 3,4 km Jedermannlauf um 9:40 Uhr. Siegerehrung, Kaffee und Kuchen in der Kulturhalle",
+   "fee": "10 km 10 €, 3,4 km 5 €",
+   "reg_open": "2026-12-01",
+   "reg_close": "2027-01-05",
+   "pickup": "Foyer der Kulturhalle Dielheim"
   },
   {
    "id": "winterlaufserie-djk-goeppingen-2-lauf-2027",
@@ -26606,19 +26607,22 @@
     "M",
     "50"
    ],
-   "source": "https://www.runme.de/deutschland/lahntallauf-marburg/",
-   "checked": "2026-11-09",
+   "source": "https://ultra-marburg.de/",
+   "checked": "2026-12-15",
    "url": "https://ultra-marburg.de/",
-   "info": "Termin laut RUNME und Veranstalter. Strecken laut RUNME. Startzeit laut RUNME (30 km um 10:00 Uhr, frühester Lauf ab 5 km).",
-   "pickup": "Startnummernausgabe Samstag 06.03.2027 von 8:00 bis 9:30 Uhr im Georg-Gaßmann-Stadion, keine Nachmeldung vor Ort",
+   "pickup": "Freitag, 05.03.2027 von 17:00 bis 19:00 Uhr und Samstag, 06.03.2027 von 8:00 bis 9:30 Uhr im Georg-Gaßmann-Stadion, keine Nachmeldung vor Ort",
    "start_place": "Lahnwiesen (Höhe Südbahnhof), Marburg",
    "showers": "Duschen und Umkleiden im Georg-Gaßmann-Stadion",
-   "prev": {
-    "fee": "10 km 15 €, Halbmarathon 25 €, 30 km 30 €, Marathon 35 € (Angabe der Veranstalterseite, Jahr unsicher)"
-   },
    "start_time": "10:00",
    "parking": "Navi: Adolf-Reichwein-Schule, Weintrautstraße 33, Marburg (300 m ausgeschilderter Fußweg zum Unistadion)",
-   "late_reg": "keine Nachmeldung vor Ort"
+   "late_reg": "keine Nachmeldung vor Ort",
+   "info": "Termin laut Veranstalter (Ultra Sport Club Marburg). Start für alle Strecken um 10:00 Uhr, Zielschluss 16:00 Uhr. Der Halbmarathon ist ausgebucht (Stand 15.12.2026); über die Startplatzbörse können gebuchte Plätze weitergegeben werden",
+   "fee": "10 km 15 €, Halbmarathon 25 €, 30 km 30 €, Marathon 35 €, 50 km 40 €",
+   "reg_open": "2026-11-01",
+   "reg_close": "2027-02-28",
+   "limit": "10 km und Halbmarathon je 600, 30 km, Marathon und 50 km je 200 Anmeldungen",
+   "sold_out": "Halbmarathon ausgebucht (Stand 15.12.2026), andere Strecken noch offen",
+   "cutoff": "Zielschluss 16:00 Uhr"
   },
   {
    "id": "auf-die-platte-fertig-los-2027",
@@ -38563,14 +38567,17 @@
     "15"
    ],
    "url": "https://www.lg-rudelsburg.de",
-   "source": "https://www.runme.de/deutschland/flemminger-wintercross/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (15 km um 10:00 Uhr, frühester Lauf ab 5 km). Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden)",
-   "checked": "2026-11-08",
+   "source": "https://www.lg-rudelsburg.de/flemmingen-wintercross/",
+   "checked": "2026-12-15",
    "start_time": "10:00",
    "parking": "Parkplätze am Start- und Zielgelände",
    "showers": "Toiletten und Umkleidemöglichkeiten, keine Duschen",
-   "late_reg": "Nachmeldung vor Ort möglich (mit Nachmeldegebühr)",
-   "start_place": "Naumburger Stahl- und Metallhandel, Naumburg"
+   "late_reg": "Nach dem 15.01. online oder vor Ort mit 5 € Nachmeldegebühr",
+   "start_place": "Naumburger Stahl- und Metallhandel, Dorfstraße 3 (Flemmingen), 06618 Naumburg",
+   "info": "5. Flemminger Wintercross am 23.01.2027 laut LG Rudelsburg: 15 km (300 Hm) um 10:00 Uhr, 8 km um 10:20 Uhr, Walking und Wandern 8 km um 10:10 Uhr. Überwiegend befestigte Feld- und Waldwege",
+   "fee": "8 km 10 €, 15 km 15 €",
+   "reg_close": "2027-01-15",
+   "included": "Zeitmessung, Finisher-Medaille"
   },
   {
    "id": "sueppling-cross-2027",
@@ -38589,12 +38596,12 @@
     "HM"
    ],
    "url": "http://www.elbe-ohre-cup.de/",
-   "source": "https://www.elbe-ohre-cup.de",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (21,0975 km um 10:15 Uhr). 14. Süppling-Cross in Demker am 28.02.2027 laut Elbe-Ohre-Cup (Auftakt der Laufserie)",
-   "checked": "2026-11-30",
-   "prev": {
-    "start_time": "10:15"
-   }
+   "source": "https://www.elbe-ohre-cup.de/veranstaltungen/sueppling-cross/",
+   "checked": "2026-12-15",
+   "info": "14. Süppling-Cross in Demker am 28.02.2027 laut Elbe-Ohre-Cup (Auftakt der Laufserie): Halbmarathon 10:15 Uhr, 10 km 10:20 Uhr, 5,8 km 10:25 Uhr, Kinderläufe ab 10:00 Uhr",
+   "start_time": "10:15",
+   "reg_open": "2026-12-01",
+   "aid": "Verpflegung, Kaffee und Kuchen nach dem Lauf"
   },
   {
    "id": "altmarklauf-osterburg-2027",
@@ -38813,17 +38820,25 @@
    "kreis": "LK Wittenberg",
    "lat": 51.874,
    "lon": 12.606,
-   "date": "2027-03-27",
+   "date": "2027-04-03",
    "confirmed": true,
    "distances": [
+    "3",
     "6",
     "9"
    ],
    "url": "https://www.ksb-wittenberg.de/",
-   "source": "https://www.runme.de/deutschland/wittenberger-erdbeerlauf/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (6 km um 10:30 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "10:30"
+   "source": "https://www.ksb-wittenberg.de/aktuelles/5-wittenberger-erdbeerlauf-bereits-ausgebucht.html",
+   "checked": "2026-12-15",
+   "info": "5. Wittenberger Erdbeerlauf am Samstag, 03.04.2027 laut KreisSportBund Wittenberg: 3, 6 und 9 km durch die Gewächshäuser der Wittenberg Gemüse GmbH, dazu eine Mixed-Staffel. Alle 1.600 Startplätze sind vergeben (Meldung vom 10.12.2026); durch Abmeldungen können in der Online-Anmeldung wieder Plätze frei werden",
+   "prev": {
+    "start_time": "10:30"
+   },
+   "sold_out": true,
+   "fee": "Kein Startgeld",
+   "reg_open": "2026-11-25",
+   "limit": "1.600 Startplätze",
+   "included": "Finisher-Medaille, Gutschein für Erdbeeren, Online-Urkunde"
   },
   {
    "id": "magdeburger-osterlauf-2027",
@@ -38927,12 +38942,15 @@
     "11,1"
    ],
    "url": "http://www.ssv-eintracht-naumburg.de",
-   "source": "https://www.runme.de/deutschland/naumburger-waldlauf/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (11,1 km um 15:15 Uhr, frühester Lauf ab 5 km). Meldeschluss laut Verbandskalender 09.04.2027.",
-   "checked": "2026-11-08",
-   "start_time": "15:15",
-   "reg_close": "2027-04-09",
-   "start_place": "Bürgergarten (Waldschlosswiese), Naumburg"
+   "source": "http://www.ssv-eintracht-naumburg.de/eventreader-2633/34-naumburger-waldlauf.html",
+   "checked": "2026-12-15",
+   "start_time": "14:30",
+   "reg_close": "2027-04-07",
+   "start_place": "Bürgergarten (Waldschlosswiese), Naumburg",
+   "info": "34. Naumburger Waldlauf am Samstag, 17.04.2027 laut SSV Eintracht Naumburg: 4,5 km um 14:30 Uhr, 11,1 km um 15:15 Uhr, Kinder- und Jugendläufe ab 12:45 Uhr, zugleich Bezirksmeisterschaften im Crosslauf. Bitte eigenen Trinkbecher mitbringen",
+   "fee": "Erwachsene 9 €, Jugend U18/U20 6 €, Jugend U14/U16 und Kinder 4 €",
+   "late_reg": "Bis eine Stunde vor dem Start, Nachmeldegebühr 5 € (Kinder und Jugend 2 €)",
+   "showers": "Duschen in der nahen DJH-Jugendherberge, Am Tennisplatz 9"
   },
   {
    "id": "einetallauf-aschersleben-2027",
@@ -38952,11 +38970,8 @@
    ],
    "url": "http://www.einetallauf.de/",
    "source": "https://www.runme.de/deutschland/einetallauf-aschersleben/",
-   "info": "Termin 18.04.2027 laut Ausschreibung des Veranstalters. Strecken laut RUNME. Anmeldung online über race result ab 03.09.2026, bis 01.04.2027 mit personalisierter Startnummer.",
-   "checked": "2026-11-05",
-   "prev": {
-    "start_time": "09:30"
-   },
+   "info": "Termin 18.04.2027 laut Ausschreibung des Veranstalters. Strecken laut RUNME. Anmeldung online über race result ab 03.09.2026, bis 01.04.2027 mit personalisierter Startnummer. Startzeiten: 21 km 9:40 Uhr, 12,5 km 9:55 Uhr, 7 km 10:00 Uhr, 3,25 km 10:15 Uhr; Zielschluss 12:45 Uhr",
+   "checked": "2026-12-15",
    "fee": "21 km 17,50 €, 12,5 km 13,50 €, 7 km 9,50 €, 3,25 km 7 € bei Anmeldung bis 31.01.2027; danach bis 20.03.2027 19,50 / 15,50 / 11,50 / 8 €, bis 01.04.2027 21,50 / 17,50 / 13,50 / 9 €, am Starttag 25 / 21 / 17 / 11 €; Wanderstrecken 7 km 9,50 € und 12,5 km 13,50 € (Frühpreis)",
    "reg_open": "2026-09-03",
    "reg_close": "2027-04-15",
@@ -38964,7 +38979,9 @@
    "late_reg": "Nachmeldungen am Starttag möglich, solange die Gesamtteilnehmerzahl nicht erreicht ist",
    "pickup": "Ausgabe der Startunterlagen am Sonntag, 18.04.2027, von 8:00 bis 10:00 Uhr, streckenweise nach Namen",
    "parking": "Öffentlicher Parkplatz in der Oststraße (Nordseite Bahnhof, 400 m zum Start durch den Bahnhofstunnel)",
-   "showers": "Umkleide- und Duschmöglichkeiten in der Turnhalle im Bestehornpark (200 m vom Start)"
+   "showers": "Umkleide- und Duschmöglichkeiten in der Turnhalle im Bestehornpark (200 m vom Start)",
+   "start_time": "09:40",
+   "cutoff": "Zielschluss 12:45 Uhr"
   },
   {
    "id": "maigloeckchenlauf-2027",
@@ -39039,13 +39056,16 @@
     "HM"
    ],
    "url": "http://www.finnelauf.de",
-   "source": "https://www.runme.de/deutschland/finnelauf-billroda-tauhardt/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (6 km um 10:15 Uhr, frühester Lauf ab 5 km). Meldeschluss 2026 war der 20.04.2026. Ausgabe 2026: Meldeschluss 20.04.2026, kostenloser Bustransfer von den Parkplätzen zum Gelände Meldeschluss laut Verbandskalender 19.04.2027.",
-   "checked": "2026-11-08",
-   "start_time": "10:15",
-   "late_reg": "Nachmeldungen am Veranstaltungstag ab 8:30 Uhr vor Ort, 5 € Nachmeldegebühr, Bambinilauf ohne Gebühr (Ausgabe 2026)",
+   "source": "http://www.finnelauf.de/infos-zur-anmeldung",
+   "checked": "2026-12-15",
+   "start_time": "10:20",
+   "late_reg": "Am 24.04. ab 8:30 Uhr vor Ort, 5 € Nachmeldegebühr",
    "reg_close": "2027-04-19",
-   "start_place": "Sportgelände Tauhardt, Billroda"
+   "start_place": "Sportgelände Tauhardt, Billroda",
+   "info": "47. Finnelauf am 24.04.2027 laut Veranstalter: Halbmarathon 10:20 Uhr, 2 km 10:25 Uhr, 12,5 km 10:30 Uhr, 6 km Lauf und Nordic Walking (6 und 11,5 km) 11:00 Uhr, Wandern 10:15 Uhr (frei). Kostenloser Bus von den Parkplätzen",
+   "fee": "6 km 10 €, 12,5 km 15 €, Halbmarathon 20 €, Nordic Walking 10 €; Jugend U18/U20 6 €, Kinder U14/U16 3 €",
+   "pickup": "Am Lauftag ab 8:30 Uhr im großen Zelt auf dem Finnelaufgelände",
+   "included": "Startnummer mit Chip, Gepäckaufbewahrung, Bustransfer von den Parkplätzen, T-Shirt (solange der Vorrat reicht)"
   },
   {
    "id": "gommeraner-seenlauf-2027",
@@ -39064,11 +39084,14 @@
    ],
    "url": "http://www.eintracht-gommern.de/",
    "source": "https://www.runme.de/deutschland/gommeraner-seenlauf-gommern/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (9,8 km um 10:00 Uhr, frühester Lauf ab 5 km). Meldeschluss laut Verbandskalender 23.04.2027.",
-   "checked": "2026-11-08",
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (9,8 km um 10:00 Uhr, frühester Lauf ab 5 km). Meldeschluss laut Verbandskalender 23.04.2027. Termin 25.04.2027 auch laut Terminliste des SV Eintracht Gommern",
+   "checked": "2026-12-15",
    "start_time": "10:00",
    "reg_close": "2027-04-23",
-   "start_place": "Sportplatz am Volkshaus (Am Kulk), Gommern"
+   "start_place": "Sportplatz am Volkshaus (Am Kulk), Gommern",
+   "prev": {
+    "fee": "Erwachsene 13 €, Jugend 7 €, Kinder 4 € (Ausgabe 2026)"
+   }
   },
   {
    "id": "angeraner-krepe-cross-2027",
@@ -39218,14 +39241,23 @@
    "date": "2027-05-08",
    "confirmed": true,
    "distances": [
-    "10",
-    "24"
+    "55"
    ],
    "url": "http://www.huy-burgen-lauf.de",
-   "source": "https://www.runme.de/deutschland/huy-burgen-lauf-schlanstedt/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (20,5 km um 10:00 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "10:00"
+   "source": "http://www.huy-burgen-lauf.de/huy-burgen-lauf/ausschreibung/lauf/",
+   "checked": "2026-12-15",
+   "start_time": "10:00",
+   "info": "24. Huy-Burgen-Lauf am 08. und 09.05.2027 laut Veranstalter: Etappenlauf über 2 Tage, nur komplett buchbar. Samstag 24 km ab Burg Schlanstedt (10:00 Uhr) und 10 km ab Huysburg (14:30 Uhr), Sonntag 21 km ab Ströbeck (10:00 Uhr). Ohne Zeitmessung und Platzierung",
+   "end": "2027-05-09",
+   "fee": "40 € für beide Tage",
+   "reg_open": "2026-11-15",
+   "reg_close": "2027-03-31",
+   "limit": "230 Läuferinnen und Läufer",
+   "late_reg": "Keine Nachmeldung möglich",
+   "pickup": "Freitag, 07.05.2027 von 17:00 bis 19:00 Uhr und Samstag ab 8:00 Uhr im Burgstall Schlanstedt",
+   "start_place": "Burg Schlanstedt",
+   "aid": "Verpflegungspunkte an der Strecke, Mittagessen an beiden Tagen",
+   "included": "2 Mittagessen, Streckenverpflegung, Gepäck- und Personentransport, Urkunde, Medaille"
   },
   {
    "id": "elbe-bruecken-lauf-2027",
@@ -49065,14 +49097,14 @@
     "10"
    ],
    "url": "http://www.tus-waldboeckelheim.de",
-   "source": "https://tus-waldboeckelheim.de/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 12:46 Uhr). Laut Veranstalter 48. Waldböckelheimer Silvesterlauf am Donnerstag 31.12.2026 ab 12:30 Uhr am Sportplatz, Strecken von Bambini bis 10 km, Meldeschluss 27.12. (Stand 11.12.2026)",
-   "checked": "2026-12-11",
-   "prev": {
-    "start_time": "12:46"
-   },
+   "source": "https://tus-waldboeckelheim.de/dokumente/Ausschreibung-Silvesterlauf.pdf",
+   "checked": "2026-12-15",
    "reg_close": "2026-12-27",
-   "start_place": "Sportplatz Waldböckelheim"
+   "start_place": "Sportplatz Waldböckelheim",
+   "info": "48. Waldböckelheimer Silvesterlauf laut Ausschreibung: 10 km Traillauf (ab Jahrgang 2007) um 13:40 Uhr, 5 km um 13:50 Uhr, 5 km Nordic Walking um 12:55 Uhr, Kinderläufe ab 12:30 Uhr. Keine Siegerehrung, dafür ein kleines Geschenk bei den Startunterlagen",
+   "start_time": "13:40",
+   "fee": "Erwachsene 8 €, Jugend und Kinder (bis Jahrgang 2008) 4 €",
+   "late_reg": "Nachmeldung möglich, 2 € Nachmeldegebühr"
   },
   {
    "id": "eifellauf-oberweis-baustert-2027",
@@ -49226,14 +49258,15 @@
    ],
    "url": "https://winterlauf.tv-rheinzabern.de/",
    "source": "https://running.life/de/termine/winterlaufserie-rheinzabern/2027-01-10",
-   "info": "Termin und Strecken laut running.life/gotrail.run. Laufserie des TV Rheinzabern mit drei Läufen über 10 km (13.12.2026), 15 km (10.01.2027) und 20 km (07.02.2027). Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Termin 10.01.2027 (15 km, Start 10:50 Uhr) laut Veranstalterseite. Für den 15-km- und 20-km-Lauf sind laut Veranstalter noch Plätze frei (Stand 10.11.2026).",
-   "checked": "2026-11-10",
+   "info": "Termin und Strecken laut running.life/gotrail.run. Laufserie des TV Rheinzabern mit drei Läufen über 10 km (13.12.2026), 15 km (10.01.2027) und 20 km (07.02.2027). Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Termin 10.01.2027 (15 km, Start 10:50 Uhr) laut Veranstalterseite. Der 15-km-Lauf ist ausgebucht, laut Veranstalter werden am 21.12.2026 um 17:00 Uhr noch einmal 100 Startplätze freigeschaltet. Für den 5-km-Lauf am selben Tag sind noch Plätze frei (Stand 15.12.2026). Rahmenprogramm: 5 km 7 € (9 € ab 05.01.2027), Kinderläufe 300 m 2 € und 1000 m 4 €. Serienläufer erhalten nur eine Startnummer",
+   "checked": "2026-12-15",
    "start_time": "10:50",
    "limit": "Max. 1.500 Teilnehmer je Lauf",
    "late_reg": "Keine Nachmeldung vor Ort am Tag des Laufes",
    "start_place": "Schulcampus IGS Rheinzabern (Start und Ziel)",
-   "fee": "12 € je Lauf (Jahrgang 2014 und älter); Serienläufer erhalten nur eine Startnummer. Rahmenprogramm: 5 km 7 € (9 € ab 05.01.2027), 300 m 2 €, 1000 m 4 €",
-   "pickup": "Ab 8:30 Uhr in der IGS-Sporthalle"
+   "fee": "12 € je Lauf (Jahrgang 2014 und älter)",
+   "pickup": "Ab 8:30 Uhr in der IGS-Sporthalle",
+   "sold_out": true
   },
   {
    "id": "crosslaufserie-kreis-bernkastel-wittlich-lauf-bengel-2027",
@@ -49451,13 +49484,13 @@
    ],
    "url": "https://winterlauf.tv-rheinzabern.de/",
    "source": "https://running.life/de/termine/winterlaufserie-rheinzabern/2027-02-07",
-   "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Termin und Strecken laut running.life/gotrail.run. Laufserie des TV Rheinzabern mit drei Läufen über 10 km (13.12.2026), 15 km (10.01.2027) und 20 km (07.02.2027). Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Für den 15-km- und 20-km-Lauf sind laut Veranstalter noch Plätze frei (Stand 10.11.2026).",
-   "checked": "2026-11-10",
+   "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Termin und Strecken laut running.life/gotrail.run. Laufserie des TV Rheinzabern mit drei Läufen über 10 km (13.12.2026), 15 km (10.01.2027) und 20 km (07.02.2027). Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Für den 20-km-Lauf sind laut Veranstalter noch Plätze frei (Stand 15.12.2026). Rahmenprogramm: 5 km 7 € (9 € ab 05.01.2027), Kinderläufe 300 m 2 € und 1000 m 4 €. Serienläufer erhalten nur eine Startnummer",
+   "checked": "2026-12-15",
    "start_time": "10:50",
    "limit": "Max. 1.500 Teilnehmer je Lauf",
    "late_reg": "Keine Nachmeldung vor Ort am Tag des Laufes",
    "start_place": "Schulcampus IGS Rheinzabern (Start und Ziel)",
-   "fee": "12 € je Lauf (Jahrgang 2014 und älter); Serienläufer erhalten nur eine Startnummer. Rahmenprogramm: 5 km 7 € (9 € ab 05.01.2027), 300 m 2 €, 1000 m 4 €",
+   "fee": "12 € je Lauf (Jahrgang 2014 und älter)",
    "reg_close": "2027-02-06",
    "pickup": "Ab 8:30 Uhr in der IGS-Sporthalle"
   },
@@ -57871,15 +57904,15 @@
    "lat": 52.0302285,
    "lon": 8.5324708,
    "date": "2027-03-06",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "46"
    ],
    "url": "https://running.life/de/termine/im-schatten-der-hunenburg-ultramarathon",
    "anmeldung_url": "https://my.raceresult.com/427847/",
    "source": "https://running.life/de/termine/im-schatten-der-hunenburg-ultramarathon",
-   "info": "Termin und Strecken laut running.life/gotrail.run. Startgeld laut Anmeldeportal RaceResult am 05.11.2026",
-   "checked": "2026-11-07",
+   "info": "Termin und Strecken laut running.life/gotrail.run. Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Termin 06.03.2027 laut Anmeldeportal RaceResult (Stand 15.12.2026)",
+   "checked": "2026-12-15",
    "start_time": "08:00",
    "fee": "10 €",
    "reg_close": "2027-03-05"
@@ -77789,14 +77822,15 @@
    "lat": 53.5502,
    "lon": 10.0013,
    "date": "2027-09-11",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "25"
    ],
-   "url": "https://www.hdsports.org/laufen/pace-race-hamburg",
-   "source": "https://www.hdsports.org/laufen/pace-race-hamburg",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-11-05"
+   "url": "https://pace-race.com/",
+   "source": "https://pace-race.com/hamburg-2027",
+   "checked": "2026-12-15",
+   "info": "Knock-out-Format: 1-km-Runden mit 60 Sekunden Pause, das Zeitlimit sinkt mit jeder Runde. Samstag, 11.09.2027 auf dem Heiligengeistfeld laut Veranstalter, Anmeldung geöffnet, Frühpreis bis 31.12.2026",
+   "start_place": "Heiligengeistfeld, Hamburg"
   },
   {
    "id": "wunstorfer-citylauf-2027",
@@ -85725,9 +85759,9 @@
     "25"
    ],
    "url": "https://pace-race.com/",
-   "source": "https://www.berlin.de/special/sport-und-fitness/laufkalender/?atpg=3",
-   "info": "Knock-out-Format auf dem Tempelhofer Feld: Jede Runde ist 1 km lang, das Zeitlimit wird mit jeder Runde kürzer, dazwischen 60 Sekunden Pause. Termin laut Berlin.de-Laufkalender, die Veranstalterseite nennt ihn noch nicht. Termin laut Berliner Laufkalender von HDsports als „fixiert“ markiert (Stand 08.11.2026).",
-   "checked": "2026-11-08"
+   "source": "https://pace-race.com/berlin",
+   "checked": "2026-12-15",
+   "info": "Knock-out-Format: 1-km-Runden mit 60 Sekunden Pause, das Zeitlimit sinkt mit jeder Runde. Samstag, 05.06.2027 am Flughafen Tempelhof laut Veranstalter, Anmeldung geöffnet, Frühpreis bis 31.12.2026"
   },
   {
    "id": "ultra-lauf-cottbus-2027",
@@ -90295,19 +90329,19 @@
    "lat": 52.639,
    "lon": 11.926,
    "date": "2027-06-19",
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-06-20",
    "distances": [
     "6,8",
     "10"
    ],
    "url": "https://www.elbe-ohre-cup.de/veranstaltungen/21-wald-und-wiesenlauf-hassel/",
-   "source": "https://www.elbe-ohre-cup.de/veranstaltungen/21-wald-und-wiesenlauf-hassel/",
-   "checked": "2026-11-08",
+   "source": "https://www.altmark-triathlon.com/wald-und-wiesenlauf/",
+   "checked": "2026-12-15",
    "prev": {
     "start_time": "10:15"
    },
-   "info": "Lauf des Hasselaner Triathlonclubs auf Wald- und Wiesenwegen zwischen Chausseehaus Hassel und Waldbad Wischer, Wertungslauf im Elbe-Ohre-Cup. Ausgabe 2026 am Samstag 20.06.2026: 10 km um 10:15 Uhr, 6,8 km um 10:25 Uhr, 3,4 km für Kinder und Jugendliche. Termin 2027 noch nicht veröffentlicht, geschätzt nach dem Vorjahr (gleicher Wochentag)."
+   "info": "Lauf des Hasselaner Triathlonclubs auf Wald- und Wiesenwegen zwischen Chausseehaus Hassel und Waldbad Wischer, Wertungslauf im Elbe-Ohre-Cup. Ausgabe 2026 am Samstag 20.06.2026: 10 km um 10:15 Uhr, 6,8 km um 10:25 Uhr, 3,4 km für Kinder und Jugendliche. 22. Hasseler Wald- und Wiesenlauf am 19.06.2027 laut Hasselaner Triathlon Club"
   },
   {
    "id": "uchtspringer-heidelauf-2027",
@@ -90725,10 +90759,12 @@
    ],
    "reg_close": "2027-05-03",
    "start_place": "Intersport Liebig, Dr.-Wilhelm-Külz-Straße 8, 06526 Sangerhausen",
-   "url": "https://steigerschleife.de/",
-   "source": "https://www.laufen.de/laufkalender/details/1-sangerh%C3%A4user-citylauf",
-   "info": "1. Sangerhäuser Citylauf des ASV 1902 Sangerhausen am Freitag 07.05.2027 mit 12 km, 6 km, 3 km, Kinderläufen und Jedermann-Staffel. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026). Laut Verbandskalender Beginn 18 Uhr, Meldeschluss 03.05.2027.",
-   "checked": "2026-11-08"
+   "url": "https://www.asv-sangerhausen.de/sangerhaeuser-citylauf/",
+   "source": "https://www.asv-sangerhausen.de/sangerhaeuser-citylauf/",
+   "checked": "2026-12-15",
+   "info": "1. Sangerhäuser Citylauf am Freitag, 07.05.2027 laut ASV 1902 Sangerhausen: 12 km (8 Runden), 6 km und 3 km durch die Innenstadt, dazu Kinderläufe und Staffel. Beginn 18:00 Uhr, der Zeitplan der einzelnen Läufe ist noch nicht genannt. Anmeldung geöffnet",
+   "fee": "12 km 10 €, 6 km 7 €, 3 km 5 €, Kinderläufe 3–4 €, Staffel 15 €",
+   "late_reg": "Am Wettkampftag vor Ort möglich"
   },
   {
    "id": "herbstcross-ssv-mg-ahlsdorf-2027",
@@ -96309,26 +96345,30 @@
    "type": "road",
    "name": "Nibelungenrun Großmehring",
    "place": "Großmehring",
-   "date": "2027-06-20",
-   "confirmed": false,
+   "date": "2027-06-18",
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
-   "source": "https://www.runme.de/deutschland/nibelungenlauf-grossmehring/",
-   "checked": "2026-11-09",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut RUNME-Prognose aus dem Vorjahr. Angaben der letzten Ausgabe laut Veranstalter bzw. Anmeldeportal.",
+   "source": "https://nibelungenrun.de/infos/ausschreibung",
+   "checked": "2026-12-15",
    "url": "https://nibelungenrun.de",
-   "prev": {
-    "start_time": "10:30",
-    "fee": "5 km und 10 km 15 €, Kinderläufe 8 € (Nachmeldung vor Ort 18 €)",
-    "pickup": "am Vortag 11:00–12:30 Uhr und am Lauftag"
-   },
    "bezirk": "Oberbayern",
    "kreis": "LK Eichstätt",
    "lat": 48.767,
    "lon": 11.533,
-   "parking": "Parkplatz Nibelungenhalle, Am Dammweg 1, 85098 Großmehring"
+   "parking": "Nibelungenhalle, Am Dammweg 1, 85098 Großmehring",
+   "info": "Nibelungenrun am Freitag, 18.06.2027 laut Veranstalter (TSV Großmehring), diesmal zusammen mit dem Bürgerfest. Fitnessrun 5 km und Hauptlauf 10 km (2 x 5 km) um 17:30 Uhr, Kinderläufe (300 m bis 1000 m) ab 16:30 Uhr. Start und Ziel an der Uferstraße",
+   "start_time": "17:30",
+   "fee": "5 km 15 €, 10 km 15 €, Kinderläufe 8 €",
+   "reg_open": "2027-03-01",
+   "reg_close": "2027-06-15",
+   "late_reg": "Vor Ort möglich, 18 €",
+   "pickup": "Am Lauftag ab 15:00 Uhr bis 15 Minuten vor dem Start am Sportplatz des TSV Großmehring",
+   "start_place": "Uferstraße, Höhe Sportplatz TSV Großmehring",
+   "aid": "Alle 2,5 km eine Verpflegungsstation",
+   "included": "Starterpaket, Finisher-Medaille, Verpflegung, Online-Urkunde"
   },
   {
    "id": "osternburger-mittsommernachts-berglauf-2027",
@@ -102466,8 +102506,8 @@
    ],
    "url": "https://www.motorsportarena.com/",
    "source": "https://statistik.d-u-v.org/eventdetail.php?event=137976",
-   "info": "Laufevent auf der Rennstrecke der Motorsport Arena Oschersleben laut DUV-Ultrakalender (Eintrag des Veranstalters): 24-Stunden-Backyard-Ultra auf der 6,7-km-Rennstrecke (Start Samstag, 20.03.2027, 14 Uhr, Ende spätestens nach 24 Stunden), dazu 10 km, Halbmarathon und Kinderläufe. Auf der Seite der Arena noch nicht ausgeschrieben.",
-   "checked": "2026-11-12",
+   "info": "Laufevent auf der Rennstrecke der Motorsport Arena Oschersleben laut DUV-Ultrakalender (Eintrag des Veranstalters): 24-Stunden-Backyard-Ultra auf der 6,7-km-Rennstrecke (Start Samstag, 20.03.2027, 14 Uhr, Ende spätestens nach 24 Stunden), dazu 10 km, Halbmarathon und Kinderläufe. Die Arena hat den Lauf inzwischen ausgeschrieben: 10 km, Halbmarathon und Kinderläufe am 20.03.2027, Backyard Ultra am 20./21.03., Firmenlauf am 19.03. (Stand 15.12.2026)",
+   "checked": "2026-12-15",
    "end": "2027-03-21",
    "start_time": "14:00",
    "fee": "Backyard Ultra 89 € (laut DUV-Ultrakalender)",
@@ -105724,6 +105764,88 @@
    "fee": "60 €",
    "reg_open": "2026-12-01",
    "reg_close": "2027-03-31"
+  },
+  {
+   "id": "pace-race-nrw-duisburg-2027",
+   "type": "road",
+   "name": "Pace Race NRW",
+   "place": "Duisburg (Landschaftspark Nord)",
+   "bezirk": "Düsseldorf",
+   "kreis": "Stadt Duisburg",
+   "lat": 51.468,
+   "lon": 6.771,
+   "date": "2027-05-08",
+   "confirmed": true,
+   "distances": [
+    "25"
+   ],
+   "url": "https://pace-race.com/",
+   "source": "https://pace-race.com/nrw-2027",
+   "info": "Knock-out-Format: 1-km-Runden mit 60 Sekunden Pause, das Zeitlimit sinkt mit jeder Runde. Samstag, 08.05.2027 im Landschaftspark Duisburg-Nord laut Veranstalter, Anmeldung geöffnet, Frühpreis bis 31.12.2026",
+   "checked": "2026-12-15",
+   "start_place": "Landschaftspark Duisburg-Nord"
+  },
+  {
+   "id": "pace-race-nuernberg-2027",
+   "type": "road",
+   "name": "Pace Race Nürnberg",
+   "place": "Nürnberg (Norisring)",
+   "bezirk": "Mittelfranken",
+   "kreis": "Stadt Nürnberg",
+   "lat": 49.417,
+   "lon": 11.125,
+   "date": "2027-10-02",
+   "confirmed": true,
+   "distances": [
+    "25"
+   ],
+   "url": "https://pace-race.com/",
+   "source": "https://pace-race.com/nuernberg-2027",
+   "info": "Knock-out-Format: 1-km-Runden mit 60 Sekunden Pause, das Zeitlimit sinkt mit jeder Runde. Samstag, 02.10.2027 auf dem Norisring laut Veranstalter, Anmeldung geöffnet, Frühpreis bis 31.12.2026",
+   "checked": "2026-12-15",
+   "start_place": "Norisring, Nürnberg"
+  },
+  {
+   "id": "crosslauf-am-butterdamm-zerbst-1-2027",
+   "type": "trail",
+   "name": "Crosslauf am Butterdamm, 1. Termin",
+   "place": "Zerbst",
+   "bezirk": "Dessau",
+   "kreis": "LK Anhalt-Bitterfeld",
+   "lat": 51.966,
+   "lon": 12.085,
+   "date": "2027-04-16",
+   "confirmed": true,
+   "distances": [
+    "3",
+    "4",
+    "6"
+   ],
+   "url": "https://tsv-rot-weiss-zerbst.de/leichtathletik-wettkaempfe-2027",
+   "source": "https://tsv-rot-weiss-zerbst.de/leichtathletik-wettkaempfe-2027",
+   "info": "Crosslauf des TSV Rot-Weiß Zerbst über 1, 3, 4 und 6 km, 2027 an zwei Freitagen (16.04. und 30.04.) laut Terminliste des Vereins. Startzeit und Startgeld noch nicht veröffentlicht",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "crosslauf-am-butterdamm-zerbst-2-2027",
+   "type": "trail",
+   "name": "Crosslauf am Butterdamm, 2. Termin",
+   "place": "Zerbst",
+   "bezirk": "Dessau",
+   "kreis": "LK Anhalt-Bitterfeld",
+   "lat": 51.966,
+   "lon": 12.085,
+   "date": "2027-04-30",
+   "confirmed": true,
+   "distances": [
+    "3",
+    "4",
+    "6"
+   ],
+   "url": "https://tsv-rot-weiss-zerbst.de/leichtathletik-wettkaempfe-2027",
+   "source": "https://tsv-rot-weiss-zerbst.de/leichtathletik-wettkaempfe-2027",
+   "info": "Crosslauf des TSV Rot-Weiß Zerbst über 1, 3, 4 und 6 km, 2027 an zwei Freitagen (16.04. und 30.04.) laut Terminliste des Vereins. Startzeit und Startgeld noch nicht veröffentlicht",
+   "checked": "2026-12-15"
   }
  ]
 }
