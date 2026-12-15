@@ -76263,28 +76263,6 @@
    }
   },
   {
-   "id": "nacht-der-zehner-2027",
-   "type": "road",
-   "name": "Nacht der Zehner",
-   "place": "Hamburg",
-   "bezirk": "Hamburg",
-   "kreis": "Stadt Hamburg",
-   "lat": 53.5502,
-   "lon": 10.0013,
-   "date": "2027-08-07",
-   "confirmed": true,
-   "distances": [
-    "10"
-   ],
-   "url": "http://www.nachtderzehner.de/",
-   "source": "https://www.nachtderzehner.de/ausschreibung/",
-   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 15:00 Uhr). Nacht der Zehner am Sonnabend, 07.08.2027 im Hammer Park Stadion Hamburg laut Ausschreibung (Hamburg Running e.V.): 10.000 m auf der Bahn in Leistungsläufen, möglicher Zeitplan ab 14:30 Uhr (sub 60′) bis in den Abend; Anmeldeschluss online 31.07.2027, 23:59 Uhr, danach Nachmeldung",
-   "checked": "2026-12-11",
-   "start_time": "14:30",
-   "fee": "18 € (bis 31.07.2027), 25 € (Nachmeldung ab 01.08.2027)",
-   "start_place": "Hammer Park Stadion, Bei der Vogelstange, 20535 Hamburg"
-  },
-  {
    "id": "dorflauf-negenbargen-jackstede-2027",
    "type": "road",
    "name": "Dorflauf - Negenbargen / Jackstede",
@@ -95836,30 +95814,6 @@
    "pickup": "Di 25.05.2027 12:00–19:00 Uhr bei Absolute Run Laufladen Bonn (Bonngasse 13a), am Lauftag ab 18:00 Uhr im Orga-Zelt",
    "start_place": "Freizeitpark Rheinaue, Rosengarten, Ludwig-Erhard-Allee 20, 53175 Bonn",
    "parking": "Anreise mit öffentlichen Verkehrsmitteln empfohlen"
-  },
-  {
-   "id": "horizontale-rund-um-jena-2027",
-   "type": "road",
-   "name": "Horizontale - Rund um Jena",
-   "place": "Jena",
-   "date": "2027-05-28",
-   "confirmed": false,
-   "distances": [
-    "35",
-    "100"
-   ],
-   "source": "https://www.hdsports.org/laufen/horizontale-rund-um-jena",
-   "checked": "2026-11-09",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 29.05.). Veranstalter laut hdsports: bestätigt) Start 18:00 Uhr Termin 2027 28.05.2027 (Termin NICHT fixiert. Prognose aufgrund des letzten Termins.) Ort Land Deutschland Bundesland Thüringen Ort Jena PLZ 07745 Straße Seidelstraße 20a St.",
-   "prev_date": "2026-05-29",
-   "url": "https://www.horizontale-jena.de/",
-   "prev": {
-    "start_time": "18:00"
-   },
-   "bezirk": "Ostthüringen",
-   "kreis": "Stadt Jena",
-   "lat": 50.893,
-   "lon": 11.585
   },
   {
    "id": "sanktpauli100-2027",
