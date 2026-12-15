@@ -1,13 +1,14 @@
 # Anmeldestatus der kommenden Läufe
 
-Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 80 Veranstalterseiten nach einem Anmeldelink durchsucht · 0 Eintrag/Einträge in races.json geändert
+Stand: 15.12.2026 22:30 · 3932 kommende Läufe · 39 Anmeldeseiten gelesen · 80 Veranstalterseiten nach einem Anmeldelink durchsucht · 0 Eintrag/Einträge in races.json geändert
 
 ## Heute geändert
 
-- Keine Änderung.
+- **41. MRRC Silvesterlauf München** (2026-12-31): Status unklar (vorher: voll)
 
 ## Bitte von Hand prüfen
 
+- **41. MRRC Silvesterlauf München** (2026-12-31): Seite nennt Limit/ausgebucht, aber nicht eindeutig je Strecke – bitte von Hand prüfen
 - **Spiridon Mainova Silvesterlauf Frankfurt** (2026-12-31): Seite nennt Limit/ausgebucht, aber nicht eindeutig je Strecke – bitte von Hand prüfen
 - **Halbmarathon Sigmaringen (Schwäbische Zeitung)** (2027-06-13): Anmeldeseite gehört zu einem anderen Datum (2026-06-07)
 - **Ravensburger Stadtlauf** (2027-06-26): Anmeldeseite gehört zu einem anderen Datum (2026-06-27)
@@ -39,7 +40,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Apoldaer Silvesterlauf** (2026-12-31): Meldeschluss (Seite nennt das Wort) – http://www.apoldaer-lv.de
 - **Bitburger-0,0%-Silvesterlauf Trier** (2026-12-31): Startzeit (Seite nennt Uhrzeiten) – https://silvesterlauf.de/
 - **münz silvesterlauf** (2026-12-31): Startgeld (Seite nennt Beträge) – https://muenz-sport.de/
-- **Silvesterlauf TuS Waldböckelheim** (2026-12-31): Startzeit (Seite nennt Uhrzeiten) – http://www.tus-waldboeckelheim.de
 - **neu.sw Silvesterlauf** (2026-12-31): Startzeit (Seite nennt Uhrzeiten) – https://www.sc-neubrandenburg.de/17-neu-sw-silvesterlauf-anmeldung-eroeffnet/
 - **Silvesterlauf Flörsheim-Weilbach** (2026-12-31): Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender
 - **Silvesterlauf der LAV Hamburg-Nord** (2026-12-31): Startzeit (Seite nennt Uhrzeiten) – https://www.laufen.de/laufkalender/details/41-silvesterlauf-der-lav-hamburg-nord
@@ -49,7 +49,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Dortmunder Neujahrslauf (Phoenix-Neujahrslauf)** (2027-01-03): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/phoenix-neujahrslauf
 - **Degerlocher 3-Königslauf** (2027-01-06): Startzeit (Seite nennt Uhrzeiten) – https://www.lac-degerloch.de/index.php/veranstaltungen/volkslauf-3-koenigslauf
 - **Dreikönigslauf Sperrfechter Freizeitpark** (2027-01-06): Startzeit (Seite nennt Uhrzeiten) – https://www.sperrfechter-freizeit.de/
-- **Dreikönigslauf Dielheim** (2027-01-06): Startgeld (Seite nennt Beträge) – https://www.tv-dielheim.eu/index.php?id=264
 - **Pankower GESOBAU Pfannkuchenlauf** (2027-01-09): Startzeit (Seite nennt Uhrzeiten) – http://www.ksv-90.de/
 - **Oelder Crosslauf** (2027-01-09): Startgeld (Seite nennt Beträge) – http://www.lv-oelde.de/
 - **Langfördener SgH-Lauf** (2027-01-09): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/sgh-lauf-langfoerden-rund-um-den-bomhof
@@ -126,7 +125,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Volkslauf um den Altwarmbüchener See** (2027-02-28): Startzeit (Seite nennt Uhrzeiten) – https://sc-altwarmbuechen.de/
 - **Winterlaufserie der Hildener AT, 3. Lauf** (2027-02-28): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/winterlaufserie-der-hildener-at
 - **Fleiner Cross-Serie, 2. Lauf** (2027-02-28): Startzeit (Seite nennt Uhrzeiten) – http://www.tvflein-leichtathletik.de
-- **Lahntallauf Marburg** (2027-03-06): Startgeld (Seite nennt Beträge) – https://ultra-marburg.de/
 - **Zwei-Hügel-Crosslauf Darmstadt-Wixhausen** (2027-03-06): Startzeit (Seite nennt Uhrzeiten) – https://leichtathletik-wixhausen.de/
 - **Hofwiesenparklauf - 1. Osterland Cross** (2027-03-06): Startzeit (Seite nennt Uhrzeiten) – https://www.1-sv-gera.de/
 - **Sömmerdaer Hoffnungsroute** (2027-03-06): Startzeit (Seite nennt Uhrzeiten) – https://run4kids-soem.de/
@@ -171,7 +169,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Lindenlauf Neuenstadt** (2027-03-20): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://tsv-neuenstadt.de/lindenlauf/
 - **Heineparklauf** (2027-03-20): Startgeld (Seite nennt Beträge) – https://www.laufclub-rudolstadt.de/
 - **Veilsdorfer Waldlauf** (2027-03-20): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://veilsdorf.de/
-- **Leipziger AOK PLUS Frühjahrslauf** (2027-03-20): Startgeld (Seite nennt Beträge) – http://www.bsv-aok.de/
 - **Treuener Stadtmeisterschaften im Straßenlauf** (2027-03-20): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – http://www.treuener-lv.de
 - **Eifellauf Bitburg** (2027-03-20): Startzeit (Seite nennt Uhrzeiten) – http://www.eifellauf.de/
 - **Obere-Kyll-Crosslauf Birgel** (2027-03-20): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/crosslauf-birgel
@@ -184,6 +181,7 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **6h von Kelheim** (2027-03-21): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://runandbike.info/6-h-lauf.html
 - **AOK-Strassenlauf Augsburg** (2027-03-21): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/strassenlauf-augsburg
 - **Stutenseer Stadtlauf** (2027-03-21): Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://www.tsg-blankenloch.de/Veranstaltungen/StutenseerStadtlauf/
+- **Grüttlauf Lörrach** (2027-03-21): Startzeit (Seite nennt Uhrzeiten) – https://gruettlauf.de
 - **Bärlauchlauf Reudern** (2027-03-21): Startzeit (Seite nennt Uhrzeiten) – http://www.tsv-beuren.de/TAeLESCUP/
 - **Blaufelder Volkslauf** (2027-03-21): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://blaufelder-volkslauf.de
 - **HerrenKrugParkLauf** (2027-03-21): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.runme.de/deutschland/herrenkrugparklauf-magdeburg/
@@ -259,7 +257,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Kurparklauf Bad König** (2027-04-17): Startzeit (Seite nennt Uhrzeiten) – https://leichtathletik-badkoenig.jimdofree.com/
 - **Heeresberglauf** (2027-04-17): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.geraer-laufcup.de/
 - **Gevelsberger Stadionlauf** (2027-04-17): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/gevelsberger-stadionlauf
-- **Emder Berglauf** (2027-04-17): Startzeit (Seite nennt Uhrzeiten) – http://www.emder-lg.de/
 - **Schiffdorfer Frühlings-Lauf** (2027-04-17): Startzeit (Seite nennt Uhrzeiten) – https://www.turnverein-schiffdorf.de/
 - **Turm zu Turm Lauf** (2027-04-17): Startzeit (Seite nennt Uhrzeiten) – http://www.tvg-la.de
 - **Burgbernheimer Berglauf** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – https://www.tsvburgbernheim.de/index.php/berglauf/start
@@ -271,7 +268,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Griesheimer Jacobi-Straßenlauf** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – https://www.tusgriesheim.de/
 - **Twistesee Lauf Bad Arolsen** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – https://www.twistesee-lauf.de/
 - **Werdauer Waldlauf** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – http://www.werdauer-waldlauf.de
-- **Einetallauf Aschersleben** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – http://www.einetallauf.de/
 - **Altstadtlauf Halberstadt** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – http://altstadtlauf-halberstadt.de/
 - **Trebbiner Cup Lauf** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/trebbiner-cup-lauf
 - **Garten-Reden-Haldenlauf-Event** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – http://www.garten-reden-haldenlauf-event.net
@@ -286,7 +282,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Freyunger Stadtlauf** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – https://www.tv-freyung.de/
 - **Baiersdorfer Krenlauf** (2027-04-18): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.lauftreff-baiersdorf.de/
 - **Seehoftrail** (2027-04-18): Startzeit (Seite nennt Uhrzeiten) – https://www.seehoftrail.de
-- **Salvus-Teekottenlauf** (2027-04-23): Startzeit (Seite nennt Uhrzeiten) – http://www.teekottenlauf.de/
 - **Ultimate Run Fürstenau** (2027-04-23): Startzeit (Seite nennt Uhrzeiten) – https://ultimate-run.de/
 - **Rottaler Volksmarathon** (2027-04-24): Startzeit (Seite nennt Uhrzeiten) – https://www.bad-griesbach.de/rottaler-volksmarathon
 - **Dreiburgenland-Marathon** (2027-04-24): Startgeld (Seite nennt Beträge) – https://www.hotel-schuerger.de
@@ -294,7 +289,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Kolmberglauf Oberstreu** (2027-04-24): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/kolmberglauf-oberstreu
 - **Neuhauser Strassenlauf** (2027-04-24): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/neuhauser-strassenlauf
 - **Fröbellauf** (2027-04-24): Startgeld (Seite nennt Beträge) – https://www.laufclub-rudolstadt.de/
-- **Arnstädter Citylauf** (2027-04-24): Startzeit (Seite nennt Uhrzeiten) – http://www.lsvlokarnstadt.de/
 - **Gleichberglauf** (2027-04-24): Startzeit (Seite nennt Uhrzeiten) – https://www.wrc-hildburghausen.de/
 - **Black&Yellow Spirit Run** (2027-04-24): Startzeit (Seite nennt Uhrzeiten) – https://berlinadler.de/
 - **DonnersbergTrail** (2027-04-24): Startzeit (Seite nennt Uhrzeiten) – http://test.lc-donnersberg.de/
@@ -335,7 +329,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Energie Südwest Cup, 48 Landauer Volkslauf** (2027-04-25): Startzeit (Seite nennt Uhrzeiten) – http://www.energie-suedwest.de/
 - **Hermannslauf** (2027-04-25): Startgeld (Seite nennt Beträge) – http://www.hermannslauf.de/
 - **Wolfsburg Run powered by VfL Wolfsburg e.V.** (2027-04-25): Startzeit (Seite nennt Uhrzeiten) – https://vfl-wob.de/
-- **Herzberger Juessee-Lauf** (2027-04-25): Startgeld (Seite nennt Beträge) – https://mtvherzberg.de/juessee-lauf/
 - **Volkslauf Hämelerwald** (2027-04-25): Startzeit (Seite nennt Uhrzeiten) – http://www.svadler1888.de/
 - **Volkslauf Rund um die Thülsfelder Talsperre** (2027-04-25): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://talsperrenvolkslauf.de/
 - **Ampermarathon** (2027-04-25): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.schwaigfeld.de/gemeinsam-aktiv-nachbarschaft/ampermarathon/
@@ -398,7 +391,7 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Uferlos-Lauf Freising** (2027-05-06): Startzeit (Seite nennt Uhrzeiten) – https://freising.run/uferlos-lauf/
 - **Friedenfelser Crosslauf / Waldlauf** (2027-05-07): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/friedenfelser-waldlauf
 - **Idsteiner Stadtlauf** (2027-05-07): Startzeit (Seite nennt Uhrzeiten) – http://www.tv1844idstein.de/
-- **Sangerhäuser Citylauf** (2027-05-07): Startzeit (Seite nennt Uhrzeiten) – https://steigerschleife.de/
+- **Sangerhäuser Citylauf** (2027-05-07): Startzeit (Seite nennt Uhrzeiten) – https://www.asv-sangerhausen.de/sangerhaeuser-citylauf/
 - **Lauf der Generationen Rottendorf** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/lauf-der-generationen-rottendorf
 - **Stoisser Alm Berglauf** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/stoisseralm
 - **Lichtenstein Trail** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – https://lichtenstein-trail.de
@@ -412,13 +405,13 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **StoneExperts TrailRun** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – http://tv-urbar.de/
 - **Maria Hilf-Lauf** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – https://www.mariahilf.de/
 - **Meerlauf** (2027-05-08): Startgeld (Seite nennt Beträge) – http://meerlauf.de
-- **North Sea Ultra** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – https://www.northseaultra.com/
 - **Bad Uracher Stadtlauf** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – https://www.laufen.de/laufkalender/details/29-bad-uracher-stadtlauf
 - **Bärlauchblütenlauf** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – http://www.fit-leipzig.de/laufen/bbl/bbl22e.html
 - **Gelderner Citylauf** (2027-05-08): Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://citylauf-geldern.de/
 - **Lauf um den Niedersonthofner See** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – http://seelauf-niedersonthofen.de/
 - **Raublinger Inndammlauf** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – http://www.leichtathletik-tusraubling.de/
 - **Dorflauf Eckersmühlen** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – https://tv-eckersmuehlen.de/
+- **Pace Race NRW** (2027-05-08): Startzeit (Seite nennt Uhrzeiten) – https://pace-race.com/
 - **Altstadtlauf Weinheim** (2027-05-09): Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://tsgla.de/index.php/altstadtlauf-startseite.html
 - **Gothaer Sparkassen-Schlossparklauf** (2027-05-09): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://schlossparklauf-gotha.de/
 - **Quedlinburger Waldlauf - Landescup 7** (2027-05-09): Startzeit (Seite nennt Uhrzeiten) – http://www.leichtathletik-quedlinburg.de
@@ -459,7 +452,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Osterseenlauf Iffeldorf** (2027-05-16): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/osterseenlauf
 - **Wäscherinnenlauf (Frauenlauf Karlsruhe)** (2027-05-16): Startzeit (Seite nennt Uhrzeiten) – https://waescherinnenlauf.de
 - **Elpersheimer Pfingstlauf um den EnergieZentrum-Cup** (2027-05-16): Startzeit (Seite nennt Uhrzeiten) – https://sv-elpersheim.de/pfingstlauf/
-- **Schwanheimer Pfingstlauf Frankfurt-Schwanheim** (2027-05-16): Startgeld (Seite nennt Beträge) – http://www.schwanheimer-pfingstlauf.de/
 - **Heidelauf Halle 2. Lauf** (2027-05-16): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/heidelaufserie-2-heidelauf
 - **Int. Volkslauf und Wandertag** (2027-05-16): Startgeld (Seite nennt Beträge) – http://www.otsv.de/
 - **Pfingstlauf** (2027-05-16): Startzeit (Seite nennt Uhrzeiten) – https://www.sv-kollerbeck.de/
@@ -501,19 +493,17 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Sonnefelder Wald-Cross-Lauf** (2027-05-27): Startzeit (Seite nennt Uhrzeiten) – https://tsv-sonnefeld-laufteam.jimdofree.com/
 - **Ebermergener Dorflauf** (2027-05-28): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/ebermergener-dorflauf
 - **Sommerabendlauf am Auensee** (2027-05-28): Startzeit (Seite nennt Uhrzeiten) – http://www.lc-auensee-leipzig.de/
-- **Horizontale - Rund um Jena** (2027-05-28): Startzeit (Seite nennt Uhrzeiten) – https://www.horizontale-jena.de/
 - **Hahnenkammlauf Edelsfeld** (2027-05-29): Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://www.landkreiscup.de?nav=Information&subnav=edelsfeld
 - **Leegebrucher Straßenlauf** (2027-05-29): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – http://www.bruchpiloten-leegebruch.de
 - **Allbaulauf** (2027-05-29): Startzeit (Seite nennt Uhrzeiten) – https://www.starlight-team-essen.de/
 - **Aegidius-Lauf** (2027-05-29): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – http://www.aegidiuslauf.de
 - **Malchower Inselstadtlauf** (2027-05-29): Startgeld (Seite nennt Beträge) – https://running.life/de/termine/malchower-inselstadtlauf
 - **Lamer Woid-Reim** (2027-05-30): Startzeit (Seite nennt Uhrzeiten) – http://laufcup-cham.spvgg-lam-nordisch.de/
-- **Freystädter Volksfestlauf** (2027-05-30): Startzeit (Seite nennt Uhrzeiten) – https://leichtathletik-freystadt.de/volksfestlauf/
 - **Altöttinger Siebzehnrübl Dultlauf** (2027-05-30): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/altoettinger-siebzehnruebl-dultlauf
 - **Kulkiathlon Markranstädt** (2027-05-30): Startgeld (Seite nennt Beträge) – https://gotrail.run/de/termine/kulkiathlon-markranstadt
 - **Tangerhütter Tangerlauf** (2027-05-30): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/tangerhuetter-tangerlauf
 - **Arzbacher Trailrun** (2027-05-30): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/arzbacher-trailrun
-- **Europa-Lauf Rheda-Wiedenbrück** (2027-05-30): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.prowi-gt.de/europe-direct/europa-lauf
+- **Europa-Lauf Rheda-Wiedenbrück** (2027-05-30): Startzeit (Seite nennt Uhrzeiten) – https://www.prowi-gt.de/europe-direct/europa-lauf
 - **Hellmich Recycling Parkhauslauf** (2027-05-30): Startzeit (Seite nennt Uhrzeiten) – https://parkhauslauf.hellmich-recycling.de/
 - **Windmühlenberglauf** (2027-05-30): Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://www.vfb-fallersleben.de/abteilungen/leichtathletik/veranstaltungen/windmuehlenberglauf/
 - **ADAC-Tine-Flugplatzlauf** (2027-05-30): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.acnf.de/Veranstaltungen/Lauf-veranstaltungen/
@@ -531,7 +521,6 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Volkslauf SV Bergwacht Rohren** (2027-06-04): Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/rohrener-volkslauf
 - **Holzgerlinger Waldtrail** (2027-06-05): Startzeit (Seite nennt Uhrzeiten) – https://spvgg-holzgerlingen-lauftreff.de/waldtrail
 - **Wolfhager Volkslauf Rund um den Graner Berg** (2027-06-05): Startzeit (Seite nennt Uhrzeiten) – http://www.laufteam-woh.de/
-- **Himmelsleiterlauf Darmstadt** (2027-06-05): Startzeit (Seite nennt Uhrzeiten) – http://www.tg07-eberstadt.de
 - **Run + Fun Tuttlingen** (2027-06-05): Startgeld (Seite nennt Beträge) – https://running.life/de/termine/run-fun-in-tuttlingen
 - **Huxarium Gartenpark Lauf** (2027-06-05): Startzeit (Seite nennt Uhrzeiten) – https://www.tus-ovenhausen.de/
 - **One Moor Ultra** (2027-06-05): Startzeit (Seite nennt Uhrzeiten) – https://onemoorultra.de/
@@ -582,6 +571,7 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - **Reichenauer 24h-Lauf** (2027-06-12): Startzeit (Seite nennt Uhrzeiten), Meldeschluss (Seite nennt das Wort) – https://www.svreichenau.de/leichtathletik/24h-lauf/
 - **Sommernachtslauf Limburg** (2027-06-12): Startgeld (Seite nennt Beträge) – https://running.life/de/termine/sommernachtslauf-limburg
 - **MotzenSeeLauf** (2027-06-12): Startzeit (Seite nennt Uhrzeiten) – http://www.msvzossen.de/
+- **Schwedter Stadtlauf** (2027-06-12): Startzeit (Seite nennt Uhrzeiten) – https://www.schwedt.eu/
 - **Weinlauf Ortrand** (2027-06-12): Startgeld (Seite nennt Beträge) – https://lausitzer-sportevents.de/marathon/weinlauf-ortrand/
 - **Sidonia-Escape-Lauf** (2027-06-12): Startzeit (Seite nennt Uhrzeiten) – https://www.djkkelberg.de/
 - **Biber Backyard Ultra Lammersdorf** (2027-06-12): Startgeld (Seite nennt Beträge), Startzeit (Seite nennt Uhrzeiten) – https://www.hdsports.org/laufen/biber-backyard-ultra-lammersdorf
@@ -715,6 +705,7 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - bramfelder-winterlauf-serie-3-lauf-2027: RaceResult HTTP Error 404: Not Found
 - lueneburger-heide-winter-trail-2027: RaceResult HTTP Error 404: Not Found
 - winterlauf-durch-den-georgengarten-2027: RaceResult HTTP Error 404: Not Found
+- luemmellauf-2027: RaceResult HTTP Error 404: Not Found
 - nurnberger-winterlaufserie-2-lauf-2027: RaceResult HTTP Error 404: Not Found
 - bsv-92-winterserie-wilmersdorf-2-lauf-2027: RaceResult HTTP Error 404: Not Found
 - malicrew-winterlaufserie-1-lauf-2027: RaceResult HTTP Error 404: Not Found
@@ -950,9 +941,12 @@ Stand: 14.12.2026 18:13 · 3930 kommende Läufe · 39 Anmeldeseiten gelesen · 8
 - 2027-01-02 · Die Ha(a)rd Winter
 - 2027-01-06 · OPTIMA Dreikönigslauf Schwäbisch Hall
 - 2027-01-09 · Spindellauf im DEZ
+- 2027-01-10 · Winterlaufserie Rheinzabern, 2. Lauf
 - 2027-01-16 · Lauf rund um den Halterner See
 - 2027-01-31 · Elbtunnelmarathon
+- 2027-03-06 · Lahntallauf Marburg
 - 2027-03-21 · 12h-Weingäßchen Infinite Loop
+- 2027-04-03 · Wittenberger Erdbeerlauf
 - 2027-04-04 · Mein Freiburg Marathon
 - 2027-04-18 · Augsburger swa-Straßenlauf
 - 2027-04-23 · Ultratrail Fränkische Schweiz
