@@ -258,7 +258,6 @@ button.pill.regq{appearance:none;cursor:pointer;background:transparent;color:var
 .soonrow{appearance:none;border:0;background:none;padding:7px 0;display:flex;justify-content:space-between;gap:10px;text-align:left;cursor:pointer;border-top:1px solid var(--line);font-size:.9rem}
 .soonrow:first-of-type{border-top:0}
 .soonrow span:last-child{white-space:nowrap;font-weight:700;color:var(--hot)}
-.btn.an{color:var(--ok)}
 button.soonrow{width:100%;font-family:inherit;color:inherit}
 /* je näher die Frist, desto roter */
 .soonrow span.u1{color:var(--warn)}
@@ -577,20 +576,6 @@ details.more .kv{margin-top:6px}
 .prices li.late .pv{font-size:1.05rem;font-weight:700}
 
 /* Anfahrt: Adresse hervorgehoben, Routen als grosse Knoepfe */
-.navaddr{display:flex;gap:10px;align-items:flex-start}
-.navaddr svg{width:22px;height:22px;color:var(--accent);flex:none;margin-top:1px}
-.navaddr b{display:block;line-height:1.3}
-.navaddr span{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
-.navlist{display:flex;flex-direction:column;gap:8px}
-.navbtn{display:flex;align-items:center;gap:12px;padding:10px 12px;min-height:60px;border-radius:14px;border:1px solid var(--line-2);background:var(--bg);color:var(--ink);text-decoration:none}
-.navbtn.pref{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
-.navbtn .ni{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
-.navbtn .ni svg{width:22px;height:22px}
-.navbtn .nt{flex:1;min-width:0}
-.navbtn .nt b{display:block;font-size:1rem;line-height:1.2}
-.navbtn small{display:block;color:var(--muted);font-size:.8rem;margin-top:1px}
-.navbtn .go{color:var(--muted);flex:none}
-.navbtn .go svg{width:18px;height:18px}
 /* Sortieren und Schnellfilter */
 .quick{display:flex;flex-wrap:wrap;gap:6px 10px;margin-inline:-2px;padding:2px;align-items:center;justify-content:space-between}
 .qinfo{flex:1 1 200px;font-size:.84rem;color:var(--muted);line-height:1.4}
@@ -764,3 +749,13 @@ a.soonrow{text-decoration:none;color:inherit}
 .wxzeile{font-size:.88rem;margin:0}.wxjahre{display:flex;gap:3px;flex-wrap:wrap}.wxjahre svg{width:18px;height:18px}.wxjahre .aus{opacity:.28}
 .haft{border:2px solid var(--hot);border-radius:14px;padding:12px;display:flex;gap:12px;background:var(--hot-soft)}
 .haft svg{width:30px;height:30px;color:var(--hot);flex:none}.haft b{display:block}.haft p{margin:2px 0 0;font-size:.88rem}
+/* iPhone-App: Kalender-Knopf auf der Laufseite mit dem Kalenderblatt des Laufs */
+.kalbtn{appearance:none;font-family:inherit;text-align:left;width:100%;display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:16px;border:1px solid var(--line-2);background:linear-gradient(105deg,var(--bg) 40%,color-mix(in srgb,var(--accent) 16%,var(--bg)));color:var(--ink);cursor:pointer}
+.kalbtn .leaf{width:56px;flex:none}.kalbtn .leaf .d{font-size:1.6rem}.kalbtn .leaf .d.range{font-size:1.05rem}
+.kalbtn .nt{flex:1;min-width:0}.kalbtn b{display:block;font-size:1.02rem;line-height:1.2}.kalbtn small{display:block;color:var(--muted);font-size:.82rem;line-height:1.3;margin-top:2px}
+.kalbtn .rund{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--accent);color:var(--accent-ink)}.kalbtn .rund svg{width:19px;height:19px}
+.kalbtn.an{background:linear-gradient(105deg,var(--bg) 40%,color-mix(in srgb,var(--ok) 14%,var(--bg)));border-color:color-mix(in srgb,var(--ok) 50%,transparent)}.kalbtn.an .rund{background:var(--ok);color:var(--surface)}
+/* Anfahrt: derselbe Knopf mit gezeichneter kleiner Karte, darunter die andere Karten-App und die Adresse */
+a.kalbtn{text-decoration:none}
+.mt{width:56px;height:74px;border-radius:10px;overflow:hidden;flex:none;border:1px solid var(--line-2)}.mk{display:block;width:100%;height:100%}.mk .l{fill:color-mix(in srgb,var(--muted) 16%,var(--surface))}.mk .p{fill:color-mix(in srgb,#4E9A5E 42%,var(--surface))}.mk .w{fill:none;stroke:color-mix(in srgb,#4C9BD8 55%,var(--surface));stroke-width:9}.mk .s{fill:none;stroke:color-mix(in srgb,var(--ink) 22%,var(--surface));stroke-width:3.5}.mk .r{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.mk .n{fill:var(--red)}
+.kl{display:flex;flex-wrap:wrap;gap:0 18px;margin:-4px 0 -6px}.kl a,.kl button{appearance:none;border:0;background:none;padding:0;font-family:inherit;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.88rem;color:var(--muted);min-height:40px}.kl svg{width:17px;height:17px}

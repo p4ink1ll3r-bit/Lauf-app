@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v93"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v94"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 // Android-App: andere Wörter, Kalender über Google statt .ics, Zurück-Taste
@@ -276,10 +276,11 @@ function kalTermine(r){const T=86400,H=3600,out=[],u=r.u||"",st=r.prevF.has("st"
   return out}
 function kalArt(t){return /^Anmeldung startet/.test(t.titel)?"Anmeldestart":/^Meldeschluss/.test(t.titel)?"Meldeschluss":"Lauftag"}
 function kalStand(r){return[r.d,r.prevF.has("st")?"":r.st||"",r.rc||"",r.ro||""].join("|")}
-function kalText(r){const a=kalTermine(r).map(kalArt).reverse();return a.length>1?a.slice(0,-1).join(", ")+" und "+a[a.length-1]:"den "+a[0]}
-function kalKnopf(r){return state.kal[r.id]?"✓ Im iPhone-Kalender":"In Kalender speichern"}
+function kalText(r){const a=kalTermine(r).map(kalArt).reverse();return(a.length>1?a.slice(0,-1).join(", ")+" und "+a[a.length-1]:a[0])+", mit Erinnerungen"}
+// Knopf auf der Laufseite: Kalenderblatt des Laufs, rechts Plus, nach dem Speichern grün mit Haken
+function kalKnopf(r){const an=!!state.kal[r.id];return leafHTML(r)+'<span class="nt"><b>'+(an?"Im iPhone-Kalender":"In Kalender speichern")+'</b><small>'+(an?"Ansehen oder wieder entfernen":kalText(r))+'</small></span><span class="rund"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+(an?"M5 12.5l4.5 4.5L19 7.5":"M12 5v14M5 12h14")+'"/></svg></span>'}
 function kalZeigen(id){const r=R.find(x=>x.id===id),an=!!state.kal[id];document.querySelectorAll('[data-kal="'+CSS.escape(id)+'"]').forEach(b=>{b.classList.toggle("an",an);
-  if(b.classList.contains("btn")){if(r)b.textContent=kalKnopf(r)}else{b.innerHTML=kalZeichen(an);b.setAttribute("aria-label",an?"Steht im Kalender":"In Kalender speichern")}})}
+  if(b.classList.contains("kalbtn")){if(r)b.innerHTML=kalKnopf(r)}else{b.innerHTML=kalZeichen(an);b.setAttribute("aria-label",an?"Steht im Kalender":"In Kalender speichern")}})}
 let kalLaeuft=false;
 async function kalEintragen(id){const r=R.find(x=>x.id===id);if(!r||kalLaeuft)return;kalLaeuft=true;
   try{const a=await KAL.eintragen({termine:kalTermine(r)});
@@ -356,9 +357,17 @@ function V(r,k,suf){const v=r[k];if(!v)return r.na.has(k)?'<span class="na">Kein
 const IS_IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 const IS_MOBILE=IS_IOS||/Android/i.test(navigator.userAgent);
 const NAV_IC={
-  pin:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></svg>',
-  arrow:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11.2l15-6.7-6.7 15-2.2-6.1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>'};
-function navBtn(href,name,ico,pref){return'<a class="navbtn'+(pref?" pref":"")+'" href="'+href+'" target="_blank" rel="noopener"><span class="ni">'+ico+'</span><span class="nt"><b>'+name+'</b><small>Route zum Start öffnen</small></span><span class="go">'+IC.ext+'</span></a>'}
+  pin:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></svg>'};
+// Ziel der Route: der Startplatz nur mit Postleitzahl (ohne landen Karten-Apps sonst im falschen Ort), sonst die Koordinaten, meist die Ortsmitte
+function navZiel(r){if(!r.sp||r.prevF.has("sp"))return null;
+  const t=r.sp.replace(/\([^)]*\)/g," ").split(/;|\s[–-]\s/)[0].replace(/^\s*(Start(?: und Ziel| ?\/ ?Ziel)?|Treffpunkt)(?: am| im| in| an der| auf dem| bei)?:?\s+/i,"").replace(/\s+/g," ").replace(/[,.\s]+$/,"").trim();
+  return/\b\d{5} \p{L}/u.test(t)&&t.length<=110&&!/\b(ziel|startunterlagen|startnummern|bzw|oder)\b/i.test(t)?t:null}
+const navGenau=r=>!!navZiel(r)||/\.\d{4}/.test(String(r.la))&&/\.\d{4}/.test(String(r.lo));
+// Kleine gezeichnete Karte (bei jedem Lauf gleich, keine echte Karte)
+const NAV_MAP='<svg class="mk" viewBox="0 0 60 76" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="76" class="l"/><path class="p" d="M4.8 7.60h14.39v25.84h-14.39z M39.6 41.80h18.0v30.40h-18.0z"/><path class="w" d="M-5 69.92C12.0 53.19 18.0 76.0 30.0 62.31S48.0 15.20 65 16.72"/><g class="s"><path d="M-5 41.80H65M24.0 -5V81M46.80 -5L36.0 81M-5 15.20L65 1.52"/></g><path class="r" d="M3.59 73.72L24.0 41.80H39"/><g transform="translate(39 40) scale(0.95)"><path d="M0 0C-7-8-10-12-10-17a10 10 0 0 1 20 0C10-12 7-8 0 0z" class="n"/><circle cy="-17" r="3.8" fill="#fff"/></g></svg>',NAV_COPY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg>';
+function navBox(titel,loc,dist,amaps,gmaps){const apple=IS_IOS,zwei=(u,n)=>'<a href="'+u+'" target="_blank" rel="noopener">'+NAV_IC.pin+n+'</a>';
+  return'<a class="kalbtn" href="'+(apple?amaps:gmaps)+'" target="_blank" rel="noopener" aria-label="'+esc(titel)+' in '+(apple?"Apple Karten":"Google Maps")+' öffnen"><span class="mt">'+NAV_MAP+'</span><span class="nt"><b>'+esc(titel)+'</b><small>'+[loc?esc(loc):"",dist].filter(Boolean).join('<br>')+'</small></span><span class="rund"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg></span></a>'+
+    '<div class="kl">'+(apple?zwei(gmaps,"Google Maps"):ANDROID?"":zwei(amaps,"Apple Karten"))+'<button type="button" data-copyaddr="'+esc(loc||titel.replace("Route nach ",""))+'">'+NAV_COPY+'<span>Adresse kopieren</span></button></div>'}
 // Statusbanner über den Anmelde-Knöpfen: sagt auf einen Blick, ob man sich noch anmelden kann
 const ST_IC={
   ok:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.7 2.7L16 9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -414,7 +423,7 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
   const dayMore=[["Start/Ziel",V(r,"sp")],["Verpflegung",V(r,"aid")],["Vor Ort",r.extras?esc(r.extras):""]];
   const dayHtml=kvRows(dayMain)+(dayMore.some(x=>x[1])?'<details class="more"'+(dayMain.some(x=>x[1])?"":" open")+'><summary>Mehr zum Lauftag</summary>'+kvRows(dayMore)+'</details>':"");
   const dayMiss=[];[["st","Startzeit"],["pick","Startunterlagen"],["park","Parken"],["aid","Verpflegung"]].forEach(([k,l])=>{if(!r[k]&&!r.na.has(k))dayMiss.push(l)});
-  const gmaps="https://www.google.com/maps/dir/?api=1&destination="+r.la+","+r.lo,amaps="https://maps.apple.com/?daddr="+r.la+","+r.lo+"&q="+encodeURIComponent(r.n);
+  const nz=navZiel(r),zl=nz?encodeURIComponent(nz):r.la+","+r.lo,gmaps="https://www.google.com/maps/dir/?api=1&destination="+zl,amaps="https://maps.apple.com/?daddr="+zl+(nz?"":"&q="+encodeURIComponent(r.n));
   $("detail").innerHTML='<div class="in">'+
    '<div class="dhero '+r.t+'"><div class="htools"><button class="rb" type="button" data-close aria-label="Zurück">'+IC.back+'</button><div class="grp">'+
      '<button class="rb" type="button" data-share="'+r.id+'" aria-label="Lauf teilen">'+IC.share+'</button>'+
@@ -433,14 +442,12 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
    '<section class="box"><h3>'+IC.euro+'Anmeldung &amp; Kosten'+flagBtn(r.id,"Kosten oder Fristen falsch")+'</h3>'+(plist?plist+(r.prevF.has("fee")?'<span class="vj">Vorjahr</span>':""):"")+kvRows(regRows)+missLine(regMiss,r.id)+'</section>'+
    '<section class="box"><h3>'+IC.flag+'Am Lauftag'+flagBtn(r.id,"Lauftag-Infos falsch")+'</h3>'+dayHtml+missLine(dayMiss,r.id)+'</section>'+
    '<section class="box"><h3>'+IC.car+'Anfahrt</h3>'+
-     '<div class="navaddr">'+NAV_IC.pin+'<div><b>'+esc(loc)+'</b>'+(r.dist==null?"":'<span>'+r.dist+' km Luftlinie ab '+esc(state.home.name.replace(/^\d{5}\s/,""))+'</span>')+'</div></div>'+
-     '<div class="navlist">'+(IS_IOS?navBtn(amaps,"Apple Karten",NAV_IC.arrow,true)+navBtn(gmaps,"Google Maps",NAV_IC.pin,false):navBtn(gmaps,"Google Maps",NAV_IC.pin,IS_MOBILE)+(ANDROID?"":navBtn(amaps,"Apple Karten",NAV_IC.arrow,false)))+'</div>'+
-     '<button type="button" class="linkbtn" data-copyaddr="'+esc(loc)+'">Adresse kopieren</button></section>'+
+     navBox(navGenau(r)?"Route zum Start":"Route nach "+r.o,loc===r.o?"":loc,r.dist==null?"":r.dist+' km Luftlinie ab '+esc(state.home.name.replace(/^\d{5}\s/,"")),amaps,gmaps)+'</section>'+
    '<section class="box" id="wx"><h3>'+IC.sun+'Wetter in '+esc(r.o)+'</h3><div id="wxbody" class="na">Vorhersage wird geladen …</div>'+
      '<div class="btns"><a class="btn" href="https://www.meteoblue.com/de/wetter/woche/'+r.la.toFixed(3)+'N'+r.lo.toFixed(3)+'E" target="_blank" rel="noopener">Wetter öffnen '+IC.ext+'</a></div></section>'+
    waiverBox(r)+gearBox(r)+
-   '<section class="box"><h3>'+IC.cal+'In den Kalender</h3><div class="btns">'+(KAL?'<button type="button" class="btn kalbtn'+(state.kal[r.id]?" an":"")+'" data-kal="'+esc(r.id)+'">'+kalKnopf(r)+'</button>':ANDROID?"":'<a class="btn" href="'+ICS_DIR+encodeURIComponent(r.id)+'.ics">Apple Kalender (iPhone), mit Erinnerungen</a>')+(KAL?"":'<a class="btn" href="'+esc(gcal(r.n,r.d,r.e,det,loc,r.st))+'" target="_blank" rel="noopener">Google '+IC.ext+'</a><a class="btn" href="'+esc(ocal(r.n,r.d,r.e,det,loc))+'" target="_blank" rel="noopener">Outlook '+IC.ext+'</a>')+
-     (!KAL&&r.rc&&daysTo(r.rc)>=0?'<a class="btn" href="'+esc(gcal("Meldeschluss: "+r.n,r.rc,null,"Letzter Tag zur Anmeldung für "+r.n+" am "+fmt(r.d)+(r.u?" · "+r.u:""),""))+'" target="_blank" rel="noopener">Meldeschluss (Google) '+IC.ext+'</a>':"")+'</div><span class="src">'+(KAL?"Race Hunt trägt "+kalText(r)+" mit Erinnerungen ein. Zum Entfernen tippst du einfach noch einmal auf den Knopf.":ANDROID?"Race Hunt erinnert dich auch per Mitteilung: bei gemerkten Läufen an Anmeldestart und Meldeschluss, bei angemeldeten am Vorabend (Einstellungen → Mitteilungen).":"Die Apple-Datei enthält Lauftag, Meldeschluss und Anmeldestart, soweit sie noch kommen, mit Erinnerungen: Lauftag eine Woche und einen Tag vorher, Meldeschluss 7, 3 und 1 Tag vorher.")+'</span></section>'+
+   '<section class="box"><h3>'+IC.cal+'In den Kalender</h3>'+(KAL?'<button type="button" class="kalbtn'+(state.kal[r.id]?" an":"")+'" data-kal="'+esc(r.id)+'">'+kalKnopf(r)+'</button>':'<div class="btns">'+(ANDROID?"":'<a class="btn" href="'+ICS_DIR+encodeURIComponent(r.id)+'.ics">Apple Kalender (iPhone), mit Erinnerungen</a>')+'<a class="btn" href="'+esc(gcal(r.n,r.d,r.e,det,loc,r.st))+'" target="_blank" rel="noopener">Google '+IC.ext+'</a><a class="btn" href="'+esc(ocal(r.n,r.d,r.e,det,loc))+'" target="_blank" rel="noopener">Outlook '+IC.ext+'</a>'+
+     (r.rc&&daysTo(r.rc)>=0?'<a class="btn" href="'+esc(gcal("Meldeschluss: "+r.n,r.rc,null,"Letzter Tag zur Anmeldung für "+r.n+" am "+fmt(r.d)+(r.u?" · "+r.u:""),""))+'" target="_blank" rel="noopener">Meldeschluss (Google) '+IC.ext+'</a>':"")+'</div><span class="src">'+(ANDROID?"Race Hunt erinnert dich auch per Mitteilung: bei gemerkten Läufen an Anmeldestart und Meldeschluss, bei angemeldeten am Vorabend (Einstellungen → Mitteilungen).":"Die Apple-Datei enthält Lauftag, Meldeschluss und Anmeldestart, soweit sie noch kommen, mit Erinnerungen: Lauftag eine Woche und einen Tag vorher, Meldeschluss 7, 3 und 1 Tag vorher.")+'</span>')+'</section>'+
    ((r.info||r.note)?'<section class="box"><h3>'+IC.info+'Gut zu wissen</h3>'+(r.info?'<div>'+esc(r.info)+'</div>':"")+(r.note?'<div>'+esc(r.note)+'</div>':"")+'</section>':"")+
    '<span class="src">'+(r.u?'Infos: '+esc(host(r.u)):"")+(r.src?(r.u?' · ':'')+'Termin-Quelle: '+esc(host(r.src)):"")+(r.checked?' · geprüft am '+fmt(r.checked):"")+'. Angaben ohne Gewähr.</span>'+
    '<button type="button" class="reportbig" data-report="'+r.id+'">'+IC.flag+'Stimmt etwas nicht? Melden</button><span class="src rnote">Dauert eine halbe Minute und hilft allen Läufern.</span>'+
@@ -486,8 +493,8 @@ if(PL("LocalNotifications"))try{PL("LocalNotifications").addListener("localNotif
   if(!id)return;if(R.some(r=>r.id===id))openDetail(id);else pushOpen=id})}catch(e){}
 function syncHeart(b,id){const on=state.favs.includes(id);b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",on?"Aus Meine Läufe entfernen":"Merken")}
 $("detail").addEventListener("click",e=>{if(e.target.closest("[data-close]")){closeDetail();return}
-  const sh=e.target.closest("[data-share]");if(sh){shareRace(sh.dataset.share);return}  const ca=e.target.closest("[data-copyaddr]");if(ca){const txt=ca.textContent;
-    (navigator.clipboard?navigator.clipboard.writeText(ca.dataset.copyaddr):Promise.reject()).then(()=>{ca.textContent="Kopiert ✓"}).catch(()=>{ca.textContent="Nicht möglich, bitte markieren und kopieren"}).finally(()=>setTimeout(()=>{ca.textContent=txt},2000));return}
+  const sh=e.target.closest("[data-share]");if(sh){shareRace(sh.dataset.share);return}  const ca=e.target.closest("[data-copyaddr]");if(ca){const ct=ca.querySelector("span")||ca,txt=ct.textContent;
+    (navigator.clipboard?navigator.clipboard.writeText(ca.dataset.copyaddr):Promise.reject()).then(()=>{ct.textContent="Kopiert ✓"}).catch(()=>{ct.textContent="Nicht möglich, bitte markieren und kopieren"}).finally(()=>setTimeout(()=>{ct.textContent=txt},2000));return}
   const rp=e.target.closest("[data-report]");if(rp){openReport(rp.dataset.report,rp.dataset.kind);return}
   const rg=e.target.closest("[data-reg]");if(rg){const id=rg.dataset.reg,i=state.reg.indexOf(id);
     if(i<0){state.reg.push(id);if(!state.favs.includes(id))state.favs.push(id)}else state.reg.splice(i,1);save();if(i<0)pushFragen();
