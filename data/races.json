@@ -59619,31 +59619,6 @@
    "start_place": "Haus des Waldes, Gut Leidenhausen, Köln-Porz"
   },
   {
-   "id": "die-ha-a-rd-winter-2027",
-   "type": "road",
-   "name": "Die Ha(a)rd Winter",
-   "place": "Halterner Stausee",
-   "bezirk": "Münster",
-   "kreis": "LK Recklinghausen",
-   "lat": 51.7492376,
-   "lon": 7.2274576,
-   "date": "2027-01-02",
-   "confirmed": true,
-   "distances": [
-    "5,0"
-   ],
-   "url": "https://running.life/de/termine/die-haard-winter",
-   "anmeldung_url": "https://my.raceresult.com/393626/",
-   "source": "https://running.life/de/termine/die-haard-winter",
-   "info": "Termin und Strecken laut running.life/gotrail.run. Backyard-Wanderveranstaltung, Start 02.01.2027 um 11:00 Uhr; Anmeldung laut Anmeldeportal RaceResult am 05.11.2026 ausgebucht und geschlossen. Laut Anmeldeportal (RaceResult, Stand 08.11.2026): Anmeldung bis 15.12.2026, Start 02.01.2027 um 11:00 Uhr. Termin laut Anmeldeportal (RaceResult, Stand 09.11.2026) bestätigt. Laut Anmeldeportal weiterhin keine freien Plätze (Stand 16.12.2026)",
-   "checked": "2026-12-16",
-   "start_time": "11:00",
-   "sold_out": true,
-   "fee": "100 €",
-   "reg_close": "2026-12-15",
-   "reg_open": "2026-05-01"
-  },
-  {
    "id": "huelskens-marathon-wesel-2027",
    "type": "road",
    "name": "Hülskens Marathon Wesel",
@@ -98854,33 +98829,6 @@
    "lat": 51.953,
    "lon": 7.991,
    "url": "http://racetimer-app.de/event_details.php?id=53"
-  },
-  {
-   "id": "12h-weingaesschen-infinite-loop-2027",
-   "type": "trail",
-   "name": "12h-Weingäßchen Infinite Loop",
-   "place": "Schwabach",
-   "date": "2027-03-21",
-   "confirmed": true,
-   "distances": [
-    "6 h",
-    "12 h"
-   ],
-   "source": "https://statistik.d-u-v.org/eventdetail.php?event=130264",
-   "checked": "2026-12-16",
-   "info": "Termin laut Ultramarathon-Kalender der DUV. Laut Veranstalterseite Start 6:00 Uhr (12 Stunden und Staffeln) bzw. 12:00 Uhr (6 Stunden); alle Startplätze für 2027 sind bereits vergeben (Stand 09.11.2026), Runde 3,6 km mit ca. 45 Hm.",
-   "bezirk": "Mittelfranken",
-   "kreis": "Stadt Schwabach",
-   "lat": 49.335,
-   "lon": 11.029,
-   "start_time": "06:00",
-   "start_place": "Wanderparkplatz Brünst, Leitelshofer Weg, 91126 Schwabach",
-   "showers": "nach Zielschluss bei Bedarf",
-   "cutoff": "Zielschluss 18:00 Uhr",
-   "sold_out": true,
-   "url": "https://www.goldenemeilenrunning.de/",
-   "fee": "15 € (Einzelstart), Staffel 30 €; dazu freiwillige Spende je Runde",
-   "limit": "Höchstens 40 Teilnehmende"
   },
   {
    "id": "gemeinsam-miteinander-lauf-der-kulturen-lab-lauf-in-bramsche-hesepe-2027",
