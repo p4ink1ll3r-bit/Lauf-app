@@ -1959,6 +1959,7 @@
    "lat": 48.173,
    "lon": 11.551,
    "distances": [
+    "5",
     "15"
    ],
    "url": "https://laufwinter.de/",
@@ -1966,9 +1967,12 @@
    "confirmed": true,
    "start_time": "11:00",
    "source": "https://laufwinter.de/",
-   "info": "2. Lauf der Winterlaufserie München 2026/2027 (05.12.2026, 06.01.2027, 13.02.2027) im Olympiapark, Termin und Startzeit laut Veranstalter.",
-   "checked": "2026-11-11",
-   "fee": "Einzellauf ab 28 €, Serie ab 79 €"
+   "info": "2. Lauf der Winterlaufserie München 2026/2027 (05.12.2026, 06.01.2027, 13.02.2027) im Olympiapark, Termin und Startzeit laut Veranstalter. Neben den 15 km wird laut Anmeldeseite auch ein 5-km-Lauf angeboten.",
+   "checked": "2026-12-16",
+   "fee": "15 km 32 €, 5 km 29 €",
+   "start_place": "Olympiaschwimmhalle, rechter oberer Seiteneingang, Olympiapark München",
+   "pickup": "Startunterlagen ab 9:15 Uhr in der Olympiaschwimmhalle",
+   "reg_open": "2026-10-01"
   },
   {
    "id": "nikolauslauf-landsberg-2026",
@@ -3603,8 +3607,8 @@
    "note": "Veranstalter bestätigt eintägig Sa 23.01.2027",
    "url": "https://mountainman.de/trailrunning-events/alps/winterloop-reit-im-winkl/",
    "reg_open": null,
-   "reg_close": null,
-   "fee": "3H Moonlight ab 69 € · Halbmarathon ab 65 € · Marathon ab 75 € · 6H Challenge ab 79 € (Staffel ab 130 €/Team) · 12H Extrem ab 99 € (Staffel ab 180 €/Team)",
+   "reg_close": "2027-01-22",
+   "fee": "Halbmarathon 65 € (bis 31.12.2026), danach 75 €; Marathon 75 € (bis 31.12.2026), danach 85 €; 3H Moonlight und 6H Solo 69 € (bis 31.12.2026), danach 79 €; 12H Solo 99 € (bis 31.12.2026), danach 109 € (Staffeln 130 bis 200 € pro Team; Nachmeldung vor Ort +15 €)",
    "start_time": "09:00",
    "checked": "2026-12-16",
    "source": "https://gotrail.run/de/termine/mountainman-winterloop-reit-im-winkl",
@@ -17045,11 +17049,11 @@
     "10,35"
    ],
    "source": "https://haid.app/en/events/bietigheimer-silvesterlauf-mq94hiv8",
-   "checked": "2026-11-09",
+   "checked": "2026-12-16",
    "lat": 48.944,
    "lon": 9.117,
    "url": "https://lgne-running.de/silvesterlauf",
-   "late_reg": "Nur Online-Anmeldung, Startplätze begrenzt (in früheren Jahren ausgebucht)",
+   "late_reg": "Nur Online-Anmeldung, keine Nachmeldung vor Ort. Startnummernbörse des Veranstalters bis 31.12.2026, 12 Uhr",
    "info": "Zwei Runden durch die Altstadt und die Enzwiesen, überwiegend Asphalt. Mindestalter 14. Startblöcke nach aktueller 10-km-Zeit. Mannschaftswertung automatisch. Keine Kinderwagen, Stöcke, Hunde, Radbegleiter. Online-Anmeldung seit 01.10.2026; bei Krankheit oder Verletzung bis 13.12.2026 Erstattung des Organisationsbeitrags abzüglich 8 €",
    "start_time": "14:00",
    "fee": "gestaffelt nach Startplatz-Nummer: Plätze 1–1.000 22 €, 1.001–2.000 26 €, 2.001–3.000 30 €, ab 3.001 34 €",
@@ -17060,7 +17064,9 @@
    "parking": "Ausgeschilderte Parkplätze „Bietigheimer Silvesterlauf“ (Anfahrt über die B27)",
    "prev": {
     "limit": "4.000 Teilnehmer (2025 schon vor dem Start erreicht, Anmeldestopp)"
-   }
+   },
+   "limit": "4.000 Startplätze",
+   "sold_out": true
   },
   {
    "id": "bietigheimer-silvesterlauf-2027",
@@ -17104,14 +17110,15 @@
     "10"
    ],
    "source": "https://haid.app/en/events/silvesterlauf-tettnang-mq94iav1",
-   "checked": "2026-11-04",
+   "checked": "2026-12-16",
    "lat": 47.669,
    "lon": 9.591,
    "info": "35. VoBa-Silvesterlauf, Abteilung Freizeitsport TSV 1848 Tettnang. Strecken laut Kalender 5 und 10 km (nicht beim Veranstalter geprüft). Infos im Jahresprogramm des TSV. Kein Zeitlauf, keine Platzierung: Strecken 2,3 / 4,3 / 6,3 / 10,5 km werden per Stempel auf der Laufkarte gezählt; Startzeitraum 12:00–14:00 Uhr, Streckenkontrolle bis 15:30 Uhr",
    "url": "https://tsv-tettnang.de",
    "start_time": "12:00",
    "fee": "4 € (Kinder und Jugendliche bis 17 Jahre frei)",
-   "start_place": "Waldparkplatz Schäferhof, Tettnang"
+   "start_place": "Waldparkplatz Schäferhof, Tettnang",
+   "late_reg": "Anmeldung nur direkt vor dem Start am Startplatz (Startzeitraum 12:00-14:00 Uhr), keine Voranmeldung"
   },
   {
    "id": "silvesterlauf-fluorn-winzeln-2026",
@@ -17250,7 +17257,7 @@
     "7,7"
    ],
    "source": "https://haid.app/en/events/silvesterlauf-heddesheim-mttimae2",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "lat": 49.506,
    "lon": 8.604,
    "start_place": "Nordbadenhalle, Ahornstraße 72, Heddesheim",
@@ -17260,7 +17267,7 @@
    "prev": {
     "start_time": "11:33"
    },
-   "fee": "Minimeile 4,4 km und Heddesheimer Meile 7,7 km 14 € bis 12.10., 15 € (13.10.–15.11.), 16 € (16.11.–10.12.), 17 € (11.12.–24.12.), 19 € ab 25.12.; Bambini- und Schülerlauf 4 € bis 7 €",
+   "fee": "4,4 km und 7,7 km 17 € (bis 24.12.2026), danach 19 € (vor Ort +5 €; Bambini und Schüler 4 bis 7 €)",
    "late_reg": "Nachmeldung vor Ort mit Aufschlag (3 € Bambini/Schüler, 5 € Meilenläufe, Formulierung unklar)",
    "pickup": "Meldebüro am 31.12. ab 8:00 Uhr in der Nordbadenhalle Heddesheim",
    "start_time": "10:35"
@@ -17279,7 +17286,7 @@
     "10"
    ],
    "source": "https://haid.app/en/events/mergelstetter-silvesterlauf-mttimea2",
-   "checked": "2026-11-05",
+   "checked": "2026-12-16",
    "lat": 48.683,
    "lon": 10.15,
    "anmeldung_url": "https://my.raceresult.com/419461",
@@ -17291,8 +17298,9 @@
     "fee": "8 bis 13 € (Ausgabe 2025)"
    },
    "url": "https://outdoor.svmergelstetten.de/ausschreibung/",
-   "fee": "10 km und 5 km: 13 € bei Anmeldung vom 01.11. bis 06.12., 15 € vom 07.12. bis 26.12., 17 € vom 27.12. bis 31.12.; Jugend (Jahrgang 2009 bis 2014 bzw. 2016) 9 €, am letzten Abschnitt 10 €",
-   "start_time": "10:00"
+   "fee": "5 km und 10 km 15 € (bis 26.12.2026), danach 17 € (Jugend 9 €, ab 27.12.2026 10 €)",
+   "start_time": "10:00",
+   "reg_close": "2026-12-31"
   },
   {
    "id": "mergelstetter-silvesterlauf-2027",
@@ -17509,16 +17517,17 @@
     "M"
    ],
    "source": "https://haid.app/en/events/brogginger-spendenlauf-mq955bmm",
-   "checked": "2026-11-13",
+   "checked": "2026-12-16",
    "lat": 48.219,
    "lon": 7.777,
    "anmeldung_url": "https://my.raceresult.com/396206",
    "info": "Marathon, Halbmarathon, 10 km, 5 km und Bambinilauf. Anmeldung über RaceResult. Termin 03.01.2027 vom Veranstalter bestätigt. Startzeiten: Marathon 10:00, Halbmarathon 11:00, 10 km 12:00, 5 km 13:00, Bambini 14:00 Uhr.",
-   "fee": "ab 15 €",
+   "fee": "5 km und 10 km 15 €, Halbmarathon und Marathon 25 € (Bambini kostenlos)",
    "url": "https://www.pascal-schucker.de/Spendenaktionen/Spendenlauf-Broggingen",
    "reg_open": "2026-09-14",
    "charity": "Laut Veranstalter ein Benefiz- bzw. Spendenlauf",
-   "start_time": "10:00"
+   "start_time": "10:00",
+   "reg_close": "2027-01-03"
   },
   {
    "id": "optima-dreikoenigslauf-schwaebisch-hall-2027",
@@ -17593,7 +17602,7 @@
     "10"
    ],
    "source": "https://haid.app/en/events/herbolzheimer-dreikonigslauf-mt2d6hgk",
-   "checked": "2026-11-08",
+   "checked": "2026-12-16",
    "lat": 49.292,
    "lon": 9.27,
    "fee": "kein Startgeld, freiwillige Spende",
@@ -17601,7 +17610,8 @@
    "showers": "Duschen und Umkleiden in der Sporthalle Herbolzheim",
    "info": "15. Auflage. Kein Wettkampf: keine Zeitnahme, keine Wertung. Strecken 5 und 10 km (auch länger möglich) auf dem Gänslauf-Kurs. Spenden gehen an die Kita Kunterbunt in Siglingen. Heiße Würste und Tee danach. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
    "start_time": "10:00",
-   "start_place": "Sporthalle Neudenau-Herbolzheim (Treffpunkt ab 9:30 Uhr)"
+   "start_place": "Sporthalle Neudenau-Herbolzheim, Untergriesheimer Straße 15, 74861 Neudenau-Herbolzheim",
+   "late_reg": "Keine Pflichtanmeldung; unverbindliche Anmeldung per Mail an dreikoenigslauf2027@gaenslauf.de hilft der Planung"
   },
   {
    "id": "heininger-drei-koenigs-lauf-2027",
@@ -20119,7 +20129,7 @@
    "fee": "13 €",
    "showers": "Umkleide und Duschen im Sportzentrum Leinfelden (Duschen in den Ferien unter Umständen nur kalt)",
    "pickup": "Startunterlagen im Sportzentrum Leinfelden",
-   "late_reg": "vor Ort bis 30 Minuten vor dem Start im Sportzentrum Leinfelden",
+   "late_reg": "Vor Ort bis 30 Minuten vor dem Start im Sportzentrum Leinfelden, ohne Aufschlag, solange weniger als 150 gemeldet sind",
    "gear_levels": [
     {
      "km": "Alle Strecken",
@@ -20128,7 +20138,9 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://neujahrslauf.lg-filder.de/"
+   "gear_note": "Quelle: https://neujahrslauf.lg-filder.de/",
+   "reg_close": "2026-12-21",
+   "limit": "150 Teilnehmer (Obergrenze laut Landkreis Esslingen)"
   },
   {
    "id": "swp-citylauf-pforzheim-2027",
@@ -27691,8 +27703,12 @@
    "source": "https://svunterwurmbach.com/dreikoenigs-benefizlauf/",
    "fee": "Kein Startgeld, Spenden für regionale Einrichtungen",
    "info": "Findet traditionell am 6. Januar statt, ohne Zeitnahme und ohne Anmeldung (2025: 5,4 / 7,8 / 10,4 km, auch Nordic Walking). Termin 2027 noch nicht ausdrücklich bestätigt. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
-   "checked": "2026-11-08",
-   "charity": "Spenden für regionale Einrichtungen"
+   "checked": "2026-12-16",
+   "charity": "Spenden für regionale Einrichtungen",
+   "prev": {
+    "start_time": "13:30"
+   },
+   "start_place": "Sportgelände SV Unterwurmbach, Lindermer 100, 91710 Gunzenhausen"
   },
   {
    "id": "offenbacher-behoerden-und-volkswaldlauf-2026",
@@ -28113,12 +28129,13 @@
     "8"
    ],
    "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "url": "http://www.lcolympia.de/",
    "info": "Strecken laut RUNME. Termin 26.12.2026, 11:00 Uhr laut HLV-Laufkalender (LC Olympia Wiesbaden, Start Nerotal 1, Lauf über 8.000 m für Jedermann). Ohne Zeitmessung laut Veranstalter.",
    "start_time": "11:00",
    "start_place": "Nerotal 1, 65191 Wiesbaden",
-   "fee": "Kostenbeitrag mindestens 3 €"
+   "fee": "Kostenbeitrag mindestens 3 €",
+   "limit": "400 Teilnehmer"
   },
   {
    "id": "gaensebratenvernichtungslauf-wiesbaden-2027",
@@ -28158,7 +28175,7 @@
     "21"
    ],
    "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-11-30",
+   "checked": "2026-12-16",
    "url": "http://mtv-vernawahlshausen.de/",
    "info": "Silvester-/Neujahrslauf des MTV Vernawahlshausen am 03.01.2027 (Beginn 11:30 Uhr): Jogginglauf 5 km, Hauptlauf 13 km, Langstrecke 21 km und Walking. Termin laut HLV-Laufkalender (Stand 08.11.2026). Laut Ausschreibung 2027: Hauptlauf 13 km um 12:00 Uhr (auch 21 km Langstrecke), Jogginglauf 5 km um 12:15 Uhr, Kinderläufe ab 11:30 Uhr; Start und Ziel Klinik- und Rehabilitationszentrum Lippoldsberg",
    "fee": "6 €",
@@ -28169,7 +28186,8 @@
    "showers": "Umkleide- und Duschmöglichkeiten vor Ort",
    "parking": "Ausgeschilderte Parkplätze vor Ort",
    "late_reg": "am Veranstaltungstag nur bis 11 Uhr (+3 €)",
-   "start_time": "12:00"
+   "start_time": "12:00",
+   "reg_close": "2026-12-31"
   },
   {
    "id": "griesheimer-rewe-michael-weisbrod-silvesterlauf-2026",
@@ -28356,7 +28374,7 @@
     "7,7"
    ],
    "source": "https://www.runme.de/deutschland/silvesterlauf-kaufungen/",
-   "checked": "2026-11-05",
+   "checked": "2026-12-16",
    "url": "https://wordpress.lg-kaufungen.de/",
    "info": "Termin laut RUNME und Veranstalter. Strecken laut RUNME. 2025: Teilnehmerlimit 1.300, Online-Anmeldung über silvesterlauf.eu bis zum Lauftag 10:00 Uhr, keine Nachmeldung vor Ort. Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden)",
    "prev": {
@@ -28367,7 +28385,8 @@
    "limit": "1400 Plätze (200 für die Kinderläufe, 1200 für den Hauptlauf)",
    "late_reg": "Nachmeldungen vor Ort nicht vorgesehen, Anmeldung online über RaceResult",
    "pickup": "Ausgabe der Startunterlagen in der Pausenhalle der IGS Oberkaufungen",
-   "showers": "Umkleiden und Duschen vor Ort"
+   "showers": "Umkleiden und Duschen vor Ort",
+   "reg_close": "2026-12-31"
   },
   {
    "id": "silvesterlauf-kaufungen-2027",
@@ -33963,12 +33982,14 @@
    "url": "https://spendenmarsch.org/",
    "source": "https://running.life/de/termine/erfurter-heros-weihnachtslauf",
    "info": "Erfurter HEROS Weihnachtslauf, 8 km zum Domplatz; Anmeldung über spendenmarsch.org; Startzeit und Startgeld nicht veröffentlicht. Laut Veranstalter: Sonntag 20.12.2026, Start 10 Uhr (Treffpunkt ab 9:30 Uhr)",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "10:00",
    "charity": "Spendenlauf von Jan Hähnlein & Friends: 100 % der Spenden gehen an die NCL-Stiftung (Kampf gegen Kinderdemenz)",
    "fee": "10 € (Erlös an die NCL-Stiftung)",
    "start_place": "Haupteingang Thüringen Park, Erfurt",
-   "limit": "400 Plätze"
+   "limit": "400 Plätze",
+   "pickup": "Startnummern nur im Vorverkauf in den Wichtelhäusern (Bäckerei Bergmann), 400 Stück für je 10 €",
+   "reg_open": "2026-11-13"
   },
   {
    "id": "heiligabend-lauf-thueringer-wald-2026",
@@ -34085,14 +34106,15 @@
    "url": "https://erfurtersilvesterlauf.de/",
    "source": "https://www.runme.de/deutschland/erfurter-silvesterlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden). Startzeit laut RUNME (10 km um 08:45 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-12-04",
+   "checked": "2026-12-16",
    "pickup": "Mittwoch 30.12.2026 von 16:00 bis 18:00 Uhr und am Lauftag ab 7:30 Uhr bis spätestens 30 Minuten vor dem jeweiligen Start",
    "parking": "Keine offiziellen Parkplätze am Eventgelände, großer Parkplatz in der Werner-Seelenbinder-Straße gegenüber der Thüringenhalle",
    "limit": "Teilnehmerzahl limitiert",
-   "fee": "12 € bis 25 € je nach Strecke",
+   "fee": "25 € (Jugend bis U18 12 €; späterer Aufschlag von 5 € angekündigt, Stichtag noch offen)",
    "late_reg": "Nachmeldung vor Ort in bar möglich; die für 01.12.2026 geplante Nachmeldegebühr von 5 € wurde verschoben, der neue Stichtag wird noch bekannt gegeben (Stand 04.12.2026)",
    "start_time": "08:45",
-   "showers": "Umkleiden (Tribüne) und Duschen in begrenztem Umfang in der Leichtathletikhalle"
+   "showers": "Umkleiden (Tribüne) und Duschen in begrenztem Umfang in der Leichtathletikhalle",
+   "start_place": "Hartwig-Gauder-Halle am Steigerwaldstadion, Johann-Sebastian-Bach-Straße 2, 99096 Erfurt"
   },
   {
    "id": "silvesterlauf-waldeck-2026",
@@ -34183,14 +34205,15 @@
    "url": "https://www.psvmeiningen.de/",
    "source": "https://www.runme.de/deutschland/meininger-silvesterlauf-meiningen/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Laut Veranstalter: 54. Silvesterlauf am 03.01.2027; 10:00 Schülerläufe, 10:30 Läufe über 4 km und 6 km, 11:30 Hauptlauf 10 km; Voranmeldung online über Laufservice Jena (RaceResult), Startgeld und Meldeschluss stehen im Flyer; Teilnehmer dürfen am Lauftag von 12 bis 15 Uhr das Hallenbad Rohrer Stirn eine Stunde kostenlos nutzen. Ausgabe 2025 laut Anmeldeportal: Online-Anmeldung schloss bei 600 Teilnehmenden für 4, 6 und 10 km, Nachmeldung vor Ort bis 9:30 Uhr, Meldebüro ab 8:00 Uhr. Startzeiten: 6 km um 10:30 Uhr, 10 km um 11:30 Uhr.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "10:30",
    "start_place": "Schlosspark Meiningen",
    "pickup": "Am Lauftag in den Räumen des Marstalls neben Schloss Elisabethenburg",
    "anmeldung_url": "https://my.raceresult.com/347256",
    "prev": {
     "fee": "10 km 10 €, 6 km 6 €, 4 km 4 €, 2 km 2 €, Nachmeldegebühr 3 € (Ausgabe 2025)"
-   }
+   },
+   "late_reg": "Anmeldung am Lauftag in den Räumen des Marstalls neben Schloss Elisabethenburg"
   },
   {
    "id": "neujahrslauf-in-muenchenbernsdorf-2027",
@@ -34210,10 +34233,14 @@
    "url": "https://www.sv-1924.de/",
    "source": "https://www.runme.de/deutschland/neujahrslauf-muenchenbernsdorf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Laut Anmeldeseite am Sonntag 10.01.2027: 10,8-km-Hauptlauf 11:20 Uhr, 5,5-km-Lauf 11:35 Uhr, 3-km-Einsteigerlauf und Walking 10:35 Uhr",
-   "checked": "2026-11-05",
+   "checked": "2026-12-16",
    "start_time": "11:20",
-   "fee": "10,8 km 15 €, 5,5 km 10 €, 3 km 7 €, Walking und Nordic Walking 9,6 km 10 €, Schülerlauf 4 €, Kids Run 3 €",
-   "anmeldung_url": "https://my.raceresult.com/389094/registration"
+   "fee": "10,8 km 15 € (bis 02.01.2027), danach 20 €; 5,5 km 10 € (bis 02.01.2027), danach 15 € (3 km 7 €, Walking 10 €, Schülerlauf 4 €, Kids Run 3 €, ab 03.01.2027 je +5 €)",
+   "anmeldung_url": "https://my.raceresult.com/389094/registration",
+   "reg_close": "2027-01-06",
+   "reg_open": "2026-11-01",
+   "start_place": "Sportplatz Münchenbernsdorf, Gabelsberger Str. 19, 07589 Münchenbernsdorf",
+   "pickup": "Sa 09.01.2027 13:00–16:00 Uhr und So 10.01.2027 ab 08:00 Uhr in der Turnhalle"
   },
   {
    "id": "crosslauf-2027",
@@ -37227,7 +37254,11 @@
    "info": "Strecken laut Terminkalender 7 km, 3,9 km und 2,3 km (Laufen und Walking); Angabe nur aus einer Quelle, Veranstalter, Startzeit und Anmeldung nicht gefunden.",
    "lat": 51.502,
    "lon": 10.796,
-   "checked": "2026-11-05"
+   "checked": "2026-12-16",
+   "start_time": "10:00",
+   "start_place": "Sporthalle Nordhausen Nord, Albert-Träger-Straße 69, 99734 Nordhausen",
+   "late_reg": "Anmeldung am Wettkampftag vor Ort möglich, Nachmeldegebühr 3 €",
+   "fee": "5 € (Jugendliche U14 bis U20 3 €, Kinder 2 €; Nachmeldung +3 €)"
   },
   {
    "id": "goethe-kultur-lauf-weimar-2027",
@@ -37380,7 +37411,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.vfl-dresden-buehlau.de/auswinter.php"
+   "gear_note": "Quelle: https://www.vfl-dresden-buehlau.de/auswinter.php",
+   "late_reg": "Anmeldung nur am Start (laufender Start 08:00-10:30 Uhr), keine Voranmeldung"
   },
   {
    "id": "fockeberglauf-2026",
@@ -38007,13 +38039,15 @@
    "url": "https://www.sparkassen-paddle-run.de/",
    "source": "https://www.runme.de/deutschland/sparkassen-sonnenwendlauf-leipzig/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (11 km um 14:00 Uhr, frühester Lauf ab 5 km). Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden)",
-   "checked": "2026-11-05",
+   "checked": "2026-12-16",
    "start_time": "14:00",
    "fee": "10 €",
    "late_reg": "Nachmeldung beim Hauptlauf mit 5 € Zusatzgebühr, für die Wanderung vor Ort keine Nachmeldung",
    "limit": "200 im Hauptlauf, 50 bei der geführten Wanderung",
    "showers": "Zelte als Umkleide, kostenfreie Toiletten, keine Duschen",
-   "parking": "Parkplätze begrenzt, z. B. in der Mehringstraße; keine direkten Parkflächen an der Combüse"
+   "parking": "Parkplätze begrenzt, z. B. in der Mehringstraße; keine direkten Parkflächen an der Combüse",
+   "reg_close": "2026-12-13",
+   "start_place": "Cospudener Combüse, Markkleeberg"
   },
   {
    "id": "speck-weg-lauf-2026",
@@ -38137,10 +38171,12 @@
    "url": "https://sv-bad-dueben.de/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-bad-dueben/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10 km um 10:00 Uhr, frühester Lauf ab 5 km). Laut SV Bad Düben: 10 km um 10:00 Uhr, 5 km und Walking 10:05 Uhr, Meldebüro ab 8:15 Uhr, Startgeld bis 29.12.2026 überweisen, begrenzte Nachmeldung am Lauftag; keine Duschen",
-   "checked": "2026-12-11",
+   "checked": "2026-12-16",
    "start_time": "10:00",
    "fee": "10 km 10 €, 5 km 10 €, 5 km Walking 10 €; Nachmeldung am Lauftag +5 €",
-   "start_place": "Parkstr. 1 an der Obermühle, Bad Düben"
+   "start_place": "Parkstr. 1 an der Obermühle, Bad Düben",
+   "reg_close": "2026-12-29",
+   "pickup": "Meldebüro ab 08:15 Uhr geöffnet"
   },
   {
    "id": "bautzener-silvesterlauf-2026",
@@ -38160,10 +38196,11 @@
    "url": "https://www.rot-weiss90.de/index.html",
    "source": "https://www.runme.de/deutschland/bautzener-silvesterlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Laut Ausschreibung neue Strecken: 5,5 km (55 Hm) und 11,0 km (110 Hm, bisher 10,8 km), 2,6 km unverändert; Start 09:30 Uhr (5,5 und 11,0 km) und 09:40 Uhr (2,6 km); Online-Anmeldung über Baer-Service",
-   "checked": "2026-11-13",
+   "checked": "2026-12-16",
    "start_time": "09:30",
-   "fee": "2,6 km 5 €, 5,5 km 8 €, 11,0 km 10 €",
-   "late_reg": "Ab 30.12.2026 Anmeldegebühr 4 € höher je Lauf; am 31.12. Anmeldung vor Ort bedingt möglich (+2 € Nachmeldegebühr)"
+   "fee": "5,5 km 8 € (bis 29.12.2026), danach 12 €; 11 km 10 € (bis 29.12.2026), danach 14 € (2,6 km 5 bzw. 9 €; Nachmeldung vor Ort nur bedingt möglich, +2 €)",
+   "late_reg": "Ab 30.12.2026 Anmeldegebühr 4 € höher je Lauf; am 31.12. Anmeldung vor Ort bedingt möglich (+2 € Nachmeldegebühr)",
+   "start_place": "Humboldtstraße 10, 02625 Bautzen"
   },
   {
    "id": "chemnitzer-silvesterlauf-2026",
@@ -38271,9 +38308,10 @@
    "url": "http://www.wasser-stadt-leipzig.de/index.asp",
    "source": "https://www.runme.de/deutschland/leipziger-brueckenlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (16,6 km um 11:00 Uhr, frühester Lauf ab 5 km). Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden)",
-   "checked": "2026-11-05",
+   "checked": "2026-12-16",
    "start_time": "11:00",
-   "fee": "16,6 km 16 € bzw. 19 €, 8,3 km 14 € bzw. 16 €, 4 km 10 € bzw. 13 € (zwei Preisstufen; 500 m 3 €)"
+   "fee": "16,6 km 16 € bzw. 19 €, 8,3 km 14 € bzw. 16 €, 4 km 10 € bzw. 13 € (zwei Preisstufen; 500 m 3 €)",
+   "start_place": "Industriestraße 72, 04229 Leipzig"
   },
   {
    "id": "remser-wintercross-2027",
@@ -41937,13 +41975,14 @@
    "url": "https://www.altmark-triathlon.com/",
    "source": "https://www.altmark-triathlon.com/",
    "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). 22. Hasseler Silvesterlauf am 31.12.2026 laut Veranstalter (altmark-triathlon.com). Laut Veranstalter gemütlicher Lauf über 3,4 km, 6,8 km oder 10,2 km ohne Zeitnahme, keine Duschen",
-   "checked": "2026-11-30",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "10:00"
    },
    "fee": "keine Startgebühr (Spendenbox)",
    "start_time": "14:00",
-   "late_reg": "Anmeldung am Starttag ab 13:00 Uhr"
+   "late_reg": "Anmeldung nur am Starttag ab 13:00 Uhr",
+   "start_place": "Dorfgemeinschaftshaus Hassel"
   },
   {
    "id": "merseburger-neujahrslauf-2027",
@@ -44166,13 +44205,14 @@
    "url": "https://www.riesenpfannkuchenlauf-sandau.de/",
    "source": "https://www.riesenpfannkuchenlauf-sandau.de/ausschreibung.htm",
    "info": "Strecken laut HDsports. Anmeldung laut HDsports über die Webseite des Veranstalters. Laut Ausschreibung des Veranstalters am 06.01.2027 (Stand 03.12.2026): 8,3-km-Pokallauf mit Zeitmessung, kürzere Strecken für Läufer, Walker und Wanderer ohne Zeitmessung; Voranmeldung nicht nötig",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "14:00"
    },
    "fee": "kostenlos (freiwilliges Startgeld von 2 € erbeten)",
    "start_time": "14:00",
-   "start_place": "Sporthalle im Stadtpark, Sandau"
+   "start_place": "Sporthalle im Stadtpark, Sandau",
+   "late_reg": "Keine Voranmeldung nötig, Anmeldung am Wettkampftag; Online-Voranmeldung für Pokalläufer erwünscht (ohne Frist)"
   },
   {
    "id": "silvesterlauf-oranienbaum-2027",
@@ -45294,13 +45334,14 @@
    "url": "http://www.ltsv.de",
    "source": "https://www.runme.de/deutschland/forster-neujahrslauf-forst-lausitz-/",
    "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,4 km um 10:30 Uhr). Termin laut Veranstalterseite (Stand 09.11.2026): 46. Forster Neujahrslauf am 01.01.2027 um 10:30 Uhr, eine Runde 2,7 km oder zwei Runden 5,4 km. Laut LTSV Forst: 46. Forster Neujahrslauf am 01.01.2027 um 10:30 Uhr, 5,4 km und 2,7 km ohne Startgeld, keine Anmeldung nötig",
-   "checked": "2026-12-11",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "10:30"
    },
    "start_time": "10:30",
    "start_place": "Forst (Lausitz), Kreuzung C.-A.-Groeschke-Straße/Badestraße",
-   "fee": "ohne Startgeld"
+   "fee": "ohne Startgeld",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen"
   },
   {
    "id": "neujahrslauf-bad-liebenwerda-2027",
@@ -45408,10 +45449,14 @@
    "url": "http://www.cpl-ev.de/html/verein.htm",
    "source": "https://www.cpl-ev.de/html/veranstaltungen.htm",
    "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (8,4 km um 10:00 Uhr). Termin laut Veranstaltungsliste 2027 der Cottbuser Parkläufer. Samstag 10 Uhr im Branitzer Park gegenüber dem Tierparkeingang, 4,2 und 8,4 km ohne Anmeldung, Gebühren und Wertung.",
-   "checked": "2026-11-08",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "10:00"
-   }
+   },
+   "start_time": "10:00",
+   "start_place": "Branitzer Park, gegenüber Tierparkeingang, Cottbus",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen",
+   "fee": "Kostenlos"
   },
   {
    "id": "luckenwalder-crosslaufserie-2027",
@@ -49329,12 +49374,14 @@
    "url": "http://www.berliner-silvesterlauf.de",
    "source": "https://www.runme.de/deutschland/berliner-silvesterlauf-der-pfannkuchenlauf-charlottenburg/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (6 km um 12:30 Uhr, frühester Lauf ab 5 km). Startzeiten: 4 km 12:00 Uhr, 6 km 12:30 Uhr, 10 km 13:00 Uhr.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "12:30",
    "showers": "Umkleiden im Mommsenstadion (Keller); keine Duschen und keine bewachte Kleiderabgabe",
    "pickup": "Am 31.12. ab 10 Uhr vor dem Mommsenstadion (Startpass kommt 7–10 Tage vorher per E-Mail)",
    "start_place": "Mommsenstadion, Berlin-Charlottenburg",
-   "fee": "Erwachsene 17 € (Stufe 1) oder 28 € (Stufe 2, wenn Stufe 1 ausverkauft ist), Jugend 10 € bzw. 20 €"
+   "fee": "Erwachsene 17 € (Stufe 1) oder 28 € (Stufe 2, wenn Stufe 1 ausverkauft ist), Jugend 10 € bzw. 20 €",
+   "reg_close": "2026-12-30",
+   "reg_open": "2026-09-17"
   },
   {
    "id": "pankower-gesobau-pfannkuchenlauf-2027",
@@ -49380,12 +49427,14 @@
    "url": "http://www.bsv1892-leichtathletik.de",
    "source": "https://www.bsv1892-leichtathletik.de/winterserie.html",
    "info": "53. Winterserie des Berliner SV 1892 in Wilmersdorf mit drei Läufen im Januar 2027; laut Veranstalter neue Strecken: 5 km am 10.01., 10 km am 17.01. (dazu Kids- und Fun-Lauf über ca. 3,1 km), Halbmarathon am 31.01.2027. Alle Strecken amtlich vermessen.",
-   "checked": "2026-12-15",
-   "fee": "5 km 13 €, 10 km 18 €, Halbmarathon 27,50 €, Serie (5 km + 10 km + Halbmarathon) 50 €, Kids- und Fun-Lauf 3,1 km 9 € bei Anmeldung bis 15.12.2026 (bis 31.10.2026 11 / 16 / 25 / 45 €, danach bis Meldeschluss 15 / 20 / 30 / 55 €)",
+   "checked": "2026-12-16",
+   "fee": "5 km 15 € (bis 06.01.2027), 10 km 20 € (bis 13.01.2027), Halbmarathon 30 € (bis 27.01.2027), Serie mit allen drei Läufen 55 € (Kids- und Fun-Lauf 9 €; Nachmeldung nur online, +5 €)",
    "late_reg": "Nachmeldung nach Meldeschluss bis 60 Minuten vor dem Start nur online gegen 5 € Zusatzgebühr",
    "showers": "Umkleide- und Duschmöglichkeiten in der Horst-Käsler-Halle",
-   "start_place": "Stadion Wilmersdorf",
-   "start_time": "11:00"
+   "start_place": "Stadion Wilmersdorf, Fritz-Wildung-Str. 9, 14199 Berlin",
+   "start_time": "11:00",
+   "reg_close": "2027-01-06",
+   "pickup": "Am Wettkampftag bis 30 Min. vor dem Start, Mehrzweckraum der Horst-Käsler-Halle am Stadion"
   },
   {
    "id": "spandauer-winterwaldlauf-2027",
@@ -53411,16 +53460,19 @@
    "url": "https://muenz-sport.de/",
    "source": "https://www.runme.de/deutschland/muenz-silvesterlauf-montabaur/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 10:00 Uhr, frühester Lauf ab 5 km). Startzeit der letzten Ausgabe laut Veranstalterseite (10:00 Uhr). Startzeiten: 5 km 10:00 Uhr, 10 km 11:05 Uhr, Schülerlauf 1,5 km 9:40 Uhr, Bambini 9:30 Uhr.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "10:00",
    "prev": {
     "start_time": "10:00"
    },
    "parking": "Kostenlose Parkplätze mit Shuttle zum Veranstaltungsgelände",
    "pickup": "Versand am 16.12.2026 für frühere Anmeldungen, sonst Abholung 17.–30.12.2026 bei LEX Laufexperten Meddys Laufladen",
-   "fee": "Erwachsene 29 € (bis 15.12. 26 €), Schüler 18 €, Bambini kostenlos",
+   "fee": "29 € (Schüler 18 €, Bambini kostenlos)",
    "late_reg": "Vor Ort per Smartphone, solange Plätze frei sind (bis 30 Minuten vor dem Start)",
-   "showers": "Ja, im Mons-Tabor-Bad"
+   "showers": "Ja, im Mons-Tabor-Bad",
+   "reg_close": "2026-12-31",
+   "reg_open": "2026-09-01",
+   "start_place": "Mons-Tabor-Bad, Eifelstraße 65, 56410 Montabaur"
   },
   {
    "id": "muenz-silvesterlauf-2027",
@@ -53534,10 +53586,14 @@
    "url": "http://www.lcschifferstadt.de",
    "source": "https://www.runme.de/deutschland/silvesterlauf-schifferstadt/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 14:07 Uhr, frühester Lauf ab 5 km). Beginn laut Terminliste des LV Pfalz. Startgeld laut Ausschreibung des LC Schifferstadt (Stand 11.12.2026)",
-   "checked": "2026-12-11",
+   "checked": "2026-12-16",
    "start_time": "14:07",
    "showers": "Duschen in der alten Kreissporthalle (begrenzt, je eine für Frauen reserviert)",
-   "fee": "5 km 9 € (Jugend bis Jg. 2008 6 €), 10 km 10 € (Jugend 7 €), Walking 7 €; je 1 € Becherpfand"
+   "fee": "5 km 9 € (Jugend bis Jg. 2008 6 €), 10 km 10 € (Jugend 7 €), Walking 7 €; je 1 € Becherpfand",
+   "reg_open": "2026-10-10",
+   "start_place": "Schul- und Sportzentrum am Neustückweg, Schifferstadt (Startnummernausgabe Neue Kreissporthalle, Ziel im Stadion)",
+   "late_reg": "Nachmeldung vor Ort ab 12 Uhr bis 45 min vor dem jeweiligen Start, 2 € Nachmeldegebühr",
+   "pickup": "Startnummernausgabe in der Neuen Kreissporthalle"
   },
   {
    "id": "silvesterlauf-schifferstadt-2027",
@@ -53928,8 +53984,8 @@
    ],
    "url": "http://latus-mayen.de/",
    "source": "https://www.runme.de/deutschland/mayener-winterzauber-lauf/",
-   "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,6 km um 14:15 Uhr).",
-   "checked": "2026-12-15",
+   "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,6 km um 14:15 Uhr). Vorab-Anmeldung für die Winterzaubertüte bis 16.01.2027.",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "14:15"
    },
@@ -61340,8 +61396,11 @@
    "anmeldung_url": "https://my.raceresult.com/423444/",
    "source": "https://running.life/de/termine/rheine-klosterschloss-bentlage-marathon/2026-12-19",
    "info": "Termin und Strecken laut running.life/gotrail.run. Laut Anmeldeportal RaceResult (Stand 15.12.2026)",
-   "checked": "2026-12-15",
-   "start_time": "05:00"
+   "checked": "2026-12-16",
+   "start_time": "05:00",
+   "reg_close": "2026-12-18",
+   "start_place": "Bentlager Weg 40 an der Obi Arena, Rheine",
+   "fee": "Kostenlos"
   },
   {
    "id": "weihnachtslauf-lipperreihe-2026",
@@ -61477,8 +61536,9 @@
    "anmeldung_url": "https://my.raceresult.com/423451/",
    "source": "https://running.life/de/termine/haddorfer-seen-marathon",
    "info": "Termin und Strecken laut running.life/gotrail.run. Anmeldung über RaceResult (Marathon), Startgeld im Portal nicht ohne Anmeldeformular sichtbar. Laut Anmeldeportal RaceResult (Stand 15.12.2026)",
-   "checked": "2026-12-15",
-   "start_time": "06:00"
+   "checked": "2026-12-16",
+   "start_time": "06:00",
+   "fee": "Kostenlos"
   },
   {
    "id": "mendener-weihnachtstrail-hm-2026",
@@ -61861,8 +61921,13 @@
    "url": "http://www.rlc1952.de/",
    "source": "https://www.runme.de/deutschland/recklinghaeuser-silvesterlauf-recklinghausen/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 12:00 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "12:00"
+   "checked": "2026-12-16",
+   "start_time": "12:00",
+   "reg_close": "2026-12-29",
+   "late_reg": "Keine Nachmeldung am Wettkampftag",
+   "start_place": "Stadion Hohenhorst, Am Stadion 1, 45659 Recklinghausen",
+   "pickup": "Startnummernausgabe am Kassenhäuschen vor dem Stadion am 30. und 31.12.",
+   "fee": "12 € (Schüler und Jugend Jahrgang 2011–2016 10 €, Bambini 4 €)"
   },
   {
    "id": "recklinghaeuser-silvesterlauf-2027",
@@ -61906,8 +61971,9 @@
    "url": "http://veranstaltungen.sca-ausdauersport.de/index.php",
    "source": "https://www.runme.de/deutschland/silvesterlauf-durch-den-altenrheiner-brook-rheine/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 12:15 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "12:15"
+   "checked": "2026-12-16",
+   "start_time": "12:15",
+   "reg_close": "2026-12-30"
   },
   {
    "id": "silvesterlauf-stadtlohn-2026",
@@ -62160,7 +62226,7 @@
    "checked": "2026-12-16",
    "start_time": "11:00",
    "pickup": "Ab 9 Uhr im Lindenforum, Moltkestr. 50, 51643 Gummersbach.",
-   "fee": "Erwachsene 12 € (am 30./31.12. 15 €), Jugend 9 €, Kinder/Jugend bis Jg. 2011 7 €; keine Barzahlung am Lauftag",
+   "fee": "12 € (bis 29.12.2026), danach 15 € (Jugend 9 €, Kinder und Jugend bis Jahrgang 2011 7 €)",
    "start_place": "Stadion Lochwiese, Moltkestraße, Gummersbach",
    "gear_levels": [
     {
@@ -62171,7 +62237,9 @@
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
    "gear_note": "Quelle: https://lg-gm.de/portfolio/67-silvestercrosslauf-2026/",
-   "gear_warn": "Crossschuhe empfohlen, Spikes nur bei Schnee geeignet."
+   "gear_warn": "Crossschuhe empfohlen, Spikes nur bei Schnee geeignet.",
+   "reg_close": "2026-12-31",
+   "late_reg": "Nur Online-Anmeldung mit Vorauszahlung, keine Barzahlung am Wettkampftag"
   },
   {
    "id": "bonner-silvesterlauf-2026",
@@ -62317,9 +62385,12 @@
    "url": "http://www.cvjm-roedinghausen-silvesterlauf.de/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-by-cvjm-roedinghausen/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5,5 km um 11:00 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-30",
+   "checked": "2026-12-16",
    "start_time": "11:00",
-   "fee": "keine Startgebühr (Spenden erbeten)"
+   "fee": "keine Startgebühr (Spenden erbeten)",
+   "late_reg": "Am Lauftag keine Anmeldungen mehr, nur Vorab-Online-Anmeldung",
+   "pickup": "Optional 28.–30.12.2026 bis 13:00 Uhr bei OWI-Sport, Bahnhofstr. 35, 32257 Bünde; sonst 31.12. ab 10:00 Uhr im Startbereich",
+   "start_place": "Lauftreff Rödinghausen (Futterwiese) an der Schwenningdorfer Johanneskirche, Alte Dorfstraße"
   },
   {
    "id": "bedburger-auftaktlauf-2027",
@@ -62401,8 +62472,9 @@
    "url": "https://rtb-1910.de/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-remscheid/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (14 km um 12:30 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "12:30"
+   "checked": "2026-12-16",
+   "start_time": "12:30",
+   "limit": "400 Starter"
   },
   {
    "id": "sparkassen-silvesterlauf-2026",
@@ -62422,7 +62494,7 @@
    "url": "https://www.bocholter-silvesterlauf.de/",
    "source": "https://www.runme.de/deutschland/bocholter-sparkassen-silvesterlauf/",
    "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 11:00 Uhr, frühester Lauf ab 5 km). Startzeit der letzten Ausgabe laut Veranstalterseite (11:00 Uhr)",
-   "checked": "2026-11-09",
+   "checked": "2026-12-16",
    "start_time": "11:00",
    "prev": {
     "start_time": "11:00"
@@ -62432,7 +62504,10 @@
    "parking": "Unter den Eichen, Bocholt.",
    "pickup": "30.12. 17:00–19:00 Uhr und 31.12. ab 9:00 Uhr im Meldebüro im Euregio-Gymnasium.",
    "limit": "Jedermannlauf 500, Volkslauf 500, Familienlauf 200 Familien",
-   "late_reg": "keine Nachmeldungen am Veranstaltungstag"
+   "late_reg": "keine Nachmeldungen am Veranstaltungstag",
+   "reg_close": "2026-12-26",
+   "reg_open": "2026-10-03",
+   "start_place": "Meldebüro Euregio-Gymnasium, Unter den Eichen 6, 46397 Bocholt (Stadtwald)"
   },
   {
    "id": "tus-iserlohn-silvesterlauf-2026",
@@ -62528,11 +62603,12 @@
    "url": "http://www.helmuturbach.de",
    "source": "https://www.runme.de/deutschland/neujahrslauf-lsv-porz-koeln/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 11:00 Uhr, frühester Lauf ab 5 km). Termin laut hdsports.org vom Veranstalter bestätigt. Ohne Zeitmessung laut Veranstalter.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "11:00",
    "charity": "Laut Veranstalter ein Benefiz- bzw. Spendenlauf",
    "fee": "kostenlos (Spende erbeten)",
-   "start_place": "Haus des Waldes, Gut Leidenhausen, Köln-Porz"
+   "start_place": "Haus des Waldes, Gut Leidenhausen, Köln-Porz",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen"
   },
   {
    "id": "huelskens-marathon-wesel-2027",
@@ -62682,12 +62758,14 @@
    "url": "http://www.sued-cup.de/",
    "source": "https://www.runme.de/deutschland/lauf-rund-um-die-anger-duisburg/",
    "info": "Laut Veranstalterseite (sued-cup.de) Angerlauf am Samstag 09.01.2027; so auch im DLV-Laufkalender auf laufen.de. Strecken laut RUNME. Startzeit laut RUNME (5 km um 13:45 Uhr, frühester Lauf ab 5 km). Preise laut Anmeldeportal (RaceResult)",
-   "checked": "2026-11-13",
+   "checked": "2026-12-16",
    "start_time": "13:45",
    "pickup": "am Veranstaltungstag ab 11 Uhr am Info-Stand in der Sporthalle",
    "showers": "Duschen, Umkleiden und WCs in der Sporthalle",
    "late_reg": "Online-Anmeldung bis zum Veranstaltungstag geöffnet (kurz vorher mit Nachmeldegebühr)",
-   "fee": "5 km und 10 km 14 € (bis 06.01.2027), danach 16 €; Jahrgang 2007–2018 10 € bzw. 12 €; Schülerläufe 6 € bzw. 8 €, Bambini 4 € bzw. 6 €"
+   "fee": "5 km und 10 km 14 € (bis 06.01.2027), danach 16 €; Jahrgang 2007–2018 10 € bzw. 12 €; Schülerläufe 6 € bzw. 8 €, Bambini 4 € bzw. 6 €",
+   "reg_close": "2027-01-09",
+   "start_place": "Albert-Schweitzer-Str. 57, 47259 Duisburg-Huckingen"
   },
   {
    "id": "boenener-lauf-lauf-am-foerderturm-2027",
@@ -62735,8 +62813,13 @@
    "url": "http://www.asc-ratingen.de",
    "source": "https://www.runme.de/deutschland/ratinger-neujahrslauf-ratingen/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 12:00 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "12:00"
+   "checked": "2026-12-16",
+   "start_time": "12:00",
+   "reg_close": "2027-01-10",
+   "start_place": "Start/Ziel Marktplatz Ratingen; Wettkampfbüro Friedrich-Ebert-Schule, Philippstr. 30, 40878 Ratingen",
+   "pickup": "Wettkampfbüro Friedrich-Ebert-Schule: Sa 09.01.2027 11–13 Uhr, So 10.01.2027 ab 9 Uhr bis 1 Std. vor dem jeweiligen Start",
+   "late_reg": "Nachmeldung am Sa 09.01. und So 10.01.2027 in der Friedrich-Ebert-Schule, +2 € (Jugend +1/+2 €)",
+   "fee": "5 km und 10 km 13 € (U18/U20 8 €, U12 bis U16 6 €; Nachmeldung +2 €)"
   },
   {
    "id": "g1-gruenguertelultra-lauf-2027",
@@ -62771,7 +62854,8 @@
    "start_place": "Adelbauten im Sportpark Müngersdorf, Olympiaweg 7, 50933 Köln",
    "fee": "45 €",
    "limit": "400 Plätze",
-   "cutoff": "10:30 Stunden"
+   "cutoff": "10:30 Stunden",
+   "sold_out": true
   },
   {
    "id": "winterlaufserie-alfter-2027",
@@ -62792,11 +62876,12 @@
    "url": "http://www.alfterer-sc.de/",
    "source": "https://www.runme.de/deutschland/winterlaufserie-alfter/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. running.life nennt dafür den 2027-01-24. Startzeit laut RUNME (10 km um 08:00 Uhr, frühester Lauf ab 5 km). Serientage laut Alfterer SC: 15.11., 29.11., 13.12., 27.12.2026, 10.01. und 24.01.2027; Start beliebig ab 8:00 Uhr, Zielschluss 13:00 Uhr.",
-   "checked": "2026-11-08",
+   "checked": "2026-12-16",
    "start_time": "08:00",
    "fee": "Tageskarte 5 €, ganze Serie mit Urkunde 20 €",
    "showers": "Duschen und Umkleideräume vorhanden.",
-   "start_place": "Sportplatz Alfter, Strangheidgesweg 100, 53347 Alfter."
+   "start_place": "Sportplatz Alfter, Strangheidgesweg 100, 53347 Alfter.",
+   "late_reg": "Anmeldung nur am Veranstaltungstag (ab 8:00 Uhr), keine Voranmeldung"
   },
   {
    "id": "lauf-rund-um-den-halterner-see-2027",
@@ -62889,7 +62974,9 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.vfl-hinsbeck.de/services/files/waldlauf/Ausschreibung%20Internet.pdf"
+   "gear_note": "Quelle: https://www.vfl-hinsbeck.de/services/files/waldlauf/Ausschreibung%20Internet.pdf",
+   "reg_close": "2027-01-16",
+   "late_reg": "Minis (Mini-Lauf) nur am Veranstaltungstag meldbar"
   },
   {
    "id": "jahreswechsellauf-2027",
@@ -62932,9 +63019,11 @@
    "anmeldung_url": "https://my.raceresult.com/431920/",
    "source": "https://running.life/de/termine/schnadegang-rund-um-halver",
    "info": "Termin und Strecken laut running.life/gotrail.run. Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Termin laut Anmeldeportal (RaceResult, Stand 09.11.2026) bestätigt.",
-   "checked": "2026-11-09",
+   "checked": "2026-12-16",
    "start_time": "08:00",
-   "fee": "15 €"
+   "fee": "15 €",
+   "reg_close": "2027-01-15",
+   "limit": "mindestens 7, höchstens 35 Teilnehmende"
   },
   {
    "id": "winterserie-des-lsv-porz-2027",
@@ -63171,9 +63260,9 @@
    "url": "https://www.pulsschlag.de/",
    "source": "https://www.runme.de/deutschland/staffelmarathon-pulheim/",
    "info": "Strecken laut RUNME. Startzeit laut RUNME (5 km um 10:10 Uhr, frühester Lauf ab 5 km). Startzeiten: 5 und 10 km 10:10 Uhr, Halbmarathon 10:13 Uhr, Marathon und Staffeln 10:23 Uhr. Termin vom Veranstalter um eine Woche auf den 24.01.2027 vorverlegt (winterstaffel.de, Stand 15.12.2026)",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "10:10",
-   "fee": "5/10 km 19 €, HM 30 €, Marathon 45 €, Staffel-Marathon 85 €; ab 18.01. 23, 34, 51 bzw. 91 €",
+   "fee": "5 km und 10 km 19 € (bis 17.01.2027), danach 23 €; Halbmarathon 30 € (bis 17.01.2027), danach 34 €; Marathon 45 € (bis 17.01.2027), danach 51 € (Staffel-Marathon 85 €, ab 18.01.2027 91 €)",
    "late_reg": "Online bis kurz vor dem Start (höherer Preis)",
    "start_place": "Geschwister-Scholl-Gymnasium, Hackenbroicher Straße 66b, 50259 Pulheim",
    "pickup": "Sonntag 24.01.2027 ab 8:30 Uhr im Geschwister-Scholl-Gymnasium",
@@ -63218,8 +63307,14 @@
    "url": "http://www.lg-moenchengladbach.de",
    "source": "https://www.runme.de/deutschland/hardter-strassenlauf-moenchengladbach/",
    "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 12:45 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "12:45"
+   "checked": "2026-12-16",
+   "start_time": "12:45",
+   "reg_close": "2027-02-03",
+   "reg_open": "2026-11-13",
+   "late_reg": "Nachmeldung am Veranstaltungstag, 5 € Zusatzgebühr",
+   "start_place": "Schulzentrum, Vossenbäumchen 50, 41169 Mönchengladbach-Hardt (Start Karrenweg)",
+   "pickup": "Startnummern am Veranstaltungstag ab 10:00 Uhr in der Sporthalle",
+   "fee": "5 km 10 €, 10 km 15 € (Nachmeldung am Lauftag +5 €)"
   },
   {
    "id": "do-it-fast-winter-edition-2027",
@@ -75003,7 +75098,8 @@
    "start_time": "14:00",
    "fee": "5 € pro Lauf, 25 € für die ganze Serie",
    "info": "13. Lauf der Winterserie des Post SV Lehrte (jeden Samstag von November bis Februar, Start 14:00 Uhr). Termin und Strecken laut HDsports (vom Veranstalter bestätigt).",
-   "checked": "2026-11-10"
+   "checked": "2026-12-16",
+   "start_place": "Hohnhortsweg 3, 31275 Lehrte (Adresse laut hdsports)"
   },
   {
    "id": "winterserie-post-sv-lehrte-12-lauf-2027",
@@ -75027,7 +75123,8 @@
    "start_time": "14:00",
    "fee": "5 € pro Lauf, 25 € für die ganze Serie",
    "info": "12. Lauf der Winterserie des Post SV Lehrte (jeden Samstag von November bis Februar, Start 14:00 Uhr). Termin und Strecken laut HDsports (vom Veranstalter bestätigt).",
-   "checked": "2026-11-10"
+   "checked": "2026-12-16",
+   "start_place": "Hohnhortsweg 3, 31275 Lehrte (Adresse laut hdsports)"
   },
   {
    "id": "winterserie-post-sv-lehrte-10-lauf-2027",
@@ -75051,7 +75148,8 @@
    "start_time": "14:00",
    "fee": "5 € pro Lauf, 25 € für die ganze Serie",
    "info": "10. Lauf der Winterserie des Post SV Lehrte (jeden Samstag von November bis Februar, Start 14:00 Uhr). Termin und Strecken laut HDsports (vom Veranstalter bestätigt).",
-   "checked": "2026-11-10"
+   "checked": "2026-12-16",
+   "start_place": "Hohnhortsweg 3, 31275 Lehrte (Adresse laut hdsports)"
   },
   {
    "id": "winterserie-post-sv-lehrte-9-lauf-2027",
@@ -75075,7 +75173,8 @@
    "start_time": "14:00",
    "fee": "5 € pro Lauf, 25 € für die ganze Serie",
    "info": "9. Lauf der Winterserie des Post SV Lehrte (jeden Samstag von November bis Februar, Start 14:00 Uhr). Termin und Strecken laut HDsports (vom Veranstalter bestätigt).",
-   "checked": "2026-11-10"
+   "checked": "2026-12-16",
+   "start_place": "Hohnhortsweg 3, 31275 Lehrte (Adresse laut hdsports)"
   },
   {
    "id": "winterserie-post-sv-lehrte-7-lauf-2026",
@@ -75099,7 +75198,8 @@
    "start_time": "14:00",
    "fee": "5 € pro Lauf, 25 € für die ganze Serie",
    "info": "7. Lauf der Winterserie des Post SV Lehrte (jeden Samstag von November bis Februar, Start 14:00 Uhr). Termin und Strecken laut HDsports (vom Veranstalter bestätigt).",
-   "checked": "2026-11-10"
+   "checked": "2026-12-16",
+   "start_place": "Hohnhortsweg 3, 31275 Lehrte (Adresse laut hdsports)"
   },
   {
    "id": "winterserie-post-sv-lehrte-6-lauf-2026",
@@ -76232,7 +76332,8 @@
    "start_place": "Waldstadion Syke, Steinkamp 15, 28857 Syke",
    "parking": "Nur wenige Plätze am Stadion. Der Veranstalter bittet, bei Lidl oder Famila zu parken, von dort sind es etwa 300 m zu Fuß.",
    "showers": "Umkleiden und Duschen im Waldstadion, begrenzt",
-   "aid": "Tee im Ziel"
+   "aid": "Tee im Ziel",
+   "reg_close": "2026-10-31"
   },
   {
    "id": "country-cross-2027",
@@ -76374,7 +76475,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: http://www.atsbuntentor.de/veranstaltungen/bremer-schokocrosslauf.html"
+   "gear_note": "Quelle: http://www.atsbuntentor.de/veranstaltungen/bremer-schokocrosslauf.html",
+   "reg_close": "2026-12-21"
   },
   {
    "id": "silbersee-hueggel-ultratrail-2026",
@@ -76501,11 +76603,12 @@
    "url": "https://silvesterlauf-bremen.de/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-bremen/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 12:00 Uhr, frühester Lauf ab 5 km). Anmeldung bis 13.12.2026 (23:59 Uhr) mit gedrucktem Namen auf der Startnummer, danach handgeschriebener Name. Laut Ausschreibung 2026: 5 km 12:00 Uhr, 10 km 13:15 Uhr, Walking 12:50 Uhr; bei Anmeldung bis 13.12.2026 Startnummer mit gedrucktem Namen",
-   "checked": "2026-11-13",
+   "checked": "2026-12-16",
    "start_time": "12:00",
    "late_reg": "Anmeldung bis zum Erreichen des Teilnehmerlimits, spätestens bis 31.12.2026 um 11:30 Uhr",
    "pickup": "Postversand der Startnummern gegen 5 € Gebühr möglich",
-   "fee": "5 km 20 €, 10 km 23 € (bis 30.11.2026); 01.–23.12.: 26 € bzw. 28 €; 24.–30.12.: 32 € bzw. 33 €; am Lauftag 40 € bzw. 45 €"
+   "fee": "5 km 26 € (bis 23.12.2026), 32 € (bis 30.12.2026), am Lauftag 40 €; 10 km 28 € (bis 23.12.2026), 33 € (bis 30.12.2026), am Lauftag 45 €",
+   "reg_close": "2026-12-31"
   },
   {
    "id": "silvesterlauf-bremen-2027",
@@ -76823,8 +76926,12 @@
    "url": "https://www.sv-molbergen-leichtathletik.de/",
    "source": "https://www.runme.de/deutschland/int-silvesterlauf-rund-um-die-thuelsfelder-talsperre-molbergen-dwergte/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10 km um 10:15 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "10:15"
+   "checked": "2026-12-16",
+   "start_time": "10:15",
+   "reg_close": "2026-12-29",
+   "late_reg": "Nachmeldung am Veranstaltungstag: +3 € (10 km, 10 Meilen), +2 € (5 km), +1 € (Nordic Walking)",
+   "pickup": "Jugendheim Dwergte am 30.12. und am Veranstaltungstag",
+   "fee": "5 km 7 €, 10 km und 10 Meilen 10 € (Nordic Walking 4 €, Bambini und Schüler kostenlos)"
   },
   {
    "id": "silvesterlauf-rund-um-die-thuelsfelder-talsperre-2027",
@@ -76892,8 +76999,9 @@
    "url": "https://www.tsg-emmerthal.de/",
    "source": "https://www.runme.de/deutschland/emmerthaler-silvesterlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (6,5 km um 13:50 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
-   "start_time": "13:50"
+   "checked": "2026-12-16",
+   "start_time": "13:50",
+   "start_place": "Sültstrasse, 31860 Emmerthal"
   },
   {
    "id": "emmerthaler-silvesterlauf-2027",
@@ -76937,9 +77045,12 @@
    "url": "http://www.mtk1886.de",
    "source": "https://www.runme.de/deutschland/silvesterlauf-bad-harzburg/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 14:05 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-30",
+   "checked": "2026-12-16",
    "start_time": "14:05",
-   "fee": "Erwachsene 8 €, Schüler/Jugend 5 €"
+   "fee": "Erwachsene 8 €, Schüler/Jugend 5 €",
+   "reg_close": "2026-12-29",
+   "start_place": "Sportpark an der Rennbahn, Bad Harzburg",
+   "late_reg": "Nachmeldung am Wettkampftag im Wettkampfbüro nur bis 12:45 Uhr, 2 € Zuschlag"
   },
   {
    "id": "emder-silvesterlauf-2026",
@@ -76959,13 +77070,14 @@
    "url": "http://www.emdersilvesterlauf.de",
    "source": "https://www.runme.de/deutschland/emder-silvesterlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 12:00 Uhr, frühester Lauf ab 5 km). Startzeiten: 11,5 km, 5 km und Nordic Walking 12:00 Uhr.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "12:00",
    "reg_open": "2026-10-05",
    "start_place": "Hafentor Emden",
    "fee": "Erwachsene 10 €, Jugendliche 7 € (Nachmeldung +2 €)",
    "pickup": "Für Vorangemeldete 15.12. bis 23.12., 10:00 bis 13:00 Uhr, Wüstenrot, Am Burggraben 9-11",
-   "parking": "Ausreichend Parkplätze in der Nähe des Starts"
+   "parking": "Ausreichend Parkplätze in der Nähe des Starts",
+   "reg_close": "2026-12-29"
   },
   {
    "id": "otb-silvesterlauf-2026",
@@ -77068,14 +77180,16 @@
    "url": "https://lauftreff.sve-hamburg.de/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-sv-eidelstedt/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5,5 km um 09:45 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-13",
+   "checked": "2026-12-16",
    "start_time": "09:45",
    "start_place": "Stadion am Redingskamp 25, Hamburg-Eidelstedt",
    "parking": "Begrenzte Parkmöglichkeiten am Redingskamp 25, Grandplatz als Parkfläche nutzbar",
    "showers": "Duschen, Umkleidemöglichkeiten und Toiletten vorhanden",
    "fee": "10 km: 15 €, 5,5 km: 12 € (Meldegeld ab 01.11.2026)",
    "pickup": "Am Veranstaltungstag ab 08:30 Uhr im Sportcafé am Redingskamp 25.",
-   "limit": "max. 450 Teilnehmende"
+   "limit": "500 Teilnehmende",
+   "late_reg": "Keine Nachmeldung vor Ort",
+   "sold_out": true
   },
   {
    "id": "silvesterlauf-soegel-2026",
@@ -77270,9 +77384,10 @@
    "anmeldung_url": "https://my.raceresult.com/318774/",
    "source": "https://running.life/de/termine/metallhenge-lauf",
    "info": "Termin und Strecken laut running.life/gotrail.run. Start Ultra 10:00 Uhr laut Anmeldeportal. Termin laut Anmeldeportal (RaceResult, Stand 09.11.2026) bestätigt. Laut DUV-Ultrakalender 1. Metalhenge Ultra über 51 km am 02.01.2027.",
-   "checked": "2026-11-12",
+   "checked": "2026-12-16",
    "start_time": "10:00",
-   "fee": "Spende 3 €"
+   "fee": "Spende 3 €",
+   "start_place": "Fahrwiesendamm beim Müllberg, 28219 Bremen"
   },
   {
    "id": "winterserie-post-sv-lehrte-8-lauf-2027",
@@ -77294,9 +77409,10 @@
    "url": "https://www.hdsports.org/laufen/winterserie-post-sv-lehrte-8-lauf",
    "source": "https://www.hdsports.org/laufen/winterserie-post-sv-lehrte-8-lauf",
    "info": "Termin und Strecken laut HDsports.",
-   "checked": "2026-11-10",
+   "checked": "2026-12-16",
    "start_time": "14:00",
-   "fee": "5 € pro Lauf, 25 € für die ganze Serie"
+   "fee": "5 € pro Lauf, 25 € für die ganze Serie",
+   "start_place": "Hohnhortsweg 3, 31275 Lehrte (Adresse laut hdsports)"
   },
   {
    "id": "thomasburger-punschlauf-2027",
@@ -77315,7 +77431,9 @@
    "url": "https://www.thomasburgersv.com/leichtathletik/punschlauf/",
    "source": "https://running.life/de/termine/thomasburger-punschlauf",
    "info": "Termin und Strecken laut running.life/gotrail.run. Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
-   "checked": "2026-12-11"
+   "checked": "2026-12-16",
+   "start_place": "Thomasburger Sportplatz, Am Sportplatz 1, 21401 Thomasburg",
+   "fee": "3 € (mit Berliner und Punsch)"
   },
   {
    "id": "goettinger-cross-serie-lauf-3-2027",
@@ -77398,10 +77516,14 @@
    ],
    "url": "http://www.sandkruger-schleife.de/",
    "source": "https://www.runme.de/deutschland/sandkruger-schleife-hatten-sandkrug/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 09:15 Uhr, frühester Lauf ab 5 km). Laut Ausschreibung: 13 km um 10:15 Uhr, 5 km um 9:15 Uhr",
-   "checked": "2026-11-30",
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 09:15 Uhr, frühester Lauf ab 5 km). Laut Ausschreibung: 13 km um 10:15 Uhr, 5 km um 9:15 Uhr. Laut running.life ist diese Ausgabe ausverkauft (Stand 16.12.2026), bitte beim Veranstalter nachsehen.",
+   "checked": "2026-12-16",
    "start_time": "09:15",
-   "fee": "13 km 17 €, 5 km 10 €"
+   "fee": "13 km 17 €, 5 km 10 €",
+   "reg_close": "2027-01-03",
+   "limit": "1.500 Starter",
+   "late_reg": "Nachmeldung 5 km und 13 km bis 60 Minuten vor dem Start gegen Gebühr",
+   "start_place": "Sporthalle an der Waldschule Sandkrug, Schultredde 17b, 26209 Hatten-Sandkrug"
   },
   {
    "id": "winterlauf-und-wanderserie-des-tus-jaderberg-6-lauf-2027",
@@ -77420,9 +77542,10 @@
    "url": "https://www.hdsports.org/laufen/winterlauf-und-wanderserie-des-tus-jaderberg-6-lauf",
    "source": "https://www.hdsports.org/laufen/winterlauf-und-wanderserie-des-tus-jaderberg-6-lauf",
    "info": "Termin und Strecken laut HDsports. Start zwischen 9:00 und 10:30 Uhr möglich, ohne Zeitmessung.",
-   "checked": "2026-11-08",
+   "checked": "2026-12-16",
    "start_time": "09:00",
-   "fee": "1 € pro Lauf (Pokal 2,50 €)"
+   "fee": "1 € pro Lauf (Pokal 2,50 €)",
+   "start_place": "Sporthalle Jaderberg, Jader Straße, 26349 Jaderberg"
   },
   {
    "id": "bramfelder-winterlauf-serie-3-lauf-2027",
@@ -77444,12 +77567,14 @@
    "url": "https://www.winterlaufserie-hamburg.de/infos/",
    "source": "https://www.hdsports.org/laufen/bramfelder-winterlauf-serie-3-lauf",
    "info": "Termin und Strecken laut HDsports.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "09:30",
    "fee": "Einzelstart 16 €, Jugendliche 8 €; +3 € Timing-Gebühr ohne BMS-Chip",
    "late_reg": "Tagesmeldung online vom 14.12.2026 bis 17.01.2027, 11:00 Uhr, Barzahlung vor Ort",
    "start_place": "Campus Steilshoop, neben der alten Sportanlage Gropiusring, Hamburg",
-   "pickup": "Am Lauftag ab 8:00 Uhr auf dem Campus Steilshoop"
+   "pickup": "Am Lauftag ab 8:00 Uhr auf dem Campus Steilshoop",
+   "reg_close": "2027-01-17",
+   "reg_open": "2026-12-14"
   },
   {
    "id": "kraehen-cross-2027",
@@ -77576,10 +77701,11 @@
    "url": "https://www.hdsports.org/laufen/winterlaufserie-beverstedt-wellen-3-lauf",
    "source": "https://www.hdsports.org/laufen/winterlaufserie-beverstedt-wellen-3-lauf",
    "info": "Termin und Strecken laut HDsports.",
-   "checked": "2026-11-30",
+   "checked": "2026-12-16",
    "start_time": "09:00",
    "fee": "Erwachsene 3 € pro Strecke",
-   "aid": "Teestation an der Kreuzung Kramelheide ab 10:15 Uhr"
+   "aid": "Teestation an der Kreuzung Kramelheide ab 10:15 Uhr",
+   "start_place": "Neue Dorfstraße 14, 27616 Beverstedt"
   },
   {
    "id": "ems-dollart-winterlaufserie-2027",
@@ -77670,9 +77796,10 @@
    "url": "https://www.hdsports.org/laufen/winterserie-post-sv-lehrte-11-lauf",
    "source": "https://www.hdsports.org/laufen/winterserie-post-sv-lehrte-11-lauf",
    "info": "Termin und Strecken laut HDsports.",
-   "checked": "2026-11-10",
+   "checked": "2026-12-16",
    "start_time": "14:00",
-   "fee": "5 € pro Lauf, 25 € für die ganze Serie"
+   "fee": "5 € pro Lauf, 25 € für die ganze Serie",
+   "start_place": "Hohnhortsweg 3, 31275 Lehrte (Adresse laut hdsports)"
   },
   {
    "id": "braunschweiger-neujahrslauf-2027",
@@ -77868,7 +77995,11 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: http://www.lac-langenhagen.de/index.php/silberseelauf/2027"
+   "gear_note": "Quelle: http://www.lac-langenhagen.de/index.php/silberseelauf/2027",
+   "start_place": "Naturbad Silbersee, Langenhagen",
+   "prev": {
+    "fee": "Erwachsene 12 € (online), Schüler/Jugend 6 €; Nachmeldung Erwachsene 15 €"
+   }
   },
   {
    "id": "deister-arschgeweih-marathon-2027",
@@ -77946,7 +78077,10 @@
    "url": "https://www.hdsports.org/laufen/winterlauf-und-wanderserie-des-tus-jaderberg-8-lauf",
    "source": "https://www.hdsports.org/laufen/winterlauf-und-wanderserie-des-tus-jaderberg-8-lauf",
    "info": "Termin und Strecken laut HDsports.",
-   "checked": "2026-11-05"
+   "checked": "2026-12-16",
+   "start_place": "Sporthalle Jaderberg, Jader Straße, 26349 Jaderberg",
+   "start_time": "09:00",
+   "fee": "1 € pro Lauf (Pokal 2,50 €)"
   },
   {
    "id": "winterlaufserie-tv-georgsmarienhuette-2-lauf-2027",
@@ -77964,8 +78098,11 @@
    ],
    "url": "https://www.hdsports.org/laufen/winterlaufserie-tv-georgsmarienhuette-2-lauf",
    "source": "https://www.hdsports.org/laufen/winterlaufserie-tv-georgsmarienhuette-2-lauf",
-   "checked": "2026-12-15",
-   "info": "Termin 07.02.2027 laut HDsports (vom Veranstalter bestätigt) (Stand 15.12.2026)"
+   "checked": "2026-12-16",
+   "info": "Termin 07.02.2027 laut HDsports (vom Veranstalter bestätigt) (Stand 15.12.2026)",
+   "start_time": "09:00",
+   "start_place": "Sportanlage auf dem Rehlberg, Auf dem Rehlberg 1, 49124 Georgsmarienhütte",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen"
   },
   {
    "id": "rosenmontags-marathon-2027",
@@ -77985,9 +78122,11 @@
    "anmeldung_url": "https://my.raceresult.com/383851/",
    "source": "https://my.raceresult.com/383851/",
    "info": "Strecke laut running.life/gotrail.run. Startgeld laut Anmeldeportal RaceResult am 05.11.2026. Termin 08.02.2027 laut Anmeldeportal (RaceResult)",
-   "checked": "2026-11-21",
+   "checked": "2026-12-16",
    "start_time": "09:00",
-   "fee": "10 €"
+   "fee": "10 € (Spende, mit Karnevalsorden bei Anmeldung bis 02.02.2027; ohne Kostüm 25 €)",
+   "reg_close": "2027-02-06",
+   "start_place": "Lesumer Speerwerk, Am Wasser, 28759 Bremen"
   },
   {
    "id": "abf-run-2027",
@@ -78874,12 +79013,13 @@
    "url": "http://www.lauftreff-sv-ems-jemgum.de/",
    "source": "https://www.runme.de/deutschland/ems-dollart-winterlaufserie/",
    "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 13:00 Uhr). Laut DLV-Laufkalender auf laufen.de 20. Ems-Dollart-Winterlaufserie, Lauf in Jemgum am 23.01.2027 (5 bis 10 km). Ohne Zeitmessung laut Veranstalter.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "13:00",
     "fee": "4 € (Ausgabe 2026)"
    },
-   "start_place": "Vereinsheim SV Ems Jemgum am Sportzentrum (2026)"
+   "start_place": "Vereinsheim SV Ems Jemgum am Sportzentrum (2026)",
+   "late_reg": "Anmeldung nur vor Ort beim Veranstalter, Meldeschluss 15:00 Uhr"
   },
   {
    "id": "friedrich-wischhoefer-lauf-2027",
@@ -87932,9 +88072,12 @@
    "url": "http://www.moellnersv.de/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-moelln/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10 km um 13:10 Uhr, frühester Lauf ab 5 km). Startgeld laut Terminliste des VfL Bokel (Stand 15.12.2026).",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "13:10",
-   "fee": "6 €"
+   "fee": "6 €",
+   "reg_close": "2026-12-28",
+   "start_place": "Uhlenkolk – Waldhallenweg, Mölln",
+   "pickup": "Ausgabe der Startnummern ab 11:30 Uhr"
   },
   {
    "id": "silvesterlauf-moelln-2027",
@@ -87977,9 +88120,10 @@
    "url": "http://www.svg-poenitz.de",
    "source": "https://www.runme.de/deutschland/poenitzer-silvesterlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (7,5 km um 09:00 Uhr, frühester Lauf ab 5 km). Startgeld laut Terminliste des VfL Bokel (Stand 15.12.2026).",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "09:00",
-   "fee": "7 €"
+   "fee": "7 €",
+   "late_reg": "Anmeldung nur am Lauftag ab 7:00 Uhr, keine Voranmeldung"
   },
   {
    "id": "poenitzer-silvesterlauf-2027",
@@ -88102,9 +88246,11 @@
    "url": "http://www.lauftreff-wedel.de",
    "source": "https://www.runme.de/deutschland/neujahrslauf-wedel/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (6,5 km um 12:00 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "12:00",
-   "fee": "Erwachsene ab 18 J. 8 €, Familien (max. 2 Erw. + Kinder) 15 €, Kinder und Jugendliche 5 €"
+   "fee": "Erwachsene ab 18 J. 8 €, Familien (max. 2 Erw. + Kinder) 15 €, Kinder und Jugendliche 5 €",
+   "late_reg": "Anmeldung vor Ort von 10:45 bis 11:45 Uhr, keine Voranmeldung nötig",
+   "start_place": "Wedeler Sporthalle, Bekstraße 18, Wedel"
   },
   {
    "id": "winterlaufserie-drelsdorf-2027",
@@ -88123,16 +88269,17 @@
    ],
    "url": "https://sportinhusum.de/sportangebot/outdoor/lav/veranstaltungen/winterstrassenlaufserie-drelsdorf/",
    "source": "https://running.life/de/termine/winterlaufserie-drelsdorf/2027-01-10",
-   "info": "1. Lauf: 10 km, dazu 5 km für Schüler und Jugend. Termin und Strecken laut running.life/gotrail.run. Läufe am 10.01., 24.01. und 07.02.2027, Start Schüler 09:50 Uhr, Frauen und Männer 10:00 Uhr, Siegerehrung 07.02.2027 ab etwa 13:00 Uhr",
-   "checked": "2026-11-09",
+   "info": "1. Lauf: 10 km, dazu 5 km für Schüler und Jugend. Termin und Strecken laut running.life/gotrail.run. Läufe am 10.01., 24.01. und 07.02.2027, Start Schüler 09:50 Uhr, Frauen und Männer 10:00 Uhr, Siegerehrung 07.02.2027 ab etwa 13:00 Uhr. Voranmeldung jeweils bis Mittwoch vor dem Lauf.",
+   "checked": "2026-12-16",
    "start_time": "10:00",
-   "fee": "10 km 13 €, 5 km (Schüler und Jugend) 6 €; alle drei Läufe bei Meldung bis 20.12.2026 35 €",
+   "fee": "10 km 13 € (5 km für Schüler und Jugend 6 €; alle drei Läufe 35 € bei Meldung bis 20.12.2026; Nachmeldung +5 €)",
    "limit": "Teilnehmerzahl auf 600 begrenzt",
    "start_place": "Drelsdorf im Karkenweg (17 km nördlich von Husum)",
    "showers": "Umkleiden und Duschen in der Sporthalle Drelsdorf",
    "parking": "Ortseingang Drelsdorf (aus Richtung Bohmstedt/Husum) oder Schulhofgelände (Einfahrt über Süderweg)",
    "pickup": "Schule Drelsdorf",
-   "late_reg": "bis 30 Minuten vor dem Start (+5 €)"
+   "late_reg": "bis 30 Minuten vor dem Start (+5 €)",
+   "reg_close": "2027-01-06"
   },
   {
    "id": "der-reporter-lauf-2027",
@@ -88152,9 +88299,13 @@
    "url": "https://www.der-reporter.de/startseite/",
    "source": "https://www.runme.de/deutschland/lauf-der-reporter/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10 km um 11:00 Uhr, frühester Lauf ab 5 km). Startgeld laut Terminliste des VfL Bokel (Stand 15.12.2026).",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "11:00",
-   "fee": "Erwachsene 12 €, Jugend 7 €, Kinder 2 km 5 €"
+   "fee": "Erwachsene 12 €, Jugend 7 €, Kinder 2 km 5 €",
+   "reg_close": "2027-01-08",
+   "start_place": "Sportplatz am Gogenkrog (TSV Neustadt), Neustadt in Holstein",
+   "late_reg": "Nachmeldung am Lauftag ab 9:00 Uhr bis kurz vor Start im Wettkampfbüro, +2 €",
+   "pickup": "Sportplatz des TSV Neustadt am Gogenkrog"
   },
   {
    "id": "luemmellauf-2027",
@@ -88251,13 +88402,17 @@
    ],
    "url": "https://www.runme.de/deutschland/winterlaufserie-eckernfoerde/",
    "source": "https://www.runme.de/deutschland/winterlaufserie-eckernfoerde/",
-   "info": "Strecken laut RUNME. running.life nennt dafür den 2027-01-10. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). 4. Eckernförder Winterlaufserie mit Läufen am 10.01., 24.01. und 07.02.2027 laut Laufkalender 2027 des Schleswig-Holsteinischen Leichtathletik-Verbands (Stand 03.12.2026). Startgeld laut Terminliste des VfL Bokel (Stand 15.12.2026).",
-   "checked": "2026-12-15",
+   "info": "Strecken laut RUNME. running.life nennt dafür den 2027-01-10. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr). 4. Eckernförder Winterlaufserie mit Läufen am 10.01., 24.01. und 07.02.2027 laut Laufkalender 2027 des Schleswig-Holsteinischen Leichtathletik-Verbands (Stand 03.12.2026). Startgeld laut Ausschreibung bei RaceResult (Stand 16.12.2026).",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "10:00"
    },
-   "fee": "5 km 13 €, 10 km 15 €, 15 km 20 €; ganze Serie 25 bis 35 €",
-   "start_time": "10:00"
+   "fee": "5 km 16 € (bis 04.01.2027), danach 18 €; 10 km 18 € (bis 04.01.2027), danach 20 €; 15 km 24 € (bis 04.01.2027), danach 30 € (Jugend bis U16 die Hälfte)",
+   "start_time": "10:00",
+   "start_place": "Baltic Fit, Westerrade 1, 24340 Eckernförde",
+   "late_reg": "Nachmeldung bis 30 Minuten vor dem Start, +3 €",
+   "pickup": "Sa 09.01.2027 9:30–17:00 Uhr sowie am Renntag ab 8:00 Uhr im Baltic Fit",
+   "anmeldung_url": "https://my.raceresult.com/401813/"
   },
   {
    "id": "winterlaufserie-eckernfoerde-3-lauf-2027",
@@ -88277,10 +88432,14 @@
    "date": "2027-02-07",
    "confirmed": true,
    "source": "https://www.shlv.de/wp-content/uploads/2026/11/Laufkalender-2027-SHLV.pdf",
-   "info": "4. Eckernförder Winterlaufserie mit Läufen am 10.01., 24.01. und 07.02.2027 laut Laufkalender 2027 des Schleswig-Holsteinischen Leichtathletik-Verbands (Stand 03.12.2026). Startgeld laut Terminliste des VfL Bokel (Stand 15.12.2026).",
-   "checked": "2026-12-15",
-   "fee": "5 km 13 €, 10 km 15 €, Halbmarathon 20 €; ganze Serie 25 bis 35 €",
-   "start_time": "10:00"
+   "info": "4. Eckernförder Winterlaufserie mit Läufen am 10.01., 24.01. und 07.02.2027 laut Laufkalender 2027 des Schleswig-Holsteinischen Leichtathletik-Verbands (Stand 03.12.2026). Startgeld laut Ausschreibung bei RaceResult (Stand 16.12.2026).",
+   "checked": "2026-12-16",
+   "fee": "5 km 16 € (bis 04.01.2027), danach 18 €; 10 km 18 € (bis 04.01.2027), danach 20 €; Halbmarathon 26 € (bis 04.01.2027), danach 30 € (Jugend bis U16 die Hälfte)",
+   "start_time": "10:00",
+   "start_place": "Baltic Fit, Westerrade 1, 24340 Eckernförde",
+   "late_reg": "Nachmeldung bis 30 Minuten vor dem Start, +3 €",
+   "pickup": "Sa 09.01.2027 9:30–17:00 Uhr sowie am Renntag ab 8:00 Uhr im Baltic Fit",
+   "anmeldung_url": "https://my.raceresult.com/401813/"
   },
   {
    "id": "winterlaufserie-eckernfoerde-1-lauf-2027",
@@ -88299,10 +88458,14 @@
    "date": "2027-01-10",
    "confirmed": true,
    "source": "https://www.shlv.de/wp-content/uploads/2026/11/Laufkalender-2027-SHLV.pdf",
-   "info": "4. Eckernförder Winterlaufserie mit Läufen am 10.01., 24.01. und 07.02.2027 laut Laufkalender 2027 des Schleswig-Holsteinischen Leichtathletik-Verbands (Stand 03.12.2026). Startgeld laut Terminliste des VfL Bokel (Stand 15.12.2026).",
-   "checked": "2026-12-15",
-   "fee": "5 km 13 €, 10 km 15 €; ganze Serie 25 bis 35 €",
-   "start_time": "10:00"
+   "info": "4. Eckernförder Winterlaufserie mit Läufen am 10.01., 24.01. und 07.02.2027 laut Laufkalender 2027 des Schleswig-Holsteinischen Leichtathletik-Verbands (Stand 03.12.2026). Startgeld laut Ausschreibung bei RaceResult (Stand 16.12.2026).",
+   "checked": "2026-12-16",
+   "fee": "5 km 16 € (bis 04.01.2027), danach 18 €; 10 km 18 € (bis 04.01.2027), danach 20 € (Jugend bis U16 die Hälfte, Bambini kostenlos)",
+   "start_time": "10:00",
+   "start_place": "Baltic Fit, Westerrade 1, 24340 Eckernförde",
+   "late_reg": "Nachmeldung bis 30 Minuten vor dem Start, +3 €",
+   "pickup": "Sa 09.01.2027 9:30–17:00 Uhr sowie am Renntag ab 8:00 Uhr im Baltic Fit",
+   "anmeldung_url": "https://my.raceresult.com/401813/"
   },
   {
    "id": "winterlaufserie-drelsdorf-2027-2",
@@ -91317,10 +91480,11 @@
    "url": "https://www.sportclub-laage.de/veranstaltungen/2378208/2026/12/20/19.-ospa-stadtlauf",
    "source": "https://running.life/de/termine/ospa-stadtlauf-laage",
    "info": "Termin und Strecken laut running.life/gotrail.run. 19. OSPA Stadtlauf am 20.12.2026 um 10:00 Uhr laut Veranstalterseite. Anmeldung laut Ausschreibung telefonisch erforderlich",
-   "checked": "2026-11-30",
+   "checked": "2026-12-16",
    "start_time": "10:00",
    "start_place": "Recknitzsporthallen Laage",
-   "fee": "7 €"
+   "fee": "7 €",
+   "late_reg": "Anmeldung am Lauftag ab 09:30 Uhr möglich"
   },
   {
    "id": "kuehlungsborner-silvesterlauf-2026",
@@ -94582,9 +94746,9 @@
    "url": "https://www.sas-online.net/eventportal_bs/840/",
    "reg_open": null,
    "reg_close": null,
-   "fee": "13 km 29 € · Speed-/Schülerlauf 11 € · Serie 3 Läufe 69 € · 2 Läufe 58 € · Schüler-/Speedlauf-Serie 24 € (2 Läufe 22 €)",
+   "fee": "17 km 29 € (Schülerlauf 1,5 km 11 €; 17 km und Halbmarathon zusammen 58 €)",
    "start_time": "10:00",
-   "checked": "2026-11-07",
+   "checked": "2026-12-16",
    "source": "https://running.life/de/termine/ismaninger-winterlaufserie/2026-12-13",
    "start_place": "Sportpark Ismaning, Grünfleckstraße 1, 85737 Ismaning",
    "aid": "Faltbecher gratis bei der Startnummernausgabe (für Zielverpflegung)",
@@ -96503,12 +96667,14 @@
     "10"
    ],
    "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "url": "https://www.tria-seligenstadt.de/",
    "info": "3. Lauf der Serie. Termin laut HLV-Laufkalender (Stand 08.11.2026). Startzeiten: 5 km 13:50 Uhr, 10 km 14:00 Uhr, Kinder 1 km 13:30 Uhr.",
    "showers": "Umkleiden und Duschen im Vereinsheim",
-   "fee": "5 km 8 €, 10 km 10 €, Kinder 1 km 3 €; bar am Lauftag 12 €, 14 €, Kinder 4 €; Serie 26 bzw. 32 €",
-   "start_time": "13:50"
+   "fee": "5 km 8 € (bis 09.01.2027), am Lauftag bar 12 €; 10 km 10 € (bis 09.01.2027), am Lauftag bar 14 € (Kinder 1 km 3 bzw. 4 €; Serie 26 bzw. 32 €)",
+   "start_time": "13:50",
+   "reg_close": "2027-01-09",
+   "late_reg": "Anmeldung vor Ort am Veranstaltungstag ab 12:45 Uhr (Barzahlung, höheres Startgeld)"
   },
   {
    "id": "seligenstaedter-winterlaufserie-4-lauf-2027",
@@ -96649,13 +96815,14 @@
     "20"
    ],
    "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "url": "https://tvlorsbach.de/",
    "info": "2. Lauf der Serie. Termin laut HLV-Laufkalender (Stand 08.11.2026). Ohne Zeitmessung laut Veranstalter.",
    "fee": "Gebührenfrei, Spenden freiwillig",
    "showers": "Umkleidemöglichkeiten in der Sporthalle",
    "start_time": "08:00",
-   "start_place": "Sporthalle am Schinderwald, Bornstraße 77, Hofheim-Lorsbach"
+   "start_place": "Sporthalle am Schinderwald, Bornstraße 77, Hofheim-Lorsbach",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen"
   },
   {
    "id": "winterlauf-walkingserie-hofheim-lorsbach-2-lauf-2027",
@@ -96697,14 +96864,15 @@
     "20"
    ],
    "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "url": "https://tvlorsbach.de/",
    "info": "3. Lauf der Serie. Termin laut HLV-Laufkalender (Stand 08.11.2026). Ohne Zeitmessung laut Veranstalter.",
    "fee": "Gebührenfrei, Spenden freiwillig",
    "showers": "Umkleidemöglichkeiten in der Sporthalle",
    "start_time": "08:00",
    "start_place": "Sporthalle am Schinderwald, Bornstraße 77, 65719 Hofheim-Lorsbach",
-   "parking": "Parkplatz am Sportplatz „Am Schinderwald“ oder Park&Ride am Bahnhof Lorsbach"
+   "parking": "Parkplatz am Sportplatz „Am Schinderwald“ oder Park&Ride am Bahnhof Lorsbach",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen"
   },
   {
    "id": "winterlauf-walkingserie-hofheim-lorsbach-4-lauf-2027",
@@ -96722,14 +96890,15 @@
     "20"
    ],
    "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "url": "https://tvlorsbach.de/",
    "info": "4. Lauf der Serie. Termin laut HLV-Laufkalender (Stand 08.11.2026). Ohne Zeitmessung laut Veranstalter.",
    "fee": "Gebührenfrei, Spenden freiwillig",
    "showers": "Umkleidemöglichkeiten in der Sporthalle",
    "start_time": "08:00",
    "start_place": "Sporthalle am Schinderwald, Bornstraße 77, 65719 Hofheim-Lorsbach",
-   "parking": "Parkplatz am Sportplatz „Am Schinderwald“ oder Park&Ride am Bahnhof Lorsbach"
+   "parking": "Parkplatz am Sportplatz „Am Schinderwald“ oder Park&Ride am Bahnhof Lorsbach",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen"
   },
   {
    "id": "winterlauf-walkingserie-hofheim-lorsbach-5-lauf-2027",
@@ -96823,15 +96992,16 @@
     "10"
    ],
    "source": "https://www.hlv.de/breitensport/stadionferne-veranstaltungen/hlv-laufkalender",
-   "checked": "2026-11-08",
+   "checked": "2026-12-16",
    "url": "https://skgrodgau.de/",
-   "info": "3. Lauf der Serie. Termin laut HLV-Laufkalender (Stand 08.11.2026). 5 km um 14 Uhr, 10 km um 15 Uhr laut Veranstalter.",
+   "info": "3. Lauf der Serie. Termin laut HLV-Laufkalender (Stand 08.11.2026). 5 km um 14 Uhr, 10 km um 15 Uhr laut Veranstalter. Voranmeldung laut Verein immer bis Mittwoch 23:59 Uhr vor dem Laufsamstag.",
    "fee": "Tageswertung 5 km 9 €, 10 km 14 € (Serienwertung 5 km 28 €, 10 km 40 €), Preise bei Meldung bis 04.11.2026",
    "late_reg": "Digitale Nachmeldung per Smartphone ab 06.11.2026 12:00 Uhr bis 45 Minuten vor dem jeweiligen Start",
    "start_time": "14:00",
    "pickup": "Ab 12 Uhr",
    "parking": "Mehr als 200 Parkplätze direkt an der Sportanlage; S-Bahnhof Rodgau-Jügesheim in der Nähe",
-   "start_place": "Maingau-Energie-Stadion, Korbeineweg, Rodgau-Jügesheim"
+   "start_place": "Maingau-Energie-Stadion, Korbeineweg, Rodgau-Jügesheim",
+   "reg_close": "2026-12-30"
   },
   {
    "id": "rodgauer-winterlaufserie-4-lauf-2027",
@@ -97792,7 +97962,9 @@
     "Stirnlampe mit Ersatzbatterien (empfohlen)"
    ],
    "gear_stand": "Veranstalterseite 2027",
-   "gear_note": "Quelle: https://taunus-ultratrail.de/Hauptlauf/"
+   "gear_note": "Quelle: https://taunus-ultratrail.de/Hauptlauf/",
+   "reg_open": "2026-11-05",
+   "sold_out": true
   },
   {
    "id": "bilstein-marathon-2027",
@@ -98383,10 +98555,13 @@
    "distances": [
     "1 h"
    ],
-   "url": "https://www.tlv-sport.de/breitensport/lauftermine/",
+   "url": "https://running.life/de/termine/sportident-winter-stundenlaufserie-mit-musik/2027-01-13",
    "source": "https://www.tlv-sport.de/breitensport/lauftermine/",
-   "checked": "2026-11-08",
-   "info": "1. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026)."
+   "checked": "2026-12-16",
+   "info": "1. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026). Stundenlauf und Halbstundenlauf auf einer beleuchteten Runde von etwa 490 m um das Theater, mit Musik.",
+   "late_reg": "Nachmeldung bis 60 Minuten vor dem ersten Start, +2 €",
+   "start_place": "Theatervorplatz im Schlossgarten, Arnstadt",
+   "fee": "4 € (wird vor Ort bezahlt; Nachmeldung +2 €)"
   },
   {
    "id": "winterstundenlaufserie-arnstadt-2-lauf-2027",
@@ -98402,10 +98577,13 @@
    "distances": [
     "1 h"
    ],
-   "url": "https://www.tlv-sport.de/breitensport/lauftermine/",
+   "url": "https://running.life/de/termine/sportident-winter-stundenlaufserie-mit-musik/2027-01-13",
    "source": "https://www.tlv-sport.de/breitensport/lauftermine/",
-   "checked": "2026-11-08",
-   "info": "2. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026)."
+   "checked": "2026-12-16",
+   "info": "2. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026). Stundenlauf und Halbstundenlauf auf einer beleuchteten Runde von etwa 490 m um das Theater, mit Musik.",
+   "late_reg": "Nachmeldung bis 60 Minuten vor dem ersten Start, +2 €",
+   "start_place": "Theatervorplatz im Schlossgarten, Arnstadt",
+   "fee": "4 € (wird vor Ort bezahlt; Nachmeldung +2 €)"
   },
   {
    "id": "winterstundenlaufserie-arnstadt-3-lauf-2027",
@@ -98421,10 +98599,13 @@
    "distances": [
     "1 h"
    ],
-   "url": "https://www.tlv-sport.de/breitensport/lauftermine/",
+   "url": "https://running.life/de/termine/sportident-winter-stundenlaufserie-mit-musik/2027-01-13",
    "source": "https://www.tlv-sport.de/breitensport/lauftermine/",
-   "checked": "2026-11-08",
-   "info": "3. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026)."
+   "checked": "2026-12-16",
+   "info": "3. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026). Stundenlauf und Halbstundenlauf auf einer beleuchteten Runde von etwa 490 m um das Theater, mit Musik.",
+   "fee": "4 € (wird vor Ort bezahlt; Nachmeldung +2 €)",
+   "start_place": "Theatervorplatz im Schlossgarten, Arnstadt",
+   "late_reg": "Nachmeldung bis 60 Minuten vor dem ersten Start, +2 €"
   },
   {
    "id": "erfurter-campuslauf-2027",
@@ -99113,14 +99294,16 @@
    "url": "https://bremer-winterlaufserie.com/",
    "source": "https://www.runme.de/deutschland/aok-winterlaufserie-bremen/",
    "info": "Laut Veranstalter 47. hkk-Winterlaufserie 2027 im Bremer Bürgerpark am 10. Januar, 7. Februar und 7. März 2027 (Strecken bis 20 km); auch im DLV-Laufkalender. Laut Veranstalterseite starten 5, 10, 15 und 20 km an allen drei Terminen um 10:00 Uhr, der Kinderlauf (1.800 m) um 09:30 Uhr (Stand 09.11.2026).",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_place": "Marcusbrunnen im Bürgerpark Bremen",
    "showers": "Keine Duschen",
    "parking": "Nur wenige Parkplätze, Anreise mit öffentlichen Verkehrsmitteln empfohlen",
    "charity": "Im Meldegeld ist je Anmeldung 1 € Spende für den Bremer Bürgerpark enthalten",
    "start_time": "10:00",
    "late_reg": "am Veranstaltungstag bis 09:30 Uhr nur online (Lastschrift)",
-   "fee": "5, 10, 15 und 20 km Einzelstart 16,50 € (bis 20.12.2026, danach 18,50 € bis 01.01.2027, dann 20,50 €, am Lauftag 22,50 €), Kidslauf 1800 m 5,50 € (später teurer)"
+   "fee": "5, 10, 15 und 20 km Einzelstart 16,50 € (bis 20.12.2026, danach 18,50 € bis 01.01.2027, dann 20,50 €, am Lauftag 22,50 €), Kidslauf 1800 m 5,50 € (später teurer)",
+   "reg_close": "2027-02-07",
+   "pickup": "07.02.2027 8:00–10:00 Uhr im Bürgerpark beim Start-/Zielbereich"
   },
   {
    "id": "aok-winterlaufserie-bremen-3-lauf-2027",
@@ -99808,9 +99991,10 @@
    "url": "https://www.hdsports.org/laufen/winterlauf-und-wanderserie-des-tus-jaderberg-4-lauf",
    "source": "https://www.hdsports.org/laufen/winterlauf-und-wanderserie-des-tus-jaderberg-4-lauf",
    "info": "34. Winterlauf- und Wanderserie des TuS Jaderberg: laut DLV-Laufkalender auf laufen.de Läufe am 22.11., 06.12., 20.12.2026, 10.01., 24.01., 07.02., 21.02. und 07.03.2027 (10 km). Start zwischen 9:00 und 10:30 Uhr möglich, ohne Zeitmessung (laut HDsports).",
-   "checked": "2026-11-08",
+   "checked": "2026-12-16",
    "start_time": "09:00",
-   "fee": "1 € pro Lauf (Pokal 2,50 €)"
+   "fee": "1 € pro Lauf (Pokal 2,50 €)",
+   "start_place": "Sporthalle Jaderberg, Jader Straße, 26349 Jaderberg"
   },
   {
    "id": "winterlauf-und-wanderserie-des-tus-jaderberg-7-lauf-2027",
@@ -99829,9 +100013,10 @@
    "url": "https://www.hdsports.org/laufen/winterlauf-und-wanderserie-des-tus-jaderberg-4-lauf",
    "source": "https://www.hdsports.org/laufen/winterlauf-und-wanderserie-des-tus-jaderberg-4-lauf",
    "info": "34. Winterlauf- und Wanderserie des TuS Jaderberg: laut DLV-Laufkalender auf laufen.de Läufe am 22.11., 06.12., 20.12.2026, 10.01., 24.01., 07.02., 21.02. und 07.03.2027 (10 km). Start zwischen 9:00 und 10:30 Uhr möglich, ohne Zeitmessung (laut HDsports).",
-   "checked": "2026-11-08",
+   "checked": "2026-12-16",
    "start_time": "09:00",
-   "fee": "1 € pro Lauf (Pokal 2,50 €)"
+   "fee": "1 € pro Lauf (Pokal 2,50 €)",
+   "start_place": "Sporthalle Jaderberg, Jader Straße, 26349 Jaderberg"
   },
   {
    "id": "winterlauf-und-wanderserie-des-tus-jaderberg-9-lauf-2027",
@@ -100154,7 +100339,7 @@
    "source": "https://www.laufen.de/laufkalender/details/9-süderelbe-cross",
    "checked": "2026-12-16",
    "info": "9. Süderelbe-Cross in Hamburg-Neugraben. Strecken 5,3 bis 10,8 km. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026). Startgeld laut Terminliste des VfL Bokel (Stand 15.12.2026). Startzeiten: 10:45 und 12:15 Uhr.",
-   "fee": "5,3 km 18 €, 10,8 km 20 €",
+   "fee": "5,3 km 18 € (bis 14.01.2027), danach 21 €; 10,8 km 20 € (bis 14.01.2027), danach 23 €",
    "start_time": "10:45",
    "start_place": "Sportplatz Opferberg, Cuxhavener Straße 271a, 21149 Hamburg",
    "gear_levels": [
@@ -100165,7 +100350,10 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.hntonline.de/suederelbe-cross/"
+   "gear_note": "Quelle: https://www.hntonline.de/suederelbe-cross/",
+   "reg_close": "2027-01-22",
+   "limit": "150 Personen pro Lauf",
+   "pickup": "Startnummern am Veranstaltungstag am Sportplatz Opferberg"
   },
   {
    "id": "krautsander-insellauf-2027",
@@ -101575,7 +101763,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.erlangenmarathon.de"
+   "gear_note": "Quelle: https://www.erlangenmarathon.de",
+   "reg_close": "2026-12-19"
   },
   {
    "id": "roessleweg-runmob-2026",
@@ -101755,7 +101944,8 @@
    "gear_stand": "Ausschreibung des Veranstalters",
    "gear_note": "Quelle: https://my.raceresult.com/412651/",
    "gear_warn": "Selbstversorgung: Essen und Trinken selbst mitbringen. Die Strecke ist nicht markiert, man läuft nach GPS-Track.",
-   "start_place": "Park-and-ride-Parkplatz Rubbenbruchsee, Rubbenbruchweg, Osnabrück"
+   "start_place": "Park-and-ride-Parkplatz Rubbenbruchsee, Rubbenbruchweg, Osnabrück",
+   "reg_close": "2027-01-02"
   },
   {
    "id": "6-stunden-lauf-paderborn-nikolaus-2026",
@@ -102129,13 +102319,13 @@
     "16 h"
    ],
    "source": "https://statistik.d-u-v.org/eventdetail.php?event=128367",
-   "checked": "2026-11-13",
-   "info": "Termin laut Ultramarathon-Kalender der DUV. Laut Veranstalterseite Lauf vom 31.12.2026 in den 1.1.2027, 11,4-km-Runden; Meldeschluss zwei Tage vor dem Lauf.",
+   "checked": "2026-12-16",
+   "info": "Termin laut Ultramarathon-Kalender der DUV. Laut Veranstalterseite Lauf vom 31.12.2026 in den 1.1.2027, 11,4-km-Runden; Meldeschluss zwei Tage vor dem Lauf. Start am 31.12.2026 um 16:00 Uhr, Ende am 01.01.2027 um 8:00 Uhr.",
    "bezirk": "Braunschweig",
    "kreis": "Stadt Salzgitter",
    "lat": 52.046,
    "lon": 10.372,
-   "start_time": "08:00",
+   "start_time": "16:00",
    "fee": "frei (Spende zur Kostendeckung erwünscht)",
    "limit": "mindestens 3, maximal 10 Teilnehmer",
    "start_place": "Dornbusch 9, 38259 Salzgitter-Bad",
@@ -102228,7 +102418,9 @@
    ],
    "gear_stand": "Ausschreibung des Veranstalters",
    "gear_note": "Quelle: https://my.raceresult.com/423242/",
-   "gear_warn": "Keine besetzten Verpflegungspunkte. Deponierte Getränke können fehlen oder einfrieren. Wer aussteigt, muss selbst zurückkommen."
+   "gear_warn": "Keine besetzten Verpflegungspunkte. Deponierte Getränke können fehlen oder einfrieren. Wer aussteigt, muss selbst zurückkommen.",
+   "reg_close": "2026-12-31",
+   "reg_open": "2026-09-14"
   },
   {
    "id": "silvester-ultramarathon-breuna-2026",
@@ -102263,7 +102455,8 @@
    "gear_note": "Quelle: https://my.raceresult.com/422344/",
    "gear_warn": "Selbstversorgung: Essen und Trinken selbst mitbringen. Die Strecke ist nicht markiert, man läuft nach GPS-Track.",
    "fee": "5 € (bar am Veranstaltungstag)",
-   "limit": "30 Plätze"
+   "limit": "max. 22 Teilnehmende",
+   "reg_close": "2026-12-30"
   },
   {
    "id": "silvesterlauf-petershagen-2026",
@@ -102300,7 +102493,7 @@
     "10"
    ],
    "source": "https://mtv-treubund.de/termine-und-aenderungen/",
-   "checked": "2026-12-11",
+   "checked": "2026-12-16",
    "info": "Beim Veranstalter war am 03.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht. Silvesterlauf des MTV Treubund Lüneburg am 31.12.2026 um 10:00 Uhr am Sportpark Uelzener Straße laut Terminliste des Vereins (Stand 11.12.2026): 5 oder 10 km, laut Verein ohne Zeitnahme und ohne Wettkampfwertung; Anmeldung per E-Mail oder Telefon beim Verein",
    "bezirk": "Lüneburg",
    "kreis": "LK Lüneburg",
@@ -102308,7 +102501,7 @@
    "lon": 10.408,
    "url": "https://mtv-treubund.de/termine-und-aenderungen/",
    "start_time": "10:00",
-   "start_place": "Sportpark Uelzener Straße, Lüneburg"
+   "start_place": "Sportpark Uelzener Straße 90, Lüneburg"
   },
   {
    "id": "silvesterlauf-schwabmuenchen-2026",
@@ -102370,7 +102563,7 @@
     "8"
    ],
    "source": "https://running.life/de/termine/silvesterlauf-schwerin",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "info": "Termin laut Veranstalterseite (Stand 09.11.2026). 33. Silvesterlauf; Start und Ziel laut fuenf-seen-lauf.de um 10:00 Uhr.",
    "url": "https://www.fuenf-seen-lauf.de/ueber-uns/laufkalender/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=11&cHash=4c6ada5f35108e839a11d0e0ed81cfe7",
    "bezirk": "Schwerin",
@@ -102379,7 +102572,8 @@
    "lon": 11.409,
    "start_time": "10:00",
    "start_place": "Objekt der Kanurenngemeinschaft am Faulen See, Schwerin",
-   "fee": "kostenlos (Spende erbeten)"
+   "fee": "kostenlos (Spende erbeten)",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen"
   },
   {
    "id": "silvesterlauf-unna-2026",
@@ -102387,22 +102581,25 @@
    "name": "Silvesterlauf Unna",
    "place": "Unna",
    "date": "2026-12-31",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "6",
     "8",
     "13"
    ],
    "source": "https://www.hdsports.org/laufen/silvesterlauf-unna",
-   "checked": "2026-12-11",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr. Beim Veranstalter war am 11.12.2026 noch nichts zur kommenden Ausgabe veröffentlicht",
+   "checked": "2026-12-16",
+   "info": "Termin 31.12.2026 laut HDsports von der Veranstalterseite bestätigt. Ohne Zeitmessung laut HDsports.",
    "prev": {
     "start_time": "14:00"
    },
    "bezirk": "Arnsberg",
    "kreis": "LK Unna",
    "lat": 51.53,
-   "lon": 7.676
+   "lon": 7.676,
+   "start_time": "14:00",
+   "start_place": "Bornekampstraße 1, 59423 Unna",
+   "prev_date": null
   },
   {
    "id": "silvesterlauf-voerde-2026",
@@ -102537,7 +102734,8 @@
    "gear": null,
    "gear_stand": "Ausschreibung des Veranstalters",
    "gear_note": "Quelle: https://my.raceresult.com/433977/",
-   "gear_warn": "Selbstversorgung: Essen und Trinken selbst mitbringen. Die Strecke ist nicht markiert, man läuft nach GPS-Track."
+   "gear_warn": "Selbstversorgung: Essen und Trinken selbst mitbringen. Die Strecke ist nicht markiert, man läuft nach GPS-Track.",
+   "reg_close": "2027-01-08"
   },
   {
    "id": "rostocker-spendenlauf-2027",
@@ -102552,7 +102750,7 @@
     "10"
    ],
    "source": "https://www.hdsports.org/laufen/rostocker-spendenlauf",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "info": "Termin laut Veranstalterseite (Stand 09.11.2026). Veranstalter laut hdsports: bestätigt) Start 10:00 Uhr Termin 2027 17.01.2027 (Termin laut Webseite des Veranstalters) Ort Land Deutschland Bundesland Mecklenburg-Vorpommern Ort Rostock PLZ 18057 Straße Kopernikusstraße Strecke,. Ohne Zeitmessung laut Veranstalter.",
    "url": "https://rostocker-spendenlauf.de/",
    "start_time": "10:00",
@@ -102563,7 +102761,7 @@
    "pickup": "Startnummernausgabe am Veranstaltungstag auf dem Hinterhof des Rostocker Freizeitzentrums",
    "parking": "Parkplätze in Reutershagen begrenzt",
    "showers": "keine Umkleiden",
-   "start_place": "Rostocker Freizeitzentrum, Runde um den Schwanenteich",
+   "start_place": "Rostocker Freizeitzentrum, Kuphalstraße 77, 18069 Rostock",
    "late_reg": "Am Veranstaltungstag, solange der Vorrat reicht"
   },
   {
@@ -102690,7 +102888,9 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.blv-bu.de/cross-cup/lauf_kahl.htm"
+   "gear_note": "Quelle: https://www.blv-bu.de/cross-cup/lauf_kahl.htm",
+   "reg_close": "2027-01-19",
+   "late_reg": "Nachmeldung bis 1 Stunde vor dem Start gegen 2 € Zuschlag"
   },
   {
    "id": "otzberger-karnevalultra-2027",
@@ -102838,14 +103038,14 @@
     "20"
    ],
    "source": "https://www.hdsports.org/laufen/winterlaufserie-muenchen-3-lauf",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "info": "Termin laut hdsports.org (Termin laut Webseite des Veranstalters). Veranstalter laut hdsports: bestätigt) Start 11:00 Uhr Termin 2027 13.02.2027 (Termin laut Webseite des Veranstalters) Ort Land Deutschland Bundesland Bayern Ort München PLZ 80809 Straße Spiridon-Louis-Ring 27 Strecke, Programm. Wertungslauf: Winterlaufserie München.",
    "start_time": "11:00",
    "bezirk": "Oberbayern",
    "kreis": "Stadt München",
    "lat": 48.179,
    "lon": 11.562,
-   "fee": "Einzellauf ab 28 €, Serie ab 79 €",
+   "fee": "10 km 29 €",
    "url": "https://laufwinter.de/"
   },
   {
@@ -108837,7 +109037,7 @@
    "lat": 53.483,
    "lon": 10.221,
    "start_time": "11:55",
-   "fee": "Erwachsene 18 € (bis 26.12.2026), danach 2 € Nachmeldegebühr",
+   "fee": "18 € (bis 26.12.2026), danach 20 € (Jugend 8 €, Schüler 5 €, ab 27.12.2026 je +2 €)",
    "start_place": "Rodelbahn Doktorbahn, Reinbeker Weg 76, Hamburg-Bergedorf",
    "gear_levels": [
     {
@@ -108849,7 +109049,8 @@
    "gear": null,
    "gear_stand": "Ausschreibung des Veranstalters",
    "gear_note": "Quelle: https://hhlv.de/wp-content/uploads/20270103_TSG-Crosslauf_Ausschreibung.pdf",
-   "gear_warn": "Sicherheitsnadeln für die Startnummer bitte mitbringen."
+   "gear_warn": "Sicherheitsnadeln für die Startnummer bitte mitbringen.",
+   "reg_close": "2026-12-26"
   },
   {
    "id": "winterlaufserie-wilhelmsburg-2027",
@@ -108912,7 +109113,7 @@
    "start_place": "Inselpark, Kurt-Emmerich-Platz, 21109 Hamburg-Wilhelmsburg (vor dem Schwimmbad)",
    "showers": "Toiletten, Dusch- und Umkleidemöglichkeiten in der Schule am Start",
    "cutoff": "Zielschluss 12:00 Uhr",
-   "info": "Termin laut Veranstalterseite (Stand 09.11.2026): 10.01., 07.02. und 07.03.2027, Start jeweils 9:30 Uhr für alle Distanzen. Strecken wie beim 3. Lauf laut hdsports.",
+   "info": "Termin laut Veranstalterseite (Stand 09.11.2026): 10.01., 07.02. und 07.03.2027, Start jeweils 9:30 Uhr für alle Distanzen. Strecken wie beim 3. Lauf laut hdsports. Einzelstarts für Lauf 2 können online vom 11.01. bis 07.02.2027 gebucht werden, am Lauftag bis 11 Uhr.",
    "checked": "2026-12-16",
    "gear_levels": [
     {
@@ -108922,7 +109123,11 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.winterlaufserie-wilhelmsburg.de/infos/"
+   "gear_note": "Quelle: https://www.winterlaufserie-wilhelmsburg.de/infos/",
+   "reg_close": "2027-02-07",
+   "reg_open": "2027-01-11",
+   "pickup": "Am Lauftag ab 8:00 Uhr vor Ort",
+   "fee": "Einzelstart 16 € (Jugendliche U20 und jünger 7 €; +3 € Timing-Gebühr ohne BMS-Chip)"
   },
   {
    "id": "winterlaufserie-wilhelmsburg-1-lauf-2027",
@@ -108949,8 +109154,8 @@
    "cutoff": "Zielschluss 12:00 Uhr",
    "info": "Termin laut Veranstalterseite (Stand 09.11.2026): 10.01., 07.02. und 07.03.2027, Start jeweils 9:30 Uhr für alle Distanzen. Strecken wie beim 3. Lauf laut hdsports. Serienanmeldung bis 31.12.2026, 23:59 Uhr laut Veranstalter",
    "checked": "2026-12-16",
-   "late_reg": "Online-Nachmeldung vom 01. bis 09.01.2027 (Barzahlung bei Abholung der Startunterlagen), solange das Limit nicht erreicht ist",
-   "fee": "Einzelstart 16 €, Jugendliche (U20 und jünger) 7 €; Serie 32 € (bis 31.12.), 35 € (bis 09.01.), Jugendliche 12/15 €; je +3 € Timing-Gebühr ohne BMS-Chip",
+   "late_reg": "Serie: online vom 01. bis 09.01.2027, Barzahlung bei Abholung. Einzelstart Lauf 1: nur online am Lauftag (10.01.) bis 11 Uhr, solange Plätze frei sind",
+   "fee": "Einzelstart 16 €, Serie mit 3 Läufen 32 € (bis 31.12.2026), 35 € (bis 09.01.2027) (Jugendliche 7 €, Serie 12 bzw. 15 €; +3 € Timing-Gebühr ohne BMS-Chip)",
    "pickup": "Freitag 08.01. 13–16 Uhr BMS-Geschäftsstelle (Klaus-Groth-Str. 95, Hamburg) oder am Lauftag ab 8:00 Uhr",
    "gear_levels": [
     {
@@ -108960,7 +109165,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.winterlaufserie-wilhelmsburg.de/infos/"
+   "gear_note": "Quelle: https://www.winterlaufserie-wilhelmsburg.de/infos/",
+   "reg_close": "2026-12-31"
   },
   {
    "id": "ferndorfer-fruehjahrs-waldlauf-2027",
@@ -109140,9 +109346,9 @@
    "url": "https://www.medius-fitness.de/silvesterlauf/",
    "source": "https://www.medius-fitness.de/silvesterlauf/",
    "info": "Silvesterlauf am Schliersee, Anmeldung einzeln oder als Gruppe online bei RaceResult; Startgeld steigt mit dem Anmeldezeitpunkt.",
-   "checked": "2026-11-11",
+   "checked": "2026-12-16",
    "start_time": "13:30",
-   "fee": "28 € bis 30.11., 30 € bis 29.12., 35 € vom 29. bis 31.12."
+   "fee": "30 € (bis 29.12.2026), danach 35 €"
   },
   {
    "id": "stammbacher-silvesterlauf-2026",
@@ -113471,7 +113677,8 @@
    ],
    "gear_stand": "Ausschreibung 2027",
    "gear_note": "Quelle: https://racetimer-app.de/event_details.php?id=83",
-   "gear_warn": "Selbstversorgung: Essen und Trinken selbst mitbringen."
+   "gear_warn": "Selbstversorgung: Essen und Trinken selbst mitbringen.",
+   "limit": "20 Teilnehmer, Mindestalter 18 Jahre"
   },
   {
    "id": "westhanglauf-dresden-2027",
@@ -114974,7 +115181,8 @@
    "elevation": [
     1700
    ],
-   "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden"
+   "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden",
+   "late_reg": "Keine Anmeldung nötig, einfach kommen"
   },
   {
    "id": "otterndorfer-gezeitenlauf-2027",
@@ -115140,11 +115348,12 @@
    ],
    "url": "https://tsv-westerland.de/silvesterlauf-2/",
    "source": "https://tsv-westerland.de/silvesterlauf-2/",
-   "info": "Laut TSV Westerland/Sylt kehrt der Silvesterlauf nach zwei Jahren Pause zurück: 31.12.2026, Start 11 Uhr an der Boy-Lornsen-Grundschule, neue Strecken über die Tinnumer Wiesen. Strecken 10,3 km, 6,4 km und 3,2 km laut HDsports, Kinder 1 bis 4 Runden auf dem Sportplatz; Anmeldung über die Vereinsseite",
-   "checked": "2026-12-15",
+   "info": "Laut TSV Westerland/Sylt kehrt der Silvesterlauf nach zwei Jahren Pause zurück: 31.12.2026, Start 11 Uhr an der Boy-Lornsen-Grundschule, neue Strecken über die Tinnumer Wiesen. Strecken 10,3 km, 6,4 km und 3,2 km laut HDsports, Kinder 1 bis 4 Runden auf dem Sportplatz; Anmeldung über die Vereinsseite. Am 16.12.2026 waren laut Anmeldeseite nur noch 2 Plätze frei.",
+   "checked": "2026-12-16",
    "start_time": "11:00",
    "start_place": "Boy-Lornsen-Grundschule, Westerland",
-   "fee": "kostenlos, mit Medaille und Urkunde 5 €"
+   "fee": "kostenlos, mit Medaille und Urkunde 5 €",
+   "limit": "350 Teilnehmende"
   },
   {
    "id": "stienitzsee-open-artstroem-run-2027",
@@ -116127,12 +116336,14 @@
    "url": "https://neujahrslauf-duesseldorf.de/",
    "source": "https://neujahrslauf-duesseldorf.de/ausschreibung/",
    "info": "Neujahrslauf am Samstag, 09.01.2027 am Rheinufer laut Veranstalter: 7 km um 10:00 Uhr, 10 km um 11:00 Uhr. Der Preis steigt mit der Zahl der Anmeldungen: ab dem 501. Platz 7 km 24,90 € und 10 km 29,90 €, ab dem 1.001. Platz 26,90 € und 31,90 €; die ersten 500 Plätze sind vergeben (Stand 15.12.2026)",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "10:00",
    "fee": "7 km 24,90 €, 10 km 29,90 € (ab dem 1.001. Platz 26,90 € und 31,90 €)",
    "late_reg": "Am Lauftag 35 €, falls noch Plätze frei sind",
    "aid": "Zielverpflegung, dazu Zwischenverpflegung bei 10 km",
-   "included": "Zeitmessung, Verpflegung, Online-Urkunde"
+   "included": "Zeitmessung, Verpflegung, Online-Urkunde",
+   "start_place": "Strandbad/Freibad Lörick, Niederkasseler Deich 285, 40547 Düsseldorf (Rheinufer)",
+   "pickup": "Versand per Post bei Anmeldung bis 03.01.2027, danach Abholung am Veranstaltungstag spätestens 30 min vor Start"
   },
   {
    "id": "arterner-lauf-in-den-fruehling-2027",
@@ -117033,10 +117244,13 @@
    "url": "https://silvesterlauf-herne.de",
    "source": "https://silvesterlauf-herne.de",
    "info": "48. Herner Silvesterlauf laut Veranstalter (PottRunner e. V.): 5 km um 11:15 Uhr, 10 km um 12:45 Uhr, Schülerlauf 1,5 km 10:30 Uhr, Bambini 10:00 Uhr",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "start_time": "11:15",
    "fee": "Erwachsene 15 €, Jugend bis 18 Jahre 7,50 €, Bambini kostenlos",
-   "start_place": "Revierpark Gysenberg, Herne"
+   "start_place": "Revierpark Gysenberg, Herne",
+   "reg_close": "2026-12-29",
+   "late_reg": "Nachmeldung nur am 30.12. von 15:00 bis 18:00 Uhr im Wettkampfbüro, 3 € Gebühr, solange Plätze frei",
+   "pickup": "Am Vortag, 30.12., 15:00–18:00 Uhr"
   },
   {
    "id": "wittener-unilauf-2027",
@@ -120562,7 +120776,11 @@
     303
    ],
    "start_time": "11:00",
-   "fee": "8 und 15 km: 12 € bis 31.12., danach 15 € · 5 km: 7 € bis 31.12., danach 10 €"
+   "fee": "8 und 15 km: 12 € bis 31.12., danach 15 € · 5 km: 7 € bis 31.12., danach 10 €",
+   "reg_open": "2026-11-01",
+   "reg_close": "2027-01-16",
+   "late_reg": "Nachmeldung am Veranstaltungstag +3 €",
+   "pickup": "Ausgabe Startunterlagen ab 9:00 Uhr im Meldebüro"
   },
   {
    "id": "wasserburger-lauf-2027",
@@ -120726,11 +120944,15 @@
    "url": "https://lauftreff-sv-ems-jemgum.de/silvesterlauf/",
    "source": "https://lauftreff-sv-ems-jemgum.de/silvesterlauf/",
    "info": "Der Silvesterlauf findet laut Veranstalter auch 2026 statt, Anmeldung nur vor Ort (Stand 15.12.2026). 2025 gab es 5 und 10 km mit oder ohne Zeitnahme.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "11:00",
     "fee": "mit Zeitnahme 5 €, ohne Zeitnahme 4 € (Ausgabe 2025)"
-   }
+   },
+   "late_reg": "Anmeldung nur vor Ort",
+   "start_time": "11:00",
+   "start_place": "Sportplatz, Am Sportzentrum 8, 26844 Jemgum",
+   "fee": "5 €"
   },
   {
    "id": "forster-herbstlauf-2027",
