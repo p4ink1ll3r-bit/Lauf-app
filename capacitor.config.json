@@ -11,6 +11,13 @@
       "launchAutoHide": true,
       "launchFadeOutDuration": 250,
       "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_racehunt",
+      "iconColor": "#E07B3C"
     }
+  },
+  "android": {
+    "backgroundColor": "#1B1A1E"
   }
 }

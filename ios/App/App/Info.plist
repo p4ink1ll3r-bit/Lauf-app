@@ -2,6 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+	<string>Race Hunt trägt damit Lauftag, Meldeschluss und Anmeldestart in deinen Kalender ein. Deine anderen Termine kann die App damit nicht sehen.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Zum Entfernen verlangt das iPhone vollen Zugriff. Race Hunt sucht damit nur die Termine, die es selbst eingetragen hat, und löscht sie. Nichts davon verlässt dein iPhone.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Race Hunt trägt damit Lauftag, Meldeschluss und Anmeldestart in deinen Kalender ein und entfernt sie auf Wunsch wieder.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
 	<string>Race Hunt nutzt deinen Standort nur auf deinem Gerät, um die Entfernung zu den Läufen zu berechnen. Er wird nicht gesendet.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>

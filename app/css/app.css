@@ -1,5 +1,5 @@
 /* Grundlagen (früher vom Artifact-Rahmen geliefert) */
-:root{color-scheme:light dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{color-scheme:light dark;--sat:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;padding:0}
 img{max-width:100%}
@@ -51,6 +51,7 @@ img{max-width:100%}
   --next2:#3A2A20;
   --t-bg:#0D0F10; --t-surface:#17191B; --t-sunk:#0A0B0C; --t-line:#2B2622; --t-ink:#F2F4F1; --t-muted:#A39C93; --t-bar:#0D0F10;
   --shadow:0 1px 2px rgba(0,0,0,.4); color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}   /* sonst zeichnet ein dunkles Handy Kästchen und Regler dunkel */
 /* Straße und Trail haben in Hell und Dunkel je eigene Flächen, Leiste und Akzent – beim Wechsel fließen die Farben ineinander */
 :root{--u-bar:#2A292E;--t-run:#D9923F;--u-run:#E07B3C;--t-accent:#B3701A;--u-accent:#D2641E}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
@@ -257,6 +258,8 @@ button.pill.regq{appearance:none;cursor:pointer;background:transparent;color:var
 .soonrow{appearance:none;border:0;background:none;padding:7px 0;display:flex;justify-content:space-between;gap:10px;text-align:left;cursor:pointer;border-top:1px solid var(--line);font-size:.9rem}
 .soonrow:first-of-type{border-top:0}
 .soonrow span:last-child{white-space:nowrap;font-weight:700;color:var(--hot)}
+.btn.an{color:var(--ok)}
+button.soonrow{width:100%;font-family:inherit;color:inherit}
 /* je näher die Frist, desto roter */
 .soonrow span.u1{color:var(--warn)}
 .soonrow span.u2{color:var(--hot)}
@@ -470,6 +473,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
   #detail:not([hidden]){animation:push .34s cubic-bezier(.2,.8,.2,1) both}
   #detail:not([hidden]) .in{animation:none}
   #detail.leaving{animation:pop-out .26s cubic-bezier(.4,0,.8,.4) both}
+  #detail.wisch,#report.wisch{animation:none;box-shadow:-10px 0 28px rgba(0,0,0,.22)}
   @keyframes push{from{opacity:0;transform:translateX(22%)}to{opacity:1;transform:none}}
   @keyframes pop-out{from{opacity:1;transform:none}to{opacity:0;transform:translateX(18%)}}
   @keyframes open{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
@@ -640,7 +644,8 @@ a.soonrow{text-decoration:none;color:inherit}
 #locsheet.welcome .geo.big{background:#E07B3C;color:#1B1A1E}
 #locsheet.welcome .rchips button[aria-pressed=true]{background:#E3A040;color:#1B1A1E;border-color:transparent}
 /* Kopfleiste: Logo links, Suche und Glocke rechts, Startpunkt als schmale Zeile */
-.bar .in{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px 8px;padding-bottom:12px}
+/* Die Kopffarbe reicht bis an den oberen Rand, Uhrzeit und Akku liegen darauf (helle Schrift: leiste() in app.js) */
+.bar .in{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px 8px;padding-top:calc(var(--sat) + 10px);padding-bottom:12px}
 .bar .logo{grid-row:1;grid-column:1/-1}
 .bar .ibtn{grid-row:2}
 .bar #sbtn{grid-column:2}.bar #bell{grid-column:3}
@@ -652,6 +657,8 @@ a.soonrow{text-decoration:none;color:inherit}
 .head p .chip{font-size:.7rem;padding:1px 7px}
 .bar .logo{width:100%;align-items:center;text-align:center;font-size:1.9rem;gap:5px}
 .bar .logo .claim{justify-content:center;white-space:nowrap}
+:root[data-kopf=b] .bar .in{padding-top:calc(var(--sat) + 2px);row-gap:8px;padding-bottom:10px}
+:root[data-kopf=b] .bar .logo{zoom:.78}
 .bar .in .loc{padding:7px 12px 7px 10px;gap:9px}
 .bar .loc .pin{width:20px;height:20px}
 .bar .loc .k{display:none}
@@ -698,3 +705,62 @@ a.soonrow{text-decoration:none;color:inherit}
 .box.gzbox{border-left:4px solid var(--gz)}
 .box.gzbox h3 svg{color:var(--gz)}
 .gzsrc{font-size:.8rem;color:var(--muted)}
+/* Das iPhone macht Datumsfelder sonst breiter als den Bildschirm */
+.rform label{min-width:0}
+.rform input[type=date]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;max-width:100%;min-height:42px;text-align:left}
+.rform input[type=date]::-webkit-date-and-time-value{text-align:left}
+/* Android: Beim Scrollen läuft nichts hinter Uhrzeit und Akku durch (auf dem iPhone blendet das System den Rand selbst aus) */
+:root[data-android] .sheet:not(.bsheet)::before{content:"";display:block;position:sticky;top:calc(-1*(var(--sat) + 12px));z-index:5;height:var(--sat);margin:calc(-1*(var(--sat) + 12px)) -16px 12px;background:var(--bg)}
+:root[data-android] body[data-oben]::before{content:"";position:fixed;inset:0 0 auto;z-index:9;height:var(--sat);background:var(--bg)}
+:root[data-android] body[data-oben=kopf]::before{background:var(--brand-bg)}
+/* Meine Läufe: Kalender-Zeichen auf der Karte, angemeldete Läufe zum Aufklappen */
+.kic{appearance:none;border:0;background:none;padding:9px;line-height:0;cursor:pointer;color:var(--muted);border-radius:99px}
+.kic svg{width:21px;height:21px}.kic.an{color:var(--ok)}
+.card>.kic{position:absolute;z-index:2;top:42px;right:3px}.card.gz>.kic{top:54px}
+.card:has(.kic) .chips,.card:has(.kic) .meta{padding-right:32px}
+.ang{background:linear-gradient(135deg,var(--brand-bg),var(--next2));color:#fff;border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.ang button{font-family:inherit;color:inherit}
+.ang .next{box-shadow:none;background:none;width:100%;border-radius:0}
+.angh{display:flex;justify-content:space-between;align-items:center;padding:0 8px 0 16px}.angh .lbl{color:var(--brand-run)}
+.angk{appearance:none;border:0;background:none;display:flex;align-items:center;gap:4px;min-height:44px;margin:-4px 0;padding:0 8px;font-weight:700;font-size:.86rem;cursor:pointer}.ang .angk{color:#C9D6CD}
+.angk svg{width:17px;height:17px;transition:transform .2s}.ang.auf .angk svg{transform:rotate(180deg)}
+.ang.viele .next{padding-top:0}.ang.viele .next .lbl{display:none}.ang.viele .next .big{grid-row:1/3}
+.ang .mehr{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease}.ang.auf .mehr{grid-template-rows:1fr}.ang .mehr>div{overflow:hidden;min-height:0}
+.azeile{appearance:none;display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid rgba(255,255,255,.14);background:none;padding:10px 16px;cursor:pointer}
+.azeile .dt{font-family:var(--display);font-weight:800;font-size:1.3rem;line-height:1;text-align:center}
+.azeile .dt small{display:block;font-family:var(--body);font-size:.68rem;letter-spacing:.08em;color:var(--brand-run);text-transform:uppercase;margin-top:2px}
+.azeile b{display:block;font-family:var(--display);font-size:1.1rem;line-height:1.15}.azeile i{font-style:normal;font-size:.84rem;color:#C9D6CD}.azeile .t{font-weight:700;font-size:.86rem;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.ang .mehr,.angk svg{transition:none}}
+/* Meine Läufe: Zeile „Nächste Frist“ */
+.fz{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.fz button{appearance:none;border:0;background:none;font-family:inherit;color:inherit;cursor:pointer}
+.fzk{display:flex;justify-content:space-between;align-items:center;padding:0 8px 0 14px}.fzk .lbl{color:var(--warn)}
+.fzk button{display:flex;align-items:center;gap:4px;min-height:44px;padding:4px 8px;font-weight:700;font-size:.86rem;color:var(--muted)}.fzk svg{width:17px;height:17px;transition:transform .2s}.fz.auf .fzk svg{transform:rotate(180deg)}
+.fz .fzr{display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;padding:4px 14px 11px}
+.fzr .dt{font-family:var(--display);font-weight:800;font-size:1.25rem;line-height:1;text-align:center}.fzr .dt small{display:block;font-family:var(--body);font-size:.68rem;letter-spacing:.08em;color:var(--warn);text-transform:uppercase;margin-top:2px}
+.fzr b{display:block;font-family:var(--display);font-size:1.08rem;line-height:1.15}.fzr i{font-style:normal;font-size:.86rem;color:var(--muted)}.fzr .t{font-weight:700;font-size:.86rem;white-space:nowrap;color:var(--warn)}
+.fz .mehr{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease}.fz.auf .mehr{grid-template-rows:1fr}.fz .mehr>div{overflow:hidden;min-height:0}.fz .mehr .fzr{border-top:1px solid var(--line);padding-top:10px}
+.fzr .t.u2{color:var(--hot)}.fzr .t.u3{color:var(--red);font-weight:800}
+@media (prefers-reduced-motion:reduce){.fz .mehr,.fzk svg{transition:none}}
+
+/* Wetter am Lauf (js/wetter.js) und Papiere für den Start */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#wx .wx{gap:8px}
+.wxsky{--a:#32698F;--b:#4F86A6;border-radius:14px;padding:8px 12px;color:#fff;background:linear-gradient(165deg,var(--a),var(--b));display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:0 12px}
+.wxsky.sun{--a:#1F6AA8;--b:#33789F}.wxsky.part{--a:#2C6187;--b:#427795}.wxsky.rain{--a:#3D4F60;--b:#566D80}.wxsky.typ{--a:#37706E;--b:#467A70}
+.wxsky .wxt{font:700 2.3rem/1 var(--display);font-variant-numeric:tabular-nums;grid-row:1/3;grid-column:1;white-space:nowrap}.wxsky .wxt small{font-size:1rem;font-weight:600}
+.wxsky .wxo{font:700 .84rem var(--body);grid-column:2;align-self:end}.wxsky .wxx{font-size:.84rem;font-weight:500;line-height:1.25;grid-column:2;align-self:start}
+.wxsky .wxbig{width:56px;height:56px;grid-row:1/3;grid-column:3}
+.wxstd{list-style:none;margin:0;padding:2px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.wxstd li{position:relative;flex:0 0 46px;display:flex;flex-direction:column;align-items:center;padding:5px 0;border-radius:12px;background:var(--bg);font-variant-numeric:tabular-nums}
+.wxstd .h{font-size:.74rem;font-weight:700}.wxstd svg{width:28px;height:28px}.wxstd b{font-size:.95rem}.wxstd small{font-size:.74rem;color:var(--wxb);font-weight:600}
+.wxstd li.st{outline:2px solid var(--trail);background:var(--trail-soft)}.wxstd li.st .h{color:var(--trail-ink)}
+.wxfak{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.wxfak div{background:var(--bg);border-radius:10px;padding:5px 4px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;text-align:center}
+.wxfak svg{width:20px;height:20px}.wxfak b{font-size:.9rem;font-variant-numeric:tabular-nums}.wxfak small{flex-basis:100%;font-size:.72rem;color:var(--muted)}
+#wx .wxd{position:relative;padding:4px 0}#wx .wxd svg{width:28px;height:28px}#wx .wxd .rp{color:var(--wxb);font-weight:600}
+:root{--wxb:#2C6FA6}:root[data-theme=dark]{--wxb:#7DB9E6}@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--wxb:#7DB9E6}}
+.wxtipp{display:flex;gap:10px;align-items:center;background:var(--trail-soft);color:var(--trail-ink);border-radius:12px;padding:6px 10px;font-size:.84rem;font-weight:600}.wxtipp svg{width:22px;height:22px;flex:none}
+.wxzeile{font-size:.88rem;margin:0}.wxjahre{display:flex;gap:3px;flex-wrap:wrap}.wxjahre svg{width:18px;height:18px}.wxjahre .aus{opacity:.28}
+.haft{border:2px solid var(--hot);border-radius:14px;padding:12px;display:flex;gap:12px;background:var(--hot-soft)}
+.haft svg{width:30px;height:30px;color:var(--hot);flex:none}.haft b{display:block}.haft p{margin:2px 0 0;font-size:.88rem}

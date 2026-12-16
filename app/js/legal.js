@@ -1,5 +1,5 @@
 // Texte für Datenschutz, Impressum und Hilfe (Einstellungen und eigene Seiten datenschutz.html / impressum.html / support.html). Nur hier ändern.
-const LEGAL_STAND = "05.12.2026";
+const LEGAL_STAND = "16.12.2026";
 const LEGAL_NAME = "Simon Pichl - Race Hunt";
 const LEGAL_ADRESSE = "c/o Autorenglück #99586<br>Albert-Einstein-Str. 47<br>02977 Hoyerswerda";
 const LEGAL = {
@@ -9,7 +9,7 @@ Datenschutz: `
 
 <h3>2. Das Wichtigste vorweg</h3>
 <ul>
-<li>Race Hunt gibt es als <b>Website</b> und als <b>iPhone-App</b>. Diese Erklärung gilt für beide.</li>
+<!--A--><li>Race Hunt gibt es als <b>Website</b>, als <b>iPhone-App</b> und als <b>Android-App</b>. Diese Erklärung gilt für alle drei.</li><!--/A--><!--I <li>Race Hunt gibt es als <b>Website</b> und als <b>iPhone-App</b>. Diese Erklärung gilt für beide.</li> I-->
 <li><b>Race Hunt</b> braucht kein Konto, keine Anmeldung und keine Registrierung. Du kannst die App ohne Angaben zu deiner Person nutzen.</li>
 <li>Wir setzen <b>keine Cookies</b>, <b>kein Tracking</b>, <b>keine Statistik-Dienste</b> und <b>keine Werbung</b> ein.</li>
 <li>Deine gemerkten Läufe, dein Startpunkt und deine Einstellungen bleiben <b>auf deinem Gerät</b>. Wir bekommen sie nicht.</li>
@@ -18,7 +18,7 @@ Datenschutz: `
 </ul>
 
 <h3>3. Bereitstellung der App (Hosting bei GitHub Pages)</h3>
-<p>Die Website liegt auf GitHub Pages. Auch die iPhone-App lädt beim Start die aktuellen Laufdaten von dort; Teilen-Links und Kalenderdateien führen ebenfalls dorthin. Anbieter ist GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Wenn du die App aufrufst, verarbeitet GitHub technisch notwendige Daten, zum Beispiel deine IP-Adresse, Datum und Uhrzeit, die aufgerufene Datei und Angaben zu deinem Browser. GitHub kann diese Daten in sogenannten Server-Logdateien speichern. Auf diese Logdateien haben wir keinen Zugriff und keine Auswertung.</p>
+<p>Die Website liegt auf GitHub Pages. <!--A-->Auch die iPhone-App und die Android-App laden beim Start<!--/A--><!--I Auch die iPhone-App lädt beim Start I--> die aktuellen Laufdaten von dort; Teilen-Links und Kalenderdateien führen ebenfalls dorthin. Anbieter ist GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Wenn du die App aufrufst, verarbeitet GitHub technisch notwendige Daten, zum Beispiel deine IP-Adresse, Datum und Uhrzeit, die aufgerufene Datei und Angaben zu deinem Browser. GitHub kann diese Daten in sogenannten Server-Logdateien speichern. Auf diese Logdateien haben wir keinen Zugriff und keine Auswertung.</p>
 <ul>
 <li><b>Zweck:</b> Die App sicher und stabil ausliefern.</li>
 <li><b>Rechtsgrundlage:</b> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und effizienten Betrieb).</li>
@@ -26,13 +26,21 @@ Datenschutz: `
 <li>Mehr dazu: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub-Datenschutzerklärung</a></li>
 </ul>
 
-<h3>4. Die iPhone-App aus dem App Store</h3>
-<p>Die iPhone-App lädst du über den App Store von Apple. Dafür brauchst du eine Apple-ID; was Apple dabei verarbeitet (zum Beispiel deine Apple-ID, den Download und Zahlungsdaten), regelt Apple in eigener Verantwortung. Anbieter in der EU ist Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland.</p>
+<h3>4. <!--A-->Die Apps aus dem App Store und von Google Play<!--/A--><!--I Die iPhone-App aus dem App Store I--></h3>
+<p><!--A--><b>iPhone:</b> <!--/A-->Die iPhone-App lädst du über den App Store von Apple. Dafür brauchst du eine Apple-ID; was Apple dabei verarbeitet (zum Beispiel deine Apple-ID, den Download und Zahlungsdaten), regelt Apple in eigener Verantwortung. Anbieter in der EU ist Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland.</p>
 <ul>
 <li><b>Was wir von Apple bekommen:</b> zusammengefasste Zahlen ohne Bezug zu deiner Person (zum Beispiel wie oft die App geladen wurde). Wenn du auf deinem iPhone „Mit App-Entwicklern teilen“ eingeschaltet hast (Einstellungen → Datenschutz &amp; Sicherheit → Analyse &amp; Verbesserungen), stellt Apple uns außerdem Absturzberichte und Nutzungsstatistiken ohne Namen oder Apple-ID bereit. Das kannst du dort jederzeit ausschalten.</li>
 <li><b>Zweck und Rechtsgrundlage:</b> Fehler finden und die App verbessern, Art. 6 Abs. 1 lit. f DSGVO.</li>
 <li>Mehr dazu: <a href="https://www.apple.com/de/legal/privacy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Apple</a></li>
 </ul>
+<!--A--><p><b>Android:</b> Die Android-App lädst du über Google Play. Dafür brauchst du ein Google-Konto; was Google dabei verarbeitet (zum Beispiel dein Google-Konto, den Download und Angaben zu deinem Gerät), regelt Google in eigener Verantwortung. Anbieter in der EU ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
+<ul>
+<li><b>Was wir von Google bekommen:</b> zusammengefasste Zahlen ohne Bezug zu deiner Person (zum Beispiel wie oft die App installiert wurde). Wenn du auf deinem Handy das Teilen von Nutzungs- und Diagnosedaten eingeschaltet hast, stellt Google uns außerdem Absturzberichte ohne deinen Namen bereit. Das kannst du in den Einstellungen deines Handys jederzeit ausschalten.</li>
+<li><b>Bewertungen:</b> Schreibst du bei Google Play eine Bewertung, sehen wir sie mit dem Namen, den du dort verwendest, so wie alle anderen auch.</li>
+<li><b>Testphase:</b> Nimmst du am Test der App teil, tragen wir deine E-Mail-Adresse bei Google Play in die Liste der Tester ein, damit du die App laden kannst. Das machen wir nur, wenn du sie uns dafür gegeben hast (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO, jederzeit widerrufbar). Nach dem Ende des Tests löschen wir die Liste.</li>
+<li><b>Zweck und Rechtsgrundlage der Zahlen und Absturzberichte:</b> Fehler finden und die App verbessern, Art. 6 Abs. 1 lit. f DSGVO.</li>
+<li>Mehr dazu: <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzerklärung von Google</a></li>
+</ul><!--/A-->
 
 <h3>5. Daten, die auf deinem Gerät gespeichert werden</h3>
 <p>Die App speichert im Browser deines Geräts (Local Storage) folgende Angaben, damit sie beim nächsten Öffnen wieder da sind:</p>
@@ -42,25 +50,24 @@ Datenschutz: `
 <li>Einstellungen wie Hell/Dunkel, Startseite beim Öffnen, Erinnerungen und der zuletzt gewählte Bereich</li>
 <li>welche Fristen du in der Glocke („Bald dran“) schon gesehen hast</li>
 </ul>
-<p>In der <b>iPhone-App</b> liegen diese Angaben zusätzlich im Speicher der App auf deinem iPhone, damit sie nicht verloren gehen, und dazu eine Kopie der zuletzt geladenen Laufdaten, damit die App auch ohne Netz startet.</p>
+<p>In der <b>iPhone-App</b><!--A--> und der <b>Android-App</b><!--/A--> liegen diese Angaben zusätzlich im Speicher der App auf deinem Handy, damit sie nicht verloren gehen, und dazu eine Kopie der zuletzt geladenen Laufdaten, damit die App auch ohne Netz startet.</p>
 <p>Diese Angaben verlassen dein Gerät nicht. Wir können sie nicht einsehen. Du löschst sie, indem du in den Einstellungen „Alles zurücksetzen“ wählst, die Website-Daten der App im Browser löschst oder die App entfernst.</p>
 <p>Mit „Gemerkte Läufe sichern“ erzeugt die App einen Code aus diesen Angaben. Er wird nur auf deinem Gerät erzeugt und nirgends gespeichert oder gesendet. Wo du ihn ablegst, entscheidest du.</p>
 <p>Die Erinnerungen („Bald dran“, Glocke) werden in der App auf deinem Gerät berechnet. Die Kalenderdateien (.ics) enthalten nur Angaben zum Lauf, keine Angaben zu dir.</p>
-<p><b>Mitteilungen in der iPhone-App:</b> Wenn du sie erlaubst, plant die App Erinnerungen an Anmeldestart, Meldeschluss und den Vorabend deiner Läufe direkt auf deinem iPhone (lokale Mitteilungen). Dafür werden keine Daten an uns oder an einen Mitteilungsdienst gesendet. Du schaltest sie in den Einstellungen der App oder in den iPhone-Einstellungen unter Race Hunt → Mitteilungen aus.</p>
+<p>In der iPhone-App kannst du Läufe direkt in deinen Kalender eintragen. Dein iPhone fragt dich vorher um Erlaubnis. Die App trägt nur Lauftag, Meldeschluss und Anmeldestart ein; dafür reicht das Recht, Termine hinzuzufügen, deine anderen Termine sieht sie damit nicht. Willst du Einträge in der App wieder entfernen, fragt dein iPhone einmal nach vollem Kalenderzugriff. Die App durchsucht den Kalender dann auf dem Gerät nach den Terminen, die sie selbst eingetragen hat, und löscht nur diese. An uns wird dabei nichts gesendet. Auf dem Gerät merkt sich die App, welche Läufe du schon eingetragen hast. Die Erlaubnis kannst du jederzeit in den iPhone-Einstellungen unter Race Hunt zurücknehmen.</p>
+<p><b>Mitteilungen in der <!--A-->iPhone- und der Android-App<!--/A--><!--I iPhone-App I-->:</b> Wenn du sie erlaubst, plant die App Erinnerungen an Anmeldestart, Meldeschluss und den Vorabend deiner Läufe direkt auf deinem Handy (lokale Mitteilungen). Dafür werden keine Daten an uns oder an einen Mitteilungsdienst gesendet. Du schaltest sie in den Einstellungen der App oder in den Einstellungen deines Handys aus (iPhone: Race Hunt → Mitteilungen<!--A-->, Android: Apps → Race Hunt → Benachrichtigungen<!--/A-->).</p>
 <p>Zusätzlich legt die Website Dateien (Programm, Laufdaten, Ortsliste) für die Offline-Nutzung im Zwischenspeicher deines Geräts ab.</p>
 <p><b>Rechtsgrundlage:</b> § 25 Abs. 2 Nr. 2 TDDDG (technisch erforderlich, damit der von dir gewünschte Dienst funktioniert).</p>
 
 <h3>6. Standort</h3>
 <p>Wenn du „Meinen Standort nutzen“ antippst, fragt dein Gerät dich um Erlaubnis. Erst dann bestimmt dein Gerät deinen Standort. Er wird <b>nur in der App auf deinem Gerät</b> verwendet, um die Entfernung zu den Läufen zu berechnen. Er wird nicht an uns oder an Dritte gesendet. Die Orts- und Postleitzahlensuche funktioniert vollständig offline mit einer in der App enthaltenen Liste.</p>
-<p>Du kannst die Freigabe jederzeit in den Einstellungen deines Geräts widerrufen, in der iPhone-App unter Einstellungen → Race Hunt → Standort. Du kannst die App auch ohne Standort nutzen und stattdessen Ort oder Postleitzahl eingeben.</p>
+<p>Du kannst die Freigabe jederzeit in den Einstellungen deines Geräts widerrufen, in der iPhone-App unter Einstellungen → Race Hunt → Standort<!--A-->, in der Android-App unter Einstellungen → Apps → Race Hunt → Berechtigungen<!--/A-->.<!--A--> Die Android-App fragt nur nach dem ungefähren Standort.<!--/A--> Du kannst die App auch ohne Standort nutzen und stattdessen Ort oder Postleitzahl eingeben.</p>
 
-<h3>7. Wetterdaten (Open-Meteo)</h3>
-<p>Wenn du einen Lauf öffnest, ruft die App Wetterdaten für den <b>Ort des Laufs</b> von Open-Meteo (open-meteo.com) ab. Liegt der Lauf in den nächsten Tagen, ist das die Vorhersage. Liegt er weiter in der Zukunft, ruft die App stattdessen <b>Wetterdaten der letzten zehn Jahre für dieselben Tage</b> ab und zeigt daraus typische Werte. Übermittelt werden jeweils die Koordinaten des Laufortes und das Datum, <b>nicht dein Standort</b>. Dein Gerät sendet dabei technisch bedingt seine <b>IP-Adresse</b> an Open-Meteo.</p>
+<h3>7. Wetterdaten</h3>
+<p>Die Wetterdaten in der App stammen vom Deutschen Wetterdienst (DWD). Wir rufen sie regelmäßig für die <b>Orte der Läufe</b> ab und stellen sie zusammen mit den Laufdaten bereit. Dein Gerät lädt sie von derselben Adresse wie die Laufdaten (siehe Abschnitt 3). Es nimmt dabei <b>keine Verbindung zu einem Wetterdienst</b> auf, und dein Standort wird nicht übermittelt. Ältere Fassungen der iPhone-App (1.0) rufen das Wetter noch direkt bei Open-Meteo (OpenMeteo GmbH, Schweiz) ab und übermitteln dabei deine IP-Adresse und die Koordinaten des Laufortes, nicht deinen Standort. Mit dem Update der App endet das.</p>
 <ul>
 <li><b>Zweck:</b> Wettervorhersage bzw. typisches Wetter am Lauftag anzeigen.</li>
 <li><b>Rechtsgrundlage:</b> Art. 6 Abs. 1 lit. f DSGVO.</li>
-<li><b>Anbieter:</b> OpenMeteo GmbH, Hintere Schilligmatte 6, 6463 Bürglen (UR), Schweiz. Die Schweiz hat einen Angemessenheitsbeschluss der EU.</li>
-<li><b>Was Open-Meteo speichert:</b> Laut eigenen Angaben können bei der kostenlosen Schnittstelle technische Daten wie die IP-Adresse und die abgefragten Koordinaten in Server-Logdateien stehen. Diese werden nach 90 Tagen gelöscht.</li>
 </ul>
 
 <h3>8. Links zu anderen Diensten</h3>
@@ -83,7 +90,7 @@ Datenschutz: `
 <li><b>Wer sieht sie:</b> Nur wir. Es gibt keine Weitergabe, und die Meldungen sind für andere Nutzer nicht lesbar.</li>
 <li><b>Zweck:</b> Läufe und Angaben in der App berichtigen oder ergänzen und die App verbessern.</li>
 <li><b>Rechtsgrundlage:</b> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer korrekten App). Wer etwas einreicht, tut das freiwillig.</li>
-<li><b>Wie lange:</b> Bis die Meldung bearbeitet ist, danach löschen wir sie spätestens nach 12 Monaten.</li>
+<li><b>Wie lange:</b> Bis die Meldung bearbeitet ist, danach löschen wir sie spätestens nach 12 Monaten. Möchtest du deine Meldung früher löschen lassen, schreib uns an race-hunt@web.de, worum es ging und wann du sie ungefähr gesendet hast. Anders können wir sie nicht finden, weil sie keinen Namen enthält.</li>
 </ul>
 
 <h3>10. Kontakt per E-Mail</h3>
@@ -109,7 +116,7 @@ Datenschutz: `
 <p>Es findet keine automatisierte Entscheidungsfindung oder Profilbildung statt.</p>
 
 <h3>15. Änderungen</h3>
-<p>Wenn sich die App ändert, zum Beispiel durch Konten, Partnerlinks oder eine Fassung für Android, passen wir diese Erklärung an. Es gilt die jeweils aktuelle Fassung.</p>
+<p>Wenn sich die App ändert, zum Beispiel durch Konten oder Partnerlinks, passen wir diese Erklärung an. Es gilt die jeweils aktuelle Fassung.</p>
 <p>Stand: ${LEGAL_STAND}</p>`,
 
 Impressum: `
@@ -121,6 +128,9 @@ Impressum: `
 
 <h3>Angaben zu den Läufen</h3>
 <p>Die Angaben zu Terminen, Preisen und Fristen stammen aus öffentlichen Laufkalendern und von den Webseiten der Veranstalter und werden regelmäßig geprüft. Trotzdem kann sich etwas geändert haben. <b>Verbindlich sind immer die Angaben des Veranstalters.</b> Für Vollständigkeit und Richtigkeit übernehmen wir keine Gewähr. Fehler bitte über „Fehler melden“ in der App oder per E-Mail an uns.</p>
+
+<h3>Wetterdaten</h3>
+<p>Datenbasis: <a href="https://www.dwd.de/" target="_blank" rel="noopener">Deutscher Wetterdienst</a>, Werte zusammengefasst und gemittelt, eigene Darstellung. Lizenz: <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a>. Abruf über <a href="https://brightsky.dev/" target="_blank" rel="noopener">Bright Sky</a>.</p>
 
 <h3>Haftung für Links</h3>
 <p>Die App enthält Links zu Webseiten der Veranstalter und anderer Anbieter. Auf deren Inhalte haben wir keinen Einfluss. Für die verlinkten Seiten ist der jeweilige Anbieter verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar. Wenn wir von Verstößen erfahren, entfernen wir den Link.</p>
@@ -150,7 +160,7 @@ Impressum: `
 <p>Tippe auf der Seite des Laufs auf „Falsch?“ bzw. „Fehler melden“, für fehlende Läufe auf „Lauf fehlt?“. Wir prüfen jede Meldung.</p>
 
 <h3>Wie erinnert mich die App an Fristen?</h3>
-<p>Merke dir einen Lauf mit dem Herz. Oben in der App erscheint dann „Bald dran“, wenn Anmeldestart oder Meldeschluss nahen. In der iPhone-App kannst du zusätzlich Mitteilungen erlauben (Einstellungen → „Mitteilungen aufs iPhone“). Auf der Website trägst du Termine über den Kalender-Knopf in deinen Kalender ein.</p>
+<p>Merke dir einen Lauf mit dem Herz. Oben in der App erscheint dann „Bald dran“, wenn Anmeldestart oder Meldeschluss nahen. In der iPhone-App<!--A--> und der Android-App<!--/A--> kannst du zusätzlich Mitteilungen erlauben (Einstellungen → „Mitteilungen aufs iPhone“<!--A--> bzw. „Mitteilungen aufs Handy“<!--/A-->). Mit dem Kalender-Knopf auf der Laufseite oder unter „Meine Läufe“ trägst du Lauftag und Fristen in deinen Kalender ein.</p>
 
 <h3>Meine gemerkten Läufe auf ein neues Handy bringen</h3>
 <p>Einstellungen → „Gemerkte Läufe sichern“ erzeugt einen Code. Den legst du zum Beispiel in einer Notiz ab und fügst ihn auf dem neuen Handy an derselben Stelle ein.</p>
@@ -161,3 +171,6 @@ Impressum: `
 <h3>Welche Regionen gibt es?</h3>
 <p>Alle 16 Bundesländer in Deutschland, Straßen- und Trailläufe ab etwa 5 km. Weitere Länder sind geplant.</p>`
 };
+// <!--A-->…<!--/A--> steht überall außer in der iPhone-App (Apple will dort keine anderen Handy-Systeme erwähnt haben), <!--I … I--> nur dort
+{const C=typeof window!=="undefined"&&window.Capacitor,ios=!!(C&&C.getPlatform&&C.getPlatform()==="ios");
+Object.keys(LEGAL).forEach(k=>{LEGAL[k]=ios?LEGAL[k].replace(/<!--A-->[\s\S]*?<!--\/A-->/g,"").replace(/<!--I ([\s\S]*?) I-->/g,"$1"):LEGAL[k].replace(/<!--I [\s\S]*? I-->/g,"").replace(/<!--\/?A-->/g,"")})}

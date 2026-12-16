@@ -1,10 +1,13 @@
-# Startet bei jeder Aenderung an app/ oder den Laufdaten und von Hand ueber "Run workflow". 
+# Startet bei jeder Aenderung an app/ oder den Laufdaten, mehrmals am Tag fuer frisches Wetter und von Hand ueber "Run workflow".
 name: App veröffentlichen (GitHub Pages)
 
 on:
   push:
     branches: [main]
-    paths: ["app/**", "data/races.json", "data/plz.json", "scripts/ics.py", ".github/workflows/deploy.yml"]
+    paths: ["app/**", "data/races.json", "data/plz.json", "scripts/ics.py", "scripts/wetter.py", "data/klima.json", ".github/workflows/deploy.yml"]
+  schedule:   # Wetter: morgens stündlich (Lauftag), sonst alle drei Stunden. Zeiten in UTC, GitHub startet oft später
+    - cron: "23 2-7 * * *"
+    - cron: "23 10,13,16,19 * * *"
   workflow_dispatch:
 
 permissions:
@@ -33,6 +36,11 @@ jobs:
           python-version: "3.11"
       - name: Kalenderdateien (.ics) für den iPhone-Kalender erzeugen
         run: python scripts/ics.py
+      # Klappt das nicht, wird trotzdem veröffentlicht; die App zeigt dann den Hinweis „kein Wetter da“
+      - name: Wetter für die Läufe holen (Deutscher Wetterdienst über Bright Sky)
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python scripts/wetter.py --alt https://p4ink1ll3r-bit.github.io/Lauf-app/data/wetter.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

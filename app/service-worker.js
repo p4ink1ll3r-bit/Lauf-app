@@ -1,6 +1,6 @@
 // Offline-Betrieb: App-Gerüst wird beim ersten Start gespeichert, Läufe-Daten kommen bevorzugt frisch aus dem Netz.
 // Bei jeder Änderung an der App VERSION hochzählen, damit alte Dateien ersetzt werden.
-const VERSION = "v92";
+const VERSION = "v93";
 const SHELL = `pacehunt-shell-${VERSION}`;
 const DATA = `pacehunt-data-${VERSION}`;
 const SHELL_FILES = [
@@ -9,6 +9,7 @@ const SHELL_FILES = [
   "css/fonts.css",
   "css/app.css",
   "js/app.js",
+  "js/wetter.js",
   "js/legal.js",
   "js/legal-seite.js",
   "datenschutz.html",

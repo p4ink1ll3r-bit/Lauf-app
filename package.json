@@ -6,9 +6,13 @@
   "scripts": {
     "daten": "node scripts/app_daten_kopieren.mjs",
     "ios": "node scripts/app_daten_kopieren.mjs && npx cap sync ios",
-    "ios:oeffnen": "npx cap open ios"
+    "ios:oeffnen": "npx cap open ios",
+    "android": "node scripts/app_daten_kopieren.mjs && npx cap sync android",
+    "android:oeffnen": "npx cap open android"
   },
   "dependencies": {
+    "@capacitor/android": "^8.6.0",
+    "@capacitor/app": "^8.1.2",
     "@capacitor/browser": "^8.0.5",
     "@capacitor/core": "^8.6.0",
     "@capacitor/geolocation": "^8.2.6",

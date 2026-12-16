@@ -22162,7 +22162,8 @@
    "elevation": [
     1440,
     2740
-   ]
+   ],
+   "waiver_url": "https://www.alb-traum-100.de/index.php/ausschreibung/haftungsausschluss"
   },
   {
    "id": "neukircher-waelderlauf-2027",
@@ -79306,7 +79307,8 @@
    "fee": "75 €",
    "reg_open": "2026-04-11",
    "reg_close": "2027-03-27",
-   "aid": "Verpflegungspunkt oben auf dem Piesberg (zweimal pro Runde, km 5 und 6,5) mit Wasser zur Selbstbedienung; keine Einwegbecher"
+   "aid": "Verpflegungspunkt oben auf dem Piesberg (zweimal pro Runde, km 5 und 6,5) mit Wasser zur Selbstbedienung; keine Einwegbecher",
+   "waiver_pdf": "https://www.piesbergultra.de/images/haftungsausschluss__und_verzichtserkl_rung_piesberg_ultra_marathon_2027.pdf"
   },
   {
    "id": "hammer-lauf-2027",
@@ -89046,7 +89048,8 @@
    "aid": "14 Verpflegungspunkte; eigenen Mehrwegbecher mitbringen",
    "elevation": [
     100
-   ]
+   ],
+   "waiver_pdf": "https://www.ultra-marathon.org/images/dokumente/attest/attest.pdf"
   },
   {
    "id": "schleswiger-vr-bank-nord-stadtlauf-2027",
@@ -91496,7 +91499,8 @@
    "gear_warn": "Ohne eigenen Becher gibt es an den Verpflegungspunkten keine Getränke.",
    "waiver": "Unterschriebener Haftungsausschluss nötig, ohne ihn kein Start.",
    "start_place": "Fischerei Alt Schwerin, Restaurant „Forelle“ (Startnummernausgabe)",
-   "pickup": "Im Restaurant „Forelle“ an der Fischerei Alt Schwerin: Fr 26.02. 18:00–20:00 Uhr, Sa 27.02. 6:15–7:45 Uhr"
+   "pickup": "Im Restaurant „Forelle“ an der Fischerei Alt Schwerin: Fr 26.02. 18:00–20:00 Uhr, Sa 27.02. 6:15–7:45 Uhr",
+   "waiver_url": "https://fishermanstrail.wordpress.com/datenschutz/haftungsausschluss-und-verhaltenskodex/"
   },
   {
    "id": "walter-gladrow-gedenklauf-2027",
@@ -92399,7 +92403,8 @@
    "waiver": "Gültiges DUV-Attest erforderlich.",
    "cutoff": "100-km-Punkt 18:30 Uhr (für den 117,4-km-Lauf)",
    "start_place": "Stadion am Bodden, Ribnitz-Damgarten (Ribnitz)",
-   "pickup": "Do/Fr 18.06.2027 ab 14:00 Uhr im Stadion am Bodden in Ribnitz, bis 18:00 Uhr (Briefing um 18:00 Uhr)"
+   "pickup": "Do/Fr 18.06.2027 ab 14:00 Uhr im Stadion am Bodden in Ribnitz, bis 18:00 Uhr (Briefing um 18:00 Uhr)",
+   "waiver_pdf": "https://www.fischland-darss-zingst-ultramarathon.eu/app/download/11687653/attest.pdf"
   },
   {
    "id": "ostseeweg-kuehlunsborn-seaborn-2027",

@@ -1,8 +1,11 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v92"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v93"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
+// Android-App: andere Wörter, Kalender über Google statt .ics, Zurück-Taste
+const ANDROID=NATIVE&&window.Capacitor.getPlatform()==="android";
+const GERAET=ANDROID?"Handy":"iPhone";
 const WEB_URL="https://p4ink1ll3r-bit.github.io/Lauf-app/";
 // iPhone-Bausteine (Capacitor): nur in der App vorhanden, auf der Website null
 const PL=n=>NATIVE&&window.Capacitor.Plugins&&window.Capacitor.Plugins[n]||null;
@@ -60,7 +63,7 @@ const IC={
 const HEART=IC.heart;
 
 // Läufe-Datei in das interne Format übersetzen und Merkmale ableiten
-function prepare(list){list=(Array.isArray(list)?list:[]).filter(gutLauf);const x0={};list.forEach(x=>x0[x.id]=x);R=list.map(x=>({id:x.id,t:x.type,n:x.name,o:x.place,la:x.lat,lo:x.lon,d:x.date,e:ISO.test(x.end||"")&&x.end>x.date?x.end:undefined,ok:x.confirmed,prev:x.prev_date,k:Array.isArray(x.distances)?x.distances.map(String):[],hm:x.elevation,note:x.note,u:okUrl(x.url),checked:x.checked,fee:x.fee,ro:x.reg_open,rc:x.reg_close,st:x.start_time,info:x.info,src:x.source,sp:x.start_place,pick:x.pickup,park:x.parking,aid:x.aid,course:x.course,extras:x.extras,showers:x.showers,gear:x.gear,gearNote:x.gear_note,gl:x.gear_levels,gs:x.gear_stand,gw:x.gear_warn,prof:x.profile,gpx:okUrl(x.gpx),limit:x.limit,soldout:x.sold_out===true,soldPart:typeof x.sold_out==="string"?x.sold_out:"",cutoff:x.cutoff,incl:x.included,late:x.late_reg,gz:x.charity||""}));
+function prepare(list){list=(Array.isArray(list)?list:[]).filter(gutLauf);const x0={};list.forEach(x=>x0[x.id]=x);R=list.map(x=>({id:x.id,t:x.type,n:x.name,o:x.place,la:x.lat,lo:x.lon,d:x.date,e:ISO.test(x.end||"")&&x.end>x.date?x.end:undefined,ok:x.confirmed,prev:x.prev_date,k:Array.isArray(x.distances)?x.distances.map(String):[],hm:x.elevation,note:x.note,u:okUrl(x.url),checked:x.checked,fee:x.fee,ro:x.reg_open,rc:x.reg_close,st:x.start_time,info:x.info,src:x.source,sp:x.start_place,pick:x.pickup,park:x.parking,aid:x.aid,course:x.course,extras:x.extras,showers:x.showers,gear:x.gear,gearNote:x.gear_note,gl:x.gear_levels,gs:x.gear_stand,wv:x.waiver,wp:okUrl(x.waiver_pdf),wu:okUrl(x.waiver_url),gw:x.gear_warn,prof:x.profile,gpx:okUrl(x.gpx),limit:x.limit,soldout:x.sold_out===true,soldPart:typeof x.sold_out==="string"?x.sold_out:"",cutoff:x.cutoff,incl:x.included,late:x.late_reg,gz:x.charity||""}));
 R.forEach(r=>{
   r.oldId=r.n.toLowerCase().replace(/[^a-z0-9äöüß]+/g,"-")+"-"+r.d.slice(0,4);
   const kms=r.k.map(k=>k==="HM"||/bis HM/.test(k)?21.1:k==="M"?42.2:k==="Backyard"?60:parseFloat(String(k).replace(",",".")));
@@ -99,7 +102,8 @@ function heil(){const A=a=>Array.isArray(a)?a.filter(x=>typeof x==="string"):[];
   const ISOD=/^\d{4}-\d{2}-\d{2}$/;if(!ISOD.test(state.tFrom||"")||!ISOD.test(state.tTo||"")){delete state.tFrom;delete state.tTo;if(state.time==="custom")state.time="all"}
   else{const t0=new Date();t0.setHours(0,0,0,0);if(new Date(state.tTo+"T00:00:00")<t0){delete state.tFrom;delete state.tTo;delete state.calAnchor;if(state.time==="custom")state.time="all"}}   // abgelaufener eigener Zeitraum
   state.stat="all";if(!["all","yes","free","silvester","advent","night","cross","hours","women"].includes(state.gz))state.gz="all";
-  if(!["road","trail","fav"].includes(state.tab))state.tab="road";if(!["list","cal"].includes(state.view))state.view="list";if(typeof state.push!=="boolean")delete state.push}
+  if(!["road","trail","fav"].includes(state.tab))state.tab="road";if(!["list","cal"].includes(state.view))state.view="list";if(typeof state.push!=="boolean")delete state.push;
+  const kl=state.kal;state.kal={};if(kl&&typeof kl==="object"&&!Array.isArray(kl))Object.keys(kl).forEach(k=>{if(typeof kl[k]==="string")state.kal[k]=kl[k]})}   // Läufe, die schon im iPhone-Kalender stehen
 heil();
 function save(){const v=JSON.stringify(state);try{localStorage.setItem("strail2",v)}catch(e){}
   const P=PL("Preferences");if(P)P.set({key:"strail2",value:v}).catch(()=>{});planePush()}
@@ -181,7 +185,7 @@ function card(r,favView){
   const fav=state.favs.includes(r.id),reg=state.reg.includes(r.id),days=daysTo(r.d),ri=regInfo(r);
   let pills="";
   if(reg)pills+='<span class="pill reg">Angemeldet ✓</span>';
-  else if(favView&&days>=0)pills+='<button type="button" class="pill regq" data-regq="'+r.id+'" title="Antippen, wenn du dich angemeldet hast">Nicht angemeldet</button>';
+  else if(favView&&days>=0){const f=favFrist(r)||ri;pills+=(f?'<span class="pill '+f.c+'">'+f.t+'</span>':"")+'<button type="button" class="pill regq" data-regq="'+r.id+'" title="Antippen, wenn du dich angemeldet hast">Schon angemeldet?</button>'}
   else if(ri)pills+='<span class="pill '+ri.c+'">'+ri.t+'</span>';
   if(!r.ok)pills+='<span class="pill open" title="Termin geschätzt nach dem Vorjahr">Termin offen</span>';
   const right=r.price?(r.price.free?'<span class="price">kostenlos</span>':'<span class="price"><small>'+(r.price.prev?"ca. ":"ab ")+'</small>'+r.price.v+' €</span>'):"";
@@ -196,7 +200,44 @@ function card(r,favView){
     '<div class="meta"><span>'+esc(r.o)+'</span>'+(r.dist==null?"":'<span><b>'+r.dist+' km</b> entfernt</span>')+'</div>'+
     '<div class="chips">'+chips+'</div>'+cardNote(r)+
     ((pills||right)?'<div class="row"><span class="pills">'+pills+'</span>'+right+'</div>':"")+'</div>'+
-    '<button class="heart" type="button" data-id="'+r.id+'" aria-pressed="'+fav+'" aria-label="'+(fav?"Aus Meine Läufe entfernen":"Merken")+'">'+HEART+'</button></article>';}
+    '<button class="heart" type="button" data-id="'+r.id+'" aria-pressed="'+fav+'" aria-label="'+(fav?"Aus Meine Läufe entfernen":"Merken")+'">'+HEART+'</button>'+(favView?kalIcon(r):"")+'</article>';}
+// Meine Läufe: Frist der nächsten 30 Tage und Kalender-Zeichen direkt auf der Karte
+// „Preis steigt“: letzter Tag des jetzigen Startgelds, aus dem Startgeld-Text („35 € (bis 31.12.2026), 40 €“). Nur wenn danach klar ein weiterer Preis folgt
+function preisFrist(r){if(!r.fee||r.prevF.has("fee")||!/€/.test(r.fee))return null;
+  const t=r.fee,D="\\d{1,2}\\.\\d{1,2}\\.(?:20\\d\\d)?",heute=iso(TODAY),st=[];let m;
+  const tag=x=>{const p=x.match(/(\d+)\.(\d+)\.(\d{4})?/),f=j=>j+"-"+p[2].padStart(2,"0")+"-"+p[1].padStart(2,"0");if(p[3])return f(p[3]);const j=+r.d.slice(0,4);return f(j)<=r.d?f(j):f(j-1)};
+  const weg=/staffel|team|kinder|schüler|bambini|jugend|shirt|medaille|rabatt|gutschein|mitglied|erstatt|storn|abmeld|umschreib|ummeld|personalis|firmen|walk|wander|serie|gruppe/i;
+  const nein=i=>{const x=t.slice(Math.max(t.lastIndexOf(";",i-1),t.lastIndexOf("·",i-1))+1,i);return weg.test(x.split(/[,)]/).pop())||/^\s*(staffel|\d+er-|team|serie|gesamte|alle |nur als)/i.test(x)};
+  const re=new RegExp("(?:bis(?: zum| einschließlich| einschl\\.)? |(?:"+D+" ?[–-] ?))("+D+"(?: ?/ ?"+D+")*)","g");
+  while(m=re.exec(t)){if(nein(m.index))continue;const rest=t.slice(re.lastIndex),l=m[1].split("/").map(tag);
+    l.forEach((d,i)=>st.push({d,mehr:i<l.length-1||/^ ?\)?;?[^;]{0,40}?\b(danach|dann|später|anschließend)\b/i.test(rest)||/^ ?(?:\)[,;:]?|[,;:]) ?\d+(?:,\d\d)? ?(€|\/)/.test(rest)}))}
+  const ab=new RegExp("\\bab (?:dem )?("+D+")","g");while(m=ab.exec(t)){if(nein(m.index))continue;if(/^[^;]{0,30}\d+(?:,\d\d)? ?(€|\/)/.test(t.slice(ab.lastIndex))&&/€/.test(t.slice(0,m.index)))st.push({d:iso(plus(tag(m[1]),-1)),mehr:true})}
+  const alle=st.map(x=>x.d),ok=st.filter(x=>x.d>=heute&&x.d<r.d&&(!r.rc||x.d<r.rc)&&(x.mehr||alle.some(y=>y>x.d))).map(x=>x.d).sort();
+  return ok[0]||null}
+function fristen(r){if(r.soldout)return[];
+  return[[r.ro,"Anmeldung öffnet"],[preisFrist(r),"Preis steigt danach"],[r.rc,"Meldeschluss"]].filter(x=>x[0]&&daysTo(x[0])>=0&&daysTo(x[0])<=30).map(x=>({r,d:x[0],t:x[1],k:daysTo(x[0])})).sort((a,b)=>a.k-b.k)}
+function favFrist(r){if(r.soldPart)return null;const x=fristen(r)[0];
+  return x?{c:x.k<=3?"hot":"open",t:x.t==="Preis steigt danach"?"Preis steigt nach dem "+fmtS(x.d):x.t+" "+whenTxt(x.k)}:null}
+// Zeile „Nächste Frist“ zwischen angemeldeten und gemerkten Läufen, aufgeklappt alle der nächsten 30 Tage
+let frAuf=false;
+const frTitel=()=>frAuf?"Fristen in den nächsten 30 Tagen":"Nächste Frist",frText=n=>frAuf?"weniger":"+"+n+" weitere";
+function fristBox(l){const x=l.flatMap(fristen).sort((a,b)=>a.k-b.k);if(!x.length)return"";
+  const zeile=x=>{const d=dt(x.d);return'<button type="button" class="fzr" data-open="'+x.r.id+'"><span class="dt">'+d.getDate()+'<small>'+MON[d.getMonth()].slice(0,3)+'</small></span><span><b>'+esc(x.r.n)+'</b><i>'+x.t+'</i></span><span class="t '+urg(x.k)+'">'+whenTxt(x.k)+'</span></button>'};
+  return'<section class="fz'+(frAuf&&x.length>1?" auf":"")+'" aria-label="Fristen"><div class="fzk"><span class="lbl">'+(x.length>1?frTitel():"Nächste Frist")+'</span>'+(x.length>1?'<button type="button" class="fzt" aria-expanded="'+frAuf+'" aria-controls="fzmehr"><span>'+frText(x.length-1)+'</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>':"")+'</div>'+zeile(x[0])+
+    (x.length>1?'<div class="mehr" id="fzmehr"'+(frAuf?"":" inert")+'><div>'+x.slice(1).map(zeile).join("")+'</div></div>':"")+'</section>'}
+function kalZeichen(an){return'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18'+(an?"M8.5 15.5l2.5 2.3 4.5-4.6":"M12 13v5M9.5 15.5h5")+'"/></svg>'}
+function kalIcon(r){if(ANDROID)return"";const an=!!state.kal[r.id];
+  return KAL?'<button type="button" class="kic'+(an?" an":"")+'" data-kal="'+esc(r.id)+'" aria-label="'+(an?"Steht im Kalender":"In Kalender speichern")+'">'+kalZeichen(an)+'</button>':'<a class="kic" href="'+ICS_DIR+encodeURIComponent(r.id)+'.ics" aria-label="In den Kalender (Apple)">'+kalZeichen(false)+'</a>'}
+// Kasten „Dein nächster Lauf“, in allen Reitern gleich: „+2 weitere“ oben rechts klappt alle angemeldeten Läufe auf
+let angAuf=false;
+const angText=n=>angAuf?"weniger":"+"+n+" weitere";
+function angBox(l){const tage=k=>k<0?"läuft":k===0?"heute":k===1?"morgen":k+" Tage",mehr=l.length>1;
+  return'<section class="ang'+(mehr?" viele":"")+(mehr&&angAuf?" auf":"")+'" aria-label="Angemeldet">'+(mehr?'<div class="angh"><span class="lbl">Dein nächster Lauf</span><button type="button" class="angk" aria-expanded="'+angAuf+'" aria-controls="angmehr"><span>'+angText(l.length-1)+'</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>':"")+
+    '<button type="button" class="next" data-open="'+l[0].id+'">'+nextHTML(l[0])+'</button>'+(mehr?
+    '<div class="mehr" id="angmehr"'+(angAuf?"":" inert")+'><div>'+l.slice(1).map(r=>{const d=dt(r.d);return'<button type="button" class="azeile" data-open="'+r.id+'"><span class="dt">'+d.getDate()+'<small>'+MON[d.getMonth()].slice(0,3)+'</small></span><span><b>'+esc(r.n)+'</b><i>'+esc(r.o)+'</i></span><span class="t">'+tage(daysTo(r.d))+'</span></button>'}).join("")+'</div></div>':"")+'</section>'}
+function angKlick(e){const k=e.target.closest(".angk");if(!k)return false;angAuf=!angAuf;const b=k.closest(".ang");b.classList.toggle("auf",angAuf);b.querySelector(".mehr").inert=!angAuf;k.setAttribute("aria-expanded",angAuf);k.firstChild.textContent=angText(b.querySelectorAll(".azeile").length);return true}
+function nextHTML(r){const k=daysTo(r.d);
+  return'<span class="lbl">Dein nächster Lauf</span><strong>'+esc(r.n)+'</strong><span class="big">'+(k<0?"Läuft":k===0?"Heute":k+"<small>"+(k===1?"Tag":"Tage")+"</small>")+'</span><span class="sub">'+longDate(r.d)+' · '+esc(r.o)+'</span>'}
 
 function leafHTML(r){const sp=spanne(r),d=sp.d,day=sp.day;
   return '<div class="leaf '+r.t+(r.ok?"":" est")+'"><span class="m">'+MON[d.getMonth()].slice(0,3)+(d.getFullYear()!==TODAY.getFullYear()?" "+String(d.getFullYear()).slice(2):"")+'</span><span class="d'+(sp.rng?" range":"")+'">'+day+'</span><span class="w'+(sp.xm?" x":"")+'">'+sp.wd+'</span></div>'}
@@ -209,8 +250,64 @@ function gcal(title,start,end,details,loc,time){let dates;
   else dates=ymd(dt(start))+"/"+ymd(plus(end||start,1));
   return"https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(title)+"&dates="+dates+(time?"&ctz=Europe%2FBerlin":"")+"&details="+encodeURIComponent(details)+"&location="+encodeURIComponent(loc)}
 function ocal(title,start,end,details,loc){return"https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&allday=true&subject="+encodeURIComponent(title)+"&startdt="+start+"&enddt="+iso(plus(end||start,1))+"&body="+encodeURIComponent(details)+"&location="+encodeURIComponent(loc)}
-function calDetails(r){return r.k.map(lab).join(", ")+(r.st?" · Start "+r.st+" Uhr":"")+(r.u?" · Infos: "+r.u:"")+" (aus Race Hunt)"}
-// Apple Kalender (iPhone): Knopf verlinkt auf ics/<id>.ics, die Dateien erzeugt scripts/ics.py beim Veröffentlichen
+// Mehrere Startzeiten je Strecke stehen nur im Infotext („5 km 9:40, Halbmarathon 10:20“). Gibt es nach der Startzeit noch spätere Starts ab 4,5 km, heißt es „ab 09:40“
+function startsVon(r){if(!/^\d\d:\d\d$/.test(r.st||"")||r.prevF.has("st"))return null;
+  const t=[r.info,r.note].filter(x=>typeof x==="string").join(" . ").replace(/laut RUNME \([^)]*\)/g,""),S="(?:\\d{1,3}(?:[,.]\\d+)?(?:\\s*-?km)?|Halbmarathon|Marathon|HM)",
+    re=new RegExp("(^|[^\\d,.:\\wäöüß])("+S+"(?:(?:,| und|/| &| \\+) ?"+S+")*)((?:[ :-]|um|ca\\.|Start|Lauf|Hauptlauf|\\(Hauptlauf\\))*)([01]?\\d|2[0-3])([:.])([0-5]\\d)(?![\\d.]|:\\d)( Uhr)?","g"),L=new Map();let m;
+  while(m=re.exec(t)){if(m[5]==="."&&!m[7])continue;const vor=t.slice(0,m.index+m[1].length).split(/[;.|:]\s|, | und /).pop();
+    if(/walk|wander|kinder|schüler|bambini|jugend|staffel|siegerehrung|cut|ziel|bis |letzte|vorjahr|\b202[0-6]\b/i.test(vor))continue;
+    const st=m[4].padStart(2,"0")+":"+m[6],km=/km/.test(m[2]);
+    m[2].split(/, | und |\/| & | \+ /).forEach(d=>{d=d.trim();const z=parseFloat(d.replace(",","."));if(/^\d/.test(d)?(!km||z<4.5):false)return;
+      const n=/^\d/.test(d)?d.replace(/\s*-?km/,"")+" km":d==="HM"?"Halbmarathon":d;if(!L.has(n))L.set(n,st);else if(L.get(n)!==st)L.set(n,"")})}
+  const a=[...L].filter(x=>x[1]).sort((x,y)=>x[1]<y[1]?-1:x[1]>y[1]?1:0);
+  return a.length>1&&a[0][1]===r.st&&a[a.length-1][1]>r.st?a:null}
+const abSt=r=>startsVon(r)?"ab ":"";
+function startText(r){const a=startsVon(r);if(!a)return" · Start "+r.st+" Uhr";const z={};a.forEach(([d,t])=>(z[t]=z[t]||[]).push(d));return" · Startzeiten: "+Object.keys(z).sort().map(t=>z[t].join(" und ")+" "+t).join(", ")+" Uhr"}
+function calDetails(r){return r.k.map(lab).join(", ")+(r.st?startText(r):"")+(r.u?" · Infos: "+r.u:"")+" (aus Race Hunt)"}
+// Apple Kalender (iPhone): auf der Website verlinkt der Knopf auf ics/<id>.ics, die Dateien erzeugt scripts/ics.py beim Veröffentlichen.
+// In der iPhone-App trägt der eigene Baustein (ios/App/App/KalenderPlugin.swift) dieselben Termine direkt ein, ohne Safari-Fenster
+const KAL=PL("Kalender");
+function kalTermine(r){const T=86400,H=3600,out=[],u=r.u||"",st=r.prevF.has("st")||!/^\d\d:\d\d$/.test(r.st||"")?"":r.st,ort=(!r.prevF.has("sp")&&r.sp)||r.o||"",frei=!state.reg.includes(r.id);
+  if(frei&&r.ro&&daysTo(r.ro)>=0)out.push({titel:"Anmeldung startet: "+r.n,notiz:"Heute startet die Anmeldung für "+r.n+" am "+fmt(r.d)+". (aus Race Hunt)",url:u,ganztag:true,start:r.ro,ende:r.ro,alarme:[8*H]});
+  if(frei&&r.rc&&daysTo(r.rc)>=0)out.push({titel:"Meldeschluss: "+r.n,notiz:"Letzter Tag zur Anmeldung für "+r.n+" am "+fmt(r.d)+". (aus Race Hunt)",url:u,ganztag:true,start:r.rc,ende:r.rc,alarme:[-7*T+9*H,-3*T+9*H,-T+9*H]});
+  const lauf={titel:r.ok?r.n:r.n+" (Termin nicht bestätigt)",notiz:r.k.map(lab).join(", ")+(st?startText(r):"")+" (aus Race Hunt)",ort,url:u,alarme:[-7*T,-T]};
+  if(st)out.push({...lauf,ganztag:false,start:r.d+"T"+st,ende:r.d+"T"+(+st.slice(0,2)>19?"23:59":String(+st.slice(0,2)+4).padStart(2,"0")+st.slice(2))});
+  else out.push({...lauf,ganztag:true,start:r.d,ende:r.e||r.d,alarme:[-7*T+9*H,-T+9*H]});
+  return out}
+function kalArt(t){return /^Anmeldung startet/.test(t.titel)?"Anmeldestart":/^Meldeschluss/.test(t.titel)?"Meldeschluss":"Lauftag"}
+function kalStand(r){return[r.d,r.prevF.has("st")?"":r.st||"",r.rc||"",r.ro||""].join("|")}
+function kalText(r){const a=kalTermine(r).map(kalArt).reverse();return a.length>1?a.slice(0,-1).join(", ")+" und "+a[a.length-1]:"den "+a[0]}
+function kalKnopf(r){return state.kal[r.id]?"✓ Im iPhone-Kalender":"In Kalender speichern"}
+function kalZeigen(id){const r=R.find(x=>x.id===id),an=!!state.kal[id];document.querySelectorAll('[data-kal="'+CSS.escape(id)+'"]').forEach(b=>{b.classList.toggle("an",an);
+  if(b.classList.contains("btn")){if(r)b.textContent=kalKnopf(r)}else{b.innerHTML=kalZeichen(an);b.setAttribute("aria-label",an?"Steht im Kalender":"In Kalender speichern")}})}
+let kalLaeuft=false;
+async function kalEintragen(id){const r=R.find(x=>x.id===id);if(!r||kalLaeuft)return;kalLaeuft=true;
+  try{const a=await KAL.eintragen({termine:kalTermine(r)});
+    if(a&&a.ok){state.kal[id]=kalStand(r);save();kalZeigen(id);toast(a.anzahl>1?a.anzahl+" Termine eingetragen ✓":"Lauftag eingetragen ✓")}
+    else kalFenster("Race Hunt darf nichts eintragen","Erlaube es in den iPhone-Einstellungen unter Race Hunt → Kalender, dann klappt es beim nächsten Tippen.",'<button class="cta" type="button" data-kaleinst>Einstellungen öffnen</button>')}
+  catch(e){toast("Eintragen hat nicht geklappt. Versuch es noch einmal.")}
+  kalLaeuft=false}
+// Entfernen: löscht nur die eigenen Einträge dieses Laufs; das iPhone fragt dabei einmal nach vollem Zugriff
+async function kalEntfernen(id,neu){const r=R.find(x=>x.id===id);if(!r||kalLaeuft)return;kalLaeuft=true;const tag=(state.kal[id]||r.d).split("|")[0];let weiter=false;
+  try{const a=await KAL.entfernen({tag,titel:[r.n,r.n+" (Termin nicht bestätigt)","Meldeschluss: "+r.n,"Anmeldung startet: "+r.n]});
+    if(a&&a.ok){delete state.kal[id];save();kalZeigen(id);weiter=!!neu;if(!neu)toast(a.anzahl?"Aus dem Kalender entfernt ✓":"Im Kalender war kein Eintrag mehr")}
+    else kalFenster("Race Hunt darf nichts entfernen","Zum Löschen verlangt das iPhone vollen Zugriff auf den Kalender. Erlaube ihn in den Einstellungen unter Race Hunt → Kalender, oder lösche den Termin selbst im Kalender.",
+      '<button class="cta" type="button" data-kalauf="'+esc(tag)+'">Kalender öffnen</button><button class="btn" type="button" data-kaleinst>Einstellungen öffnen</button><button class="btn" type="button" data-kalweg="'+esc(id)+'">Habe ich selbst gelöscht</button>')}
+  catch(e){toast("Entfernen hat nicht geklappt. Versuch es noch einmal.")}
+  kalLaeuft=false;if(weiter)kalEintragen(id)}
+function kalFenster(titel,text,knopf,zu){$("asksheet").innerHTML='<div class="in"><div class="grip"></div><h2 id="ask-h">'+esc(titel)+'</h2><p class="src">'+esc(text)+'</p><div class="shareopts">'+knopf+(zu===false?"":'<button class="btn" type="button" data-kalzu>Abbrechen</button>')+'</div></div>';openSheet("asksheet")}
+function kalTipp(id){const r=R.find(x=>x.id===id);if(!r)return;const alt=state.kal[id];if(!alt){kalEintragen(id);return}
+  if(alt===kalStand(r))kalFenster("Steht im Kalender ✓","Beim Entfernen löscht Race Hunt den Lauftag und die Fristen dieses Laufs. Das iPhone fragt dafür einmal nach vollem Zugriff.",
+    '<button class="cta" type="button" data-kalauf="'+esc(alt.split("|")[0])+'">Im Kalender ansehen</button><button class="btn" type="button" data-kalraus="'+esc(id)+'">Aus dem Kalender entfernen</button><button class="btn" type="button" data-kalzu>Schließen</button>',false);
+  else kalFenster("Angaben haben sich geändert","Termin, Startzeit oder Fristen sind neu, seit du den Lauf eingetragen hast. Beim Aktualisieren ersetzt Race Hunt die alten Einträge. Das iPhone fragt dafür einmal nach vollem Zugriff.",
+    '<button class="cta" type="button" data-kalneu="'+esc(id)+'">Aktualisieren</button><button class="btn" type="button" data-kalauf="'+esc(alt.split("|")[0])+'">Alten Eintrag ansehen</button>')}
+if(KAL){document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-kal]");if(b)kalTipp(b.dataset.kal)});
+  $("asksheet").addEventListener("click",e=>{const n=e.target.closest("[data-kalneu]");if(n){closeSheets();kalEntfernen(n.dataset.kalneu,true);return}
+    const x=e.target.closest("[data-kalraus]");if(x){closeSheets();kalEntfernen(x.dataset.kalraus);return}
+    const a=e.target.closest("[data-kalauf]");if(a){closeSheets();KAL.oeffnen({tag:a.dataset.kalauf}).catch(()=>toast("Der Kalender lässt sich gerade nicht öffnen."));return}
+    const w=e.target.closest("[data-kalweg]");if(w){closeSheets();delete state.kal[w.dataset.kalweg];save();kalZeigen(w.dataset.kalweg);toast("Haken entfernt");return}
+    if(e.target.closest("[data-kaleinst]")){closeSheets();KAL.einstellungen().catch(()=>{});return}
+    if(e.target.closest("[data-kalzu]"))closeSheets()})}
 
 // Kopfbild aus den Daten: Trail = Bergsilhouette (Höhe nach Hm), Straße = Straße mit Start/Ziel
 function heroSVG(r){
@@ -292,59 +389,11 @@ function priceList(txt){if(!txt)return"";
   return'<ul class="prices">'+rows.map(x=>'<li'+(/^Nachmeldung/i.test(x[0])?' class="late"':"")+'><span>'+esc(x[0])+'</span><b class="pv">'+esc(x[1])+'</b></li>').join("")+'</ul>'}
 function kvRows(rows){const have=rows.filter(x=>x[1]);return have.length?'<dl class="kv">'+have.map(x=>'<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>').join("")+'</dl>':""}
 
-// Wetter: 7 Tage, der Lauftag steht in der Mitte (3 davor, 3 danach). Bis ca. 12 Tage vor dem Lauf echte Vorhersage (Open-Meteo), sonst Mittelwerte der letzten 10 Jahre (Open-Meteo-Archiv)
-const WMO={0:"Sonnig",1:"Überwiegend sonnig",2:"Teils bewölkt",3:"Bewölkt",45:"Nebel",48:"Nebel mit Reif",51:"Leichter Niesel",53:"Niesel",55:"Starker Niesel",56:"Gefrierender Niesel",57:"Gefrierender Niesel",61:"Leichter Regen",63:"Regen",65:"Starker Regen",66:"Gefrierender Regen",67:"Gefrierender Regen",71:"Leichter Schneefall",73:"Schneefall",75:"Starker Schneefall",77:"Schneegriesel",80:"Leichte Schauer",81:"Schauer",82:"Starke Schauer",85:"Schneeschauer",86:"Starke Schneeschauer",95:"Gewitter",96:"Gewitter mit Hagel",99:"Gewitter mit Hagel"};
-function wxIcon(c){const k=c===0||c===1?"sun":c===2?"part":c===3?"cloud":c===45||c===48?"fog":c>=95?"storm":(c>=71&&c<=77)||c===85||c===86?"snow":"rain";
-  const sun='<circle cx="12" cy="12" r="5" fill="var(--trail)"/>',cl='<path d="M7 18h10a4 4 0 0 0 0-8 5.5 5.5 0 0 0-10.6 1.5A3.3 3.3 0 0 0 7 18z" fill="var(--muted)" opacity=".75"/>',cl2=cl.replace('18h10','15h10').replace('0 0 0 7 18z','0 0 0 7 15z');
-  const g={sun:sun,part:'<circle cx="9" cy="9" r="4.5" fill="var(--trail)"/>'+cl,cloud:cl,fog:'<path d="M4 9h16M3 13h18M5 17h14" stroke="var(--muted)" stroke-width="2" stroke-linecap="round"/>',
-   rain:cl2+'<path d="M9 18l-1 3M13 18l-1 3M17 18l-1 3" stroke="var(--road)" stroke-width="2" stroke-linecap="round"/>',
-   snow:cl2+'<circle cx="9" cy="20" r="1.3" fill="var(--road)"/><circle cx="13" cy="21" r="1.3" fill="var(--road)"/><circle cx="17" cy="20" r="1.3" fill="var(--road)"/>',
-   storm:cl2+'<path d="M13 15l-3 4h3l-2 4" stroke="var(--trail)" stroke-width="2" fill="none" stroke-linejoin="round"/>'};
-  return '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">'+g[k]+'</svg>'}
-const WXC={};
-function wxWindow(r){const c0=dt(r.d),out=[];for(let k=-3;k<=3;k++){const x=new Date(c0);x.setDate(x.getDate()+k);out.push(x)}return out}
-function wxHead(x){return '<span class="wd">'+(iso(x)===iso(TODAY)?"Heute":WD[x.getDay()])+'</span><small>'+x.getDate()+'.'+(x.getMonth()+1)+'.</small>'}
-async function wxJson(u){const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),8000);try{return await (await fetch(u,{signal:ctl.signal})).json()}finally{clearTimeout(t)}}
-async function loadWeather(r,days){const el=$("wxbody");if(!el)return;
-  try{
-    if(days<-3){el.className="na";el.textContent="Dieser Lauf liegt in der Vergangenheit.";return}
-    const win=wxWindow(r),raceDay=x=>{const s=iso(x);return s>=r.d&&s<=(r.e||r.d)};
-    const stamp=new Date().toLocaleString("de-DE",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
-    if(days<=12){
-      const j=await wxJson("https://api.open-meteo.com/v1/forecast?latitude="+r.la+"&longitude="+r.lo+"&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max&hourly=temperature_2m&timezone=Europe%2FBerlin&past_days=3&forecast_days=16"),D=j.daily;
-      if(!D||!D.time||!D.time.length)throw 0;
-      const cells=win.map(x=>{const i=D.time.indexOf(iso(x));if(i<0)return"";const race=raceDay(x);
-        return '<li class="wxd'+(race?" race":"")+'">'+wxHead(x)+wxIcon(D.weather_code[i])+'<b>'+Math.round(D.temperature_2m_max[i])+'°</b><small>'+Math.round(D.temperature_2m_min[i])+'°</small><span class="rp">'+(D.precipitation_probability_max[i]??0)+' %</span>'+(race?'<span class="tagr">Lauf</span>':"")+'</li>'}).join("");
-      let html='<ol class="wxrow" aria-label="Wetter rund um den Lauftag">'+cells+'</ol>';
-      const ri=D.time.indexOf(r.d);
-      if(ri>=0){let atStart="";if(r.st&&j.hourly){const t=j.hourly.temperature_2m[ri*24+parseInt(r.st,10)];if(t!=null)atStart=' · zum Start um '+esc(r.st)+' Uhr '+Math.round(t)+' °C'}
-        html+='<div class="wxs"><b>Am Lauftag:</b> '+(WMO[D.weather_code[ri]]||"")+', '+Math.round(D.temperature_2m_min[ri])+' bis '+Math.round(D.temperature_2m_max[ri])+' °C, Regenrisiko '+(D.precipitation_probability_max[ri]??0)+' %, Wind bis '+Math.round(D.wind_speed_10m_max[ri])+' km/h'+atStart+'</div>'}
-      el.className="wx";el.innerHTML=html+'<span class="src">Regen-% = Regenrisiko · Vorhersage von Open-Meteo, Stand '+stamp+' Uhr</span>';return}
-    // Lauf weiter weg: Mittelwerte der letzten 10 Jahre für genau diese Tage
-    const y0=TODAY.getFullYear()-10,key=r.la+","+r.lo+","+r.d.slice(5);let agg=WXC[key];
-    if(!agg){
-      const c0=dt(r.d),res=await Promise.allSettled(Array.from({length:10},(_,n)=>{const a=new Date(c0);a.setFullYear(y0+n);const s=new Date(a),e=new Date(a);s.setDate(s.getDate()-3);e.setDate(e.getDate()+3);
-        const u="https://archive-api.open-meteo.com/v1/archive?latitude="+r.la+"&longitude="+r.lo+"&start_date="+iso(s)+"&end_date="+iso(e)+"&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Europe%2FBerlin";
-        const one=()=>wxJson(u).then(j=>{if(!j.daily||!j.daily.time||j.daily.time.length!==7)throw 0;return{y:y0+n,D:j.daily}});
-        return one().catch(()=>new Promise(z=>setTimeout(z,800)).then(one))}));
-      const got=res.filter(x=>x.status==="fulfilled").map(x=>x.value),ok=got.map(x=>x.D);
-      if(ok.length<5)throw 0;
-      const avg=a=>{const v=a.filter(z=>z!=null);return v.length?v.reduce((p,q)=>p+q,0)/v.length:null};
-      agg={n:ok.length,y1:got[0].y,y2:got[got.length-1].y,days:[0,1,2,3,4,5,6].map(i=>({hi:avg(ok.map(D=>D.temperature_2m_max[i])),lo:avg(ok.map(D=>D.temperature_2m_min[i])),wet:ok.filter(D=>D.precipitation_sum[i]!=null&&D.precipitation_sum[i]>=1).length,wind:avg(ok.map(D=>D.wind_speed_10m_max[i]))}))};
-      WXC[key]=agg}
-    const cells=win.map((x,i)=>{const g=agg.days[i],race=raceDay(x);
-      return '<li class="wxd typ'+(race?" race":"")+'">'+wxHead(x)+'<b>'+Math.round(g.hi)+'°</b><small>'+Math.round(g.lo)+'°</small><span class="rp">'+g.wet+'/'+agg.n+'</span>'+(race?'<span class="tagr">Lauf</span>':"")+'</li>'}).join("");
-    const m=agg.days[3],fd=dt(r.d);fd.setDate(fd.getDate()-12);
-    el.className="wx";el.innerHTML='<span class="wxbadge">Noch keine Vorhersage – so war es in den letzten '+agg.n+' Jahren</span><ol class="wxrow" aria-label="Typisches Wetter rund um den Lauftag">'+cells+'</ol>'+
-      '<div class="wxs"><b>Am Lauftag typisch:</b> etwa '+Math.round(m.lo)+' bis '+Math.round(m.hi)+' °C, Regen an '+m.wet+' von '+agg.n+' Jahren, Wind bis etwa '+Math.round(m.wind)+' km/h.</div>'+
-      '<span class="src">Die unterste Zahl (z. B. „'+m.wet+'/'+agg.n+'“) zeigt, an wie vielen der '+agg.n+' Jahre es an diesem Tag geregnet hat. Mittelwerte '+agg.y1+'–'+agg.y2+', keine Vorhersage. Die echte Vorhersage erscheint ab dem '+fd.getDate()+"."+(fd.getMonth()+1)+"."+fd.getFullYear()+'. · Open-Meteo</span>'}
-  catch(e){if($("wxbody")){$("wxbody").className="na";$("wxbody").textContent="Das Wetter lädt nur mit Internet und in der fertigen App. Bis dahin hilft der Link."}}}
-
 // Detailseite
 let lastFocus=null,curId=null,animNext=true;
 const RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function riseIn(el){if(RM)return;[...el.children].slice(0,14).forEach((c,i)=>{c.classList.add('rise');c.style.setProperty('--i',i)})}
-function countUp(el,to){if(RM||!el||to<2)return;const t0=performance.now(),d=650;const f=t=>{const p=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-p,3)));el.firstChild.nodeValue=String(v);if(p<1)requestAnimationFrame(f)};el.firstChild.nodeValue='0';requestAnimationFrame(f)}
+function countUp(el,to){if(RM||!el||to<2)return;const t0=performance.now(),d=650;const f=t=>{const p=Math.max(0,Math.min(1,(t-t0)/d)),v=Math.round(to*(1-Math.pow(1-p,3)));el.firstChild.nodeValue=String(v);if(p<1)requestAnimationFrame(f)};el.firstChild.nodeValue='0';requestAnimationFrame(f)}
 function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail").hidden)lastFocus=document.activeElement;curId=id;
   const fav=state.favs.includes(r.id),reg=state.reg.includes(r.id),days=daysTo(r.d),ri=regInfo(r),loc=(r.sp||r.o),det=calDetails(r);
   const legs=r.k.map((k,i)=>{const h=r.hm&&r.hm[i];return'<div class="leg'+(r.t==="trail"?" trail":"")+'"><span>'+esc(lab(k))+'</span>'+(h?'<span class="bar2" style="max-width:'+Math.max(12,Math.min(160,h/20))+'px"></span><span>'+h.toLocaleString("de-DE")+' Hm</span>':"")+'</div>'}).join("");
@@ -352,7 +401,7 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
   const tile=(label,v,sub)=>'<div class="stat"><span class="lbl">'+label+'</span><span class="v'+(v?"":" dim")+'">'+(v||"offen")+'</span>'+(sub?'<span class="s">'+sub+'</span>':"")+'</div>';
   const kmNum=k=>k==="HM"?21.1:k==="M"?42.2:/^[\d,]+$/.test(k)?parseFloat(k.replace(",",".")):-1,kmTop=r.k.reduce((x,k)=>x==null||kmNum(k)>kmNum(x)?k:x,null),kmMax=kmTop==null?"":lab(kmTop);
   const tiles=tile("Strecken",r.k.length===1?esc(lab(r.k[0])):r.k.length+" Strecken",r.k.length>1?"bis "+esc(kmMax):"")+
-    (r.t==="trail"?tile("Höhenmeter",r.hmMax?"bis "+r.hmMax.toLocaleString("de-DE"):"",r.hmMax?"Hm":""):tile("Startzeit",r.st?esc(r.st):"",r.st?(r.prevF.has("st")?"Uhr · Vorjahr":"Uhr"):""))+
+    (r.t==="trail"?tile("Höhenmeter",r.hmMax?"bis "+r.hmMax.toLocaleString("de-DE"):"",r.hmMax?"Hm":""):tile("Startzeit",r.st?abSt(r)+esc(r.st):"",r.st?(r.prevF.has("st")?"Uhr · Vorjahr":"Uhr"):""))+
     tile("Startgeld",r.price?priceTxt(r.price):(r.fee?"siehe unten":""),r.price&&r.price.prev?"Vorjahrespreis":"")+
     tile("Anmeldung",ri?ri.s:"",ri&&ri.c==="hot"?ri.t:"");
   // Anmeldung & Kosten
@@ -361,7 +410,7 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
     ["Teilnehmer&shy;limit",V(r,"limit")+(r.soldout?' <span class="pill full">ausgebucht</span>':"")],["Im Startgeld",r.incl?esc(r.incl):""],["Nachmeldung",r.late?esc(r.late):""]];
   const regMiss=[];if(!r.fee&&!r.na.has("fee"))regMiss.push("Startgeld");if(!r.rc&&!r.na.has("rc"))regMiss.push("Meldeschluss");if(!r.ro&&!r.rc&&!r.na.has("ro"))regMiss.push("Anmeldestart");if(!r.limit&&!r.na.has("limit"))regMiss.push("Teilnehmerlimit");
   // Am Lauftag
-  const dayMain=[["Startzeit",r.st?'<span class="bigv">'+esc(r.st)+' Uhr</span>'+(r.prevF.has("st")?' <span class="vj">Vorjahr</span>':""):V(r,"st"," Uhr")],["Start&shy;unterlagen",V(r,"pick")],["Anreise &amp; Parken",V(r,"park")],["Umkleide &amp; Duschen",r.showers?esc(r.showers):""]];
+  const dayMain=[["Startzeit",r.st?'<span class="bigv">'+abSt(r)+esc(r.st)+' Uhr</span>'+(r.prevF.has("st")?' <span class="vj">Vorjahr</span>':""):V(r,"st"," Uhr")],["Start&shy;unterlagen",V(r,"pick")],["Anreise &amp; Parken",V(r,"park")],["Umkleide &amp; Duschen",r.showers?esc(r.showers):""]];
   const dayMore=[["Start/Ziel",V(r,"sp")],["Verpflegung",V(r,"aid")],["Vor Ort",r.extras?esc(r.extras):""]];
   const dayHtml=kvRows(dayMain)+(dayMore.some(x=>x[1])?'<details class="more"'+(dayMain.some(x=>x[1])?"":" open")+'><summary>Mehr zum Lauftag</summary>'+kvRows(dayMore)+'</details>':"");
   const dayMiss=[];[["st","Startzeit"],["pick","Startunterlagen"],["park","Parken"],["aid","Verpflegung"]].forEach(([k,l])=>{if(!r[k]&&!r.na.has(k))dayMiss.push(l)});
@@ -385,13 +434,13 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
    '<section class="box"><h3>'+IC.flag+'Am Lauftag'+flagBtn(r.id,"Lauftag-Infos falsch")+'</h3>'+dayHtml+missLine(dayMiss,r.id)+'</section>'+
    '<section class="box"><h3>'+IC.car+'Anfahrt</h3>'+
      '<div class="navaddr">'+NAV_IC.pin+'<div><b>'+esc(loc)+'</b>'+(r.dist==null?"":'<span>'+r.dist+' km Luftlinie ab '+esc(state.home.name.replace(/^\d{5}\s/,""))+'</span>')+'</div></div>'+
-     '<div class="navlist">'+(IS_IOS?navBtn(amaps,"Apple Karten",NAV_IC.arrow,true)+navBtn(gmaps,"Google Maps",NAV_IC.pin,false):navBtn(gmaps,"Google Maps",NAV_IC.pin,IS_MOBILE)+navBtn(amaps,"Apple Karten",NAV_IC.arrow,false))+'</div>'+
+     '<div class="navlist">'+(IS_IOS?navBtn(amaps,"Apple Karten",NAV_IC.arrow,true)+navBtn(gmaps,"Google Maps",NAV_IC.pin,false):navBtn(gmaps,"Google Maps",NAV_IC.pin,IS_MOBILE)+(ANDROID?"":navBtn(amaps,"Apple Karten",NAV_IC.arrow,false)))+'</div>'+
      '<button type="button" class="linkbtn" data-copyaddr="'+esc(loc)+'">Adresse kopieren</button></section>'+
    '<section class="box" id="wx"><h3>'+IC.sun+'Wetter in '+esc(r.o)+'</h3><div id="wxbody" class="na">Vorhersage wird geladen …</div>'+
      '<div class="btns"><a class="btn" href="https://www.meteoblue.com/de/wetter/woche/'+r.la.toFixed(3)+'N'+r.lo.toFixed(3)+'E" target="_blank" rel="noopener">Wetter öffnen '+IC.ext+'</a></div></section>'+
-   gearBox(r)+
-   '<section class="box"><h3>'+IC.cal+'In den Kalender</h3><div class="btns"><a class="btn" href="'+ICS_DIR+encodeURIComponent(r.id)+'.ics">Apple Kalender (iPhone), mit Erinnerungen</a><a class="btn" href="'+esc(gcal(r.n,r.d,r.e,det,loc,r.st))+'" target="_blank" rel="noopener">Google '+IC.ext+'</a><a class="btn" href="'+esc(ocal(r.n,r.d,r.e,det,loc))+'" target="_blank" rel="noopener">Outlook '+IC.ext+'</a>'+
-     (r.rc&&daysTo(r.rc)>=0?'<a class="btn" href="'+esc(gcal("Meldeschluss: "+r.n,r.rc,null,"Letzter Tag zur Anmeldung für "+r.n+" am "+fmt(r.d)+(r.u?" · "+r.u:""),""))+'" target="_blank" rel="noopener">Meldeschluss (Google) '+IC.ext+'</a>':"")+'</div><span class="src">Die Apple-Datei enthält Lauftag, Meldeschluss und Anmeldestart, soweit sie noch kommen, mit Erinnerungen: Lauftag eine Woche und einen Tag vorher, Meldeschluss 7, 3 und 1 Tag vorher.</span></section>'+
+   waiverBox(r)+gearBox(r)+
+   '<section class="box"><h3>'+IC.cal+'In den Kalender</h3><div class="btns">'+(KAL?'<button type="button" class="btn kalbtn'+(state.kal[r.id]?" an":"")+'" data-kal="'+esc(r.id)+'">'+kalKnopf(r)+'</button>':ANDROID?"":'<a class="btn" href="'+ICS_DIR+encodeURIComponent(r.id)+'.ics">Apple Kalender (iPhone), mit Erinnerungen</a>')+(KAL?"":'<a class="btn" href="'+esc(gcal(r.n,r.d,r.e,det,loc,r.st))+'" target="_blank" rel="noopener">Google '+IC.ext+'</a><a class="btn" href="'+esc(ocal(r.n,r.d,r.e,det,loc))+'" target="_blank" rel="noopener">Outlook '+IC.ext+'</a>')+
+     (!KAL&&r.rc&&daysTo(r.rc)>=0?'<a class="btn" href="'+esc(gcal("Meldeschluss: "+r.n,r.rc,null,"Letzter Tag zur Anmeldung für "+r.n+" am "+fmt(r.d)+(r.u?" · "+r.u:""),""))+'" target="_blank" rel="noopener">Meldeschluss (Google) '+IC.ext+'</a>':"")+'</div><span class="src">'+(KAL?"Race Hunt trägt "+kalText(r)+" mit Erinnerungen ein. Zum Entfernen tippst du einfach noch einmal auf den Knopf.":ANDROID?"Race Hunt erinnert dich auch per Mitteilung: bei gemerkten Läufen an Anmeldestart und Meldeschluss, bei angemeldeten am Vorabend (Einstellungen → Mitteilungen).":"Die Apple-Datei enthält Lauftag, Meldeschluss und Anmeldestart, soweit sie noch kommen, mit Erinnerungen: Lauftag eine Woche und einen Tag vorher, Meldeschluss 7, 3 und 1 Tag vorher.")+'</span></section>'+
    ((r.info||r.note)?'<section class="box"><h3>'+IC.info+'Gut zu wissen</h3>'+(r.info?'<div>'+esc(r.info)+'</div>':"")+(r.note?'<div>'+esc(r.note)+'</div>':"")+'</section>':"")+
    '<span class="src">'+(r.u?'Infos: '+esc(host(r.u)):"")+(r.src?(r.u?' · ':'')+'Termin-Quelle: '+esc(host(r.src)):"")+(r.checked?' · geprüft am '+fmt(r.checked):"")+'. Angaben ohne Gewähr.</span>'+
    '<button type="button" class="reportbig" data-report="'+r.id+'">'+IC.flag+'Stimmt etwas nicht? Melden</button><span class="src rnote">Dauert eine halbe Minute und hilft allen Läufern.</span>'+
@@ -399,16 +448,16 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
   $("detail").hidden=false;$("detail").scrollTop=0;loadWeather(r,days);document.body.classList.add("locked");$("detail").querySelector("[data-close]").focus({preventScroll:true,focusVisible:false})}
 // Detailseite schließen: kurz zur Seite wegschieben (nur wenn Bewegung erlaubt), dann ausblenden
 const MOTION=!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
-function closeDetail(){const d=$("detail");if(d.hidden||d.classList.contains("leaving"))return;
+function closeDetail(sofort){const d=$("detail");if(d.hidden||d.classList.contains("leaving"))return;
   const finish=()=>{d.classList.remove("leaving");d.hidden=true;curId=null;document.body.classList.remove("locked");render();
     const b=lastFocus&&lastFocus.dataset&&lastFocus.dataset.open?document.querySelector('[data-open="'+lastFocus.dataset.open+'"]'):null;if(b)b.focus({preventScroll:true})};
-  if(!MOTION){finish();return}
+  if(!MOTION||sofort===true){finish();return}
   d.classList.add("leaving");let done=false;const go=()=>{if(!done){done=true;finish()}};
   d.addEventListener("animationend",go,{once:true});setTimeout(go,320)}
 function toggleFav(id){const i=state.favs.indexOf(id);if(i<0)state.favs.push(id);else{state.favs.splice(i,1);state.reg=state.reg.filter(x=>x!==id)}save();if(i<0)pushFragen()}
 // Mitteilungen (nur iPhone-App): bei gemerkten Läufen Anmeldestart und Meldeschluss, bei angemeldeten der Vorabend; geplant wird nur auf dem Gerät
-const PUSH_INFO="Race Hunt erinnert dich bei gemerkten Läufen an den Anmeldestart und den Meldeschluss (so viele Tage vorher wie oben eingestellt, mindestens 3, und am letzten Tag) und am Vorabend deiner angemeldeten Läufe. Die Erinnerungen werden nur auf deinem iPhone geplant.";
-const PUSH_AUS="Mitteilungen sind für Race Hunt ausgeschaltet. Du kannst sie in den iPhone-Einstellungen unter Race Hunt → Mitteilungen erlauben.";
+const PUSH_INFO="Race Hunt erinnert dich bei gemerkten Läufen an den Anmeldestart und den Meldeschluss (so viele Tage vorher wie oben eingestellt, mindestens 3, und am letzten Tag) und am Vorabend deiner angemeldeten Läufe. Die Erinnerungen werden nur auf deinem "+GERAET+" geplant.";
+const PUSH_AUS="Mitteilungen sind für Race Hunt ausgeschaltet. Du kannst sie in den "+(ANDROID?"Einstellungen deines Handys unter Apps → Race Hunt → Benachrichtigungen":"iPhone-Einstellungen unter Race Hunt → Mitteilungen")+" erlauben.";
 function pushId(k){let h=7;for(let i=0;i<k.length;i++)h=(h*31+k.charCodeAt(i))|0;return(h>>>0)%2147483646+1}
 function pushPlan(){const out=[],lim=Date.now()+60000,days=Math.max(3,+state.remind||0);
   const at=(iso,h,minus)=>{const d=dt(iso);d.setDate(d.getDate()-(minus||0));d.setHours(h,0,0,0);return d};
@@ -416,14 +465,14 @@ function pushPlan(){const out=[],lim=Date.now()+60000,days=Math.max(3,+state.rem
     if(!reg&&r.ro)out.push({r,k:"ro",when:at(r.ro,9),title:"Anmeldung offen",body:r.n+": Ab heute kannst du dich anmelden."});
     if(!reg&&r.rc){out.push({r,k:"rc"+days,when:at(r.rc,18,days),title:"Meldeschluss in "+days+" Tagen",body:r.n+": Letzter Tag zur Anmeldung ist "+longDate(r.rc)+"."});
       out.push({r,k:"rc0",when:at(r.rc,9),title:"Heute ist Meldeschluss",body:r.n+": Heute ist der letzte Tag zur Anmeldung."})}
-    if(reg&&r.ok)out.push({r,k:"eve",when:at(r.d,18,1),title:"Morgen: "+r.n,body:(r.st?"Start um "+r.st+" Uhr":"Startzeit siehe App")+" in "+r.o+". Wetter und Packliste findest du in Race Hunt."})});
+    if(reg&&r.ok)out.push({r,k:"eve",when:at(r.d,18,1),title:"Morgen: "+r.n,body:(r.st?"Start "+(abSt(r)||"um ")+r.st+" Uhr":"Startzeit siehe App")+" in "+r.o+". Wetter und Packliste findest du in Race Hunt."})});
   return out.filter(x=>x.when.getTime()>lim).sort((a,b)=>a.when-b.when).slice(0,60)}
 var pushT=0,pushOpen=null;
 function planePush(){if(!PL("LocalNotifications"))return;clearTimeout(pushT);pushT=setTimeout(pushJetzt,800)}
 async function pushJetzt(){const N=PL("LocalNotifications");if(!N||!R.length)return;
   try{const pend=await N.getPending();if(pend&&pend.notifications&&pend.notifications.length)await N.cancel({notifications:pend.notifications.map(n=>({id:n.id}))});
     const p=await N.checkPermissions();if(p.display!=="granted"||state.push===false)return;
-    const list=pushPlan().map(x=>({id:pushId(x.r.id+"|"+x.k),title:x.title,body:x.body,schedule:{at:x.when,allowWhileIdle:true},extra:{id:x.r.id}}));
+    const list=pushPlan().map(x=>({id:pushId(x.r.id+"|"+x.k),title:x.title,body:x.body,schedule:{at:x.when,allowWhileIdle:true},isExactNotification:false,extra:{id:x.r.id}}));
     if(list.length)await N.schedule({notifications:list})}catch(e){}}
 async function pushWeg(){const N=PL("LocalNotifications");if(!N)return;try{const pend=await N.getPending();if(pend&&pend.notifications&&pend.notifications.length)await N.cancel({notifications:pend.notifications.map(n=>({id:n.id}))})}catch(e){}}
 // Beim ersten Merken oder Anmelden fragt das iPhone einmal, ob Race Hunt Mitteilungen schicken darf
@@ -500,6 +549,8 @@ $("gear").addEventListener("click",syncPush);
 $("setsheet").addEventListener("click",async e=>{const b=e.target.closest("[data-push]");if(!b)return;const N=PL("LocalNotifications");if(!N)return;
   if(b.dataset.push==="1"){let p={};try{p=await N.checkPermissions();if(p.display!=="granted"&&p.display!=="denied")p=await N.requestPermissions()}catch(err){}state.push=p.display==="granted"}
   else state.push=false;save();syncPush()});
+if(ANDROID)document.documentElement.dataset.android="";
+if(ANDROID&&$("pu-l"))$("pu-l").textContent="Mitteilungen aufs Handy";
 if(NATIVE&&$("rm-src"))$("rm-src").textContent="Oben in der App steht „Bald dran“, wenn bei gemerkten Läufen der Anmeldestart oder der Meldeschluss in so vielen Tagen naht, und eine Woche vor dem Lauf.";
 // Platzhalter: Punkte, die noch nicht fertig sind, und die Rechtstexte (Inhalt folgt vor dem öffentlichen Start)
 $("setsheet").addEventListener("click",e=>{
@@ -646,7 +697,7 @@ $("q").addEventListener("keydown",e=>{
 $("qsugg").addEventListener("mousedown",e=>{const li=e.target.closest("li[data-i]");if(li){e.preventDefault();pickQ(qh[+li.dataset.i])}});
 $("q").addEventListener("blur",()=>setTimeout(()=>{$("qsugg").hidden=true;$("q").setAttribute("aria-expanded","false")},150));
 
-$("next").addEventListener("click",()=>{if($("next").dataset.id)openDetail($("next").dataset.id)});
+$("next").addEventListener("click",e=>{if(angKlick(e))return;const o=e.target.closest("[data-open]");if(o)openDetail(o.dataset.open)});
 document.querySelectorAll(".vb").forEach(b=>b.addEventListener("click",()=>{state.view=b.dataset.v;save();animNext=true;render()}));
 function calMonth(){const t=TODAY;return state.cal||(t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0"))}
 function shiftMonth(k){const [Y,M]=calMonth().split("-").map(Number),d=new Date(Y,M-1+k,1);state.cal=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");save()}
@@ -675,10 +726,6 @@ function calHTML(grid,list,favView){
   const lab=A===B?Number(A.slice(8))+". "+MON[Number(A.slice(5,7))-1]:fmtRange(A,B);
   g+='<h2 class="month" id="calres">'+(cu?lab+" · "+shown.length+(shown.length===1?" Lauf":" Läufe")+' <button type="button" class="qlink qreset" data-calclear aria-label="Auswahl aufheben">✕ aufheben</button>':MON[M-1]+" "+Y+" · "+shown.length+(shown.length===1?" Lauf":" Läufe"))+'</h2>';
   return g+(shown.length?shown.map(r=>card(r,favView)).join(""):'<div class="empty"><strong>'+(cu?"Keine Läufe in diesem Zeitraum":"Keine Läufe in diesem Monat")+'</strong>'+(cu?"Wähle einen anderen Tag oder vergrößere den Umkreis.":"Blättere mit den Pfeilen weiter"+(favView?".":" oder vergrößere den Umkreis."))+'</div>')}
-function soonBox(list){
-  const soon=list.map(r=>r.ro&&daysTo(r.ro)>=0&&daysTo(r.ro)<=30?{r,k:daysTo(r.ro),t:"Anmeldung öffnet"}:r.rc&&daysTo(r.rc)>=0&&daysTo(r.rc)<=30?{r,k:daysTo(r.rc),t:"Meldeschluss"}:null).filter(Boolean).sort((a,b)=>a.k-b.k);
-  return'<section class="soon" aria-label="Fristen"><span class="lbl">Fristen in den nächsten 30 Tagen</span>'+(soon.length?soon.map(x=>'<button type="button" class="soonrow" data-open="'+x.r.id+'"><span>'+x.t+': <b>'+esc(x.r.n)+'</b></span><span class="'+urg(x.k)+'">'+whenTxt(x.k)+'</span></button>').join(""):'<span class="src">Bei deinen gemerkten Läufen steht gerade keine Frist an.</span>')+'</section>'}
-
 // Erinnerungen in der App: bei gemerkten Läufen naht Anmeldestart, Meldeschluss (state.remind Tage vorher) oder der Lauftag (7 Tage)
 function remindItems(){const days=+state.remind||0;if(!days)return[];const out=[];
   R.forEach(r=>{if(!state.favs.includes(r.id))return;const reg=state.reg.includes(r.id);
@@ -692,10 +739,6 @@ function urg(k){return k<=1?"u3":k<=3?"u2":"u1"}
 let wigDone=false,wigOn=false;
 function seenKey(x){return(state.seen||{})[x.r.id+"|"+x.t]}
 function syncRemind(){document.querySelectorAll("[data-remind]").forEach(b=>b.setAttribute("aria-checked",+b.dataset.remind===+state.remind))}
-// Meine Läufe: je Lauf ein Link auf die Kalenderdatei (Lauftag, Meldeschluss, Anmeldestart mit Erinnerungen)
-function icsBox(list){if(!list.length)return"";
-  return'<section class="soon" aria-label="Kalender"><span class="lbl">Erinnerungen im Kalender</span>'+list.map(r=>'<a class="soonrow" href="'+ICS_DIR+encodeURIComponent(r.id)+'.ics"><span><b>'+esc(r.n)+'</b></span><span>Kalender</span></a>').join("")+
-    '<span class="src">Tippe auf „Kalender“, dann trägt dein iPhone Lauftag und Meldeschluss mit Erinnerungen ein.</span></section>'}
 function render(){
   if(!R.length)return;const anim=animNext;animNext=false;
   $("radv").textContent=state.radius;$("radius").value=state.radius;
@@ -710,8 +753,8 @@ function render(){
   state.favs=state.favs.filter(id=>R.some(r=>r.id===id));state.reg=(state.reg||[]).filter(id=>state.favs.includes(id));
   const regs=live.filter(r=>state.reg.includes(r.id)).sort((a,b)=>a.d.localeCompare(b.d)),nx=$("next");
   if(regs.length){const r=regs[0],k=daysTo(r.d);nx.dataset.id=r.id;
-    nx.innerHTML='<span class="lbl">Dein nächster Lauf</span><strong>'+esc(r.n)+'</strong><span class="big">'+(k<0?"Läuft":k===0?"Heute":k+"<small>"+(k===1?"Tag":"Tage")+"</small>")+'</span><span class="sub">'+longDate(r.d)+' · '+esc(r.o)+(regs.length>1?' · +'+(regs.length-1)+' weitere':"")+'</span>';nx.hidden=false;if(anim&&k>1)countUp(nx.querySelector(".big"),k)}
-  else{nx.hidden=true;nx.dataset.id=""}
+    nx.hidden=state.tab==="fav"&&state.view==="list";nx.innerHTML=nx.hidden?"":angBox(regs);if(anim&&k>1)countUp(nx.querySelector(".big"),k)}
+  else{nx.hidden=true;nx.innerHTML="";nx.dataset.id=""}
   const rAll=remindItems(),rm=$("remind"),ri2=state.tab==="fav"?[]:rAll.filter(x=>x.k<=3).slice(0,6),bl=$("bell");
   if(ri2.length){rm.innerHTML=ri2.map(x=>'<button type="button" class="sc '+urg(x.k)+'" data-open="'+x.r.id+'"><b>'+whenTxt(x.k)+'</b><span>'+x.t+' · '+esc(x.r.n)+'</span></button>').join("");rm.hidden=false}
   else{rm.innerHTML="";rm.hidden=true}
@@ -750,10 +793,10 @@ function render(){
     $("out").innerHTML='<div class="empty">'+msg+'</div>';return}
   let html="",cur="";
   if(favView){const regL=list.filter(r=>state.reg.includes(r.id)),favL=list.filter(r=>!state.reg.includes(r.id));
-    html=soonBox(favL)+icsBox(list);
-    if(regL.length)html+='<h2 class="month">Angemeldet</h2>'+regL.map(r=>card(r,true)).join("");
-    if(favL.length)html+='<h2 class="month">Gemerkt</h2>'+favL.map(r=>card(r,true)).join("");
-    $("out").innerHTML=html;if(anim)riseIn($("out"));return}
+    if(regL.length)html+=angBox(regL);
+    html+=fristBox(favL);
+    if(favL.length)html+='<h2 class="month">Gemerkt, noch nicht angemeldet</h2>'+favL.map(r=>card(r,true)).join("");
+    $("out").innerHTML=html;if(anim){riseIn($("out"));const b=document.querySelector(".ang .big");if(b&&daysTo(regL[0].d)>1)countUp(b,daysTo(regL[0].d))}return}
   for(const r of list){const d=dt(r.d),key=d.getFullYear()+"-"+d.getMonth();
     if(key!==cur){cur=key;html+='<h2 class="month">'+MON[d.getMonth()]+" "+d.getFullYear()+"</h2>"}
     html+=card(r,false)}
@@ -762,6 +805,9 @@ function render(){
 $("out").addEventListener("click",e=>{
   const h=e.target.closest(".heart");if(h){toggleFav(h.dataset.id);toast(state.favs.includes(h.dataset.id)?"Gemerkt · steht unter „Meine Läufe“":"Aus „Meine Läufe“ entfernt");render();return}
   const gt=e.target.closest("[data-goto]");if(gt){state.tab=gt.dataset.goto;save();animNext=true;render();window.scrollTo({top:0,behavior:RM?"auto":"smooth"});return}
+  if(angKlick(e))return;
+  const fk=e.target.closest(".fzt");if(fk){frAuf=!frAuf;const b=fk.closest(".fz");b.classList.toggle("auf",frAuf);b.querySelector(".mehr").inert=!frAuf;fk.setAttribute("aria-expanded",frAuf);b.querySelector(".lbl").textContent=frTitel();fk.firstChild.textContent=frText(b.querySelectorAll(".mehr .fzr").length);return}
+  if(e.target.closest("[data-kal]"))return;   // Kalender-Zeichen: kalTipp
   const rq=e.target.closest("[data-regq]");if(rq){setReg(rq.dataset.regq);render();return}
   const cn=e.target.closest("[data-cal]");if(cn){shiftMonth(+cn.dataset.cal);render();return}
   const dy=e.target.closest("[data-day]");if(dy){calPick(dy.dataset.day);return}
@@ -816,15 +862,16 @@ function setzeStandort(la,lo){$("geo").removeAttribute("aria-busy");const n=near
   state.home={name:"Mein Standort"+(n?" (bei "+n.p+")":""),lat:la,lon:lo};$("startinfo").classList.remove("err");$("startinfo").textContent="";save();showHome();render();toast("Startpunkt: "+state.home.name)}
 // iPhone-App: Standort direkt über iOS (eine Abfrage mit dem Text aus der App, iOS merkt sich die Antwort)
 async function standortNativ(g){const G=PL("Geolocation"),s=$("startinfo");
-  const AUS="Der Standort ist für Race Hunt ausgeschaltet. Du kannst ihn in den iPhone-Einstellungen unter Race Hunt → Standort erlauben. Oder gib PLZ oder Ort ein.";
+  const AUS="Der Standort ist für Race Hunt ausgeschaltet. Du kannst ihn in den "+(ANDROID?"Einstellungen deines Handys unter Apps → Race Hunt → Berechtigungen":"iPhone-Einstellungen unter Race Hunt → Standort")+" erlauben. Oder gib PLZ oder Ort ein.";
   g.setAttribute("aria-busy","true");s.classList.remove("err");s.textContent="Standort wird abgefragt …";
-  try{let p=await G.checkPermissions();if(p.location==="denied"){geoFail(AUS);return}
-    if(p.location!=="granted"){p=await G.requestPermissions({permissions:["location"]});if(p.location==="denied"){geoFail(AUS);return}}
+  const A=ANDROID?"coarseLocation":"location";   // Android: der ungefähre Standort reicht für den Umkreis
+  try{let p=await G.checkPermissions();if(p[A]==="denied"){geoFail(AUS);return}
+    if(p[A]!=="granted"){p=await G.requestPermissions({permissions:[A]});if(p[A]==="denied"){geoFail(AUS);return}}
     let pos;try{pos=await G.getCurrentPosition({enableHighAccuracy:false,timeout:12000,maximumAge:600000})}
     catch(e){if(/denied|permission|authori/i.test(String(e&&(e.message||e))))throw e;s.textContent="Suche mit GPS … das kann einen Moment dauern.";pos=await G.getCurrentPosition({enableHighAccuracy:true,timeout:30000,maximumAge:0})}
     setzeStandort(pos.coords.latitude,pos.coords.longitude)}
   catch(e){const m=String(e&&(e.message||e));
-    geoFail(/denied|permission|authori/i.test(m)?AUS:/disabled|services|not enabled/i.test(m)?"Die Ortungsdienste deines iPhones sind aus. Du findest sie unter Einstellungen → Datenschutz & Sicherheit → Ortungsdienste. Oder gib PLZ oder Ort ein.":"Dein Standort konnte gerade nicht ermittelt werden. Versuch es noch einmal, am besten im Freien, oder gib PLZ oder Ort ein.")}}
+    geoFail(/denied|permission|authori/i.test(m)?AUS:/disabled|services|not enabled/i.test(m)?ANDROID?"Der Standort ist an deinem Handy ausgeschaltet. Schalte ihn in den Schnelleinstellungen ein und tippe noch einmal. Oder gib PLZ oder Ort ein.":"Die Ortungsdienste deines iPhones sind aus. Du findest sie unter Einstellungen → Datenschutz & Sicherheit → Ortungsdienste. Oder gib PLZ oder Ort ein.":"Dein Standort konnte gerade nicht ermittelt werden. Versuch es noch einmal, am besten im Freien, oder gib PLZ oder Ort ein.")}}
 $("geo").addEventListener("click",()=>{const g=$("geo");
   if(PL("Geolocation")){standortNativ(g);return}
   if(!("geolocation" in navigator)){geoFail("Dein Gerät kann den Standort hier nicht teilen. Gib PLZ oder Ort ein.");return}
@@ -873,6 +920,45 @@ async function auffrischen(len){try{const res=await mitZeit(WEB_URL+"data/races.
   try{const res=await fetch(DATA_DIR+"plz.json");const j=await res.json();PLZ=j.map(a=>({z:a[0],p:a[1],la:a[2],lo:a[3],n:norm(a[1])}))}
   catch(e){$("start").placeholder="Ortssuche gerade nicht verfügbar"}
 })();
+// iPhone-App: vom linken Rand nach rechts wischen führt von der Laufseite (oder vom Melden) zurück, die Seite folgt dabei dem Finger
+if(NATIVE&&!ANDROID)["detail","report"].forEach(id=>{const el=$(id),weg=()=>id==="detail"?closeDetail(true):closeReport();let an=false,zieht=false,x0=0,y0=0,dx=0,lx=0,lt=0,v=0;
+  const leer=()=>{el.classList.remove("wisch","geht");el.style.transition="";el.style.transform=""};
+  const zurueckfedern=()=>{el.style.transition="transform .2s cubic-bezier(.2,.8,.2,1)";el.style.transform="none";setTimeout(()=>{if(!zieht)leer()},210)};
+  el.addEventListener("touchstart",e=>{if(zieht){zieht=false;zurueckfedern()}an=false;if(e.touches.length!==1||el.classList.contains("leaving")||el.classList.contains("wisch"))return;
+    const t=e.touches[0];if(t.clientX>30)return;an=true;x0=lx=t.clientX;y0=t.clientY;lt=e.timeStamp;dx=v=0},{passive:true});
+  el.addEventListener("touchmove",e=>{if(!an)return;const t=e.touches[0],mx=t.clientX-x0,my=Math.abs(t.clientY-y0);
+    if(!zieht){if(my>10&&my>mx){an=false;return}if(mx<8)return;zieht=true;el.classList.add("wisch");el.style.transition="none"}
+    e.preventDefault();dx=Math.max(0,mx);const z=e.timeStamp-lt;if(z>0)v=(t.clientX-lx)/z;lx=t.clientX;lt=e.timeStamp;el.style.transform="translateX("+dx+"px)"},{passive:false});
+  el.addEventListener("touchend",e=>{an=false;if(!zieht)return;zieht=false;if(e.timeStamp-lt>120)v=0;
+    if(dx<innerWidth*.35&&v<.5||v<-.2){zurueckfedern();return}
+    if(!MOTION){leer();weg();return}
+    el.classList.add("geht");el.style.transition="transform .2s ease-out";el.style.transform="translateX(100%)";setTimeout(()=>{weg();leer()},200)});
+  el.addEventListener("touchcancel",()=>{an=false;if(zieht){zieht=false;zurueckfedern()}})});
+// Android: Die Zurück-Taste schließt erst das oberste Fenster, dann die Laufseite, dann „Meine Läufe“; ganz vorne verlässt sie die App
+function zurueck(){
+  if(!$("legalsheet").hidden){$("lg-done").click();return true}
+  if(!$("datasheet").hidden){$("da-done").click();return true}
+  const offen=[...document.querySelectorAll(".bsheet")].some(x=>!x.hidden);
+  if(offen){if($("locsheet").classList.contains("welcome"))return false;closeSheets();return true}
+  if(!$("report").hidden){closeReport();return true}
+  if(!$("detail").hidden){closeDetail();return true}
+  if(!$("field").hidden){$("q").value="";$("q").dispatchEvent(new Event("input",{bubbles:true}));$("field").hidden=true;return true}
+  if(state.tab==="fav"){state.tab="road";save();animNext=true;render();window.scrollTo(0,0);return true}
+  return false}
+if(ANDROID){const A=PL("App");if(A)A.addListener("backButton",()=>{if(!zurueck())(A.minimizeApp?A.minimizeApp():A.exitApp())});
+}
+// iPhone-/Android-App: Uhrzeit und Akku oben sind hell, solange der dunkle Kopf darunter liegt, sonst richten sie sich nach der Seite darunter; der Strich unten (Android) immer nach der Seite
+if(NATIVE&&PL("SystemBars")){const B=PL("SystemBars"),ton={};let warte=0;
+  const setze=(bar,st)=>{if(ton[bar]===st)return;ton[bar]=st;B.setStyle({style:st,bar}).catch(()=>{})};
+  const leiste=()=>{warte=0;const cs=getComputedStyle(document.documentElement),sat=parseFloat(cs.getPropertyValue("--sat"))||0;
+    if(!sat){setze("StatusBar","DEFAULT");if(ANDROID)setze("NavigationBar","DEFAULT");return}   // ältere Geräte: die App liegt unter der Leiste
+    const c=(cs.getPropertyValue("--bg")||"").trim(),n=parseInt(c.slice(1),16),dunkel=c.length===7&&(n>>16)+(n>>8&255)+(n&255)<380;
+    const l=$("locsheet"),weg=e=>e.hidden||e.classList.contains("geht")||e.classList.contains("leaving"),kopf=weg($("detail"))&&weg($("report"))&&(l.hidden||!l.classList.contains("welcome"))&&document.querySelector(".bar").getBoundingClientRect().bottom>sat*.6;
+    if(ANDROID){const o=scrollY<4?"":kopf?"kopf":"seite",d=document.body.dataset;if(o!==(d.oben||"")){if(o)d.oben=o;else delete d.oben}}   // deckender Streifen hinter der Uhrzeit, siehe app.css
+    setze("StatusBar",kopf||dunkel?"DARK":"LIGHT");if(ANDROID)setze("NavigationBar",dunkel?"DARK":"LIGHT")};
+  const neu=()=>{if(!warte)warte=setTimeout(leiste,60)},M=new MutationObserver(neu);
+  M.observe(document.documentElement,{attributes:true});["detail","report","locsheet"].forEach(i=>M.observe($(i),{attributes:true,attributeFilter:["hidden","class"]}));
+  addEventListener("scroll",neu,{passive:true});addEventListener("resize",neu);matchMedia("(prefers-color-scheme: dark)").addEventListener("change",neu);neu()}
 // iPhone-App: Kalenderdateien im Safari-Fenster der App öffnen; die Kalender-App direkt würde daraus ein Abo machen (ohne Erinnerungen)
 if(NATIVE)document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href$=".ics"]'),B=PL("Browser");if(!a||!B)return;e.preventDefault();e.stopPropagation();
   B.open({url:a.href,presentationStyle:"popover"}).catch(()=>{location.href=a.href})},true);
