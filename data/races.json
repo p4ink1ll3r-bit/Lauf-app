@@ -12617,7 +12617,7 @@
    "note": "Lauf durch Weinberge und Steigerwald mit Panoramablick vom Hörnlein: Genusslauf 6 km, Erlebnislauf 12,7 km (Herrenberg), Halbmarathon 21,5 km; dazu Bambini- und Nachwuchslauf",
    "url": "https://my.raceresult.com/406561/",
    "source": "https://my.raceresult.com/406561/",
-   "fee": "Halbmarathon 22 € (25 € später) · Erlebnislauf 12,7 km 17 € (19 €) · Genusslauf 6 km 8 € · Nachwuchslauf 3 € · Bambini 2 €",
+   "fee": "Halbmarathon 22 € (25 € später) · Erlebnislauf 12,7 km 17 € (19 €) · Genusslauf 6 km 8 € (Nachwuchslauf 3 €, Bambini 2 €)",
    "start_time": "17:15",
    "info": "Starts am 12.06.2027: Bambini 16:00, Nachwuchs/Schüler/Jugend 16:30, Erlebnislauf 12,7 km 17:00, Halbmarathon 17:15, Genusslauf 6 km 17:30; Anmeldung über RaceResult",
    "id": "panorama-baumwipfel-lauf-2027",
@@ -18610,7 +18610,7 @@
    "checked": "2026-11-09",
    "lat": 49.669,
    "lon": 9.524,
-   "fee": "6 km und 10 km 7 €, 2 km 4 €",
+   "fee": "6 km und 10 km 7 € (2 km 4 €)",
    "late_reg": "Anmeldung vor Ort am Lauftag bis ca. 18:15 Uhr, keine Online-Anmeldung genannt",
    "url": "https://12stundenrennen.de/kuelsheimer-trailrun/",
    "start_place": "Stadion FC Külsheim, Jahnstraße 19, 97900 Külsheim",
@@ -18844,13 +18844,13 @@
     "50"
    ],
    "source": "https://gotrail.run/de/termine/e2h10k-ultratrail-calw-100",
-   "checked": "2026-11-30",
+   "checked": "2026-12-16",
    "lat": 48.714,
    "lon": 8.74,
    "url": "https://e2h10k.simdif.com",
    "limit": "36 Teilnehmer, findet nur ab 15 Anmeldungen statt",
    "fee": "Frühbucher 10 € bis 31.12.2026, regulär 50 € Veranstaltergebühr (Beträge ab 2027 nicht angegeben)",
-   "info": "Privates Gemeinschaftslauf-Event ohne wirtschaftliches Interesse. 10 Runden à 10 km, Bambini-Kategorie bei Aufgabe nach mehr als 5 Runden. GPX per E-Mail/WhatsApp, Strecke nur teilweise markiert. Zahlung nur per PayPal Friends. Anmeldeschluss auf der Seite (25.09.2026) noch aus der Vorausgabe. Laut Veranstalter findet der 8. e2h10k am 10.07.2027 oder am 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026 (Stand 09.11.2026). Laut Veranstalter findet der 8. e2h10k 2027 am 10.07. oder 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026. Laut Veranstalter findet der 8. e2h10k 2027 am 10.07.2027 oder am 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026 (Stand 30.11.2026)"
+   "info": "Gemeinschaftslauf im kleinen Kreis. 10 Runden zu je 10 km, Bambini-Kategorie bei Aufgabe nach mehr als 5 Runden. Strecke nur teilweise markiert. Laut Veranstalter findet der 8. e2h10k am 10.07. oder am 02.10.2027 statt, die Entscheidung fällt bis 31.12.2026 (Stand 16.12.2026)."
   },
   {
    "id": "trailrun21-zell-am-harmersbach-2027",
@@ -32970,7 +32970,7 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Laut Veranstalter: 52. Tannaer Silvesterlauf am 31.12.2026; 09:30 10 km Nordic Walking, 09:45 Bambini, 10:00 1,2 km, 10:15 3,3 km, 10:45 10 km; Meldeschluss 30.12.2026 18:00 Uhr, Anmeldung online oder per E-Mail",
    "checked": "2026-11-05",
    "start_time": "10:45",
-   "fee": "Ab 18 Jahren 12 €, 8 bis 17 Jahre 8 €, 4 bis 7 Jahre 4 € (Startgeld nach Altersklasse)",
+   "fee": "Ab 18 Jahren 12 € (8 bis 17 Jahre 8 €, 4 bis 7 Jahre 4 €)",
    "reg_close": "2026-12-30",
    "start_place": "Turnhalle Tanna"
   },
@@ -37002,7 +37002,7 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (16,6 km um 11:00 Uhr, frühester Lauf ab 5 km). Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden)",
    "checked": "2026-11-05",
    "start_time": "11:00",
-   "fee": "16,6 km 16 € bzw. 19 €, 8,3 km 14 € bzw. 16 €, 4 km 10 € bzw. 13 € (zwei Preisstufen), 500 m 3 €"
+   "fee": "16,6 km 16 € bzw. 19 €, 8,3 km 14 € bzw. 16 €, 4 km 10 € bzw. 13 € (zwei Preisstufen; 500 m 3 €)"
   },
   {
    "id": "remser-wintercross-2027",
@@ -37087,7 +37087,7 @@
     "parking": "Entlang der Zufahrtsstraße zum Nordstrand (Parkrecht beachten)"
    },
    "start_time": "13:30",
-   "fee": "1 km 2 €, 3 km 3 €, 6 km 6 €, 12 km 10 €, 6 km Walken 6 €",
+   "fee": "6 km 6 €, 12 km 10 €, 6 km Walken 6 € (1 km 2 €, 3 km 3 €)",
    "reg_open": "2026-10-14",
    "reg_close": "2027-01-17"
   },
@@ -37411,11 +37411,13 @@
     "HM"
    ],
    "url": "https://muldelauf.maximalpuls.com/",
-   "source": "https://www.runme.de/deutschland/muldentaler-staedtelauf-wurzen/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (21,0975 km um 11:00 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-06",
+   "source": "https://muldelauf.maximalpuls.com/",
+   "info": "Termin 04.04.2027 laut Veranstalter. Landschaftslauf von Wurzen nach Grimma, dazu ein Bambini-Lauf (5 €). Startzeit laut RUNME (11:00 Uhr).",
+   "checked": "2026-12-16",
    "start_time": "11:00",
-   "showers": "Kostenlose Umkleiden"
+   "showers": "Kostenlose Umkleiden",
+   "fee": "Halbmarathon 38 € (bis 31.01.2027), danach 43 €",
+   "reg_open": "2026-03-29"
   },
   {
    "id": "borna-halbmarathon-2027",
@@ -38220,19 +38222,23 @@
    "kreis": "Stadt Leipzig",
    "lat": 51.342,
    "lon": 12.375,
-   "date": "2027-06-04",
-   "confirmed": false,
+   "date": "2027-06-11",
+   "confirmed": true,
    "distances": [
     "6",
     "9"
    ],
-   "source": "https://www.runme.de/deutschland/leipziger-nachtlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (6 km um 20:55 Uhr).",
-   "checked": "2026-12-15",
+   "source": "https://www.nachtlauf.com/",
+   "info": "Termin Freitag, 11.06.2027 laut Veranstalter. Dazu ein 3-km-Lauf (24 € bis 31.01.2027). Wer im Kostüm läuft, zahlt weniger. Startzeit der letzten Ausgabe laut RUNME (6 km um 20:55 Uhr).",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "20:55"
    },
-   "url": "https://www.nachtlauf.com/"
+   "url": "https://www.nachtlauf.com/",
+   "reg_open": "2026-09-18",
+   "fee": "6 km 26 €, 9 km 28 € (bis 31.01.2027); 6 km 28 €, 9 km 30 € (bis 31.03.); 6 km 30 €, 9 km 32 € (bis 11.06.2027)",
+   "start_place": "Alte Messe, Leipzig",
+   "showers": "Kostenlose Umkleiden"
   },
   {
    "id": "rammenauer-fichte-lauf-2027",
@@ -39922,20 +39928,24 @@
    "kreis": "Stadt Leipzig",
    "lat": 51.367,
    "lon": 12.383,
-   "date": "2027-10-10",
-   "confirmed": false,
+   "date": "2027-10-17",
+   "confirmed": true,
    "distances": [
     "10",
     "HM"
    ],
    "anmeldung_url": "https://www.maximalpuls.com/events/leipzig-run",
-   "source": "https://www.runme.de/deutschland/halbmarathon-leipzig/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 09:00 Uhr).",
-   "checked": "2026-12-15",
+   "source": "https://leipzigrun.maximalpuls.com",
+   "info": "Termin Sonntag, 17.10.2027 laut Veranstalter. Flache Strecke ab dem Völkerschlachtdenkmal, dazu Bambini- und Kinderlauf (8 €). Startzeit der letzten Ausgabe laut RUNME (10 km um 09:00 Uhr).",
+   "checked": "2026-12-16",
    "prev": {
     "start_time": "09:00"
    },
-   "url": "https://leipzigrun.maximalpuls.com"
+   "url": "https://leipzigrun.maximalpuls.com",
+   "reg_open": "2026-10-11",
+   "fee": "10 km 38 €, Halbmarathon 57 € (bis 31.12.2026); 10 km 42 €, Halbmarathon 62 € (bis 31.05.2027); 46 € und 67 € (bis 13.09.); 50 € und 72 € (bis 17.10.2027)",
+   "start_place": "Völkerschlachtdenkmal, Leipzig",
+   "showers": "Kostenlose Umkleiden"
   },
   {
    "id": "leisniger-burglauf-2027",
@@ -42961,7 +42971,7 @@
    "gear_stand": "Ausschreibung des Veranstalters",
    "gear_note": "Quelle: https://my.raceresult.com/405895/",
    "gear_warn": "Auf dem Tunnelweg (11,5 km) gibt es keine Verpflegung.",
-   "sold_out": "Ultra ausgebucht (Warteliste offen)"
+   "sold_out": "Tunnelweglauf (11,5 km) ausgebucht. Beim Ultra war am 16.12.2026 noch 1 Platz frei, danach Warteliste."
   },
   {
    "id": "haferberg-hasenmuehle-ultratrail-2027",
@@ -44591,23 +44601,31 @@
   },
   {
    "id": "trebbiner-cup-lauf-2027",
-   "type": "road",
+   "type": "trail",
    "name": "Trebbiner Cup Lauf",
    "place": "Trebbin",
    "bezirk": "Havelland-Fläming",
    "kreis": "LK Teltow-Fläming",
    "lat": 52.217,
    "lon": 13.225,
-   "date": "2027-04-18",
-   "confirmed": false,
+   "date": "2027-04-11",
+   "confirmed": true,
    "distances": [
     "13",
     "7,5"
    ],
    "url": "https://trebbin-lauf.de/lauf/",
-   "source": "https://www.hdsports.org/laufen/trebbiner-cup-lauf",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-12-15"
+   "source": "https://trebbin-lauf.de/lauf/",
+   "info": "2. Trebbiner Cup Lauf laut Veranstalter (SC Trebbin) am Sonntag, 11.04.2027, Teil des Teltow-Fläming-Cups. Crossstrecke mit Wald- und Wiesenwegen und drei Steigungen. 13 km und 7,5 km um 10:30 Uhr, Nordic Walking 10:35 Uhr, Kinderlauf 3 km 10:00 Uhr. Online-Anmeldung folgt laut Veranstalter in Kürze.",
+   "checked": "2026-12-16",
+   "start_time": "10:30",
+   "fee": "13 km 12 €, 7,5 km 10 € (bis 31.01.2027); 13 km 14 €, 7,5 km 12 € (bis 08.04.2027)",
+   "late_reg": "Am Lauftag vor Ort bis 10:00 Uhr, 2 € Aufschlag für Erwachsene",
+   "start_place": "Sporthalle, Sportfeldstraße 15, 14959 Trebbin",
+   "pickup": "Am 11.04.2027 von 9:00 bis 10:00 Uhr am Start",
+   "parking": "Parkplätze in der Umgebung; Bahnhof Trebbin 5 Minuten zu Fuß",
+   "aid": "Erfrischungsstand an der Strecke und Verpflegung im Ziel",
+   "showers": "Umkleiden und Toiletten in der Sporthalle"
   },
   {
    "id": "spreewald-marathon-2027",
@@ -51502,8 +51520,8 @@
     "M"
    ],
    "url": "https://baerenfelsteam.de/",
-   "source": "https://www.runme.de/deutschland/baerenfelslauf-heiligabendmarathon-hoppstaedten-weiersbach/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME.",
+   "source": "https://baerenfelsteam.de/uber-uns/",
+   "info": "24. Heiligabendlauf laut Veranstalter, Rundkurs von 8,1 km. Läufer starten um 09:00 Uhr, Wanderer um 08:00 Uhr. Am 09.12.2026 waren auf allen Strecken noch Plätze frei.",
    "checked": "2026-12-16",
    "gear_levels": [
     {
@@ -51522,7 +51540,15 @@
     800,
     1000
    ],
-   "start_place": "OIE-Heizkraftwerk, Harald-Fissler-Straße 1-3, 55768 Hoppstädten-Weiersbach"
+   "start_place": "OIE-Heizkraftwerk, Harald-Fissler-Straße 1-3, 55768 Hoppstädten-Weiersbach",
+   "start_time": "09:00",
+   "cutoff": "15:00 Uhr Zielschluss",
+   "fee": "8,1 km 15 €, 16,2 km 20 €, 32,4 km 39 €, Marathon 39 €; Jugendliche bis Jahrgang 2008 kostenlos",
+   "limit": "150 Plätze je für 8,1 km und 16,2 km, 100 je für 32,4 km und Marathon",
+   "parking": "Movietown gegenüber Esso, Fissler im Industriegebiet oder Sporthalle am Umweltcampus; nicht auf dem OIE-Gelände",
+   "showers": "Sporthalle am Umweltcampus, Neubrücker Straße, 55768 Neubrücke",
+   "aid": "Getränke und Essen im Startgeld enthalten",
+   "included": "Finisher-Medaille, Urkunde und Funktionsshirt"
   },
   {
    "id": "baerenfels-heiligabend-lauf-trail-marathon-mit-10-meilen-und-hauptlauf-8km-2027",
@@ -52372,8 +52398,8 @@
     "7,7"
    ],
    "url": "https://lg-bernkastel-wittlich.de/crossanmeldung/",
-   "source": "https://www.hdsports.org/laufen/crosslaufserie-kreis-bernkastel-wittlich-4",
-   "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Termin und Strecken laut HDsports.",
+   "source": "https://lg-bernkastel-wittlich.de/crossanmeldung/",
+   "info": "4. Lauf der 50. Crosslaufserie laut Veranstalter. Langstrecke 7,7 km um 15:00 Uhr, Mittelstrecke 3,85 km um 14:10 Uhr, Kinder- und Jugendläufe ab 13:00 Uhr.",
    "checked": "2026-12-16",
    "reg_close": "2027-02-10",
    "gear_levels": [
@@ -52387,7 +52413,11 @@
    "gear_warn": null,
    "gear_stand": "Ausschreibung des Veranstalters",
    "gear_note": "Quelle: https://lg-bernkastel-wittlich.de/crossanmeldung/",
-   "start_place": "Festhalle Vindriacum, Am Stauwehr, 54487 Wintrich"
+   "start_place": "Festhalle Vindriacum, Am Stauwehr, 54487 Wintrich",
+   "start_time": "15:00",
+   "fee": "Erwachsene 8 €, Kinder und Jugend 4 €, Bambini frei (Nachmeldung vor Ort +2 €)",
+   "late_reg": "Vor Ort bis 1 Stunde vor dem Start, 2 € Aufschlag",
+   "showers": "Duschen im Vereinshaus"
   },
   {
    "id": "eifellauf-mettendorf-2027",
@@ -55032,7 +55062,7 @@
    "kreis": "LK Birkenfeld",
    "lat": 49.6147714,
    "lon": 7.1886458,
-   "date": "2027-07-10",
+   "date": "2027-07-11",
    "confirmed": true,
    "distances": [
     "11",
@@ -55041,9 +55071,9 @@
     "63"
    ],
    "url": "https://baerenfelsteam.de/",
-   "source": "https://running.life/de/termine/barenfels-sommer-trail-neubrucke",
-   "info": "Termin und Strecken laut running.life/gotrail.run. 25. Bärenfels Sommertrail (63 km mit Marathon) laut laufen.de am Samstag 10.07.2027. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
-   "checked": "2026-11-08"
+   "source": "https://baerenfelsteam.de/",
+   "info": "25. Bärenfels Sommertrail laut Veranstalter am Sonntag, 11.07.2027 (der Laufkalender von laufen.de nennt Samstag, 10.07.2027).",
+   "checked": "2026-12-16"
   },
   {
    "id": "brezelfestlauf-speyer-2027",
@@ -60921,7 +60951,7 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (11 km um 14:00 Uhr, frühester Lauf ab 5 km). Laut Anmeldeportal RaceResult (Stand 15.12.2026)",
    "checked": "2026-12-15",
    "start_time": "14:00",
-   "fee": "11 km 5 €, 4 km 3 €, Schüler 2 €; 10 € Pfand für den Zeitmess-Transponder",
+   "fee": "11 km 5 € (4 km 3 €, Schüler 2 €); 10 € Pfand für den Zeitmess-Transponder",
    "reg_close": "2027-01-15"
   },
   {
@@ -66532,8 +66562,8 @@
    ],
    "url": "https://europalauf.eu",
    "source": "https://www.runme.de/deutschland/europawochelauf-hennef/",
-   "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut RUNME. Startzeit laut RUNME (21,1 km um 09:30 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
+   "info": "Termin 19.06.2027 laut Veranstalter, Anmeldung folgt Anfang 2027. Strecken laut RUNME. Startzeit laut RUNME (21,1 km um 09:30 Uhr, frühester Lauf ab 5 km).",
+   "checked": "2026-12-16",
    "start_time": "09:30",
    "showers": "Umkleiden und Duschen im Kronos Aktivclub (Rathausplatz 1, 53773 Hennef)"
   },
@@ -70884,16 +70914,16 @@
    "lat": 51.513,
    "lon": 7.477,
    "date": "2027-10-10",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5"
    ],
    "url": "https://pink-5k.de/dortmund/",
-   "source": "https://www.hdsports.org/laufen/pink-5k-dortmund",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-12-15",
+   "source": "https://pink-5k.de/dortmund/",
+   "info": "Termin Sonntag, 10.10.2027 laut Veranstalter. Lauf 10:15 Uhr, Walking 10:20 Uhr.",
+   "checked": "2026-12-16",
    "charity": "Laut Veranstalter ein Benefiz- bzw. Spendenlauf",
-   "fee": "5 km 23,50 € (bis 15.08.2027, danach 27,50 € bis 15.09. und 31,50 € bis 10.10.2027), inkl. 5 € Spende",
+   "fee": "5 km 23,50 € (bis 15.08.2027, danach 27,50 € bis 15.09. und 31,50 € bis 10.10.2027; inkl. 5 € Spende)",
    "start_time": "10:15",
    "late_reg": "Vor Ort 35 €",
    "pickup": "Versand per Post 28.09. bis 04.10.2027, sonst am Lauftag ab 9:00 Uhr"
@@ -71107,22 +71137,24 @@
    "place": "Düsseldorf",
    "bezirk": "Düsseldorf",
    "kreis": "Stadt Düsseldorf",
-   "lat": 51.222,
-   "lon": 6.79,
+   "lat": 51.217,
+   "lon": 6.767,
    "date": "2027-10-17",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5"
    ],
    "url": "https://pink-5k.de/duesseldorf/",
-   "source": "https://www.hdsports.org/laufen/pink-5k-duesseldorf",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-12-15",
+   "source": "https://pink-5k.de/duesseldorf/",
+   "info": "Termin Sonntag, 17.10.2027 laut Veranstalter. Lauf 10:15 Uhr, Walking 10:20 Uhr. Die Strecke ist in Düsseldorf etwa 5,8 km lang.",
+   "checked": "2026-12-16",
    "charity": "Laut Veranstalter ein Benefiz- bzw. Spendenlauf",
-   "fee": "5 km 23,50 € (bis 15.08.2027, danach 27,50 € bis 15.09. und 31,50 € bis 17.10.2027), inkl. 5 € Spende",
+   "fee": "5 km 23,50 € (bis 15.08.2027, danach 27,50 € bis 15.09. und 31,50 € bis 17.10.2027; inkl. 5 € Spende)",
    "start_time": "10:15",
    "late_reg": "Vor Ort 35 €",
-   "pickup": "Versand per Post 04. bis 11.10.2027, sonst am Lauftag ab 9:00 Uhr"
+   "pickup": "Versand per Post 04. bis 11.10.2027, sonst am Lauftag ab 9:00 Uhr",
+   "start_place": "Am Kleinforst 300, 40627 Düsseldorf (Strandbad Süd, Unterbacher See)",
+   "parking": "Parkplatz Strandbad Süd"
   },
   {
    "id": "internationaler-halbmarathon-57-internationaler-volkslauf-2027",
@@ -71217,15 +71249,21 @@
    "lat": 50.9299,
    "lon": 6.9144,
    "date": "2027-10-24",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "5"
    ],
-   "url": "https://www.hdsports.org/laufen/pink-5k-koeln",
-   "source": "https://www.hdsports.org/laufen/pink-5k-koeln",
-   "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
-   "checked": "2026-11-05",
-   "charity": "Laut Veranstalter ein Benefiz- bzw. Spendenlauf"
+   "url": "https://pink-5k.de/koeln/",
+   "source": "https://pink-5k.de/koeln/",
+   "info": "Termin Sonntag, 24.10.2027 laut Veranstalter. Lauf 10:15 Uhr, Walking 10:20 Uhr. Anmeldung laut Veranstalter bald verfügbar.",
+   "checked": "2026-12-16",
+   "charity": "Laut Veranstalter ein Benefiz- bzw. Spendenlauf",
+   "start_time": "10:15",
+   "late_reg": "Vor Ort 35 €",
+   "fee": "5 km 23,50 € (bis 15.08.2027, danach 27,50 € bis 15.09. und 31,50 € bis 24.10.2027; inkl. 5 € Spende)",
+   "pickup": "Versand per Post 12. bis 18.10.2027, sonst am Lauftag ab 9:00 Uhr",
+   "start_place": "Decksteiner Weiher, Bachemer Landstraße 420, 50935 Köln",
+   "parking": "Vor Ort sehr wenige Plätze, besser mit Bahn (Linie 7) oder Bus (136, 146)"
   },
   {
    "id": "drachenlauf-2027",
@@ -71770,7 +71808,7 @@
     818
    ],
    "limit": "max. 24 Teilnehmende",
-   "fee": "Spende von 8 € zur Kostendeckung erwünscht (am Start)",
+   "fee": "Kostenlos (Spende von 8 € zur Kostendeckung erwünscht, am Start)",
    "cutoff": "6 h + Toleranz des Veranstalters",
    "aid": "Wasser, Tee, Cola, Bananen, Salzstangen, Kekse; eigene Trinkflasche empfohlen",
    "late_reg": "Am Veranstaltungstag nur in sehr geringem Umfang (Voranmeldung erbeten)",
@@ -74033,7 +74071,7 @@
    "checked": "2026-11-08",
    "start_time": "09:00",
    "reg_close": "2026-12-23",
-   "fee": "Kein Startgeld, Spende von 5 € erbeten"
+   "fee": "Kostenlos (Spende von 5 € erbeten)"
   },
   {
    "id": "wassermuehlen-ultra-rulle-2026",
@@ -74378,13 +74416,17 @@
     "5"
    ],
    "url": "https://www.sc-luechow.de/",
-   "source": "https://www.runme.de/deutschland/silvesterlauf-luechow/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 14:30 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-12-15",
+   "source": "http://www.igaswendland.de/docs/2026/ausschreibg/AusLüchowerSilvesterlauf2026.pdf",
+   "info": "38. Silvesterlauf laut Ausschreibung: 5 km Straßenlauf um 14:30 Uhr, zwei Runden zu je 2,5 km, mit Kostümwertung.",
+   "checked": "2026-12-16",
    "start_time": "14:30",
    "late_reg": "Nur am Lauftag, falls Startnummern zurückgegeben werden; keine Warteliste",
    "limit": "400 Plätze",
-   "sold_out": true
+   "sold_out": true,
+   "fee": "5 km 7 €, dazu 5 € Pfand für die Startnummer",
+   "reg_close": "2026-12-14",
+   "start_place": "Sparkasse Lüchow, Lange Straße (Stadtmitte)",
+   "pickup": "28.12.2026 von 18 bis 19 Uhr im Vereinsheim des SC Lüchow (Schulweg 4), am Lauftag 13 bis 14 Uhr in der Sparkasse"
   },
   {
    "id": "silvesterlauf-des-tsv-poggenhagen-von-1946-e-v-2026",
@@ -74430,7 +74472,7 @@
    "checked": "2026-11-09",
    "start_time": "12:00",
    "reg_close": "2026-12-28",
-   "fee": "5 km und 10 km je 11 €, 1,2 km 4 €, Bambinilauf 3 €"
+   "fee": "5 km und 10 km je 11 € (1,2 km 4 €, Bambinilauf 3 €)"
   },
   {
    "id": "haseder-silvesterlauf-2027",
@@ -74918,15 +74960,20 @@
    "date": "2027-01-01",
    "confirmed": true,
    "distances": [
-    "7,05"
+    "M"
    ],
    "url": "https://running.life/de/termine/northeimer-neujahrsmarathon",
    "anmeldung_url": "https://my.raceresult.com/419711/",
    "source": "https://running.life/de/termine/northeimer-neujahrsmarathon",
-   "info": "Termin und Strecken laut running.life/gotrail.run. Termin laut Anmeldeportal (RaceResult, Stand 09.11.2026) bestätigt. Laut Anmeldeportal RaceResult (Stand 15.12.2026)",
-   "checked": "2026-12-15",
-   "fee": "Kein Startgeld, Spende von 6 € zur Kostendeckung erbeten",
-   "reg_close": "2026-12-30"
+   "info": "11. Neujahrsmarathon mit Ultrawertung: 6 Runden zu je 7,05 km, für den Ultra eine 7. und eine kleine Zusatzrunde. Termin laut Anmeldeportal, Angaben laut running.life. Am 16.12.2026 waren noch 11 Plätze frei.",
+   "checked": "2026-12-16",
+   "fee": "Kostenlos (Spende von 6 € zur Kostendeckung erbeten)",
+   "reg_close": "2026-12-30",
+   "limit": "24 Teilnehmende",
+   "cutoff": "8 Stunden",
+   "start_place": "Nordring 8, 37154 Northeim",
+   "aid": "Eine Verpflegungsstelle pro Runde",
+   "showers": "Keine Duschen, Toiletten oder Umkleiden"
   },
   {
    "id": "gut-sutthausen-ultramarathon-2027",
@@ -76882,7 +76929,7 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (21,0975 km um 08:50 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
    "start_time": "08:50",
-   "fee": "5 km 16 € (bis 21.03.2027), danach 19 €; 10 km 25 € bzw. 30 €; Halbmarathon 35 € bzw. 40 €; Schülerlauf 1 km 6 € bzw. 7 €; Läufe zuzüglich 3 € Timing-Gebühr (entfällt mit BMS-Chip)",
+   "fee": "5 km 16 € (bis 21.03.2027), danach 19 €; 10 km 25 € bzw. 30 €; Halbmarathon 35 € bzw. 40 €; Schülerlauf 1 km 6 € bzw. 7 € (zuzüglich 3 € Timing-Gebühr, entfällt mit BMS-Chip)",
    "reg_close": "2027-03-21",
    "late_reg": "Online-Nachmeldung vom 22.03. bis 03.04.2027 mit Barzahlung bei Abholung der Startunterlagen, keine Nachmeldung am Veranstaltungstag, solange kein Teilnahmelimit erreicht ist",
    "pickup": "Freitag 02.04.2027 von 11:00 bis 17:00 Uhr in der BMS Geschäftsstelle, Klaus-Groth-Straße 95, 20535 Hamburg",
@@ -77004,7 +77051,7 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10 km um 09:45 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
    "start_time": "09:45",
-   "fee": "5 km 16 € (bis 30.03.2027), danach 19 €; 10 km 25 € bzw. 28 €; Halbmarathon 32 € bzw. 36 €; Halbmarathon-Staffel 55 €; Schülerlauf 1 km 6 € bzw. 8 €; Kinderlauf 400 m 4 € bzw. 6 €; Läufe zuzüglich 3 € Timing-Gebühr (entfällt mit BMS-Chip)",
+   "fee": "5 km 16 € (bis 30.03.2027), danach 19 €; 10 km 25 € bzw. 28 €; Halbmarathon 32 € bzw. 36 €; Halbmarathon-Staffel 55 €; Schülerlauf 1 km 6 € bzw. 8 €; Kinderlauf 400 m 4 € bzw. 6 € (zuzüglich 3 € Timing-Gebühr, entfällt mit BMS-Chip)",
    "reg_close": "2027-03-30",
    "late_reg": "Online-Nachmeldung ab 31.03.2027 bis 30 Minuten vor dem Start (Barzahlung bei Abholung), solange kein Teilnahmelimit erreicht ist; für Staffeln keine Nachmeldung",
    "pickup": "Freitag 09.04.2027 von 12:00 bis 16:00 Uhr in der BMS Geschäftsstelle, Klaus-Groth-Straße 95, 20535 Hamburg",
@@ -82543,7 +82590,7 @@
    "prev": {
     "start_time": "09:00"
    },
-   "fee": "10 km 27 € (bis 15.10.2026), 32 € (bis 31.12.2026), 37 € (bis 24.08.2027), danach 42 €; 5 km 20 € (bis 24.08.2027), danach 23 €; Schülerlauf 1 km 5 € bzw. 8 €; zuzüglich 3 € Timing-Gebühr (entfällt mit BMS-Chip)",
+   "fee": "10 km 27 € (bis 15.10.2026), 32 € (bis 31.12.2026), 37 € (bis 24.08.2027), danach 42 €; 5 km 20 € (bis 24.08.2027), danach 23 €; Schülerlauf 1 km 5 € bzw. 8 € (zuzüglich 3 € Timing-Gebühr, entfällt mit BMS-Chip)",
    "reg_close": "2027-08-24",
    "limit": "5-km-Lauf: 500 Startplätze",
    "late_reg": "Online-Nachmeldung ab 25.08.2027 (Barzahlung vor Ort bei Abholung der Startunterlagen), sofern kein Teilnahmelimit erreicht ist",
@@ -82914,7 +82961,7 @@
    "prev": {
     "start_time": "10:00"
    },
-   "fee": "Airport Race (10 Meilen) 27 € (bis 15.10.2026), 32 € (bis 31.12.2026), 37 € (bis 31.08.2027), danach 42 €; 5 km 14 € / 16 € / 19 € / 25 €; Mini Airport Race 1 Meile 6 € bzw. 8 €; 400 m 4 € bzw. 6 €; zuzüglich 3 € Timing-Gebühr (entfällt mit BMS-Chip)",
+   "fee": "Airport Race (10 Meilen) 27 € (bis 15.10.2026), 32 € (bis 31.12.2026), 37 € (bis 31.08.2027), danach 42 €; 5 km 14 € / 16 € / 19 € / 25 € (Mini Airport Race 1 Meile 6 € bzw. 8 €, 400 m 4 € bzw. 6 €; zuzüglich 3 € Timing-Gebühr, entfällt mit BMS-Chip)",
    "reg_close": "2027-08-31",
    "late_reg": "Online-Nachmeldung ab 01.09.2027 (Barzahlung bei Abholung der Startunterlagen), sofern kein Teilnahmelimit erreicht ist",
    "start_place": "LSV-Sportanlage, Borsteler Chaussee 330, Hamburg",
@@ -86432,7 +86479,7 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (21,1 km um 10:00 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
    "start_time": "10:00",
-   "fee": "5 km 14 € (bis 20.04.2027), danach 17 €; 10 km 23 € (bis 20.04.2027), danach 26 € (Frühpreis 20 € bis 31.12.2026); Halbmarathon 30 € (bis 20.04.2027), danach 35 € (Frühpreis 25 € bis 31.12.2026); Schülerlauf 800 m 6 € bzw. 8 €; Läufe zuzüglich 3 € Timing-Gebühr (entfällt mit BMS-Chip)",
+   "fee": "5 km 14 € (bis 20.04.2027), danach 17 €; 10 km 23 € (bis 20.04.2027), danach 26 € (Frühpreis 20 € bis 31.12.2026); Halbmarathon 30 € (bis 20.04.2027), danach 35 € (Frühpreis 25 € bis 31.12.2026); Schülerlauf 800 m 6 € bzw. 8 € (zuzüglich 3 € Timing-Gebühr, entfällt mit BMS-Chip)",
    "reg_close": "2027-04-20",
    "late_reg": "Online-Nachmeldung ab 21.04.2027 bis 30 Minuten vor dem Start (Barzahlung bei Abholung der Startunterlagen), sofern kein Teilnahmelimit erreicht ist",
    "pickup": "Freitag 30.04.2027 von 12:00 bis 15:00 Uhr in der BMS Geschäftsstelle, Klaus-Groth-Straße 95, 20535 Hamburg, und Sonntag 02.05.2027 ab 8:00 Uhr in Zelten auf dem Rathausplatz Wedel",
@@ -86965,7 +87012,7 @@
    "prev": {
     "start_time": "17:30"
    },
-   "fee": "10 km 23 € (bis 25.05.2027), danach 26 €; 5 km 13 € bzw. 16 €; Jugendlauf 1,3 km 2 € bzw. 5 €; Bambini-Lauf 300 m 2 € bzw. 5 €; Läufe zuzüglich 3 € Timing-Gebühr (entfällt mit BMS-Chip)",
+   "fee": "10 km 23 € (bis 25.05.2027), danach 26 €; 5 km 13 € bzw. 16 €; Jugendlauf 1,3 km 2 € bzw. 5 €; Bambini-Lauf 300 m 2 € bzw. 5 € (zuzüglich 3 € Timing-Gebühr, entfällt mit BMS-Chip)",
    "reg_close": "2027-05-25",
    "late_reg": "Online-Nachmeldung ab 26.05.2027 (Barzahlung vor Ort bei Abholung der Startunterlagen), sofern kein Teilnahmelimit erreicht ist",
    "pickup": "Freitag 11.06.2027 ab 14:00 Uhr im Foyer der Stadthalle Neumünster; Frühabholer Mittwoch 09.06.2027 von 17:00 bis 19:00 Uhr",
@@ -90318,7 +90365,7 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (42,195 km um 18:00 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
    "start_time": "18:00",
-   "fee": "Marathon 72 € (bis 20.07.2027), danach 77 €; Halbmarathon 60 € bzw. 65 €; Schülerlauf 5 € bzw. 6 €; Frühpreise: Marathon 50 € (bis 09.08.2026), 60 € (bis 31.12.2026), 64 € (bis 31.03.2027); Läufe zuzüglich 3 € Timing-Gebühr (entfällt mit BMS-Chip)",
+   "fee": "Marathon 72 € (bis 20.07.2027), danach 77 €; Halbmarathon 60 € bzw. 65 €; Schülerlauf 5 € bzw. 6 €; Frühpreise: Marathon 60 € (bis 31.12.2026), 64 € (bis 31.03.2027) (zuzüglich 3 € Timing-Gebühr, entfällt mit BMS-Chip)",
    "reg_close": "2027-07-20",
    "late_reg": "Online-Nachmeldung mit Barzahlung vor Ort ab 21.07.2027 bis 30 Minuten vor dem Start, sofern kein Teilnahmelimit erreicht ist",
    "pickup": "Veranstaltungszentrum Haedgehalbinsel, Rostocker Stadthafen, Freitag 30.07.2027 von 16:00 bis 19:00 Uhr",
@@ -96069,7 +96116,7 @@
    "source": "https://eichwalde2000.de/sportangebote/laufveranstaltungen/silvesterlauf/",
    "checked": "2026-12-15",
    "start_place": "Sportplatz am Hirtenfließ, Finkengasse 7, 12527 Berlin",
-   "fee": "5 km und 10 km 10 € (Jahrgang 2011 und älter), 3 € (Jahrgang 2012–2022); Bambini 400 m 3 €; Nachmeldung am Lauftag +5 €",
+   "fee": "5 km und 10 km 10 € (Jahrgang 2011 und älter; Jahrgang 2012–2022 3 €); Bambini 400 m 3 €; Nachmeldung am Lauftag +5 €",
    "late_reg": "Nachmeldung am Lauftag gegen 5 € Aufschlag",
    "info": "Silvesterlauf von Ajax Eichwalde 2000 am 31.12.2026, Start am Sportplatz am Hirtenfließ (Berlin-Schmöckwitz, an der Grenze zu Eichwalde). Startzeit 10 Uhr laut HDsports. Laut Anmeldeportal RaceResult (Stand 15.12.2026)",
    "reg_close": "2026-12-30"
@@ -99122,11 +99169,11 @@
    "date": "2026-12-20",
    "confirmed": true,
    "distances": [
-    "46"
+    "48"
    ],
    "source": "https://statistik.d-u-v.org/eventdetail.php?event=126816",
    "checked": "2026-12-16",
-   "info": "Termin laut Ultramarathon-Kalender der DUV. Laut Ausschreibung Start pünktlich 8:00 Uhr; der genaue Startort wird per WhatsApp bekanntgegeben. Laut Veranstalter als CommunityRun am Sonntag, 20.12.2026, Start 8:00 Uhr, Meldeschluss Freitag 19.12., Teilnehmerlimit 30",
+   "info": "3. Wald(Ultra)Marathon laut Veranstalter am Sonntag, 20.12.2026, Start 8:00 Uhr: vier Runden zu je etwa 12 km. Teilnehmerlimit erreicht, nur noch Nachrückerliste.",
    "bezirk": "Karlsruhe",
    "kreis": "LK Calw",
    "lat": 48.724,
@@ -99136,7 +99183,7 @@
    "url": "https://e2h10k.simdif.com/",
    "reg_close": "2026-12-19",
    "limit": "max. 30 Teilnehmende (mindestens 10)",
-   "start_place": "Genauer Startort wird kurz vorher per WhatsApp bekannt gegeben",
+   "start_place": "Calw-Altburg oder Bad Teinach, genauer Startort wird vorher bekannt gegeben",
    "fee": "25 €",
    "sold_out": true,
    "elevation": [
@@ -99153,7 +99200,9 @@
    "gear_note": "Quelle: https://e2h10k.simdif.com/3._wald_ultra_marathon_2026.html",
    "gear": [
     "Eigener Becher"
-   ]
+   ],
+   "cutoff": "16:00 Uhr (8 Stunden)",
+   "aid": "Verpflegung am Start/Ziel nach jeder Runde"
   },
   {
    "id": "weihnachtsultra-2026",
@@ -99299,7 +99348,7 @@
    "kreis": "LK Würzburg",
    "lat": 49.829,
    "lon": 10.006,
-   "fee": "keine Startgebühr, Spende ab 5 € erbeten",
+   "fee": "Kostenlos (Spende ab 5 € erbeten)",
    "start_time": "12:00",
    "late_reg": "Keine Voranmeldung nötig, Eintrag in die Anmeldeliste vor Ort"
   },
@@ -102085,7 +102134,7 @@
     "100"
    ],
    "source": "https://statistik.d-u-v.org/eventdetail.php?event=128638",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "info": "Termin laut Ultramarathon-Kalender der DUV. Laut bremensanktpauli.de startet SanktPauli100 am 29.05.2027 um 8:00 Uhr in Rotenburg (Wümme); der 100-Meilen-Lauf BremenSanktPauli beginnt um Mitternacht am Weserstadion in Bremen.",
    "bezirk": "Lüneburg",
    "kreis": "LK Rotenburg (Wümme)",
@@ -102096,7 +102145,7 @@
    "limit": "33 Startplätze je Distanz",
    "pickup": "Treffpunkt und Startunterlagen eine Stunde vor dem Start",
    "fee": "SanktPauli50 70 €, SanktPauli100 100 €, 100 Miles in a Day 140 € (bis 31.12.2026, danach 160 €)",
-   "sold_out": "Männer: alle Distanzen vergeben, Frauen: 50 km vergeben (Stand 15.12.2026)"
+   "sold_out": "Männer: alle Distanzen vergeben, Frauen: 50 km vergeben (Stand 16.12.2026)"
   },
   {
    "id": "wehrheimer-backyard-ultra-wehbu-2027",
@@ -109411,19 +109460,23 @@
    "lat": 49.903,
    "lon": 8.523,
    "date": "2027-08-28",
-   "confirmed": false,
+   "confirmed": true,
    "prev_date": "2026-09-05",
    "distances": [
-    "5,5",
-    "10",
-    "19"
+    "5,3",
+    "10,6",
+    "HM"
    ],
    "url": "https://www.born-2-run.de/start",
-   "source": "https://running.life/de/termine/born-to-run-buettelborn",
-   "info": "running.life nennt den 28.08.2027, RUNME und hdsports als Prognose den 04.09.2027 (2026: 05.09.); deshalb noch nicht bestätigt. Rundkurs mit 5,5 km, 10 km und 19 km bzw. Halbmarathon, Walking und Kinderläufe. Startzeiten: 5 km 11:15 Uhr, 10 km 11:20 Uhr, Halbmarathon 11:25 Uhr (vorläufig).",
-   "checked": "2026-12-15",
-   "fee": "5,3 km 12 €, 10,6 km 14 €, HM 17 €, Kinder und Jugend 5,3 km 10 €, 10,6 km 12 €, HM 15 € (bis 31.05.2027, danach 2 € mehr)",
-   "start_time": "11:15"
+   "source": "https://www.born-2-run.de/ausschreibung/ausschreibung-2027",
+   "info": "Termin 28.08.2027 laut Veranstalter (TV 1888 Büttelborn), 2. Ausgabe, erstmals mit Halbmarathon. Rundkurs von 5,275 km, ein-, zwei- oder viermal. Startzeiten (vorläufig): 5,3 km 11:15 Uhr, 10,6 km 11:20 Uhr, Halbmarathon 11:25 Uhr, Walking 11:30 Uhr. Anmeldung ab 01.01.2027.",
+   "checked": "2026-12-16",
+   "fee": "5,3 km 12 €, 10,6 km 14 €, Halbmarathon 17 € (bis 31.05.2027; danach 2 € mehr bis 14.07., 3 € mehr bis 19.08., 5 € mehr bis 28.08.2027; Jugendliche 2 € günstiger)",
+   "start_time": "11:15",
+   "reg_open": "2027-01-01",
+   "late_reg": "Am Lauftag, falls noch Plätze frei sind",
+   "start_place": "Tornhall, Friedrich-Ludwig-Jahn-Straße 4, 64572 Büttelborn",
+   "pickup": "Mittwoch 25.08.2027 von 18 bis 20 Uhr und am Lauftag ab 9:00 Uhr"
   },
   {
    "id": "osterburglauf-bischofsheim-2027",
@@ -110027,19 +110080,21 @@
    "lat": 47.929,
    "lon": 12.124,
    "date": "2027-10-23",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
-    "7",
+    "3,4",
+    "6,7",
     "10"
    ],
    "url": "https://www.sv-schechen.de/kirtalauf/",
-   "source": "https://running.life/de/termine/schechener-kirtalauf",
-   "info": "Laut running.life am Samstag, 23.10.2027 mit Strecken von 7 bis 10 km; noch nicht beim Veranstalter bestätigt.",
-   "checked": "2026-12-15",
+   "source": "https://www.sv-schechen.de/kirtalauf/",
+   "info": "Termin Samstag, 23.10.2027 laut Veranstalter (SV Schechen). 1, 2 oder 3 Runden, die Zahl der Runden kann man noch während des Laufs entscheiden. Dazu Kinderlauf 14:00 Uhr, Nordic Walking und Staffel. Anmeldung noch nicht möglich.",
+   "checked": "2026-12-16",
    "start_time": "15:15",
    "late_reg": "Am Veranstaltungstag, 5 € Gebühr",
-   "start_place": "Radweg beim Vereinsheim, Schechen",
-   "pickup": "ab 12:00 Uhr im Vereinsheim"
+   "start_place": "Vereinsheim, Am Sportplatz 1, 83135 Schechen",
+   "pickup": "ab 12:00 Uhr im Vereinsheim",
+   "parking": "Am Sportplatz und am Vereinsheim"
   },
   {
    "id": "buergerlauf-visbek-2027",
@@ -113879,7 +113934,7 @@
    "start_place": "Parkplatz am Hallen- und Freibad, Am Hülsbach, 49525 Lengerich",
    "limit": "30 Plätze Marathon, 10 Halbmarathon",
    "start_time": "06:00",
-   "fee": "kostenlos, 5 € Spende möglich"
+   "fee": "Kostenlos (5 € Spende möglich)"
   },
   {
    "id": "lengericher-ultratrail-sommer-2027",
