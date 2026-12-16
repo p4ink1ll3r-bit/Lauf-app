@@ -1,6 +1,6 @@
 ﻿{
  "land": "Bayern",
- "updated": "2026-11-21",
+ "updated": "2026-12-15",
  "hinweis": "Abdeckungs-Checkliste: status offen | in Arbeit | vollständig. prio = Reihenfolge der Bearbeitung.",
  "kreise": [
   {
@@ -149,7 +149,7 @@
    "bezirk": "Oberpfalz",
    "prio": 15,
    "status": "vollständig",
-   "races": 8,
+   "races": 9,
    "checked": "2026-11-07",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -169,7 +169,7 @@
    "bezirk": "Oberpfalz",
    "prio": 17,
    "status": "vollständig",
-   "races": 7,
+   "races": 8,
    "checked": "2026-11-07",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -279,7 +279,7 @@
    "bezirk": "Oberbayern",
    "prio": 28,
    "status": "vollständig",
-   "races": 11,
+   "races": 12,
    "checked": "2026-11-11",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -359,7 +359,7 @@
    "bezirk": "Oberbayern",
    "prio": 36,
    "status": "vollständig",
-   "races": 18,
+   "races": 19,
    "checked": "2026-11-11",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -389,7 +389,7 @@
    "bezirk": "Oberbayern",
    "prio": 39,
    "status": "vollständig",
-   "races": 15,
+   "races": 19,
    "checked": "2026-11-12",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -479,7 +479,7 @@
    "bezirk": "Schwaben",
    "prio": 48,
    "status": "vollständig",
-   "races": 3,
+   "races": 4,
    "checked": "2026-11-07",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -509,7 +509,7 @@
    "bezirk": "Schwaben",
    "prio": 51,
    "status": "vollständig",
-   "races": 4,
+   "races": 6,
    "checked": "2026-11-07",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -529,7 +529,7 @@
    "bezirk": "Schwaben",
    "prio": 53,
    "status": "vollständig",
-   "races": 14,
+   "races": 16,
    "checked": "2026-11-07",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -549,7 +549,7 @@
    "bezirk": "Schwaben",
    "prio": 55,
    "status": "vollständig",
-   "races": 4,
+   "races": 5,
    "checked": "2026-11-11",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -599,7 +599,7 @@
    "bezirk": "Mittelfranken",
    "prio": 60,
    "status": "vollständig",
-   "races": 16,
+   "races": 17,
    "checked": "2026-11-11",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -609,7 +609,7 @@
    "bezirk": "Mittelfranken",
    "prio": 61,
    "status": "vollständig",
-   "races": 12,
+   "races": 13,
    "checked": "2026-11-11",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -649,7 +649,7 @@
    "bezirk": "Mittelfranken",
    "prio": 65,
    "status": "vollständig",
-   "races": 18,
+   "races": 19,
    "checked": "2026-11-12",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -699,7 +699,7 @@
    "bezirk": "Mittelfranken",
    "prio": 70,
    "status": "vollständig",
-   "races": 7,
+   "races": 8,
    "checked": "2026-11-07",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -779,7 +779,7 @@
    "bezirk": "Oberfranken",
    "prio": 78,
    "status": "vollständig",
-   "races": 5,
+   "races": 6,
    "checked": "2026-11-07",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
@@ -889,7 +889,7 @@
    "bezirk": "Unterfranken",
    "prio": 89,
    "status": "vollständig",
-   "races": 9,
+   "races": 10,
    "checked": "2026-11-12",
    "hinweis": "Alle bekannten Kalender (gotrail.run, running.life, haid.app, hdsports, ladv.de) am 02.11.2026 durchgesehen; Vereinsläufe ohne Kalendereintrag sind nicht erfasst."
   },
