@@ -23247,47 +23247,6 @@
    "url": "http://www.salem-mittelstenweiler.de/"
   },
   {
-   "id": "kinzigcross-gengenbach-2027",
-   "type": "trail",
-   "name": "KinzigCross Gengenbach",
-   "place": "Gengenbach",
-   "bezirk": "Freiburg",
-   "kreis": "Ortenaukreis",
-   "lat": 48.405,
-   "lon": 8.014,
-   "date": "2027-07-03",
-   "confirmed": false,
-   "prev_date": "2026-07-04",
-   "distances": [
-    "5",
-    "10"
-   ],
-   "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-12-16",
-   "info": "Hindernis- und Schlammlauf. Strecken laut hdsports. Veranstalterseite nennt 03.07.2027 als voraussichtlichen Termin. Laut Veranstalterseite (18.11.2026) findet der KinzigCross voraussichtlich am 03.07.2027 statt (noch nicht endgültig)",
-   "url": "https://kinzigcross.de",
-   "gear": null,
-   "gear_levels": [
-    {
-     "km": "Alle Strecken",
-     "level": "keine",
-     "check": ""
-    }
-   ],
-   "gear_warn": null,
-   "gear_stand": "Vorjahr 2026 · Ausschreibung",
-   "gear_note": "Quelle: https://kinzigcross.de/ausschreibung",
-   "prev": {
-    "start_place": "Sportgelände SSV Schwaibach, Bollach 1, 77723 Gengenbach",
-    "fee": "Heavy Cross 20/30/40 €, Power Heavy Cross 30/40/50 € (Ausgabe 2026, je nach Anmeldezeitpunkt)",
-    "parking": "Parkplatz am Sportgelände und weitere ausgewiesene Parkplätze nahe Sportplatz",
-    "start_time": "16:00",
-    "pickup": "Startunterlagen ab 12:00 Uhr im Clubheim des SSV Schwaibach e.V. (Nachmeldung am Veranstaltungstag 12:00-14:00 Uhr)"
-   },
-   "showers": "Umkleide/Duschen beim Sportheim des SSV Schwaibach",
-   "late_reg": "Nachmeldung bis 02.07. und am Veranstaltungstag 12:00-14:00 Uhr im Clubheim SSV Schwaibach (Heavy Cross 40 €, Power Heavy Cross 50 €, Sloopy 35 €, Power Sloopy 45 €)"
-  },
-  {
    "id": "auenwaldlauf-2027",
    "type": "road",
    "name": "Auenwaldlauf",
@@ -54893,30 +54852,6 @@
    "prev": {
     "start_time": "15:00"
    }
-  },
-  {
-   "id": "deadly-trail-pirmasens-2027",
-   "type": "trail",
-   "name": "Deadly Trail Pirmasens",
-   "place": "Pirmasens",
-   "bezirk": "Rheinhessen-Pfalz",
-   "kreis": "Stadt Pirmasens",
-   "lat": 49.201555,
-   "lon": 7.6002161,
-   "date": "2027-04-03",
-   "confirmed": true,
-   "distances": [
-    "12"
-   ],
-   "url": "https://www.deadlydozen.de/event/trail-pirmasens",
-   "source": "https://running.life/de/termine/deadly-trail-pirmasens",
-   "info": "Kein klassischer Trail, sondern ein Fitnesslauf der Deadly-Dozen-Serie: 3 Runden zu je 4 km Trail mit 12 Kraftübungen. Termin und Strecken laut running.life/gotrail.run. Termin laut Veranstalterseite bestätigt (Stand 09.11.2026).",
-   "checked": "2026-12-16",
-   "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden",
-   "start_place": "Sportanlage Spesbach, In der Spesbach 1, 66953 Pirmasens",
-   "start_time": "09:00",
-   "cutoff": "Kein Zeitlimit",
-   "fee": "Einzelstart 89 €, Zweierteam 159 €"
   },
   {
    "id": "int-zeppelinlauf-muelheim-an-der-mosel-2027",
@@ -104006,31 +103941,6 @@
    "cutoff": "60 Minuten je Runde (ca. 6,7 km), maximal 30 Stunden bzw. 30 Runden"
   },
   {
-   "id": "ultimate-run-fuerstenau-2027",
-   "type": "trail",
-   "name": "Ultimate Run Fürstenau",
-   "place": "Fürstenau",
-   "date": "2027-04-23",
-   "confirmed": false,
-   "distances": [
-    "4,5",
-    "48 h"
-   ],
-   "source": "https://www.hdsports.org/laufen/ultimate-run-fuerstenau",
-   "checked": "2026-12-16",
-   "info": "Termin noch nicht veröffentlicht, Datum geschätzt laut hdsports.org-Prognose aus dem Vorjahr (2026: 24.04.).",
-   "prev_date": "2026-04-24",
-   "url": "https://ultimate-run.de/",
-   "bezirk": "Weser-Ems",
-   "kreis": "LK Osnabrück",
-   "lat": 52.517,
-   "lon": 7.677,
-   "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden",
-   "prev": {
-    "start_time": "12:00"
-   }
-  },
-  {
    "id": "wernberger-strassenlauf-2027",
    "type": "trail",
    "name": "Wernberger Straßenlauf",
@@ -105115,32 +105025,6 @@
    "parking": "Vor dem Hotel rund 60 Parkplätze (schnell belegt), weitere an der Mebusmühle bzw. Intzestraße, dann Fußweg zum Start",
    "showers": "Duschen im Hotel während der Restmetervermessung",
    "cutoff": "Lauf endet 14:30 Uhr (6 Stunden ab 08:30), danach Restmetervermessung"
-  },
-  {
-   "id": "hotfoot-run-bad-hoenningen-2027",
-   "type": "trail",
-   "name": "Hotfoot Run - Bad Hönningen",
-   "place": "Bad Hönningen",
-   "date": "2027-05-23",
-   "confirmed": false,
-   "distances": [
-    "7",
-    "9",
-    "13",
-    "26"
-   ],
-   "source": "https://running.life/de/termine/hotfoot-run-bad-honningen",
-   "checked": "2026-12-16",
-   "info": "Achtung: Die Veranstalterin hat am 07.12.2026 einen Insolvenzantrag gestellt. Ob der Lauf am 23.05.2027 stattfindet, ist laut Veranstalter offen (Stand 08.12.2026).",
-   "url": "https://hotfootrun.de/runs/bad-hoenningen-2026",
-   "bezirk": "Koblenz",
-   "kreis": "LK Neuwied",
-   "lat": 50.517,
-   "lon": 7.312,
-   "gear_open": "nicht geprüft, Austragung offen",
-   "prev": {
-    "start_place": "Rheinparkplatz, Rheinallee, Bad Hönningen"
-   }
   },
   {
    "id": "muko-freundschaftslauf-2027",
@@ -111365,31 +111249,6 @@
    "checked": "2026-12-11",
    "prev": {
     "start_time": "20:00"
-   }
-  },
-  {
-   "id": "hotfoot-run-warstein-2027",
-   "type": "trail",
-   "name": "Hotfoot Run Warstein",
-   "place": "Warstein",
-   "bezirk": "Arnsberg",
-   "kreis": "LK Soest",
-   "lat": 51.466,
-   "lon": 8.311,
-   "date": "2027-09-25",
-   "confirmed": false,
-   "prev_date": "2026-09-26",
-   "distances": [
-    "5",
-    "10",
-    "20"
-   ],
-   "url": "https://www.hdsports.org/laufen/hotfoot-run-warstein",
-   "source": "https://www.hdsports.org/laufen/hotfoot-run-warstein",
-   "info": "Achtung: Die Veranstalterin hat am 07.12.2026 einen Insolvenzantrag gestellt, ob der Lauf stattfindet, ist unsicher. Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 26.09., vom Veranstalter bestätigt). Dazu 6-km-Strecke.",
-   "checked": "2026-12-16",
-   "prev": {
-    "start_time": "12:00"
    }
   },
   {
