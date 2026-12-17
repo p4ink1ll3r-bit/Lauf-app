@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -18236,8 +18236,8 @@
     "M"
    ],
    "source": "https://www.hdsports.org/laufen/freiburg-marathon",
-   "checked": "2026-12-16",
-   "url": "https://www.mein-freiburgmarathon.de",
+   "checked": "2026-12-17",
+   "url": "https://sparkasse-freiburg-marathon.de/",
    "info": "Termin 04.04.2027 laut Veranstalterseite (Veranstaltungswochenende 02.–04.04., Badeparadies-Mini-Marathon am 03.04.). Marathon ab 18, Halbmarathon ab 16 Jahren, AOK-Gesundheitslauf 10 km, Schülermarathon als Staffel. Startgeld 2027 laut hdsports: Marathon 80 €, Halbmarathon 70 €, Gesundheitslauf 48 €. Startzeiten der Ausgabe 2026: Marathon 9:00, Halbmarathon 10:30 Uhr. Marathon und Halbmarathon je ca. 200 Hm, Startnummer gilt als Fahrkarte im Verkehrsverbund. Startzeit der Ausgabe 2026 laut HDsports (09:00 Uhr). Marathon Startblock B 9:00 Uhr, Startblock C 9:10 Uhr laut Veranstalterseite",
    "lat": 47.999,
    "lon": 7.839,
@@ -18251,7 +18251,7 @@
    "showers": "Duschen, Gepäckabgabe und Physio nach dem Lauf",
    "aid": "Mehrere Verpflegungsstellen mit Wasser, Bananen, Iso",
    "fee": "Marathon 80 €, Halbmarathon 70 €, 10 km 48 € (Schülermarathon 49 €, Mini-Marathon 7 €)",
-   "sold_out": "Marathon, Halbmarathon und AOK-Gesundheitslauf laut Auslastungsanzeige der Veranstalterseite zu 100 % belegt (Stand 04.11.2026, Seite enthält teils ältere Angaben). Startplatzbörse: Übernahme für 16 €.",
+   "sold_out": "Marathon, Halbmarathon und 10 km zu 100 % belegt, Anmeldung nur noch mit Code (Stand 17.12.2026). Startplatzbörse: Übernahme für 16 €.",
    "prev": {
     "start_time": "09:00"
    },
@@ -30788,9 +30788,9 @@
     "HM"
    ],
    "source": "https://www.runme.de/deutschland/steinberger-wald-volkslauf-dietzenbach-steinberg/",
-   "checked": "2026-11-04",
+   "checked": "2026-12-17",
    "url": "http://www.sc-steinberg-langlauf.de",
-   "info": "Termin laut RUNME und Veranstalter. Strecken laut RUNME. Startzeit laut RUNME (21,0975 km um 09:00 Uhr, frühester Lauf ab 5 km).",
+   "info": "Termin laut RUNME und Veranstalter. Strecken laut RUNME. Startzeit laut RUNME (21,0975 km um 09:00 Uhr, frühester Lauf ab 5 km). 50. Auflage. Ausschreibung und Online-Anmeldung kommen laut Veranstalter voraussichtlich Ende Januar 2027.",
    "start_time": "09:00"
   },
   {
@@ -61558,15 +61558,15 @@
    "anmeldung_url": "https://my.raceresult.com/378688/",
    "source": "https://running.life/de/termine/bergischer-wupperlauf",
    "info": "Termin und Strecken laut running.life/gotrail.run. Laut Anmeldeportal Gruppenlauf und Glühweinwanderung, kein Wettkampf. Start 08:30 Uhr 50 km, 09:30 Uhr Marathon, 25 km und Wanderung (laut Anmeldeportal RaceResult am 05.11.2026)",
-   "checked": "2026-11-09",
+   "checked": "2026-12-17",
    "start_place": "Gartenhallenbad Wuppertal-Cronenberg, Zum Tal 27, 42349 Wuppertal",
    "parking": "Parkplätze direkt am Gartenhallenbad, in den Nebenstraßen und auf dem Parkplatz P 3 der Firma Stahl Wille",
    "showers": "Duschen im Gartenhallenbad",
    "start_time": "08:30",
-   "fee": "50 km 30 €, Marathon 28 €, 25 km 20 €, 20-km-Glühweinwanderung 18 € (Anmeldung vom 11.01. bis 30.11.2026)",
+   "fee": "25 km 25 €, Marathon 33 €, 50 km 35 € (nur noch vor Ort, bar)",
    "reg_close": "2026-12-10",
    "pickup": "Startunterlagen (Klebearmbändchen) ab 07:40 Uhr, vorher kein Einlass.",
-   "late_reg": "vor Ort möglich (50 km 35 €, Marathon 33 €, 25 km 25 €)"
+   "late_reg": "Am Lauftag vor Ort bis 9:15 Uhr, nur Barzahlung"
   },
   {
    "id": "bergischer-wupperlauf-2027",
@@ -61586,8 +61586,12 @@
    "date": "2027-12-18",
    "confirmed": true,
    "prev_date": "2026-12-19",
-   "info": "Termin laut Jahresliste 2027 des Veranstalters Feinerlauf (Stand 15.12.2026)",
-   "checked": "2026-12-15"
+   "info": "Termin laut Jahresliste 2027 des Veranstalters Feinerlauf (Stand 15.12.2026). Gruppenlauf ohne Wettkampf und ohne Zeitdruck. Anmeldung schon geöffnet. Start 50 km 8:30 Uhr, Marathon und 25 km 9:30 Uhr.",
+   "checked": "2026-12-17",
+   "anmeldung_url": "https://my.raceresult.com/378688/",
+   "reg_close": "2027-12-16",
+   "start_time": "08:30",
+   "fee": "25 km 22 €, Marathon 30 €, 50 km 32 € (Glühweinwanderung 20 km 20 €; kurz vor dem Lauf teils 5 € mehr)"
   },
   {
    "id": "rheine-kloster-schloss-bentlage-marathon-2026",
@@ -68559,8 +68563,8 @@
    ],
    "url": "https://www.elseyer-turnverein.de/",
    "source": "https://www.runme.de/deutschland/hohenlimburger-lennelauf/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5,4 km um 14:00 Uhr, frühester Lauf ab 5 km).",
-   "checked": "2026-11-05",
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5,4 km um 14:00 Uhr, frühester Lauf ab 5 km). Termin vom Veranstalter bestätigt, die Anmeldung öffnet laut Verein in Kürze (Stand 17.12.2026).",
+   "checked": "2026-12-17",
    "start_time": "14:00"
   },
   {
@@ -70153,11 +70157,11 @@
    "distances": [
     "6,706"
    ],
-   "url": "https://www.svblatzheim.de/events/stoppelfeld-ultra-2027/",
+   "url": "https://www.svblatzheim.de/kopie-von-veranstaltungen",
    "anmeldung_url": "https://my.raceresult.com/419486/",
    "source": "https://running.life/de/termine/stoppelfeld-ultra",
    "info": "Termin und Strecken laut running.life/gotrail.run. Laut Veranstalterseite nach Anmeldestart am 10.10.2026 ausverkauft (100 Startplätze, jede volle Stunde ein neuer Start, bis 30 Runden). Laut Veranstalterseite am 10. und 11. Juli 2027 in Kerpen-Blatzheim. Laut Anmeldeportal weiterhin keine freien Plätze (Stand 16.12.2026)",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "sold_out": true,
    "limit": "100 Startplätze",
    "fee": "75 €",
@@ -77628,15 +77632,16 @@
    ],
    "url": "https://www.silvesterlauf-salzgitter.de/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-rund-um-den-salzgittersee/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5,7 km um 14:00 Uhr, frühester Lauf ab 5 km). Online-Anmeldung mit Namensdruck und Versand bis 06.12.2026, die Online-Anmeldung schließt am 30.12.2026 um 10:00 Uhr",
-   "checked": "2026-11-08",
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5,7 km um 14:00 Uhr, frühester Lauf ab 5 km). Online-Anmeldung mit Namensdruck und Versand bis 06.12.2026. Die Online-Anmeldung endet am 31.12.2026 um 10:00 Uhr.",
+   "checked": "2026-12-17",
    "start_time": "14:00",
-   "fee": "5,7 km: 12 € (bis 15.10.2026), 14 € (bis 15.11.), 17 € (bis 31.12.); 11,4 km: 14 € / 16 € / 19 €",
-   "limit": "Starterfeld auf 600 Teilnehmer begrenzt",
-   "reg_close": "2026-12-30",
-   "pickup": "Abholung der Startnummern im Stadtbad ab 15.12.2026 zu den Öffnungszeiten und am 30.12.2026 von 10 bis 20 Uhr; Postversand gegen 3 € Aufpreis bei Anmeldung bis 06.12.2026",
+   "fee": "5,7 km 17 €, 11,4 km 19 € (Walking 17 €, Kinderlauf 5 €; am 31.12. vor Ort +3 €)",
+   "limit": "5,7 km 1.500, 11,4 km 600 Startplätze",
+   "reg_close": "2026-12-31",
+   "pickup": "Im Stadtbad Salzgitter-Lebenstedt zu den Öffnungszeiten, am 30.12. von 10 bis 20 Uhr, am 31.12. ab 11:00 Uhr",
    "showers": "Duschen gegen eine Spende von 3 € im Gebäude der DLRG am Piratenspielplatz.",
-   "parking": "Am Start/Ziel wird es eng; weitere Parkplätze direkt am See sind auf einer Übersicht des Veranstalters eingezeichnet, teils wenige Gehminuten vom Start."
+   "parking": "Am Start/Ziel wird es eng; weitere Parkplätze direkt am See sind auf einer Übersicht des Veranstalters eingezeichnet, teils wenige Gehminuten vom Start.",
+   "late_reg": "Persönlich am 30.12. von 10 bis 20 Uhr ohne Aufschlag und am 31.12. von 11:00 bis 13:15 Uhr (+3 €), nur solange Plätze frei sind"
   },
   {
    "id": "silvesterlauf-des-vfl-wingst-2026",
@@ -84702,19 +84707,35 @@
    "lat": 51.911,
    "lon": 10.432,
    "date": "2027-08-21",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
-    "6,6",
-    "10,6",
+    "6,5",
+    "10,5",
     "14",
     "HM",
-    "M"
+    "M",
+    "56"
    ],
    "url": "https://rammelsberger-steigerlauf.de/",
    "source": "https://www.runme.de/deutschland/rammelsberger-steigerlauf/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME.",
-   "checked": "2026-11-05",
-   "showers": "Einfache Umkleidemöglichkeiten in den Industriekammern des Bergwerks (Ausgabe 2026)"
+   "info": "5. Rammelsberger Steigerlauf am 21.08.2027 laut Veranstalterseite (Stand 17.12.2026). Preise und Zeiten dort sind noch von 2026: Ultra 8:30, Marathon 9:00, Halbmarathon 9:30, Trail 14 km 10:00, 6,5 km 11:00, 10,5 km 11:05 Uhr. Steigungen bis 30 Prozent.",
+   "checked": "2026-12-17",
+   "showers": "Einfache Umkleidemöglichkeiten in den Industriekammern des Bergwerks (Ausgabe 2026)",
+   "elevation": [
+    270,
+    350,
+    520,
+    610,
+    1110,
+    1630
+   ],
+   "late_reg": "Am 20.08. von 15 bis 18 Uhr und am 21.08. ab 8 Uhr bis 30 Minuten vor dem Start, +3 €",
+   "start_place": "Weltkulturerbe Rammelsberg, Bergtal 19, 38640 Goslar",
+   "aid": "Verpflegung und Selbstverpflegung entlang der Strecke, höchstens 10 km Abstand",
+   "prev": {
+    "fee": "6,5 km 10 €, 10,5 km 15 €, 14 km Trail 35 €, Halbmarathon 30 €, Marathon 50 €, Ultra 56 km 65 € (Walking 8 bzw. 12 €, Kinderläufe frei; Nachmeldung +3 €)",
+    "start_time": "08:30"
+   }
   },
   {
    "id": "sbup26-sieber-berg-und-panoramalauf-2027",
@@ -117510,21 +117531,21 @@
    "kreis": "LK Rostock",
    "lat": 54.15,
    "lon": 11.75,
-   "date": "2027-08-21",
-   "confirmed": false,
-   "prev_date": "2026-08-22",
+   "date": "2027-06-18",
+   "confirmed": true,
    "distances": [
     "5",
     "10"
    ],
    "url": "https://www.kuehlungsborn.de/sommernachtslauf/",
    "source": "https://www.kuehlungsborn.de/sommernachtslauf/",
-   "info": "Abendlauf auf der Strandpromenade. Termin 2027 noch nicht veröffentlicht, geschätzt nach der Ausgabe am 22.08.2026 (10 km 20:00 Uhr, 5 km 20:05 Uhr)",
-   "checked": "2026-12-15",
-   "start_place": "Konzertgarten Ost, Strandpromenade 7",
+   "info": "Abendlauf auf der Strandpromenade. Termin 18.06.2027 laut Veranstalterseite (Stand 17.12.2026), also früher als 2026. Zeiten der Ausgabe 2026: 10 km um 20:00 Uhr, 5 km um 20:05 Uhr, Kinderlauf 500 m um 19:45 Uhr. Die Strecke ist ausgeschildert, aber nicht abgesperrt.",
+   "checked": "2026-12-17",
+   "start_place": "Konzertgarten Ost, Strandpromenade 7, 18225 Ostseebad Kühlungsborn",
    "prev": {
     "start_time": "20:00",
-    "fee": "5 km 10 €, 10 km 15 €, vor Ort +5 € (Ausgabe 2026)"
+    "fee": "5 km 10 €, 10 km 15 €, vor Ort +5 € (Ausgabe 2026)",
+    "pickup": "Am Lauftag ab 18:00 Uhr im Konzertgarten Ost"
    }
   },
   {
