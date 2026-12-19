@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "region": "Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern",
  "races": [
   {
@@ -8868,14 +8868,14 @@
    "url": "https://www.lifestyle-wuerzburglauf.de",
    "reg_open": null,
    "reg_close": null,
-   "fee": "21 km 35 € (bis 31.12.2026), 40 € (01.01.–30.04.2027), 45 € (01.05.–29.08.); 10 km 25/30/35 €; 5 km 15/18/20 €; Bambini 1 km 8 €, Schüler 2 km 15 €",
+   "fee": "5 km 15 € (bis 31.12.2026), 18 € (bis 31.03.2027), danach 20 €; 10 km 25 € (bis 31.12.2026), 30 € (bis 31.03.2027), danach 35 €; Halbmarathon 35 € (bis 31.12.2026), 40 € (bis 31.03.2027), danach 45 € (Kinderläufe 8 bzw. 15 €)",
    "start_time": "10:00",
-   "checked": "2026-11-03",
+   "checked": "2026-12-18",
    "source": "https://www.lifestyle-wuerzburglauf.de",
    "start_place": "LIFESTYLE Fitness Club, Mainaustr. 48, 97082 Würzburg (Stand 2026)",
    "aid": null,
    "course": "Entlang des Mains; HM 4 Runden, 10 km 2 Runden, 5 km 1 Runde (Stand 2026)",
-   "pickup": "Startunterlagen 07:00–08:30 Uhr hinter dem LIFESTYLE auf dem Parkplatz; Startnummernband mitbringen oder bei der Anmeldung mitbestellen",
+   "pickup": "Am Lauftag 7:00 bis 8:30 Uhr hinter dem LIFESTYLE auf dem Parkplatz",
    "parking": null,
    "extras": null,
    "gear": null,
@@ -22184,8 +22184,8 @@
     "115"
    ],
    "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-12-16",
-   "info": "Termin 2027 laut hdsports vom Veranstalter bestätigt (2026: 16.05.). Strecken laut hdsports. Charity-Ultratrail auf dem Albtraufgänger zugunsten sozialer Projekte im Landkreis Göppingen. 2026 Anmeldestart 14.01. 20:00 Uhr, Teilnahme erst nach Zahlungseingang. Startpaket, Medaille, DUV-Wertung. Startzeit der letzten Ausgabe laut Veranstalterseite (04:00 Uhr). Höhenmeter aus der GPS-Strecke des Veranstalters berechnet.",
+   "checked": "2026-12-18",
+   "info": "Termin 2027 laut hdsports vom Veranstalter bestätigt (2026: 16.05.). Strecken laut hdsports. Charity-Ultratrail auf dem Albtraufgänger zugunsten sozialer Projekte im Landkreis Göppingen. 2026 Anmeldestart 14.01. 20:00 Uhr, Teilnahme erst nach Zahlungseingang. Startpaket, Medaille, DUV-Wertung. Startzeit der letzten Ausgabe laut Veranstalterseite (04:00 Uhr). Höhenmeter aus der GPS-Strecke des Veranstalters berechnet. Anmeldung 2027 vom 04. bis 10.01.2027, danach werden die Startplätze verlost; keine Nachmeldung, keine Übertragung, keine Nachrückerliste.",
    "url": "https://www.alb-traum-100.de/",
    "prev": {
     "fee": "ALB-TRAUM100 133 €, HALB-TRAUM 66 € (Ausgabe 2026)",
@@ -22291,13 +22291,15 @@
     "10"
    ],
    "source": "https://www.blv-online.de/laeufe/veranstaltungstermine",
-   "checked": "2026-12-11",
-   "info": "Strecken laut hdsports. Veranstalter Running Team Ortenau (Willstätt-Sand). 2026 am Freitag 22.05. mit den Baden-Württembergischen Straßenlaufmeisterschaften über 10 km (Start 19:30 Uhr), 10 km und 5 km. Keine eigene Veranstalterseite gefunden. 13. Ortenauer Laufnacht am Freitag, 14.05.2027 in Willstätt laut Veranstaltungsterminen des Badischen Leichtathletik-Verbands (Stand 11.12.2026): 10 km und 5 km, Start und Ziel am Rathaus",
+   "checked": "2026-12-18",
+   "info": "Strecken laut hdsports. Veranstalter Running Team Ortenau (Willstätt-Sand). 2026 am Freitag 22.05. mit den Baden-Württembergischen Straßenlaufmeisterschaften über 10 km (Start 19:30 Uhr), 10 km und 5 km.  13. Ortenauer Laufnacht am Freitag, 14.05.2027 in Willstätt laut Veranstaltungsterminen des Badischen Leichtathletik-Verbands (Stand 11.12.2026): 10 km und 5 km, Start und Ziel am Rathaus. Anmeldung ab 13.02.2027, günstigerer Frühbucherpreis bis 13.03.2027 (Veranstalterseite, Stand 18.12.2026).",
    "prev": {
     "start_time": "19:30"
    },
    "url": "https://running-team-ortenau.de/",
-   "start_place": "Rathaus Willstätt"
+   "start_place": "Rathaus Willstätt",
+   "reg_open": "2027-02-13",
+   "limit": "1.000 Startplätze"
   },
   {
    "id": "elpersheimer-pfingstlauf-um-den-energiezentrum-cup-2027",
@@ -55137,12 +55139,15 @@
    ],
    "url": "http://www.zeppelinlauf.de",
    "source": "https://www.runme.de/deutschland/zeppelinlauf-muelheim-mosel/",
-   "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 15:15 Uhr).",
-   "checked": "2026-12-16",
+   "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 15:15 Uhr). Anmeldung nur über chiplauf.de, gültig erst nach Zahlung. Hauptlauf 10 km mit Zeitmessung per Chip in der Startnummer, Strecke vom DLV vermessen.",
+   "checked": "2026-12-18",
    "prev": {
     "start_time": "15:15",
     "pickup": "Startunterlagen am Lauftag ab 13:00 Uhr in der Grafschafter Festhalle"
-   }
+   },
+   "reg_close": "2027-04-01",
+   "late_reg": "Am Lauftag bis 60 Minuten vor dem jeweiligen Lauf",
+   "pickup": "Am Lauftag ab 13:00 Uhr in der Grafschafter Festhalle"
   },
   {
    "id": "schinderhanneslauf-2027",
@@ -66434,11 +66439,12 @@
    ],
    "url": "http://www.bocholter-citylauf.de",
    "source": "https://www.runme.de/deutschland/bocholter-citylauf/",
-   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 19:00 Uhr, frühester Lauf ab 5 km). Ausgabe 2026: Meldeschluss 06.04.2026, Nachmeldung bis 60 Minuten vor dem Start, Startunterlagen im Wettkampfbüro Mariengymnasium",
-   "checked": "2026-11-05",
+   "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 19:00 Uhr, frühester Lauf ab 5 km). Ausgabe 2026: Meldeschluss 06.04.2026, Nachmeldung bis 60 Minuten vor dem Start, Startunterlagen im Wettkampfbüro Mariengymnasium. Das Meldeportal öffnet am 31.01.2027 um 12:00 Uhr.",
+   "checked": "2026-12-18",
    "start_time": "19:00",
    "start_place": "Marktplatz vor dem historischen Rathaus, Bocholt",
-   "showers": "Gepäckaufbewahrung, Umkleiden und Duschen im Mariengymnasium Bocholt"
+   "showers": "Gepäckaufbewahrung, Umkleiden und Duschen im Mariengymnasium Bocholt",
+   "reg_open": "2027-01-31"
   },
   {
    "id": "clarholzer-volkslauf-2027",
@@ -80860,14 +80866,14 @@
    "lat": 52.421,
    "lon": 10.623,
    "date": "2027-05-01",
-   "confirmed": false,
+   "confirmed": true,
    "distances": [
     "10"
    ],
    "url": "http://www.auf-dem-laufenden.com",
    "source": "https://www.runme.de/deutschland/allerlauf-allerbuettel/",
-   "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:00 Uhr).",
-   "checked": "2026-11-05",
+   "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:00 Uhr). Termin 01.05.2027 laut Terminliste des Wolfsburger Laufcups 2027.",
+   "checked": "2026-12-18",
    "prev": {
     "start_time": "10:00"
    }
