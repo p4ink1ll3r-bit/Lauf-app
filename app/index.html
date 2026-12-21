@@ -24,6 +24,7 @@
     <span class="lt"><span class="k">Dein Startpunkt</span><span class="v"><span id="loc-t">Startpunkt</span><span class="r" id="loc-r"></span></span></span>
     <span class="chg">Ändern<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
   </button>
+  <button id="gear" class="ibtn" type="button" aria-haspopup="dialog" aria-label="Einstellungen"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.4"/><circle cx="12" cy="12" r="2.3"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.35 5.35l1.55 1.55M17.1 17.1l1.55 1.55M5.35 18.65l1.55-1.55M17.1 6.9l1.55-1.55"/></svg></button>
 </div></header>
 
 <div class="app">
@@ -51,7 +52,7 @@
     <label class="fsel"><span class="sr">Zeitraum</span><select id="f-time">
       <option value="all">Zeitraum</option><option value="weekend">Dieses Wochenende</option><option value="month">Nächste 30 Tage</option><option value="q">Nächste 3 Monate</option><option value="year">Nächste 12 Monate</option><option value="custom">Eigener Zeitraum …</option></select></label>
     <label class="fsel" id="w-hm"><span class="sr">Profil</span><select id="f-hm">
-      <option value="all">Profil</option><option value="flat">Flach (&lt; 300 Hm)</option><option value="hilly">Hügelig (300–1000 Hm)</option><option value="alpine">Alpin (&gt; 1000 Hm)</option></select></label>
+      <option value="all">Höhenmeter</option><option value="h1">bis 500 Hm</option><option value="h2">500–1.500 Hm</option><option value="h3">1.500–3.000 Hm</option><option value="h4">über 3.000 Hm</option></select></label>
     <label class="fsel"><span class="sr">Besonderes</span><select id="f-gz">
       <option value="all">Besonderes</option><option value="yes">Guter Zweck</option><option value="free">Kostenlos</option><option value="silvester">Silvester &amp; Neujahr</option><option value="advent">Nikolaus &amp; Advent</option><option value="night">Nacht- &amp; Abendläufe</option><option value="cross">Crossläufe</option><option value="hours">Stunden- &amp; Backyard-Läufe</option><option value="women">Frauenläufe</option></select></label>
   </div>
@@ -65,11 +66,11 @@
   </div>
 </div>
 
-<nav class="nav" aria-label="Bereiche"><div class="in" role="tablist" data-i="0"><span class="ind" aria-hidden="true"></span>
+<nav class="nav" aria-label="Bereiche"><div class="in" role="tablist" data-i="s"><span class="ind" aria-hidden="true"></span>
+  <button class="tab" role="tab" data-k="start" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11L12 4l8.5 7M6 9.5V20h4.5v-5.5h3V20H18V9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Start</button>
   <button class="tab" role="tab" data-k="road" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3L5 21M15 3l4 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 4v3M12 10.5v3M12 17v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Straße<span class="n" id="n-road">0</span></button>
   <button class="tab" role="tab" data-k="trail" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 19.5l6.5-11 4 6.5 2.5-3.5 6 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Trail<span class="n" id="n-trail">0</span></button>
   <button class="tab" role="tab" data-k="fav" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Meine Läufe<span class="n" id="n-fav">0</span></button>
-  <button class="tab tset" type="button" id="gear" data-k="set" aria-haspopup="dialog" aria-label="Einstellungen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Einstellungen</button>
 </div></nav>
 
 <div id="detail" class="sheet" role="dialog" aria-modal="true" aria-labelledby="d-title" hidden></div>
@@ -81,6 +82,8 @@
   <div class="wlogo" aria-hidden="true"><svg class="rhm" viewBox="0 0 7845 1830" role="img" aria-label="Race Hunt – find your next race"><use href="#rhm"/></svg></div>
   <h2 id="loc-h">Startpunkt ändern</h2>
   <p class="wsub">Dann zeigen wir dir die Läufe in deiner Nähe.</p>
+  <div id="wobox"><div class="dlbl" id="wo-l">Wo möchtest du suchen?</div><div class="seg woseg" id="woseg" role="radiogroup" aria-labelledby="wo-l"><button type="button" role="radio" data-wo="near"><svg class="wic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2.6"/><path d="M12 6.8c-2.3 0-4 1.7-4 3.9 0 2.8 4 6.5 4 6.5s4-3.7 4-6.5c0-2.2-1.7-3.9-4-3.9z" fill="var(--accent)"/><circle cx="12" cy="10.7" r="1.5" fill="var(--surface)"/></svg>In meiner Nähe</button><button type="button" role="radio" data-wo="de"><svg class="wic wflag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.67" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#DD0000"/><rect y="13.33" width="30" height="6.67" fill="#FFCE00"/></svg>Deutschland</button><button type="button" role="radio" data-wo="at"><svg class="wic wflag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#C8102E"/><rect y="6.67" width="30" height="6.67" fill="#fff"/></svg>Österreich</button><button type="button" role="radio" data-wo="both"><span class="wic2"><svg class="wic wflag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.67" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#DD0000"/><rect y="13.33" width="30" height="6.67" fill="#FFCE00"/></svg><svg class="wic wflag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#C8102E"/><rect y="6.67" width="30" height="6.67" fill="#fff"/></svg></span>Beides</button></div>
+  <p class="dnote wohint">Die Entfernung rechnen wir weiter ab deinem Startpunkt.</p></div>
   <button id="geo" class="geo big" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Meinen Standort nutzen</button>
   <div class="or">oder</div>
   <div class="field">
@@ -122,14 +125,14 @@
       <button type="button" class="srow" id="set-loc"><span>Startpunkt &amp; Umkreis</span><em>Ändern</em></button>
       <button type="button" class="srow" id="set-dist"><span>Meine Distanzen</span><em id="dist-sum">Alle</em></button>
     </div></div>
-  <div class="setgrp"><span class="lbl" id="st-l">Startseite beim Öffnen</span>
+  <div class="setgrp"><span class="lbl" id="st-l">Beim Öffnen zeigen</span>
     <div class="seg seg4" role="radiogroup" aria-labelledby="st-l">
-      <button type="button" role="radio" data-start="last">Zuletzt</button>
+      <button type="button" role="radio" data-start="start">Start</button>
       <button type="button" role="radio" data-start="road">Straße</button>
       <button type="button" role="radio" data-start="trail">Trail</button>
       <button type="button" role="radio" data-start="fav">Gemerkt</button>
     </div>
-    <span class="src">„Zuletzt“ öffnet den Bereich, in dem du beim letzten Mal warst.</span>
+    <span class="src">„Start“ zeigt deine Übersicht mit dem nächsten Lauf und den Fristen.</span>
   </div>
   <div class="setgrp"><span class="lbl" id="rm-l">Erinnerungen in der App</span>
     <div class="seg seg4" role="radiogroup" aria-labelledby="rm-l">
@@ -166,15 +169,21 @@
     </div></div>
   <details class="setgrp hintbox"><summary class="lbl">So liest du die App</summary>
     <ul class="hints">
-      <li>Die Entfernung ist die Luftlinie zu deinem Startpunkt.</li>
+      <li>Die Entfernung ist die Luftlinie zu deinem Startpunkt. Die Fahrzeit daneben ist nur grob geschätzt, die genaue Strecke zeigt „Route“ auf der Laufseite.</li>
       <li>Ein gestricheltes Datum heißt: Der Termin ist noch nicht bestätigt und nach dem Vorjahr geschätzt.</li>
       <li>Termine stammen aus öffentlichen Laufkalendern und von den Veranstalterseiten, ohne Gewähr.</li>
       <li>Gemerkte und angemeldete Läufe bleiben auf diesem Gerät gespeichert.</li>
-      <li>Es sind bisher Läufe in Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, dem Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein und Mecklenburg-Vorpommern erfasst.</li>
+      <li>Erfasst sind Läufe in ganz Deutschland und ganz Österreich. Österreichische Läufe tragen das Kürzel AT.</li>
     </ul></details>
   <div class="setgrp"><span class="lbl">Über die Daten</span>
     <span class="src" id="set-stand"></span></div>
   <button class="cta" id="set-done" type="button">Fertig</button>
+</div></div>
+<div id="fsheet" class="bsheet fsheet" role="dialog" aria-modal="true" aria-labelledby="fs-h" hidden><div class="in">
+  <div class="grip"></div>
+  <h2 id="fs-h">Filter</h2>
+  <div id="fs-body"></div>
+  <div class="fsfuss"><button type="button" class="qlink" id="fs-reset">Alles zurücksetzen</button><button type="button" class="cta" id="fs-ok">Läufe anzeigen</button></div>
 </div></div>
 <div id="datasheet" class="bsheet" role="dialog" aria-modal="true" aria-labelledby="da-h" hidden><div class="in">
   <div class="grip"></div>
@@ -206,6 +215,9 @@
 <script src="js/legal.js"></script>
 <script src="js/wetter.js"></script>
 <script src="js/app.js"></script>
+<script src="js/start.js"></script>
+<script src="js/willkommen.js"></script>
+<script src="js/bewegung.js"></script>
 
 </body>
 </html>

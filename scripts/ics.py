@@ -104,6 +104,9 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     heute = date.today()
     races = json.loads(RACES.read_text(encoding="utf-8"))["races"]
+    at = ROOT / "data" / "races-at.json"   # Österreich liegt in einer eigenen Datei
+    if at.exists():
+        races += json.loads(at.read_text(encoding="utf-8"))["races"]
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)

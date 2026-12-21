@@ -4,7 +4,7 @@ name: App veröffentlichen (GitHub Pages)
 on:
   push:
     branches: [main]
-    paths: ["app/**", "data/races.json", "data/plz.json", "scripts/ics.py", "scripts/wetter.py", "data/klima.json", ".github/workflows/deploy.yml"]
+    paths: ["app/**", "data/races.json", "data/plz.json", "data/races-at.json", "data/plz-at.json", "scripts/ics.py", "scripts/wetter.py", "data/klima.json", ".github/workflows/deploy.yml"]
   schedule:   # Wetter: morgens stündlich (Lauftag), sonst alle drei Stunden. Zeiten in UTC, GitHub startet oft später
     - cron: "23 2-7 * * *"
     - cron: "23 10,13,16,19 * * *"
@@ -30,7 +30,7 @@ jobs:
       - name: Daten in die App kopieren
         run: |
           mkdir -p app/data
-          cp data/races.json data/plz.json app/data/
+          cp data/races.json data/plz.json data/races-at.json data/plz-at.json app/data/
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"

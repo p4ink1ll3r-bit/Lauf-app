@@ -47,7 +47,7 @@ Datenschutz: `
 <ul>
 <li>dein Startpunkt (Ort oder Koordinaten), der Umkreis und deine gewählten Strecken</li>
 <li>gemerkte und als „angemeldet“ markierte Läufe und deine Häkchen in der Packliste</li>
-<li>Einstellungen wie Hell/Dunkel, Startseite beim Öffnen, Erinnerungen und der zuletzt gewählte Bereich</li>
+<li>Einstellungen wie Hell/Dunkel, was beim Öffnen gezeigt wird, Erinnerungen und der zuletzt gewählte Bereich</li>
 <li>welche Fristen du in der Glocke („Bald dran“) schon gesehen hast</li>
 </ul>
 <p>In der <b>iPhone-App</b><!--A--> und der <b>Android-App</b><!--/A--> liegen diese Angaben zusätzlich im Speicher der App auf deinem Handy, damit sie nicht verloren gehen, und dazu eine Kopie der zuletzt geladenen Laufdaten, damit die App auch ohne Netz startet.</p>
@@ -132,6 +132,9 @@ Impressum: `
 <h3>Wetterdaten</h3>
 <p>Datenbasis: <a href="https://www.dwd.de/" target="_blank" rel="noopener">Deutscher Wetterdienst</a>, Werte zusammengefasst und gemittelt, eigene Darstellung. Lizenz: <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a>. Abruf über <a href="https://brightsky.dev/" target="_blank" rel="noopener">Bright Sky</a>.</p>
 
+<h3>Ortsdaten</h3>
+<p>Die österreichischen Orte und Postleitzahlen in der Ortssuche stammen von <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>, Lizenz: <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a>, gekürzt und zusammengefasst.</p>
+
 <h3>Haftung für Links</h3>
 <p>Die App enthält Links zu Webseiten der Veranstalter und anderer Anbieter. Auf deren Inhalte haben wir keinen Einfluss. Für die verlinkten Seiten ist der jeweilige Anbieter verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar. Wenn wir von Verstößen erfahren, entfernen wir den Link.</p>
 
@@ -169,7 +172,7 @@ Impressum: `
 <p>Nein. Du kannst stattdessen Ort oder Postleitzahl eingeben. Wenn du den Standort freigibst, wird er nur auf deinem Gerät verwendet, um Entfernungen zu berechnen.</p>
 
 <h3>Welche Regionen gibt es?</h3>
-<p>Alle 16 Bundesländer in Deutschland, Straßen- und Trailläufe ab etwa 5 km. Weitere Länder sind geplant.</p>`
+<p>Ganz Deutschland und ganz Österreich, Straßen- und Trailläufe ab etwa 5 km. Läufe in Österreich erkennst du am Kürzel AT hinter dem Ort.</p>`
 };
 // <!--A-->…<!--/A--> steht überall außer in der iPhone-App (Apple will dort keine anderen Handy-Systeme erwähnt haben), <!--I … I--> nur dort
 {const C=typeof window!=="undefined"&&window.Capacitor,ios=!!(C&&C.getPlatform&&C.getPlatform()==="ios");

@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v94"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v95"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 // Android-App: andere Wörter, Kalender über Google statt .ics, Zurück-Taste
@@ -62,28 +62,34 @@ const IC={
 };
 const HEART=IC.heart;
 
+// „6 h“ ist keine 6-km-Strecke: ab 6 Stunden Ultra, kürzere Stundenläufe unter „Sonstige“; Meilen umrechnen
+function kmWert(k){const v=parseFloat(String(k).replace(",","."));return/^[\d,]+$/.test(k)?v:/^[\d,]+ ?h$|Stunden/.test(k)?(v>=6?60:NaN):/min$/.test(k)?NaN:/Meilen|mi$/.test(k)?v*1.609:/Tage/.test(k)?60:v}
 // Läufe-Datei in das interne Format übersetzen und Merkmale ableiten
-function prepare(list){list=(Array.isArray(list)?list:[]).filter(gutLauf);const x0={};list.forEach(x=>x0[x.id]=x);R=list.map(x=>({id:x.id,t:x.type,n:x.name,o:x.place,la:x.lat,lo:x.lon,d:x.date,e:ISO.test(x.end||"")&&x.end>x.date?x.end:undefined,ok:x.confirmed,prev:x.prev_date,k:Array.isArray(x.distances)?x.distances.map(String):[],hm:x.elevation,note:x.note,u:okUrl(x.url),checked:x.checked,fee:x.fee,ro:x.reg_open,rc:x.reg_close,st:x.start_time,info:x.info,src:x.source,sp:x.start_place,pick:x.pickup,park:x.parking,aid:x.aid,course:x.course,extras:x.extras,showers:x.showers,gear:x.gear,gearNote:x.gear_note,gl:x.gear_levels,gs:x.gear_stand,wv:x.waiver,wp:okUrl(x.waiver_pdf),wu:okUrl(x.waiver_url),gw:x.gear_warn,prof:x.profile,gpx:okUrl(x.gpx),limit:x.limit,soldout:x.sold_out===true,soldPart:typeof x.sold_out==="string"?x.sold_out:"",cutoff:x.cutoff,incl:x.included,late:x.late_reg,gz:x.charity||""}));
+function prepare(list){list=(Array.isArray(list)?list:[]).filter(gutLauf);const x0={};list.forEach(x=>x0[x.id]=x);R=list.map(x=>({id:x.id,t:x.type,n:x.name,o:x.place,at:x.land==="AT",bl:x.bl||"",la:x.lat,lo:x.lon,d:x.date,e:ISO.test(x.end||"")&&x.end>x.date?x.end:undefined,ok:x.confirmed,prev:x.prev_date,k:Array.isArray(x.distances)?x.distances.map(String):[],hm:x.elevation,note:x.note,u:okUrl(x.url),checked:x.checked,fee:x.fee,ro:x.reg_open,rc:x.reg_close,st:x.start_time,info:x.info,src:x.source,sp:x.start_place,pick:x.pickup,park:x.parking,aid:x.aid,course:x.course,extras:x.extras,showers:x.showers,gear:x.gear,gearNote:x.gear_note,gl:x.gear_levels,gs:x.gear_stand,wv:x.waiver,wp:okUrl(x.waiver_pdf),wu:okUrl(x.waiver_url),gw:x.gear_warn,prof:x.profile,gpx:okUrl(x.gpx),limit:x.limit,soldout:x.sold_out===true,soldPart:typeof x.sold_out==="string"?x.sold_out:"",cutoff:x.cutoff,incl:x.included,late:x.late_reg,gz:x.charity||""}));
 R.forEach(r=>{
   r.oldId=r.n.toLowerCase().replace(/[^a-z0-9äöüß]+/g,"-")+"-"+r.d.slice(0,4);
-  const kms=r.k.map(k=>k==="HM"||/bis HM/.test(k)?21.1:k==="M"?42.2:k==="Backyard"?60:parseFloat(String(k).replace(",",".")));
+  const kms=r.k.map(k=>k==="HM"||/bis HM/.test(k)?21.1:k==="M"?42.2:k==="Backyard"?60:kmWert(k));
+  r.kms=kms;
   r.cls=new Set();kms.filter(x=>!isNaN(x)).forEach(x=>{if(x>=4&&x<=7)r.cls.add("5");else if(x>=8&&x<=12)r.cls.add("10");else if(x>=18&&x<=23)r.cls.add("hm");else if(x>=40&&x<=45)r.cls.add("m");else if(x>45)r.cls.add("ultra");else r.cls.add("o")});
   if(!r.cls.size)r.cls.add("o");
   r.maxKm=Math.max(0,...kms.filter(x=>!isNaN(x)));
   const hms=(r.hm||[]).filter(x=>x);r.hmMax=hms.length?Math.max(...hms):null;
-  r.profs=new Set(hms.map(h=>h<300?"flat":h<=1000?"hilly":"alpine"));
+  r.profs=new Set(hms.map(h=>h<500?"h1":h<1500?"h2":h<3000?"h3":"h4"));   // Höhenmeter-Stufen je Strecke: bis 500, 500–1.500, 1.500–3.000, über 3.000
   // Vorjahreswerte füllen Lücken (markiert), „na“ = Veranstalter macht dazu keine Angabe
   r.prevF=new Set();r.na=new Set((x0[r.id]&&x0[r.id].na||[]).map(k=>({start_time:"st",start_place:"sp",pickup:"pick",parking:"park",reg_close:"rc",reg_open:"ro"})[k]||k));const pv=x0[r.id]&&x0[r.id].prev||{};
   [["fee","fee"],["st","start_time"],["limit","limit"],["sp","start_place"],["pick","pickup"],["park","parking"],["aid","aid"]].forEach(([k,dk])=>{if(!r[k]&&pv[dk]){r[k]=pv[dk];r.prevF.add(k)}});
-  r.price=priceFrom(r.fee);if(r.price&&r.prevF.has("fee"))r.price.prev=true;
+  r.price=priceFrom(r.fee,r.at);if(r.price&&r.prevF.has("fee"))r.price.prev=true;
 });
 state.favs=state.favs.map(f=>{const m=R.find(r=>r.oldId===f);return m?m.id:f});}
 // „ab 24 €“ aus dem Startgeld-Text: kleinster Erwachsenen-Preis, ohne Kinderläufe, Aufschläge, Staffeln, Extras
 const KIDX=/schüler|bambini|kinder|kids|jugend|\bu\s?\d{1,2}\b|zwerg|flitz|wichtel|hund|dog|staffel|team|pfand|shirt|walking|walker|wandern|hiking|nachmeld|serie|jg\.\s?20(?:09|1\d)/i;
-function priceFrom(fee){if(!fee)return null;const raw=String(fee);
+// österreichische Wörter für Nachmeldung, Chipmiete und Kinderklassen nicht als „ab“-Preis lesen
+const KIDX_AT=/nachnenn|chip-?(?:miete|gebühr)|leih|knirps|nachwuchs|\bminis?\b|ermäßigt|mitglieder|aufschlag|1 meile|800 m|rahmenbewerb|wanderklasse|\bjünger\b/i;
+function priceFrom(fee,at){if(!fee)return null;const raw=String(fee);
   if(/übrige.*nicht angegeben/i.test(raw))return null;
   const f=raw.replace(/\([^)]*\)/g," "),vals=[];
-  for(const seg of f.split(/[·;]|,\s+/)){if(KIDX.test(seg))continue;
+  let kind=false;
+  for(const seg of f.split(at?/[·]|(?=;)|,\s+/:/[·;]|,\s+/)){if(at&&kind&&!/;|[a-zäöü]{3,}/i.test(seg.replace(/vor ort|online/gi,"")))continue;kind=KIDX.test(seg)||!!at&&KIDX_AT.test(seg);if(kind)continue;
     for(const m of seg.matchAll(/((?:\d+(?:,\d+)?\s*[\/–-]\s*)*\d+(?:,\d+)?)\s*(?:€|EUR\b|Euro\b)/gi)){
       if(/\+\s*$/.test(seg.slice(0,m.index)))continue;
       m[1].split(/[\/–-]/).forEach(x=>{const v=parseFloat(x.trim().replace(",","."));if(v>=3)vals.push(v)})}}
@@ -101,7 +107,8 @@ function heil(){const A=a=>Array.isArray(a)?a.filter(x=>typeof x==="string"):[];
   state.radius=+state.radius>=10&&+state.radius<=200?+state.radius:100;
   const ISOD=/^\d{4}-\d{2}-\d{2}$/;if(!ISOD.test(state.tFrom||"")||!ISOD.test(state.tTo||"")){delete state.tFrom;delete state.tTo;if(state.time==="custom")state.time="all"}
   else{const t0=new Date();t0.setHours(0,0,0,0);if(new Date(state.tTo+"T00:00:00")<t0){delete state.tFrom;delete state.tTo;delete state.calAnchor;if(state.time==="custom")state.time="all"}}   // abgelaufener eigener Zeitraum
-  state.stat="all";if(!["all","yes","free","silvester","advent","night","cross","hours","women"].includes(state.gz))state.gz="all";
+  state.stat="all";if(!["all","yes","free","silvester","advent","night","cross","hours","women"].includes(state.gz))state.gz="all";if(!["all","h1","h2","h3","h4"].includes(state.hm))state.hm="all";state.tl=Array.isArray(state.tl)?state.tl.filter(k=>["l1","l2","l3","l4"].includes(k)):[];
+  const o=state.ort;if(!(o&&typeof o==="object"&&typeof o.la==="number"&&typeof o.lo==="number"&&typeof o.n==="string"&&o.r>=5&&o.r<=100))delete state.ort;if(!["d","nah","km","hm"].includes(state.sort))state.sort="d";
   if(!["road","trail","fav"].includes(state.tab))state.tab="road";if(!["list","cal"].includes(state.view))state.view="list";if(typeof state.push!=="boolean")delete state.push;
   const kl=state.kal;state.kal={};if(kl&&typeof kl==="object"&&!Array.isArray(kl))Object.keys(kl).forEach(k=>{if(typeof kl[k]==="string")state.kal[k]=kl[k]})}   // Läufe, die schon im iPhone-Kalender stehen
 heil();
@@ -110,7 +117,7 @@ function save(){const v=JSON.stringify(state);try{localStorage.setItem("strail2"
 // iPhone-App: Einstellungen liegen zusätzlich im App-Speicher; fehlt der Browser-Speicher (vom System geleert), kommen sie von dort zurück
 async function zustandAusApp(){const P=PL("Preferences");if(!P)return;
   try{if(localStorage.getItem("strail2"))return;const v=await P.get({key:"strail2"});if(!v||!v.value)return;
-    Object.assign(state,JSON.parse(v.value));heil();if(["road","trail","fav"].includes(state.start))state.tab=state.start;
+    Object.assign(state,JSON.parse(v.value));heil();if(["road","trail","fav"].includes(state.start))state.tab=state.start;else if(state.onboarded)state.tab="start";
     try{localStorage.setItem("strail2",v.value)}catch(e){}applyTheme()}catch(e){}}
 if(["road","trail","fav"].includes(state.start))state.tab=state.start;   // Einstellung „Startseite beim Öffnen“
 const SEL=["time","hm","gz"];
@@ -126,21 +133,100 @@ function buildFilters(){SEL.forEach(k=>$("f-"+k).addEventListener("change",e=>{s
     state.time="custom";delete state.calAnchor;state.cal=state.tFrom.slice(0,7);save();animNext=true;render()}))}
 function syncFilters(){
   SEL.forEach(k=>{const el=$("f-"+k);el.value=state[k];el.classList.toggle("on",state[k]!=="all")});
-  $("w-hm").hidden=state.tab!=="trail";$("filters").hidden=state.tab==="fav"||!state.moreF;
+  $("w-hm").hidden=state.tab!=="trail";$("filters").hidden=true;
   const cu=state.time==="custom"&&state.tFrom&&state.tTo;$("f-time").querySelector("[value=custom]").textContent=cu?fmtRange(state.tFrom,state.tTo):"Eigener Zeitraum …";
   $("trange").hidden=!cu||$("filters").hidden;if(cu){$("t-from").value=state.tFrom;$("t-to").value=state.tTo;$("t-to").min=state.tFrom}}
-// Schnellauswahl über der Liste: Sortierung, häufige Filter, „Mehr Filter“ klappt die Dropdowns auf
-// Zeile über der Liste: welche Strecken gelten ("x von y Läufen"), „Mehr Filter“ klappt die Dropdowns auf
-function renderQuick(shown,total){const q=$("quick"),show=state.tab!=="fav"&&state.view!=="cal";q.hidden=!show;if(!show)return;
-  const adv=(state.time!=="all"?1:0)+(state.gz!=="all"?1:0)+(state.tab==="trail"&&state.hm!=="all"?1:0),ds=DORDER.filter(k=>state.dists.includes(k));
-  const info=ds.length?'<b>'+shown+'</b> von '+total+(total===1?" Lauf":" Läufen")+' · '+ds.map(k=>DNAME[k]).join(", ")+' <button type="button" class="qlink" data-alld>Alle Strecken zeigen</button>':
-    'Alle Strecken <button type="button" class="qlink" data-dsel>Strecke wählen</button>';
-  q.innerHTML='<span class="qinfo">'+info+'</span><button type="button" class="qchip more" data-more aria-pressed="'+!!state.moreF+'">Mehr Filter'+(adv?" ("+adv+")":"")+'</button>'+(adv?'<button type="button" class="qlink qreset" data-reset>Zurücksetzen</button>':"")}
-$("quick").addEventListener("click",e=>{
-  if(e.target.closest("[data-more]")){state.moreF=!state.moreF;save();render();return}
-  if(e.target.closest("[data-reset]")){SEL.forEach(k=>state[k]="all");delete state.tFrom;delete state.tTo;save();animNext=true;render();return}
-  if(e.target.closest("[data-alld]")){state.dists=[];save();animNext=true;render();return}
-  if(e.target.closest("[data-dsel]")){$("loc").click()}});
+// Über der Liste (v95): ein Suchfeld für Lauf ODER Ort, daneben der Filter-Knopf; aktive Filter als Pillen zum Wegtippen.
+// Ein Ort aus der Suche („Läufe rund um Innsbruck“) grenzt die Liste ein, egal ob Nähe, Deutschland oder Österreich.
+const SORTN={d:"Datum",nah:"Entfernung",km:"Länge",hm:"Höhenmeter"};
+const ZEITN={weekend:"Dieses Wochenende",month:"Nächste 30 Tage",q:"Nächste 3 Monate",year:"Nächste 12 Monate",custom:"Eigener Zeitraum"};
+const GZN={yes:"Guter Zweck",free:"Kostenlos",silvester:"Silvester & Neujahr",advent:"Nikolaus & Advent",night:"Nacht & Abend",cross:"Crosslauf",hours:"Stunden & Backyard",women:"Frauenlauf"};
+const FIL='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>';
+const LUPE='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>';
+const PINI='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></svg>';
+const sortOk=()=>{const o=["d","km"];if(state.home||state.ort)o.splice(1,0,"nah");if(state.tab==="trail")o.push("hm");return o};
+const aktSort=()=>sortOk().includes(state.sort)?state.sort:"d";
+// Aktive Filter als Pillen: [Schlüssel, Text]
+function pillen(){const p=[],trail=state.tab==="trail";
+  if(trail){(state.tl||[]).forEach(k=>p.push(["tl:"+k,TLN[k]]));if(state.hm!=="all")p.push(["hm",HMS.find(h=>h[0]===state.hm)[1]+" Hm"])}
+  else DORDER.filter(k=>state.dists.includes(k)).forEach(k=>p.push(["d:"+k,DNAME[k]]));
+  if(state.time!=="all")p.push(["time",state.time==="custom"&&state.tFrom?fmtRange(state.tFrom,state.tTo):ZEITN[state.time]]);
+  if(state.gz!=="all")p.push(["gz",GZN[state.gz]]);
+  if(aktSort()!=="d")p.push(["sort","nach "+SORTN[aktSort()]]);
+  return p}
+function renderQuick(shown){const q=$("quick"),show=state.tab==="road"||state.tab==="trail";q.hidden=!show;if(!show)return;
+  if(!q.querySelector(".such")){
+    q.innerHTML='<div class="such"><div class="lsrow"><label class="lsfeld">'+LUPE+'<span class="sr">Lauf oder Ort suchen</span><input id="lq" type="search" autocomplete="off" enterkeyhint="search" placeholder="Lauf oder Ort suchen" aria-controls="lqs" aria-expanded="false"></label>'+
+      '<button type="button" class="fbtn" data-fopen aria-haspopup="dialog" aria-label="Filter">'+FIL+'<span class="b" hidden></span></button></div><ul id="lqs" class="sugg qs lqs" role="listbox" hidden></ul><div class="pillen"></div></div>';
+    lqVerbinden()}
+  const p=pillen(),b=q.querySelector(".fbtn .b");b.textContent=p.length;b.hidden=!p.length;q.querySelector(".fbtn").setAttribute("aria-label","Filter"+(p.length?", "+p.length+" aktiv":""));
+  const o=state.ort;
+  q.querySelector(".pillen").innerHTML=(o?'<button type="button" class="pil ort" data-pill="ort">'+PINI+'Rund um '+esc(o.n)+' · '+o.r+' km<span aria-hidden="true">✕</span><span class="sr"> entfernen</span></button>':"")+
+    p.map(x=>'<button type="button" class="pil" data-pill="'+x[0]+'">'+esc(x[1])+'<span aria-hidden="true">✕</span><span class="sr"> entfernen</span></button>').join("")+
+    (p.length+(o?1:0)>1?'<button type="button" class="qlink" data-reset>Alle weg</button>':"");
+  if(!$("fsheet").hidden)fsZeigen(shown)}
+// Suchfeld: erst passende Orte („Läufe rund um …“), dann Läufe
+let lqH=[],lqS=-1;
+function ortTreffer(v){if(/^\d/.test(v)||norm(v).length<3)return[];const live=R.filter(r=>dt(r.e||r.d)>=TODAY&&r.t===state.tab);
+  // „Graz“ zeigt Graz, nicht „Hart bei Graz“. Gleicher Name zweimal (Passau, auch ein Weiler in Kärnten): der Ort mit mehr Läufen gewinnt.
+  const nv=norm(v),f=find(v),gleich=f.filter(e=>e.n===nv),vorn=f.filter(e=>e.n.startsWith(nv)),best={};
+  for(const e of gleich.length?gleich:vorn.length?vorn:f){const n=live.filter(r=>km(e.la,e.lo,r.la,r.lo)<=30).length;if(n&&(!best[e.n]||best[e.n].n<n))best[e.n]={ort:e,n}}
+  return Object.values(best).sort((a,b)=>b.n-a.n).slice(0,gleich.length?1:2)}
+function lqZeigen(){const ul=$("lqs"),v=$("lq").value.trim();
+  if(v.length<2){ul.hidden=true;$("lq").setAttribute("aria-expanded","false");return}
+  const art=state.tab==="trail"?"Trails":"Straßenläufe";
+  ul.innerHTML=lqH.length?lqH.map((h,i)=>h.ort?'<li role="option" class="ortli" data-i="'+i+'" aria-selected="'+(i===lqS)+'">'+PINI+'<span><b>Läufe rund um '+esc(h.ort.p)+(h.ort.at?' <i class="land">AT</i>':"")+'</b><span>'+h.n+' '+(h.n===1?(state.tab==="trail"?"Trail":"Straßenlauf"):art)+' im Umkreis von 30 km</span></span></li>':
+      '<li role="option" data-i="'+i+'" aria-selected="'+(i===lqS)+'"><b>'+esc(h.r.n)+'</b><span>'+fmt(h.r.d)+' · '+esc(h.r.o)+(h.r.at?' (AT)':"")+' · '+(h.r.t==="trail"?"Trail":"Straße")+(state.favs.includes(h.r.id)?" · gemerkt":"")+'</span></li>').join(""):
+    '<li class="none" role="option" aria-disabled="true">Nichts gefunden. <span>Probier einen Ort oder einen Teil vom Laufnamen.</span></li>';
+  ul.hidden=false;$("lq").setAttribute("aria-expanded","true")}
+function lqWahl(h){const f=$("lq");f.value="";lqH=[];lqS=-1;lqZeigen();f.blur();
+  if(h.ort){state.ort={n:h.ort.p,la:h.ort.la,lo:h.ort.lo,r:30};save();animNext=true;render();const y=$("quick").getBoundingClientRect().top+scrollY-90;if(scrollY>y)scrollTo({top:y,behavior:RM?"auto":"smooth"})}
+  else openDetail(h.r.id)}
+function lqVerbinden(){const f=$("lq");
+  f.addEventListener("input",()=>{const v=f.value.trim();lqH=ortTreffer(v).concat(findRaces(v).slice(0,6).map(r=>({r})));lqS=lqH.length?0:-1;lqZeigen()});
+  f.addEventListener("keydown",e=>{
+    if(e.key==="ArrowDown"&&lqH.length){lqS=(lqS+1)%lqH.length;lqZeigen();e.preventDefault()}
+    else if(e.key==="ArrowUp"&&lqH.length){lqS=(lqS-1+lqH.length)%lqH.length;lqZeigen();e.preventDefault()}
+    else if(e.key==="Enter"){e.preventDefault();if(lqH[lqS])lqWahl(lqH[lqS])}
+    else if(e.key==="Escape"){f.value="";lqH=[];lqZeigen()}});
+  f.addEventListener("blur",()=>setTimeout(()=>{$("lqs").hidden=true;f.setAttribute("aria-expanded","false")},150));
+  $("lqs").addEventListener("mousedown",e=>{const li=e.target.closest("li[data-i]");if(li){e.preventDefault();lqWahl(lqH[+li.dataset.i])}})}
+// Filter-Fenster: alles an einem Ort
+function fsZeigen(n){const trail=state.tab==="trail",qc=(a,v,t,on)=>'<button type="button" class="qchip" '+a+'="'+v+'" aria-pressed="'+on+'">'+esc(t)+'</button>',
+    blk=(t,h)=>'<div class="fsb"><span class="lbl">'+t+'</span><div class="fsc">'+h+'</div></div>',o=state.ort;
+  $("fs-body").innerHTML=(o?'<div class="fsb"><div class="radrow"><span class="lbl" id="fs-rl">Umkreis um '+esc(o.n)+'</span><span class="rad"><span id="fs-radv">'+o.r+'</span> km</span></div><input id="fs-rad" type="range" min="5" max="100" step="5" value="'+o.r+'" aria-labelledby="fs-rl"><div class="rscale"><span>5 km</span><span>100 km</span></div></div>':"")+
+    (trail?blk("Länge",Object.keys(TLN).map(k=>qc("data-ltl",k,TLN[k],(state.tl||[]).includes(k))).join(""))+blk("Höhenmeter",HMS.map(h=>qc("data-lhm",h[0],h[1],state.hm===h[0])).join(""))
+      :blk("Strecke",["5","10","hm","m","ultra","o"].map(k=>qc("data-ld",k,DNAME[k],state.dists.includes(k))).join("")))+
+    blk("Zeitraum",[["all","Egal"]].concat(Object.entries(ZEITN)).map(z=>qc("data-ltime",z[0],z[1],state.time===z[0])).join("")+
+      (state.time==="custom"?'<div class="fsdat"><label><span>von</span><input type="date" id="fs-from" value="'+(state.tFrom||"")+'"></label><label><span>bis</span><input type="date" id="fs-to" min="'+(state.tFrom||"")+'" value="'+(state.tTo||"")+'"></label></div>':""))+
+    blk("Besonderes",[["all","Egal"]].concat(Object.entries(GZN)).map(g=>qc("data-lgz",g[0],g[1],state.gz===g[0])).join(""))+
+    blk("Sortieren",sortOk().map(k=>qc("data-lso",k,SORTN[k],aktSort()===k)).join(""));
+  $("fs-ok").textContent=n===0?"Keine Treffer":(n===1?"1 Lauf":n+" Läufe")+" anzeigen";
+  $("fs-reset").hidden=!pillen().length&&!o}
+function filterKlick(e){const t=e.target,c=s=>t.closest(s);let x;
+  if(c("[data-fopen]")){$("lq").blur();openSheet("fsheet");render();return true}
+  if(c("[data-reset]")){SEL.forEach(k=>state[k]="all");state.tl=[];state.dists=[];state.sort="d";delete state.ort;delete state.tFrom;delete state.tTo;save();animNext=true;render();return true}
+  if(x=c("[data-pill]")){const k=x.dataset.pill;
+    if(k==="ort")delete state.ort;else if(k==="hm"||k==="gz")state[k]="all";else if(k==="time"){state.time="all";delete state.tFrom;delete state.tTo}else if(k==="sort")state.sort="d";
+    else if(k.startsWith("d:"))state.dists=state.dists.filter(d=>d!==k.slice(2));else if(k.startsWith("tl:"))state.tl=(state.tl||[]).filter(d=>d!==k.slice(3));
+    save();animNext=true;render();return true}
+  if(x=c("[data-ld]")){const k=x.dataset.ld,i=state.dists.indexOf(k);if(i<0)state.dists.push(k);else state.dists.splice(i,1)}
+  else if(x=c("[data-ltl]")){const k=x.dataset.ltl;state.tl=state.tl||[];const i=state.tl.indexOf(k);if(i<0)state.tl.push(k);else state.tl.splice(i,1)}
+  else if(x=c("[data-lhm]"))state.hm=x.dataset.lhm;
+  else if(x=c("[data-lgz]"))state.gz=x.dataset.lgz;
+  else if(x=c("[data-lso]"))state.sort=x.dataset.lso;
+  else if(x=c("[data-ltime]")){state.time=x.dataset.ltime;
+    if(state.time==="custom"&&!(state.tFrom&&state.tTo)){const b=new Date(TODAY);b.setDate(b.getDate()+14);state.tFrom=isoD(TODAY);state.tTo=isoD(b)}
+    if(state.time!=="custom"){delete state.tFrom;delete state.tTo}}
+  else return false;
+  save();animNext=true;render();return true}
+$("quick").addEventListener("click",filterKlick);
+$("fsheet").addEventListener("click",e=>{if(e.target.closest("#fs-ok")){closeSheets();return}if(e.target.closest("#fs-reset")){filterKlick({target:{closest:s=>s==="[data-reset]"?true:null}});return}filterKlick(e)});
+$("fsheet").addEventListener("input",e=>{if(e.target.id!=="fs-rad"||!state.ort)return;const v=+e.target.value;state.ort.r=v;$("fs-radv").textContent=v;
+  const n=R.filter(r=>r.t===state.tab&&dt(r.e||r.d)>=TODAY&&r.ortKm<=v&&passFilters(r)).length;$("fs-ok").textContent=n===0?"Keine Treffer":(n===1?"1 Lauf":n+" Läufe")+" anzeigen"});
+$("fsheet").addEventListener("change",e=>{if(e.target.id==="fs-rad"){save();animNext=true;render();return}const id=e.target.id;if(id!=="fs-from"&&id!=="fs-to")return;const v=e.target.value;if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return;
+  if(id==="fs-from"){state.tFrom=v;if(!state.tTo||state.tTo<v)state.tTo=v}else{state.tTo=v;if(!state.tFrom||state.tFrom>v)state.tFrom=v}
+  state.time="custom";delete state.calAnchor;state.cal=state.tFrom.slice(0,7);save();animNext=true;render()});
 // Kurze Rückmeldung unten („Gemerkt“, „Startpunkt gesetzt“ …)
 let toastT=null;
 function toast(msg){const t=$("toast");if(!t)return;t.textContent=msg;t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("on"),2400)}
@@ -150,15 +236,32 @@ function weekendRange(){const sat=new Date(TODAY),wd=sat.getDay();if(wd!==0&&wd!
 const NOTE_HIDE=/Ausschreibung nennt|beim Veranstalter prüfen|widerspr|nicht abrufbar|Quelle/i;
 function cardNote(r){return r.note&&!NOTE_HIDE.test(r.note)?'<div class="meta note">'+esc(r.note)+'</div>':""}
 // „Besonderes“: Guter Zweck und Kostenlos aus den geprüften Feldern, die übrigen Arten am Namen des Laufs erkannt
-const SPECIAL={silvester:/silvester|neujahr/i,advent:/nikolaus|advent|weihnacht|x-?mas|christkind/i,night:/(^|[^h])nacht|abendlauf|night|mondschein|fackel/i,cross:/cross/i,hours:/backyard|stundenlauf|\b(?:6|12|24) ?h\b/i,women:/frauen|women|ladies/i};
-function isSpecial(r,k){if(k==="yes")return!!r.gz;if(k==="free"){const p=priceFrom(r.fee);return!!(p&&p.free)}const rx=SPECIAL[k];return!!(rx&&rx.test(r.n||""))}
+// „Besonderes“: meist am Namen erkannt; Silvester auch am Datum, Stundenläufe auch an der Strecke („6 h“, „Backyard“).
+// Frauenläufe eng gefasst: „gegen Gewalt an Frauen“ oder der Frauensee sind keine Frauenläufe.
+const SPECIAL={silvester:/s[iy]lvester|neujahr/i,advent:/nikolaus|advent|weihnacht|x-?mas|christkind/i,night:/(^|[^h])nacht|abendlauf|night|mondschein|fackel/i,cross:/cross/i,hours:/backyard|stunden|\b\d+ ?h\b/i,women:/frauenlauf|frauen-lauf|frauen berg|women|ladies|ma dame/i};
+function isSpecial(r,k){if(k==="yes")return!!r.gz;if(k==="free"){const p=priceFrom(r.fee,r.at);return!!(p&&p.free)}const rx=SPECIAL[k];if(!rx)return false;
+  if(rx.test(r.n||""))return true;
+  if(k==="silvester")return/-12-31$|-01-01$/.test(r.d);
+  if(k==="hours")return r.k.some(x=>rx.test(x));
+  return false}
+// Trail-Längen: bis 10 km, 10–20, 20–42, Ultra
+const TLEN={l1:[0,10.5],l2:[10.5,20],l3:[20,43],l4:[43,1e9]},TLN={l1:"bis 10 km",l2:"10–20 km",l3:"20–42 km",l4:"Ultra"};
+const HMS=[["all","Alle"],["h1","bis 500"],["h2","500–1.500"],["h3","1.500–3.000"],["h4","über 3.000"]];
+const hmStufe=h=>h<500?"h1":h<1500?"h2":h<3000?"h3":"h4";
+// Bei Trails: eine Strecke muss Länge UND Höhenmeter zugleich erfüllen (nicht die 25 km die Länge und die 70 km die Höhenmeter)
+function trailPasst(r,skipDist){const tl=skipDist?[]:state.tl||[],hm=state.hm;if(!skipDist)r.pass=null;if(!tl.length&&hm==="all")return true;
+  const p=r.kms.map((v,i)=>(!tl.length||tl.some(k=>v>=TLEN[k][0]&&v<TLEN[k][1]))&&(hm==="all"||!!(r.hm&&r.hm[i])&&hmStufe(r.hm[i])===hm)?i:-1).filter(i=>i>=0);
+  if(!skipDist)r.pass=p;return p.length>0}
+// Sortieren nach Höhenmetern/Länge: bei gesetzten Trail-Filtern zählt die passende Strecke, nicht die längste des Laufs
+const sortHm=r=>r.pass&&r.pass.length?Math.max(...r.pass.map(i=>(r.hm&&r.hm[i])||0)):(r.hmMax||0);
+const sortKm=r=>r.pass&&r.pass.length?Math.max(...r.pass.map(i=>r.kms[i]||0)):(r.maxKm||0);
 function passFilters(r,skipDist,skipTime){
-  if(!skipDist&&state.dists.length&&!state.dists.some(k=>r.cls.has(k)))return false;
+  if(r.t==="trail"){if(!trailPasst(r,skipDist))return false}
+  else if(!skipDist&&state.dists.length&&!state.dists.some(k=>r.cls.has(k)))return false;
   if(skipTime){}
   else if(state.time==="weekend"){const[a,b]=weekendRange();if(!(dt(r.d)<=b&&dt(r.e||r.d)>=a))return false}
   else if(state.time==="custom"){if(state.tFrom&&state.tTo&&!(dt(r.d)<=dt(state.tTo)&&dt(r.e||r.d)>=dt(state.tFrom)))return false}
   else if(state.time!=="all"){const lim=new Date(TODAY);if(state.time==="month")lim.setDate(lim.getDate()+30);else if(state.time==="q")lim.setMonth(lim.getMonth()+3);else lim.setFullYear(lim.getFullYear()+1);if(dt(r.d)>lim)return false}
-  if(r.t==="trail"&&state.hm!=="all"&&!r.profs.has(state.hm))return false;
   if(state.gz!=="all"&&!isSpecial(r,state.gz))return false;
   return true;}
 
@@ -181,7 +284,7 @@ function spanne(r){const d=dt(r.d),end=r.e?dt(r.e):null,xm=!!end&&(end.getMonth(
   return{d,end,xm,rng,day:rng?d.getDate()+"–"+end.getDate():d.getDate(),wd:xm?"bis "+fmtS(r.e):rng?WD[d.getDay()]+"–"+WD[end.getDay()]:WD[d.getDay()]}}
 function card(r,favView){
   const sp=spanne(r),d=sp.d,end=sp.end,day=sp.day;
-  const chips=r.k.map((k,i)=>'<span class="chip'+(r.t==="trail"?" trail":"")+'">'+esc(lab(k))+(r.hm&&r.hm[i]?' <small>· '+r.hm[i].toLocaleString("de-DE")+' Hm</small>':"")+"</span>").join("");
+  const chips=r.k.map((k,i)=>'<span class="chip'+(r.t==="trail"?" trail":"")+(!favView&&r.pass&&r.pass.length&&r.pass.length<r.k.length&&r.pass.includes(i)?" passt":"")+'">'+esc(lab(k))+(r.hm&&r.hm[i]?' <small>· '+r.hm[i].toLocaleString("de-DE")+' Hm</small>':"")+"</span>").join("");
   const fav=state.favs.includes(r.id),reg=state.reg.includes(r.id),days=daysTo(r.d),ri=regInfo(r);
   let pills="";
   if(reg)pills+='<span class="pill reg">Angemeldet ✓</span>';
@@ -197,7 +300,7 @@ function card(r,favView){
   else dateBox='<div class="leaf '+r.t+(r.ok?"":" est")+'"><span class="m">'+mon+(d.getFullYear()!==TODAY.getFullYear()?" "+String(d.getFullYear()).slice(2):"")+'</span><span class="d'+(sp.rng?" range":"")+'">'+day+'</span><span class="w'+(sp.xm?" x":"")+'">'+wd+'</span></div>';
   return '<article class="card'+(r.t==="trail"?" trail":"")+(r.gz?" gz":"")+'" data-card="'+r.id+'">'+(r.gz?'<span class="gzband" title="'+esc(r.gz)+'">Guter Zweck</span>':"")+dateBox+
     '<div class="info"><h3><button class="open" type="button" data-open="'+r.id+'">'+esc(r.n)+'</button></h3>'+
-    '<div class="meta"><span>'+esc(r.o)+'</span>'+(r.dist==null?"":'<span><b>'+r.dist+' km</b> entfernt</span>')+'</div>'+
+    '<div class="meta"><span>'+esc(r.o)+(r.at?'<i class="land">AT</i>':"")+'</span>'+(r.dist==null?"":'<span class="fzk"><b>'+r.dist+' km</b>'+(fahrtMin(r)?'<i aria-hidden="true">·</i>'+AUTO+'<span class="vh">Fahrt </span>'+fahrtTxt(r):'')+'</span>')+'</div>'+
     '<div class="chips">'+chips+'</div>'+cardNote(r)+
     ((pills||right)?'<div class="row"><span class="pills">'+pills+'</span>'+right+'</div>':"")+'</div>'+
     '<button class="heart" type="button" data-id="'+r.id+'" aria-pressed="'+fav+'" aria-label="'+(fav?"Aus Meine Läufe entfernen":"Merken")+'">'+HEART+'</button>'+(favView?kalIcon(r):"")+'</article>';}
@@ -230,7 +333,7 @@ function kalIcon(r){if(ANDROID)return"";const an=!!state.kal[r.id];
   return KAL?'<button type="button" class="kic'+(an?" an":"")+'" data-kal="'+esc(r.id)+'" aria-label="'+(an?"Steht im Kalender":"In Kalender speichern")+'">'+kalZeichen(an)+'</button>':'<a class="kic" href="'+ICS_DIR+encodeURIComponent(r.id)+'.ics" aria-label="In den Kalender (Apple)">'+kalZeichen(false)+'</a>'}
 // Kasten „Dein nächster Lauf“, in allen Reitern gleich: „+2 weitere“ oben rechts klappt alle angemeldeten Läufe auf
 let angAuf=false;
-const angText=n=>angAuf?"weniger":"+"+n+" weitere";
+const angText=n=>angAuf?"weniger":"+"+n+(n===1?" weiterer":" weitere");
 function angBox(l){const tage=k=>k<0?"läuft":k===0?"heute":k===1?"morgen":k+" Tage",mehr=l.length>1;
   return'<section class="ang'+(mehr?" viele":"")+(mehr&&angAuf?" auf":"")+'" aria-label="Angemeldet">'+(mehr?'<div class="angh"><span class="lbl">Dein nächster Lauf</span><button type="button" class="angk" aria-expanded="'+angAuf+'" aria-controls="angmehr"><span>'+angText(l.length-1)+'</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>':"")+
     '<button type="button" class="next" data-open="'+l[0].id+'">'+nextHTML(l[0])+'</button>'+(mehr?
@@ -361,7 +464,7 @@ const NAV_IC={
 // Ziel der Route: der Startplatz nur mit Postleitzahl (ohne landen Karten-Apps sonst im falschen Ort), sonst die Koordinaten, meist die Ortsmitte
 function navZiel(r){if(!r.sp||r.prevF.has("sp"))return null;
   const t=r.sp.replace(/\([^)]*\)/g," ").split(/;|\s[–-]\s/)[0].replace(/^\s*(Start(?: und Ziel| ?\/ ?Ziel)?|Treffpunkt)(?: am| im| in| an der| auf dem| bei)?:?\s+/i,"").replace(/\s+/g," ").replace(/[,.\s]+$/,"").trim();
-  return/\b\d{5} \p{L}/u.test(t)&&t.length<=110&&!/\b(ziel|startunterlagen|startnummern|bzw|oder)\b/i.test(t)?t:null}
+  return(r.at?/\b\d{4} \p{L}/u:/\b\d{5} \p{L}/u).test(t)&&t.length<=110&&!/\b(ziel|startunterlagen|startnummern|bzw|oder)\b/i.test(t)?t:null}
 const navGenau=r=>!!navZiel(r)||/\.\d{4}/.test(String(r.la))&&/\.\d{4}/.test(String(r.lo));
 // Kleine gezeichnete Karte (bei jedem Lauf gleich, keine echte Karte)
 const NAV_MAP='<svg class="mk" viewBox="0 0 60 76" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="76" class="l"/><path class="p" d="M4.8 7.60h14.39v25.84h-14.39z M39.6 41.80h18.0v30.40h-18.0z"/><path class="w" d="M-5 69.92C12.0 53.19 18.0 76.0 30.0 62.31S48.0 15.20 65 16.72"/><g class="s"><path d="M-5 41.80H65M24.0 -5V81M46.80 -5L36.0 81M-5 15.20L65 1.52"/></g><path class="r" d="M3.59 73.72L24.0 41.80H39"/><g transform="translate(39 40) scale(0.95)"><path d="M0 0C-7-8-10-12-10-17a10 10 0 0 1 20 0C10-12 7-8 0 0z" class="n"/><circle cy="-17" r="3.8" fill="#fff"/></g></svg>',NAV_COPY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg>';
@@ -409,7 +512,7 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
   const when=longDate(r.d)+(r.e?" bis "+longDate(r.e):"");
   const tile=(label,v,sub)=>'<div class="stat"><span class="lbl">'+label+'</span><span class="v'+(v?"":" dim")+'">'+(v||"offen")+'</span>'+(sub?'<span class="s">'+sub+'</span>':"")+'</div>';
   const kmNum=k=>k==="HM"?21.1:k==="M"?42.2:/^[\d,]+$/.test(k)?parseFloat(k.replace(",",".")):-1,kmTop=r.k.reduce((x,k)=>x==null||kmNum(k)>kmNum(x)?k:x,null),kmMax=kmTop==null?"":lab(kmTop);
-  const tiles=tile("Strecken",r.k.length===1?esc(lab(r.k[0])):r.k.length+" Strecken",r.k.length>1?"bis "+esc(kmMax):"")+
+  const tiles=tile("Strecken",r.k.length===1?esc(lab(r.k[0])):r.k.length?r.k.length+" Strecken":"",r.k.length>1?"bis "+esc(kmMax):"")+
     (r.t==="trail"?tile("Höhenmeter",r.hmMax?"bis "+r.hmMax.toLocaleString("de-DE"):"",r.hmMax?"Hm":""):tile("Startzeit",r.st?abSt(r)+esc(r.st):"",r.st?(r.prevF.has("st")?"Uhr · Vorjahr":"Uhr"):""))+
     tile("Startgeld",r.price?priceTxt(r.price):(r.fee?"siehe unten":""),r.price&&r.price.prev?"Vorjahrespreis":"")+
     tile("Anmeldung",ri?ri.s:"",ri&&ri.c==="hot"?ri.t:"");
@@ -428,9 +531,9 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
    '<div class="dhero '+r.t+'"><div class="htools"><button class="rb" type="button" data-close aria-label="Zurück">'+IC.back+'</button><div class="grp">'+
      '<button class="rb" type="button" data-share="'+r.id+'" aria-label="Lauf teilen">'+IC.share+'</button>'+
      '<button class="rb heart" type="button" data-id="'+r.id+'" aria-pressed="'+fav+'" aria-label="'+(fav?"Aus Meine Läufe entfernen":"Merken")+'">'+HEART+'</button></div></div>'+
-     '<div class="top">'+leafHTML(r)+'<div class="tt"><span class="kick">'+(r.t==="trail"?"Trail":"Straße")+' · '+esc(r.o)+'</span><h2 id="d-title">'+esc(r.n)+'</h2><span class="when">'+when+'</span></div></div>'+
+     '<div class="top">'+leafHTML(r)+'<div class="tt"><span class="kick">'+(r.t==="trail"?"Trail":"Straße")+' · '+esc(r.o)+(r.at?', Österreich':"")+'</span><h2 id="d-title">'+esc(r.n)+'</h2><span class="when">'+when+'</span></div></div>'+
      '<div class="pills">'+(r.ok?'<span class="pill ok">Termin bestätigt</span>':'<span class="pill open">Termin offen'+(r.prev?' · Vorjahr '+fmt(r.prev):'')+'</span>')+
-     (reg?'<span class="pill reg">Angemeldet ✓</span>':"")+'<span class="hchip">'+(days<=0?"Heute":(days===1?"morgen":"noch <b>"+days+"</b> Tage"))+'</span>'+(r.dist==null?"":'<span class="hchip"><b>'+r.dist+'</b> km entfernt</span>')+'</div></div>'+
+     (reg?'<span class="pill reg">Angemeldet ✓</span>':"")+'<span class="hchip">'+(days<=0?"Heute":(days===1?"morgen":"noch <b>"+days+"</b> Tage"))+'</span>'+(r.dist==null?"":'<span class="hchip"><b>'+r.dist+'</b> km'+(fahrtMin(r)?' · '+fahrtTxt(r)+' Fahrt':' entfernt')+'</span>')+'</div></div>'+
    '<div class="regbar'+(r.u?"":" solo")+'" role="group" aria-label="Anmeldung">'+statusBanner(r)+
      (r.u?'<a class="cta" href="'+esc(r.u)+'" target="_blank" rel="noopener" data-goreg="'+r.id+'">Zur Anmeldung '+IC.ext.replace('<svg','<svg width="16" height="16"')+'</a>':"")+
      '<button type="button" class="regbtn" data-reg="'+r.id+'" aria-pressed="'+reg+'">'+(reg?"✓ Angemeldet":"Ich bin angemeldet")+'</button>'+
@@ -442,7 +545,7 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
    '<section class="box"><h3>'+IC.euro+'Anmeldung &amp; Kosten'+flagBtn(r.id,"Kosten oder Fristen falsch")+'</h3>'+(plist?plist+(r.prevF.has("fee")?'<span class="vj">Vorjahr</span>':""):"")+kvRows(regRows)+missLine(regMiss,r.id)+'</section>'+
    '<section class="box"><h3>'+IC.flag+'Am Lauftag'+flagBtn(r.id,"Lauftag-Infos falsch")+'</h3>'+dayHtml+missLine(dayMiss,r.id)+'</section>'+
    '<section class="box"><h3>'+IC.car+'Anfahrt</h3>'+
-     navBox(navGenau(r)?"Route zum Start":"Route nach "+r.o,loc===r.o?"":loc,r.dist==null?"":r.dist+' km Luftlinie ab '+esc(state.home.name.replace(/^\d{5}\s/,"")),amaps,gmaps)+'</section>'+
+     navBox(navGenau(r)?"Route zum Start":"Route nach "+r.o,loc===r.o?"":loc,r.dist==null?"":r.dist+' km Luftlinie ab '+esc(state.home.name.replace(/^\d{4,5}\s/,""))+(fahrtMin(r)?', mit dem Auto '+fahrtTxt(r)+' (geschätzt)':''),amaps,gmaps)+'</section>'+
    '<section class="box" id="wx"><h3>'+IC.sun+'Wetter in '+esc(r.o)+'</h3><div id="wxbody" class="na">Vorhersage wird geladen …</div>'+
      '<div class="btns"><a class="btn" href="https://www.meteoblue.com/de/wetter/woche/'+r.la.toFixed(3)+'N'+r.lo.toFixed(3)+'E" target="_blank" rel="noopener">Wetter öffnen '+IC.ext+'</a></div></section>'+
    waiverBox(r)+gearBox(r)+
@@ -527,7 +630,7 @@ document.querySelectorAll(".bsheet").forEach(sh=>{let y0=null,x0=0,dy=0,t0=0,dra
     const schnell=dy/Math.max(1,Date.now()-t0)>0.6;sh.style.transition="transform .18s ease";
     if(dy>110||schnell){sh.style.transform="translateY(100%)";setTimeout(closeSheets,170)}else sh.style.transform=""});
   sh.addEventListener("touchcancel",()=>{y0=null;drag=false;sh.style.transform=""})});
-function closeSheets(){if(!$("locsheet").hidden)commitStart();document.querySelectorAll(".bsheet").forEach(s=>{s.style.animation="";s.style.transform="";s.style.transition=""});endWelcome();const ni=document.querySelector(".nav .in");if(ni)ni.dataset.i=["road","trail","fav"].indexOf(state.tab);["locsheet","sharesheet","setsheet","asksheet","legalsheet","bellsheet","datasheet"].forEach(i=>$(i).hidden=true);$("backdrop").hidden=true;if($("detail").hidden&&$("report").hidden)document.body.classList.remove("locked");if(sheetFocus&&sheetFocus.focus)sheetFocus.focus()}
+function closeSheets(){if(!$("locsheet").hidden)commitStart();document.querySelectorAll(".bsheet").forEach(s=>{s.style.animation="";s.style.transform="";s.style.transition=""});endWelcome();const ni=document.querySelector(".nav .in");if(ni)ni.dataset.i=["road","trail","fav"].indexOf(state.tab);["locsheet","sharesheet","setsheet","asksheet","legalsheet","bellsheet","datasheet","fsheet"].forEach(i=>$(i).hidden=true);$("backdrop").hidden=true;if($("detail").hidden&&$("report").hidden)document.body.classList.remove("locked");if(sheetFocus&&sheetFocus.focus)sheetFocus.focus()}
 $("backdrop").addEventListener("click",()=>{if(!$("locsheet").hidden&&!commitStart())return;closeSheets()});
 $("loc").addEventListener("click",()=>{$("startinfo").classList.remove("err");$("startinfo").textContent="";if(state.onboarded||homeShown)showHome();openSheet("locsheet")});
 // Getippte, aber nicht aus der Liste gewählte PLZ/Ort gilt beim Schließen: der erste Vorschlag wird genommen
@@ -569,7 +672,7 @@ $("set-loc").addEventListener("click",()=>{$("setsheet").hidden=true;$("locsheet
 function distSum(){const n={"5":"5 km","10":"10 km",hm:"HM",m:"M",ultra:"Ultra",o:"Andere"};return state.dists.length?DORDER.filter(k=>state.dists.includes(k)).map(k=>n[k]||k).join(", "):"Alle"}
 $("set-dist").addEventListener("click",()=>{$("setsheet").hidden=true;$("locsheet").hidden=false;$("dchips").scrollIntoView({block:"center"})});
 // Startseite beim Öffnen
-function syncStart(){document.querySelectorAll("[data-start]").forEach(b=>b.setAttribute("aria-checked",b.dataset.start===(state.start||"last")))}
+function syncStart(){document.querySelectorAll("[data-start]").forEach(b=>b.setAttribute("aria-checked",b.dataset.start===(["road","trail","fav"].includes(state.start)?state.start:"start")))}
 $("setsheet").addEventListener("click",e=>{const b=e.target.closest("[data-start]");if(b){state.start=b.dataset.start;save();syncStart()}});
 // Sichern und Wiederherstellen: ein Code zum Aufbewahren (iPhone-App-Fenster können keine Dateien speichern)
 const BACKUP_KEYS=["favs","reg","packed","home","radius","dists","theme","remind","start","view"];
@@ -583,7 +686,7 @@ function restoreCode(c){let o;try{c=c.trim();if(!c.startsWith("PH1:"))throw 0;o=
   if(Array.isArray(o.dists))state.dists=o.dists.filter(k=>DORDER.includes(k));
   if(["auto","light","dark"].includes(o.theme))state.theme=o.theme;
   if([0,3,7,14].includes(+o.remind))state.remind=+o.remind;
-  if(["last","road","trail","fav"].includes(o.start))state.start=o.start;
+  if(["start","last","road","trail","fav"].includes(o.start))state.start=o.start;
   heil();save();applyTheme();syncRemind();syncStart();render();return"Wiederhergestellt: "+state.favs.length+" gemerkte Läufe, davon "+state.reg.length+" angemeldet."}
 $("set-backup").addEventListener("click",()=>{$("da-code").value=backupCode();$("da-in").value="";$("da-msg").textContent="";$("setsheet").hidden=true;$("datasheet").hidden=false;$("da-done").focus()});
 $("da-copy").addEventListener("click",async()=>{const t=$("da-code");try{await navigator.clipboard.writeText(t.value);$("da-msg").textContent="Kopiert ✓ Jetzt in einer Notiz ablegen."}catch(err){t.focus();t.select();$("da-msg").textContent="Code markiert – jetzt kopieren (lange tippen)."}});
@@ -638,7 +741,7 @@ async function shareRace(id){const r=R.find(x=>x.id===id);if(!r)return;const lin
    '<textarea readonly rows="4" class="copy" id="sharetxt">'+esc(full)+'</textarea><button class="back" type="button" data-shclose>Schließen</button></div>';
   openSheet("sharesheet")}
 // App weiterempfehlen (Einstellungen): gleiche Wege wie beim Lauf teilen
-async function shareApp(){const txt="Race Hunt: alle Straßen- und Trailläufe in Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, dem Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein und Mecklenburg-Vorpommern mit Terminen, Startgeld und Meldeschluss. Kostenlos, ohne Anmeldung.";
+async function shareApp(){const txt="Race Hunt: alle Straßen- und Trailläufe in ganz Deutschland und Österreich mit Terminen, Startgeld und Meldeschluss. Kostenlos, ohne Anmeldung.";
   if(await teileNativ({title:"Race Hunt",text:txt,url:APP_URL,dialogTitle:"App weiterempfehlen"}))return;
   if(navigator.share){try{await navigator.share({title:"Race Hunt",text:txt,url:APP_URL});return}catch(e){if(e&&e.name==="AbortError")return}}
   const full=txt+"\n"+APP_URL;$("setsheet").hidden=true;
@@ -692,7 +795,7 @@ function findRaces(q){const n=norm(q.trim());if(n.length<2)return[];const live=R
 let qh=[],qs=-1;
 function showQ(){const ul=$("qsugg"),v=$("q").value.trim();
   if(v.length<2){ul.hidden=true;$("q").setAttribute("aria-expanded","false");return}
-  ul.innerHTML=qh.length?qh.map((r,i)=>'<li role="option" data-i="'+i+'" aria-selected="'+(i===qs)+'"><b>'+esc(r.n)+'</b><span>'+fmt(r.d)+' · '+esc(r.o)+' · '+(r.t==="trail"?"Trail":"Straße")+(state.reg.includes(r.id)?" · angemeldet":state.favs.includes(r.id)?" · gemerkt":"")+'</span></li>').join(""):'<li class="none" role="option" aria-disabled="true">Kein Lauf gefunden. <span>Fehlt einer? Ganz unten auf „Lauf fehlt?“ tippen.</span></li>';
+  ul.innerHTML=qh.length?qh.map((r,i)=>'<li role="option" data-i="'+i+'" aria-selected="'+(i===qs)+'"><b>'+esc(r.n)+'</b><span>'+fmt(r.d)+' · '+esc(r.o)+(r.at?' (AT)':"")+' · '+(r.t==="trail"?"Trail":"Straße")+(state.reg.includes(r.id)?" · angemeldet":state.favs.includes(r.id)?" · gemerkt":"")+'</span></li>').join(""):'<li class="none" role="option" aria-disabled="true">Kein Lauf gefunden. <span>Fehlt einer? Ganz unten auf „Lauf fehlt?“ tippen.</span></li>';
   ul.hidden=false;$("q").setAttribute("aria-expanded","true")}
 function pickQ(r){$("q").value="";qh=[];qs=-1;showQ();$("q").blur();openDetail(r.id)}
 $("q").addEventListener("input",e=>{qh=findRaces(e.target.value);qs=qh.length?0:-1;showQ()});
@@ -746,21 +849,31 @@ function urg(k){return k<=1?"u3":k<=3?"u2":"u1"}
 let wigDone=false,wigOn=false;
 function seenKey(x){return(state.seen||{})[x.r.id+"|"+x.t]}
 function syncRemind(){document.querySelectorAll("[data-remind]").forEach(b=>b.setAttribute("aria-checked",+b.dataset.remind===+state.remind))}
+// Geschätzte Fahrzeit aus der Luftlinie: 10 Min. + 0,85 Min. je km, in den Bergen ×1,25; nur ungefähr, daher „ca.“
+function fahrtMin(r){if(r.dist==null||r.dist<3)return null;   // im eigenen Ort keine Fahrzeit
+  const alpin=(r.at&&/Tirol|Vorarlberg|Salzburg|Kärnten|Steiermark/.test(r.bl||""))||(r.hmMax||0)>=800;
+  let m=(10+r.dist*.85)*(alpin?1.25:1);m=m<60?Math.max(10,Math.round(m/5)*5):Math.round(m/15)*15;return m}
+const AUTO='<svg class="auto" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.3 6.2A2 2 0 0 1 8.2 5h7.6a2 2 0 0 1 1.9 1.2L19.2 10H4.8z" opacity=".5"/><path fill-rule="evenodd" d="M5 10h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM7 12.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zM17 12.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/><rect x="4.6" y="16" width="3.6" height="3.2" rx="1"/><rect x="15.8" y="16" width="3.6" height="3.2" rx="1"/></svg>';
+function fahrtTxt(r){const m=fahrtMin(r);if(m==null)return"";const h=Math.floor(m/60),mm=m%60;return"ca. "+(h?h+":"+String(mm).padStart(2,"0")+" Std.":mm+" Min.")}
+const WO=()=>["de","at","both"].includes(state.wo)?state.wo:"near";
+const WON=()=>WO()==="at"?"Österreich":WO()==="de"?"Deutschland":"Deutschland und Österreich";
+function woUI(){const w=WO();document.querySelectorAll("#woseg [data-wo]").forEach(b=>b.setAttribute("aria-checked",b.dataset.wo===w));$("locsheet").classList.toggle("wo-land",w!=="near")}
+document.addEventListener("click",e=>{const w=e.target.closest("[data-wo]");if(w){state.wo=w.dataset.wo;save();render()}});
 function render(){
   if(!R.length)return;const anim=animNext;animNext=false;
   $("radv").textContent=state.radius;$("radius").value=state.radius;
   document.querySelectorAll("#rchips button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.k===state.radius));
   document.querySelectorAll("#dchips button").forEach(b=>b.setAttribute("aria-pressed",state.dists.includes(b.dataset.k)));
   const H=state.home;
-  const ort=H?H.name.replace(/^\d{5}\s/,""):"Startpunkt wählen";$("loc-t").textContent=ort;$("loc-r").textContent=H?"· "+state.radius+" km":"";$("loc").classList.toggle("long",ort.length>16);
+  const ort=H?H.name.replace(/^\d{4,5}\s/,""):"Startpunkt wählen";$("loc-t").textContent=ort;$("loc-r").textContent=H?"· "+state.radius+" km":"";if(WO()!=="near"){$("loc-t").textContent=WO()==="at"?"Österreich":WO()==="de"?"Deutschland":"Deutschland & Österreich";$("loc-r").textContent="";$("loc").classList.remove("long")}woUI();$("loc").classList.toggle("long",ort.length>16);
   if(!$("startinfo").classList.contains("err"))$("startinfo").textContent="";
   if((state.onboarded||homeShown)&&document.activeElement!==$("start"))showHome();
-  R.forEach(r=>r.dist=H?Math.round(km(H.lat,H.lon,r.la,r.lo)):null);   // ohne Startpunkt: keine Entfernung, kein Umkreis
+  const O=state.ort;R.forEach(r=>{r.dist=H?Math.round(km(H.lat,H.lon,r.la,r.lo)):O?Math.round(km(O.la,O.lo,r.la,r.lo)):null;r.ortKm=O?km(O.la,O.lo,r.la,r.lo):null});   // ohne Startpunkt: keine Entfernung, kein Umkreis
   const live=R.filter(r=>dt(r.e||r.d)>=TODAY);
   state.favs=state.favs.filter(id=>R.some(r=>r.id===id));state.reg=(state.reg||[]).filter(id=>state.favs.includes(id));
   const regs=live.filter(r=>state.reg.includes(r.id)).sort((a,b)=>a.d.localeCompare(b.d)),nx=$("next");
   if(regs.length){const r=regs[0],k=daysTo(r.d);nx.dataset.id=r.id;
-    nx.hidden=state.tab==="fav"&&state.view==="list";nx.innerHTML=nx.hidden?"":angBox(regs);if(anim&&k>1)countUp(nx.querySelector(".big"),k)}
+    nx.hidden=state.tab!=="fav"||state.view==="list";/* nur noch im Kalender von „Meine Läufe“; Straße/Trail haben die Startseite dafür */nx.innerHTML=nx.hidden?"":angBox(regs);if(anim&&k>1)countUp(nx.querySelector(".big"),k)}
   else{nx.hidden=true;nx.innerHTML="";nx.dataset.id=""}
   const rAll=remindItems(),rm=$("remind"),ri2=state.tab==="fav"?[]:rAll.filter(x=>x.k<=3).slice(0,6),bl=$("bell");
   if(ri2.length){rm.innerHTML=ri2.map(x=>'<button type="button" class="sc '+urg(x.k)+'" data-open="'+x.r.id+'"><b>'+whenTxt(x.k)+'</b><span>'+x.t+' · '+esc(x.r.n)+'</span></button>').join("");rm.hidden=false}
@@ -769,32 +882,39 @@ function render(){
   if(fresh&&!wigDone){wigDone=true;wigOn=true;setTimeout(()=>{wigOn=false;bl.classList.remove("wig")},1600)}
   bl.hidden=!rAll.length;bl.className="ibtn bell "+(rAll.length?urg(rAll[0].k):"")+(fresh&&wigOn?" wig":"");$("bell-n").textContent=fresh;$("bell-n").hidden=!fresh;
   document.querySelectorAll(".vb").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===state.view));
-  const inRadius=r=>!H||r.dist<=state.radius;
+  const inRadius=r=>O?r.ortKm<=O.r:WO()==="near"?(!H||r.dist<=state.radius):WO()==="both"||(r.at?"at":"de")===WO();
   const near=live.filter(r=>inRadius(r)&&passFilters(r));
   $("n-road").textContent=near.filter(r=>r.t==="road").length;
   $("n-trail").textContent=near.filter(r=>r.t==="trail").length;
   $("n-fav").textContent=state.favs.length;
-  document.querySelectorAll(".tab[role=tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.k===state.tab));
+  document.querySelectorAll(".tab[role=tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.k===state.tab));$("sbtn").hidden=state.tab==="road"||state.tab==="trail";
   document.querySelector(".nav .in").dataset.i=["road","trail","fav"].indexOf(state.tab);
   syncFilters();
   document.body.className="mode-"+state.tab+($("detail").hidden&&$("report").hidden&&$("backdrop").hidden?"":" locked");
   const active=["time","gz"].filter(k=>state[k]!=="all").length+(state.tab==="trail"&&state.hm!=="all"?1:0);
+  const dsel=state.tab==="trail"?(state.tl||[]).length:state.dists.length;   // gewählte Strecken bzw. Trail-Längen
   let list,favView=state.tab==="fav";
   if(favView)list=live.filter(r=>state.favs.includes(r.id));
   else list=near.filter(r=>r.t===state.tab);
   list.sort((a,b)=>a.d.localeCompare(b.d)||(a.dist||0)-(b.dist||0));
+  const sortier=favView?"d":aktSort();
+  if(sortier==="nah")list.sort((a,b)=>(a.dist??1e9)-(b.dist??1e9)||a.d.localeCompare(b.d));
+  if(sortier==="km")list.sort((a,b)=>sortKm(b)-sortKm(a)||a.d.localeCompare(b.d));
+  if(sortier==="hm")list.sort((a,b)=>sortHm(b)-sortHm(a)||a.d.localeCompare(b.d));
   renderQuick(list.length,live.filter(r=>r.t===state.tab&&inRadius(r)&&passFilters(r,true)).length);
   $("tag").textContent=state.tab==="road"?"Straßenläufe":state.tab==="trail"?"Trails & Bergläufe":"Meine Läufe";
   const hc=t=>'<span class="hchip">'+t+'</span>';
   $("sub").innerHTML=favView?hc("<b>"+state.reg.length+"</b> angemeldet")+hc("<b>"+(state.favs.length-state.reg.length)+"</b> gemerkt"):
-    hc("<b>"+list.length+"</b> "+(list.length===1?"Lauf":"Läufe"))+hc(H?"im Umkreis "+state.radius+" km":"16 Bundesländer")+(active||state.dists.length?hc("gefiltert"):"");
+    hc("<b>"+list.length+"</b> "+(list.length===1?"Lauf":"Läufe")+" "+(O?"rund um "+esc(O.n):WO()!=="near"?"in "+(WO()==="both"?"DE und AT":WON()):H?"im Umkreis "+state.radius+" km":"in DE und AT"));
+  if(window.NUR_KOPF)return;   // Startseite: nur Zahlen und Kopf, die Liste darunter wird nicht gebraucht
   if(state.view==="cal"){const grid=favView?list:live.filter(r=>r.t===state.tab&&inRadius(r)&&passFilters(r,false,true));
     $("out").innerHTML=calHTML(grid,list,favView);if(anim)riseIn($("out"));if(calJump){calJump=false;requestAnimationFrame(()=>setTimeout(()=>{const h=$("calres");if(!h)return;const y=h.getBoundingClientRect().top+window.scrollY-12;window.scrollTo({top:y,behavior:RM?"auto":"smooth"});setTimeout(()=>{if(Math.abs(window.scrollY-y)>40)window.scrollTo(0,y)},700)},30))}return}
   if(!list.length){
-    const nearest=H?Math.min(...live.map(r=>r.dist)):0;let msg;
+    const nearest=H&&!O?Math.min(...live.map(r=>r.dist)):0;let msg;
     if(favView){$("out").innerHTML='<div class="empty emptyfav">'+HEART+'<strong>Noch nichts gemerkt</strong><p>Tippe bei einem Lauf auf das Herz, dann steht er hier mit Fristen und Countdown.</p><button type="button" class="cta" data-goto="road">Läufe ansehen</button></div>';return}
-    else if(nearest>200)msg='<strong>Hier sind noch keine Läufe erfasst</strong>Der nächste bekannte Lauf ist '+nearest+' km von '+esc(H.name)+' entfernt. Bisher sind Läufe in Bayern, Baden-Württemberg, Hessen, Thüringen, Sachsen, Sachsen-Anhalt, Brandenburg, Berlin, dem Saarland, Rheinland-Pfalz, Nordrhein-Westfalen, Niedersachsen, Bremen, Hamburg, Schleswig-Holstein und Mecklenburg-Vorpommern erfasst.';
-    else if(active||state.dists.length)msg='<strong>Keine Treffer mit diesen Filtern</strong>Lockere die Filter, wähle weitere Strecken oder vergrößere den Umkreis.';
+    else if(nearest>200)msg='<strong>Hier sind noch keine Läufe erfasst</strong>Der nächste bekannte Lauf ist '+nearest+' km von '+esc(H.name)+' entfernt. Bisher sind Läufe in ganz Deutschland und ganz Österreich erfasst.';
+    else if(O&&!active&&!dsel)msg='<strong>Keine Läufe rund um '+esc(O.n)+'</strong>Vergrößere den Umkreis unter Filter oder tippe auf ✕ beim Ort.';
+    else if(active||dsel||(state.tab==="trail"&&state.hm!=="all"))msg='<strong>Keine Treffer mit diesen Filtern</strong>Lockere die Filter, wähle weitere Strecken'+(WO()==="near"?' oder vergrößere den Umkreis.':'.');
     else if(!H)msg='<strong>Keine Läufe gefunden</strong>Schau später noch einmal vorbei.';
     else msg='<strong>Keine Läufe im Umkreis von '+state.radius+' km</strong>Tipp oben auf deinen Standort und vergrößere den Umkreis.';
     $("out").innerHTML='<div class="empty">'+msg+'</div>';return}
@@ -805,7 +925,7 @@ function render(){
     if(favL.length)html+='<h2 class="month">Gemerkt, noch nicht angemeldet</h2>'+favL.map(r=>card(r,true)).join("");
     $("out").innerHTML=html;if(anim){riseIn($("out"));const b=document.querySelector(".ang .big");if(b&&daysTo(regL[0].d)>1)countUp(b,daysTo(regL[0].d))}return}
   for(const r of list){const d=dt(r.d),key=d.getFullYear()+"-"+d.getMonth();
-    if(key!==cur){cur=key;html+='<h2 class="month">'+MON[d.getMonth()]+" "+d.getFullYear()+"</h2>"}
+    if(sortier==="d"&&key!==cur){cur=key;html+='<h2 class="month">'+MON[d.getMonth()]+" "+d.getFullYear()+"</h2>"}
     html+=card(r,false)}
   $("out").innerHTML=html;if(anim)riseIn($("out"));}
 
@@ -830,21 +950,23 @@ $("wsearch").addEventListener("click",()=>{closeSheets();$("field").hidden=false
 document.querySelectorAll(".tab[role=tab]").forEach(b=>b.addEventListener("click",()=>{if(state.tab===b.dataset.k)return;state.tab=b.dataset.k;save();animNext=true;render();window.scrollTo({top:0,behavior:RM?"auto":"smooth"})}));
 
 // Startpunkt: PLZ/Ort-Suche (offline)
+// Vollständig getippte PLZ zuerst: „9020“ meint Klagenfurt, nicht 90201 in Deutschland
+const genau=(l,z)=>l.filter(e=>e.z===z).concat(l.filter(e=>e.z!==z));
 function find(q){q=q.trim();if(!q)return[];
-  if(/^\d+$/.test(q))return PLZ.filter(e=>e.z.startsWith(q)).slice(0,8);
+  if(/^\d+$/.test(q))return genau(PLZ.filter(e=>e.z.startsWith(q)),q).slice(0,8);
   // PLZ und Ort in beliebiger Reihenfolge („94330 Aiterhofen“, „Aiterhofen, 94330“): die PLZ entscheidet, der Ortsname sortiert vor
   const zm=q.match(/\d{3,5}/);
-  if(zm){const z=zm[0],n=norm(q.replace(/\d+/g," ").replace(/[,;]/g," ").replace(/\s+/g," ").trim()),c=PLZ.filter(e=>e.z.startsWith(z));
+  if(zm){const z=zm[0],n=norm(q.replace(/\d+/g," ").replace(/[,;]/g," ").replace(/\s+/g," ").trim()),c=genau(PLZ.filter(e=>e.z.startsWith(z)),z);
     if(!n)return c.slice(0,8);
     return c.filter(e=>e.n.startsWith(n)).concat(c.filter(e=>!e.n.startsWith(n)&&e.n.includes(n)),c.filter(e=>!e.n.includes(n))).slice(0,8)}
-  q=q.replace(/^st\.?\s+/i,"Sankt ");
+  q=q.replace(/(^|\s)st\.?\s+/gi,"$1Sankt ");
   const n=norm(q),a=[],b=[],seen=new Set();
-  for(const e of PLZ){if(seen.has(e.p))continue;if(e.n.startsWith(n)){seen.add(e.p);a.push(e)}else if(b.length<20&&e.n.includes(n)){seen.add(e.p);b.push(e)}}
+  for(const e of PLZ){const k=e.p+(e.at?"|AT":"");if(seen.has(k))continue;if(e.n.startsWith(n)){seen.add(k);a.push(e)}else if(b.length<20&&e.n.includes(n)){seen.add(k);b.push(e)}}
   a.sort((x,y)=>x.p.length-y.p.length);return a.concat(b).slice(0,8)}
 let hits=[],sel=-1;
 function showSugg(){const ul=$("sugg");
   if(!hits.length){ul.hidden=true;$("start").setAttribute("aria-expanded","false");return}
-  ul.innerHTML=hits.map((e,i)=>'<li role="option" data-i="'+i+'" aria-selected="'+(i===sel)+'"><b>'+e.z+'</b><span>'+esc(e.p)+'</span></li>').join("");
+  ul.innerHTML=hits.map((e,i)=>'<li role="option" data-i="'+i+'" aria-selected="'+(i===sel)+'"><b>'+e.z+'</b><span>'+esc(e.p)+(e.at?'<i class="land">AT</i>':"")+'</span></li>').join("");
   ul.hidden=false;$("start").setAttribute("aria-expanded","true")}
 // Der gewählte Startpunkt steht im Eingabefeld selbst (mit Haken), nicht klein darunter
 let homeShown=false;
@@ -902,29 +1024,37 @@ $("geo").addEventListener("click",()=>{const g=$("geo");
 buildFilters();applyTheme();
 $("out").innerHTML='<div class="empty"><strong>Läufe werden geladen …</strong>Einen Moment.</div>';
 function gutStand(j){return !!j&&Array.isArray(j.races)&&j.races.length>0&&typeof j.updated==="string"}
-function zeigeLaeufe(j){META=j;prepare(j.races);$("stand").textContent="Läufe-Stand: "+fmt(j.updated)+" · "+R.length+" Läufe. "}
+// Österreich: eigene Datei, wird zu den deutschen Läufen gemischt (fehlt sie, bleibt es bei Deutschland)
+let ATJ=null;
+async function ladeAT(){try{let t=null;
+    if(NATIVE){const [c,b]=await Promise.all([cacheGet("racesat"),fetch(DATA_DIR+"races-at.json").then(r=>r.ok?r.text():null).catch(()=>null)]);
+      const k=[c,b].map(t=>{try{return t?JSON.parse(t):null}catch(e){return null}}).filter(gutStand).sort((a,b)=>a.updated<b.updated?1:a.updated>b.updated?-1:0);if(k.length)ATJ=k[0]}
+    if(!ATJ){const res=await holeDaten("races-at.json",{cache:"no-cache"});if(res.ok){const j=await res.json();if(gutStand(j))ATJ=j}}}catch(e){}}
+async function auffrischenAT(){try{const res=await mitZeit(WEB_URL+"data/races-at.json",20000);if(!res.ok)return false;const t=await res.text(),j=JSON.parse(t);if(!gutStand(j))return false;
+  await cachePut("racesat",t);const neu=!ATJ||j.updated!==ATJ.updated||j.races.length!==ATJ.races.length;ATJ=j;return neu}catch(e){return false}}
+function zeigeLaeufe(j){META=j;prepare(j.races.concat(ATJ?ATJ.races:[]));$("stand").textContent="Läufe-Stand: "+fmt(j.updated)+" · "+R.length+" Läufe. "}
 // iPhone-App: frische Daten von der Website holen (höchstens 20 Sekunden), speichern und nur bei Änderungen neu zeichnen
-async function auffrischen(len){try{const res=await mitZeit(WEB_URL+"data/races.json",20000);if(!res.ok)return;const t=await res.text(),j=JSON.parse(t);if(!gutStand(j))return;
-  await cachePut("races",t);if(t.length!==len||j.updated!==META.updated){zeigeLaeufe(j);render();planePush()}}catch(e){}}
+async function auffrischen(len){const at=await auffrischenAT();try{const res=await mitZeit(WEB_URL+"data/races.json",20000);if(!res.ok)throw 0;const t=await res.text(),j=JSON.parse(t);if(!gutStand(j))throw 0;
+  await cachePut("races",t);if(at||t.length!==len||j.updated!==META.updated){zeigeLaeufe(j);render();planePush()}}catch(e){if(at&&META){zeigeLaeufe(META);render()}}}
 (async()=>{
   if(NATIVE)await zustandAusApp();
-  let len=0;
+  let len=0;const atLaden=ladeAT();
   try{let j=null;
     if(NATIVE){const [c,b]=await Promise.all([cacheGet("races"),fetch(DATA_DIR+"races.json").then(r=>r.ok?r.text():null).catch(()=>null)]);
       const k=[c,b].map(t=>{try{return t?{t,j:JSON.parse(t)}:null}catch(e){return null}}).filter(x=>x&&gutStand(x.j)).sort((a,b)=>a.j.updated<b.j.updated?1:a.j.updated>b.j.updated?-1:0);
       if(k.length){j=k[0].j;len=k[0].t.length}}
     if(!j){const res=await holeDaten("races.json",{cache:"no-cache"});if(!res.ok)throw 0;j=await res.json()}
     if(!gutStand(j))throw 0;
-    zeigeLaeufe(j);render();
+    await atLaden;zeigeLaeufe(j);render();
     const h=decodeURIComponent((location.hash||"").slice(1));if(h&&R.some(r=>r.id===h))openDetail(h);
     if(pushOpen&&R.some(r=>r.id===pushOpen)){openDetail(pushOpen);pushOpen=null}
-    else if(!state.onboarded&&!h)openWelcome();else setTimeout(askReg,800);
+    else if(!state.onboarded&&!h){if(window.willkommen)willkommen();else{window.WK_WARTET=true;setTimeout(()=>{if(window.WK_WARTET){window.WK_WARTET=false;openWelcome()}},2500)}}   // Begrüßung (willkommen.js) kann einen Moment später geladen seinelse setTimeout(askReg,800);
     planePush()}
   catch(e){$("out").innerHTML='<div class="empty"><strong>Läufe konnten nicht geladen werden</strong>Prüf deine Verbindung und lade die Seite neu.</div>'}
   // iPhone-App: Startbild (Race-Hunt-Schriftzug) erst ausblenden, wenn die Läufe da sind (sonst kurz weiß); spätestens nach 4 s blendet es sich selbst aus
   if(NATIVE){const S=PL("SplashScreen");if(S)requestAnimationFrame(()=>setTimeout(()=>S.hide({fadeOutDuration:250}).catch(()=>{}),60))}
   if(NATIVE)auffrischen(len);
-  try{const res=await fetch(DATA_DIR+"plz.json");const j=await res.json();PLZ=j.map(a=>({z:a[0],p:a[1],la:a[2],lo:a[3],n:norm(a[1])}))}
+  try{const [res,ra]=await Promise.all([fetch(DATA_DIR+"plz.json"),fetch(DATA_DIR+"plz-at.json").catch(()=>null)]);const j=(await res.json()).concat(ra&&ra.ok?await ra.json().catch(()=>[]):[]);PLZ=j.map(a=>({z:a[0],p:a[1],la:a[2],lo:a[3],at:a[4]==="AT",n:norm(a[1].replace(/(^|\s)St\. /g,"$1Sankt "))}))}
   catch(e){$("start").placeholder="Ortssuche gerade nicht verfügbar"}
 })();
 // iPhone-App: vom linken Rand nach rechts wischen führt von der Laufseite (oder vom Melden) zurück, die Seite folgt dabei dem Finger

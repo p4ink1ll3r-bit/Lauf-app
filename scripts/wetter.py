@@ -146,6 +146,9 @@ def main():
     heute = jetzt.date()
     os.makedirs(AUS, exist_ok=True)
     alle = json.load(open(os.path.join(ROOT, "data", "races.json"), encoding="utf-8"))["races"]
+    at = os.path.join(ROOT, "data", "races-at.json")   # Österreich liegt in einer eigenen Datei
+    if os.path.exists(at):
+        alle += json.load(open(at, encoding="utf-8"))["races"]
     alle = [r for r in alle if r.get("lat") and r.get("lon") and (r.get("end") or r["date"]) >= heute.isoformat()]
 
     t = typisch(alle)
