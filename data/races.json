@@ -125982,6 +125982,40 @@
     "fee": "Erwachsene 20 km 9 €, 10 km 9 €, 5 km 8 € (2 km 5 €; Vereinsmitglieder kostenlos; Schüler/Jugend 4–5 €, Nachmeldung +3 €; Ausgabe 2026)",
     "parking": "Wenige Plätze am Kurpark; Parkplätze an den Ortseingängen Richtung Bad Suderode (Ramberg) und Allrode (Ausgabe 2026)"
    }
+  },
+  {
+   "id": "3-rivers-marathon-passau-2027",
+   "type": "road",
+   "name": "3 Rivers Marathon Passau",
+   "place": "Passau",
+   "bezirk": "Niederbayern",
+   "kreis": "Stadt Passau",
+   "lat": 48.573,
+   "lon": 13.451,
+   "date": "2027-10-17",
+   "confirmed": true,
+   "distances": [
+    "10",
+    "HM",
+    "M"
+   ],
+   "url": "https://marathonpassau.de/",
+   "source": "https://marathonpassau.de/",
+   "info": "Erste Ausgabe: Marathon, Halbmarathon und 10 km (Classic Run) entlang von Donau, Inn und Ilz, dazu Fun Run 4,2 km und Kinderläufe. Startzeiten: Marathon 10:00, Halbmarathon 11:00, 10 km 14:15, Fun Run 15:00 Uhr. Untergrund Marathon und Halbmarathon 60 % Asphalt, 40 % Schotter; Halbmarathon mit Abschnitt auf der österreichischen Inn-Seite bis Wernstein. Gegen 10 € Aufpreis (Flex-Option) Wechsel auf eine kürzere Strecke, Übertragung oder Verschiebung auf 2028 bis 10.10.2027.",
+   "checked": "2026-12-21",
+   "fee": "Marathon 79 €, ab 01.04.2027 89 €, ab 01.09.2027 99 €; Halbmarathon 49 €, ab 01.04.2027 59 €, ab 01.09.2027 69 €; 10 km 29 €, ab 01.04.2027 35 €, ab 01.09.2027 39 € (Fun Run 4,2 km 19 €; Kinderläufe 7 bis 9 €; Flex-Option +10 €)",
+   "start_time": "10:00",
+   "start_place": "Passau, Altstadt (Halbmarathon-Start am Rathaus an der Donau)",
+   "pickup": "Sa 16.10.2027 17:00–20:00 Uhr (Ort folgt) und So 17.10.2027 ab 07:00 bis 30 Minuten vor dem jeweiligen Start",
+   "aid": "Marathon 6 Verpflegungspunkte (km 5, 11, 17, 24, 30, 37,5), Halbmarathon 3, 10 km 1, jeweils plus Zielverpflegung",
+   "cutoff": "Zielschluss Marathon und 10 km 16:00 Uhr, Halbmarathon 14:30 Uhr",
+   "waiver": "Unter 18 (Halbmarathon ab 16, 10 km ab 12 Jahren): schriftliche Einverständniserklärung der Eltern zur Startnummernausgabe mitbringen. Marathon erst ab 18.",
+   "waiver_url": "https://marathonpassau.de/halbmarathon/",
+   "elevation": [
+    60,
+    140,
+    280
+   ]
   }
  ]
 }
