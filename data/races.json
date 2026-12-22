@@ -25851,7 +25851,7 @@
    "kreis": "LK Rastatt",
    "lat": 48.891,
    "lon": 8.234,
-   "date": "2027-09-25",
+   "date": "2027-10-02",
    "confirmed": true,
    "prev_date": "2026-09-26",
    "distances": [
@@ -25859,8 +25859,8 @@
     "10"
    ],
    "source": "https://www.hdsports.org/laufkalender-deutschland",
-   "checked": "2026-12-19",
-   "info": "Termin 2027 laut hdsports vom Veranstalter bestätigt (2026: 26.09.). Strecken laut hdsports. Veranstalter Turngemeinde Germania Ötigheim 1907. 49. Ötigheimer Herbstlauf war am 26.09.2026: 5 km und 10 km (zwei Runden durch den Ötigheimer Wald) um 14:45 Uhr, dazu Kinder- und Schülerläufe, 2025 mit 500 Gemeldeten",
+   "checked": "2026-12-21",
+   "info": "Strecken laut hdsports. Veranstalter Turngemeinde Germania Ötigheim 1907. 49. Ötigheimer Herbstlauf war am 26.09.2026: 5 km und 10 km (zwei Runden durch den Ötigheimer Wald) um 14:45 Uhr, dazu Kinder- und Schülerläufe, 2025 mit 500 Gemeldeten. 50. Internationaler Ötigheimer Herbstlauf am 02.10.2027 laut Anmeldeseite der Zeitnahme (my.raceresult.com/440019)",
    "url": "https://www.tgoetigheim.de/veranstaltungen/herbstlauf/",
    "prev": {
     "fee": "Teilnahme kostenlos (laut Ausgabe 2026)",
@@ -113801,16 +113801,16 @@
    "kreis": "LK Roth",
    "lat": 49.26,
    "lon": 11.146,
-   "date": "2027-05-08",
-   "confirmed": false,
+   "date": "2027-04-17",
+   "confirmed": true,
    "distances": [
     "4,6",
     "10"
    ],
-   "url": "https://tv-eckersmuehlen.de/",
-   "source": "https://www.runme.de/deutschland/dorflauf-eckersmuehlen/",
-   "info": "Termin 2027 noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Veranstalter TV 1923 Eckersmühlen; Startzeit der letzten Ausgabe laut RUNME.",
-   "checked": "2026-11-11",
+   "url": "https://dorflauf-eckersmuehlen.de/",
+   "source": "https://dorflauf-eckersmuehlen.de/",
+   "info": "Veranstalter TV 1923 Eckersmühlen; Startzeit der letzten Ausgabe laut RUNME. 12. Eckersmühlener Dorflauf am 17.04.2027 laut Veranstalter (TV Eckersmühlen), Online-Anmeldung ab Januar 2027; Hauptlauf 10 km, dazu Kinder- und Jugendläufe",
+   "checked": "2026-12-21",
    "prev": {
     "start_time": "14:15"
    }
@@ -126016,6 +126016,265 @@
     140,
     280
    ]
+  },
+  {
+   "id": "halloween-run-bremen-2027",
+   "type": "road",
+   "name": "Halloween Run Bremen",
+   "place": "Bremen (Werdersee)",
+   "bezirk": "Bremen",
+   "kreis": "Stadt Bremen",
+   "lat": 53.062,
+   "lon": 8.79,
+   "date": "2027-10-31",
+   "confirmed": true,
+   "distances": [
+    "8,333",
+    "16,666",
+    "25",
+    "M"
+   ],
+   "url": "https://halloween-run-bremen.de",
+   "source": "https://halloween-run-bremen.de/teilnehmerinfos/ausschreibung-2027/",
+   "info": "Kostümlauf am Werdersee laut Ausschreibung 2027: Rundkurs 8,333 km, Marathon 13:00 Uhr, 25 km 14:00 Uhr, 16,666 km und 8,333 km 14:25 Uhr, Spuk-Lauf 1 km 14:10 Uhr; Transponder-Zeitnahme, auch Walking-Wertungen und Staffeln. Online-Anmeldung bis zum Limit oder am Lauftag bis 13:30 Uhr.",
+   "checked": "2026-12-21",
+   "fee": "Bis 30.04.2027: 8,333 km 12,33 €, 16,666 km 17,66 €, 25 km 22,25 €, Marathon 27,42 €; danach stufenweise teurer (01.05.–08.08.2027 Marathon 34,42 €, am Lauftag 65,42 €) (Spuk-Lauf 1 km 8,11 €; Staffeln extra)",
+   "start_time": "13:00",
+   "start_place": "Grillwiese am Werdersee (DLRG-Wache)",
+   "cutoff": "Zielschluss 17:30 Uhr"
+  },
+  {
+   "id": "loop100-fischen-2027",
+   "type": "trail",
+   "name": "Loop100",
+   "place": "Fischen im Allgäu",
+   "bezirk": "Schwaben",
+   "kreis": "LK Oberallgäu",
+   "lat": 47.461,
+   "lon": 10.272,
+   "date": "2027-01-30",
+   "confirmed": true,
+   "distances": [
+    "100"
+   ],
+   "url": "https://loop-100.de/",
+   "source": "https://loop-100.de/",
+   "info": "Bis zu 100 Runden à 1 km auf einem Rundkurs beim TSV Fischen (Grundbachweg 2), solo, als Duo oder 4er-Team; Start Solo 07:45 Uhr, Duo 11:00 Uhr, Team 13:00 Uhr, Schluss gegen 17 Uhr. Startplätze begrenzt.",
+   "checked": "2026-12-21",
+   "fee": "10 € pro Person (Solo, Duo oder 4er-Team, Team also 40 €)",
+   "start_time": "07:45",
+   "start_place": "TSV Fischen, Grundbachweg 2"
+  },
+  {
+   "id": "ruhal-rund-um-halle-2027",
+   "type": "road",
+   "name": "RuHAL – Rund um Halle (50 km)",
+   "place": "Halle (Saale)",
+   "bezirk": "Halle",
+   "kreis": "Stadt Halle (Saale)",
+   "lat": 51.483,
+   "lon": 11.972,
+   "date": "2027-02-14",
+   "confirmed": true,
+   "distances": [
+    "50"
+   ],
+   "url": "https://my.raceresult.com/437737/",
+   "source": "https://my.raceresult.com/437737/",
+   "info": "20. RuHAL – Rund um Halle, 50-km-Ultramarathon am 14.02.2027 laut Anmeldeseite (RaceResult). Rundkurs um Halle laut Laufkalender (running.life) über Saaleaue, Dölauer Heide und Hufeisensee. Startgeld und Startzeit noch nicht veröffentlicht.",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "rainforest-run-freiburg-2027",
+   "type": "road",
+   "name": "Rainforest Run Freiburg",
+   "place": "Freiburg im Breisgau",
+   "bezirk": "Freiburg",
+   "kreis": "Stadt Freiburg",
+   "lat": 47.994,
+   "lon": 7.847,
+   "date": "2027-06-06",
+   "confirmed": true,
+   "distances": [
+    "5,2",
+    "7,8"
+   ],
+   "url": "https://rainforestrun-freiburg.de/",
+   "source": "https://rainforestrun-freiburg.de/",
+   "info": "8. Rainforest Run Freiburg am 06.06.2027 laut Veranstalter (Save the Date), Benefizlauf für ein Regenwaldprojekt mit festem Startgeld. 2026: 5,2 km (auch Nordic Walking) und 7,8 km, Kinderläufe 1 km, 1370 Anmeldungen.",
+   "checked": "2026-12-21",
+   "prev": {
+    "start_time": "10:15"
+   }
+  },
+  {
+   "id": "alois-andritzki-lauf-radibor-2027",
+   "type": "road",
+   "name": "Alois-Andritzki-Lauf",
+   "place": "Radibor",
+   "bezirk": "Dresden",
+   "kreis": "LK Bautzen",
+   "lat": 51.245,
+   "lon": 14.398,
+   "date": "2027-10-03",
+   "confirmed": false,
+   "prev_date": "2026-10-03",
+   "distances": [
+    "6"
+   ],
+   "url": "https://baer-service.de/veranstaltung/AAL/",
+   "source": "https://baer-service.de/veranstaltung/AAL/",
+   "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach dem Vorjahr (2026 am 03.10., Tag der Deutschen Einheit). 2026 laut Zeitnehmer: Hauptlauf 6 km um 10:10 Uhr, Altersklassenstrecken 500 m bis 4 km, Start Am Kohlegraben 2, Teilnahme kostenfrei.",
+   "checked": "2026-12-21",
+   "prev": {
+    "start_time": "10:10",
+    "fee": "kostenfrei"
+   }
+  },
+  {
+   "id": "altmuehltal-panoramaweg-ultra-trail-2027",
+   "type": "trail",
+   "name": "Altmühltal-Panoramaweg Ultra Trail",
+   "place": "Kelheim",
+   "bezirk": "Niederbayern",
+   "kreis": "LK Kelheim",
+   "lat": 48.917,
+   "lon": 11.886,
+   "date": "2027-10-15",
+   "confirmed": false,
+   "prev_date": "2026-10-16",
+   "distances": [
+    "200"
+   ],
+   "url": "https://altmuehltal.wixsite.com/altmuehltaltrail/blank",
+   "source": "https://altmuehltal.wixsite.com/altmuehltaltrail/blank",
+   "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach dem Vorjahr (2026: 16.–17.10.). 200 km auf dem Altmühltal-Panoramaweg, 4210 Hm bergauf, Zeitlimit 42 Stunden, teils Selbstversorgung (Verpflegung etwa alle 20–25 km), nur für erfahrene Ultra-Trail-Läufer, ITRA- und UTMB-Wertung. 2026 Start 10:00 Uhr, Meldeschluss 04.10.2026, Teilnehmerzahl begrenzt.",
+   "checked": "2026-12-21",
+   "elevation": [
+    4210
+   ],
+   "prev": {
+    "start_time": "10:00",
+    "fee": "65 € (Organisationsbeitrag)"
+   }
+  },
+  {
+   "id": "baiersdorfer-krenlauf-2027",
+   "type": "road",
+   "name": "Baiersdorfer Krenlauf",
+   "place": "Baiersdorf",
+   "bezirk": "Mittelfranken",
+   "kreis": "LK Erlangen-Höchstadt",
+   "lat": 49.658,
+   "lon": 11.036,
+   "date": "2027-04-18",
+   "confirmed": false,
+   "prev_date": "2026-04-19",
+   "distances": [
+    "10"
+   ],
+   "url": "https://www.lauftreff-baiersdorf.de/",
+   "source": "https://www.lauftreff-baiersdorf.de/krenlauf-2026/",
+   "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach dem Vorjahr (7. Krenlauf am 19.04.2026). 2026: Hauptlauf 10 km (2 Runden), Hobbylauf und Nordic Walking 5 km, Schüler- und Bambinilauf; Online-Meldung bis 13.04.2026, Nachmeldung 4 € teurer, Teilnehmerzahl begrenzt.",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "schneller-zehner-rodenbach-2027",
+   "type": "road",
+   "name": "Schneller Zehner",
+   "place": "Rodenbach (Niederrodenbach)",
+   "bezirk": "Darmstadt",
+   "kreis": "Main-Kinzig-Kreis",
+   "lat": 50.15,
+   "lon": 9.033,
+   "date": "2027-03-28",
+   "confirmed": false,
+   "prev_date": "2026-03-29",
+   "distances": [
+    "5",
+    "10"
+   ],
+   "url": "https://tgs-niederrodenbach.de/",
+   "source": "https://tgs-niederrodenbach.de/event/30-schneller-zehner-2/",
+   "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach dem Vorjahr (30. Schneller Zehner am 29.03.2026; der geschätzte 28.03.2027 ist Ostersonntag, ein anderer Sonntag ist gut möglich). Volks- und Straßenlauf der TGS Niederrodenbach über 5 und 10 km, Start Zum Waldstadion, Strecke durch den Bulauwald; 2026 Start 09:30 Uhr, Anmeldung über RaceResult.",
+   "checked": "2026-12-21",
+   "prev": {
+    "start_time": "09:30"
+   }
+  },
+  {
+   "id": "muko-lauf-wald-2027",
+   "type": "road",
+   "name": "Muko-Lauf Wald",
+   "place": "Wald (Ostallgäu)",
+   "bezirk": "Schwaben",
+   "kreis": "LK Ostallgäu",
+   "lat": 47.723,
+   "lon": 10.558,
+   "date": "2027-09-18",
+   "confirmed": false,
+   "prev_date": "2026-09-19",
+   "distances": [
+    "4,5",
+    "10",
+    "HM"
+   ],
+   "url": "https://www.muko-wald.de/der-spendenlauf.html",
+   "source": "https://www.muko-wald.de/der-spendenlauf.html",
+   "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach dem Vorjahr (4. Walder Muko-Lauf am 19.09.2026). Start an der WaldHalla, Strecken auf unbefahrenen Wegen rund um Wald, Verpflegung auf halber Strecke, Transponder-Zeitmessung. 2026: 10 km und Halbmarathon 13:00 Uhr, 4,5 km 13:15 Uhr, Startnummernausgabe ab 10:30 Uhr.",
+   "checked": "2026-12-21",
+   "charity": "Alle Spendengelder gehen an den Mukoviszidose e.V. (Bonn)",
+   "start_place": "WaldHalla, Wald",
+   "prev": {
+    "start_time": "13:00",
+    "fee": "4,5 km und 10 km 25 €, ab 01.09. 35 €; Halbmarathon 30 €, ab 01.09. 40 € (Kinder bis 15 Jahre 13 €/18 €, Kids Run kostenlos)"
+   }
+  },
+  {
+   "id": "salamander-run-tuerkheim-2027",
+   "type": "road",
+   "name": "Salamander Run",
+   "place": "Türkheim",
+   "bezirk": "Schwaben",
+   "kreis": "LK Unterallgäu",
+   "lat": 48.064,
+   "lon": 10.642,
+   "date": "2027-09-30",
+   "confirmed": false,
+   "prev_date": "2026-10-01",
+   "distances": [
+    "5"
+   ],
+   "url": "https://salamander-windows.de/salamander-run",
+   "source": "https://salamander-windows.de/salamander-run",
+   "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach dem Vorjahr (2026 am Donnerstag, 01.10.). 5-km-Benefizlauf in den Wertachauen, überwiegend Feld- und Waldwege; 2026 Einlass 17:00 Uhr, Start gegen 17:30 Uhr in Gruppen, Ergebnisliste veröffentlicht.",
+   "checked": "2026-12-21",
+   "charity": "Kinderhospiz St. Nikolaus",
+   "prev": {
+    "start_time": "17:30",
+    "fee": "15 € (Kinder bis 14 Jahre 12 €)"
+   }
+  },
+  {
+   "id": "laufchallenge-mellendorfer-tv-2027",
+   "type": "road",
+   "name": "Laufchallenge Mellendorfer TV",
+   "place": "Wedemark-Mellendorf",
+   "bezirk": "Hannover",
+   "kreis": "Region Hannover",
+   "lat": 52.541,
+   "lon": 9.743,
+   "date": "2027-08-22",
+   "confirmed": false,
+   "prev_date": "2026-08-23",
+   "distances": [
+    "4,5",
+    "10"
+   ],
+   "url": "https://my.raceresult.com/396040/",
+   "source": "https://my.raceresult.com/396040/",
+   "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach dem Vorjahr (1. Laufchallenge am 23.08.2026). 2026 laut Anmeldeseite: 10 km und 4,5 km Challenge, Schüler- und Bambinilauf; Start und Ziel Silke-Hanebuth-Sportpark laut Laufkalender, Teil des Sparkassen-Laufpasses Region Hannover.",
+   "checked": "2026-12-21"
   }
  ]
 }
