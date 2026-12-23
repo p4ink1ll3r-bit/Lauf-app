@@ -2559,7 +2559,7 @@
    "reg_close": "2026-12-28",
    "fee": "5 km 20 € · 10 km 25 €",
    "start_time": "13:00",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "source": "https://www.808project.de/silvesterlauf/sl-ausschreibung",
    "start_place": "Illerstadion, Illerdamm 12, 87435 Kempten",
    "aid": "Zielverpflegung",
@@ -2582,8 +2582,7 @@
    "bezirk": "Schwaben",
    "kreis": "Stadt Kempten (Allgäu)",
    "showers": "Umkleiden und Toiletten im Illerstadion",
-   "dogs": "Hunde nicht erlaubt",
-   "sold_out": true
+   "dogs": "Hunde nicht erlaubt"
   },
   {
    "id": "crossdogs-silvestertrail-2026",

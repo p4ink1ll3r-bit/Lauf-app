@@ -1,786 +1,735 @@
 # Änderungen auf Veranstalterseiten
 
-Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverändert · 66 neu im Bestand · 191 nicht abrufbar · 56 per robots.txt gesperrt
+Stand: 23.12.2026 09:23 · 3791 Seiten geprüft · 242 geändert · 3171 unverändert · 121 neu im Bestand · 206 nicht abrufbar · 51 per robots.txt gesperrt
 
 ## Geändert
 
-- **crossdogs-silvestertrail-2026** – https://crossdog.de/event/crossdogs-silvester-trail/  (nennt jetzt das Jahr des Laufs)
-  - neu: 08:30, 10:00uhr, 10:10, 10:10uhr, 10:40, 10:50uhr, 13:30uhr
-  - weg: 09:00, 10:15uhr, 10:20, 10:35, 10:55uhr, 11:00uhr, 13:00uhr
-- **seenlandmarathon-2027** – https://www.seenlandmarathon.de/  (nennt jetzt das Jahr des Laufs)
+- **silvesterlauf-pfaffenhofen-glonn-2026** – https://www.silvesterlauf-pfaffenhofen-glonn.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 22.november, 23.november2026
-- **panorama-run-guntersleben-2027** – https://www.tsv-guentersleben.de/seite/748569  (nennt jetzt das Jahr des Laufs)
-  - neu: 11.04.2027
-  - weg: 19.04.2026
+  - weg: 05.dezember
+- **aichacher-dreikonigslauf-2027** – https://lc-aichach.jimdoweb.com/  (nennt jetzt das Jahr des Laufs)
+  - neu: 20.12., 1:23
+  - weg: –
+- **silberwaldlauf-2027** – https://datasport.com/de/events/silberwaldlauf-2027  (nennt jetzt das Jahr des Laufs)
+  - neu: 09:45
+  - weg: 10:15
 - **djk-domlauf-passau-2027** – https://djk.domlauf.bistum-passau.de/
-  - neu: 2027
-  - weg: –
+  - neu: –
+  - weg: 18.12.2026, 2028
+- **ultratrail-frankische-schweiz-2027** – https://www.ultratrail-fraenkische-schweiz.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 21.februar2027
+  - weg: 1.dezember2026
 - **hiro-run-2027** – https://running.life/de/termine/valuniq-hiro-run
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **dreiburgenland-marathon-2027** – https://www.hotel-schuerger.de  (nennt jetzt das Jahr des Laufs)
-  - neu: €369
-  - weg: 01.01.2027, 26.07., 30.12.2028, 2028
-- **bamberg-weltkulturerbelauf-2027** – https://www.weltkulturerbelauf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 10.01.
-  - weg: –
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **rogatemarktlauf-ergoldsbach-2027** – https://www.tsv-ergoldsbach.de
+  - neu: 10:30, 10:30uhr, 11:00, 11:40
+  - weg: 15:12uhr
+- **herzogstadtlauf-straubing-2027** – https://www.herzogstadtlauf.de  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 10:59, 11:38, 12:04
-- **eggenfeldener-stadtlauf-2027** – https://www.eggenfelden.de/  (nennt jetzt das Jahr des Laufs)
+  - weg: 01.01.2027, anmeldung ab
+- **breitenberg-bewegt-dich-2027** – https://spoferan.com/events/breitenberg-bewegt-dich
+  - neu: 10:20, 10:32, 11:19, 11:22, 11:28, 11:38, 19:00, 1:44, 1:47, 1:50, 1:51, 1:53, 20:37, 21:12, 23:47
+  - weg: 00:01, 00:02, 00:03, 00:10, 00:11, 00:19, 00:21, 00:23, 00:24, 00:26, 00:27, 00:29, 00:31, 00:34, 00:36
+- **baerenlauf-grafenau-2027** – https://www.wsv-grafenau.de  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 20.dezember2026
+  - weg: 31.mai2026
 - **schwarzwihrberglauf-roetz-2027** – https://gotrail.run/de/termine/schwarzwihrberglauf-rotz
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **nightrun-and-beats-deggendorf-2027** – https://running.life/de/termine/nightrun-beats-stadt-deggendorf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **oberaudorf-trail-festival-2027** – https://www.oberaudorftrailfestival.com  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 18:00
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **labertal-lauf-2027** – https://running.life/de/termine/labertallauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **fichtelultra-2027** – https://fichtelultra.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 12.juli2026, 12.november2026, 16.oktober2027, 27.12.2026, 27.dezember2026, 2027, 10:00
-  - weg: 17.oktober2026, anmeldung startet
-- **memminger-altstadtlauf-2027** – https://www.mm-altstadtlauf.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 19.09.2027, 2027
-  - weg: –
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **sri-chinmoy-peace-mile-6-stunden-lauf-2027** – https://gotrail.run/de/termine/sri-chinmoy-peace-mile-6-stunden-lauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **bibersfelder-herbstlauf-2026, bibersfelder-herbstlauf-2027, vellberger-volkslauf-2027** – https://stadtwerke-hall.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 07:30, 21:00uhr
-  - weg: 17:30uhr
-- **bietigheimer-silvesterlauf-2026, bietigheimer-silvesterlauf-2027** – https://lgne-running.de/silvesterlauf  (nennt jetzt das Jahr des Laufs)
-  - neu: 11:57
-  - weg: 01.10.2026, 31.dezember, 12:33
-- **hoehlenbaerenlauf-giengen-huerben-2027** – https://www.tv-huerben.de/
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **pleidelsheimer-suewag-lauf-2027** – https://www.gsvpleidelsheim.de/home.html  (nennt jetzt das Jahr des Laufs)
+  - neu: 17.12.2026
+  - weg: 17.11.2026
+- **missio-cross-challenge-2027** – https://www.missio-cross-challenge.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 2025
-- **neureuter-volkslauf-karlsruhe-2027** – https://tusneureut.de  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 09.11.2026, 1.november, 31.oktober, 10:15uhr
+  - weg: 19.märz2026, 2026
+- **liwa-laufevent-2027** – https://liwalauf.tsv-lichtenwald.de  (nennt jetzt das Jahr des Laufs)
+  - neu: abgesagt, nachmeldung
+  - weg: 13.09.2026
+- **black-forest-ultra-trail-run-2027** – https://www.ultra-trailrun.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 24.07.2027, 25.07.2027
+  - weg: –
+- **dreikoenigslauf-sperrfechter-freizeitpark-2027** – https://www.sperrfechter-freizeit.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 27.dezember
+  - weg: –
 - **sparkassenlauf-geislingen-2027** – https://www.tg-geislingen.de/
-  - neu: 23:32, 25:16, 25:17, 25:22, 32:31
-  - weg: 16.11.2026, 19.12., 20.12.2026, 22.11.2026, 26:25, 26:32, 29:34
+  - neu: 27:35
+  - weg: 21.november2026
+- **bergdorfmeile-karlsruhe-2027** – https://bergdorfmeile.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 25.06.2027, 2027
+  - weg: 26.06.2026
+- **reutlinger-altstadtlauf-2027** – https://www.igl-reutlingen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 26.09.
 - **esslinger-zeitung-lauf-2027** – https://www.esslinger-zeitung.de/sport/ez-lauf/infos-und-anmeldung
-  - neu: –
-  - weg: 28:28, 34:34
-- **eselsburger-tal-lauf-2027** – https://www.lauftreff-herbrechtingen.de/content/lauf/ausschreibung/  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.07.2027, 03.07.2027, 04.07.2027, 3.juli2027, 30.06.2027, 31.12.2027, 4.juli2027, 2027, 8.30uhr
-  - weg: 02.07.2025, 03.07.2024, 05.07.2025, 06.07.2025, 31.12.2024, 5.juli2025, 6.juli2025, 10,00eur, 13,00eur, 17,00eur, 6,00eur, 9,00eur, 2025
-- **kusterdinger-hornissenlauf-2027** – https://www.tsv-kusterdingen-la.de/
-  - neu: –
-  - weg: 22.oktober, 29.oktober2026
-- **baedleslauf-stuttgart-zuffenhausen-2027** – https://www.ssv-zuffenhausen.de/veranstaltungen/
-  - neu: 16:00, 16:00uhr, 19:00uhr
-  - weg: 20:00uhr
+  - neu: 10.januar, 000euro, 1000euro, 2026, 2027
+  - weg: 25:13
+- **herbstlauf-schutterwald-2027** – https://www.lfv-schutterwald.de/herbstlauf.html
+  - neu: 29.11.2026
+  - weg: 13.11.2026
+- **kaeppele-lauf-nuertingen-2027** – https://events.larasch.de/en/kaeppele-lauf-nuertingen  (nennt jetzt das Jahr des Laufs)
+  - neu: 13.januar2027, 20.januar
+  - weg: –
 - **gaensebratenvernichtungslauf-wiesbaden-2026, gaensebratenvernichtungslauf-wiesbaden-2027** – http://www.lcolympia.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 11:00, 9:00
-  - weg: 6:00
+  - neu: 19:30
+  - weg: 18:30
+- **rodgauer-winterlaufserie-2026, rodgauer-winterlaufserie-2027, rodgauer-winterlaufserie-2-lauf-2026, rodgauer-winterlaufserie-2-lauf-2027, rodgauer-winterlaufserie-3-lauf-2027, rodgauer-winterlaufserie-4-lauf-2027** – https://skgrodgau.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 08:35, 10:45
+  - weg: 22.11.2026, 17:59
 - **zwei-huegel-crosslauf-darmstadt-wixhausen-2027** – https://leichtathletik-wixhausen.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 16:30
+  - neu: 11.01.2027, 16:30
+  - weg: –
 - **buedingen-cross-2027** – https://laufprojektbuedingen.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 28.12.2026
-  - weg: –
+  - neu: 11:00, 11:00uhr, 13:00
+  - weg: 10:00, 12:00, 9:00uhr
+- **idsteiner-stadtlauf-2027** – http://www.tv1844idstein.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 1.dezember2026
+- **ahnataler-abendvolkslauf-2027** – https://www.ftsv-heckershausen.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 04.01.2027
+  - weg: 20.12.2026
 - **brueder-grimm-lauf-hanau-2027** – https://www.mkk.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 000euro, 130euro, 200euro
-  - weg: 1.januar2030
-- **lindwurmlauf-am-frankenstein-nieder-beerbach-2027** – https://www.frankenstein-bergturnfest.de/
+  - neu: –
+  - weg: 000euro, 130euro, 200euro
+- **ketteler-lauf-lauf-dem-krebs-davon-2027** – http://www.ketteler-krankenhaus.de
   - neu: 2027
-  - weg: 2026
+  - weg: 30.september2026
 - **taunussteiner-waldlauf-30-7-2027** – https://www.tvhahn.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 02.01.2027, 24.12.2026, 31.12.2026, 2027, 10:00, 10:30uhr, 15:00uhr, 16:30, 17:45, 18:00, 19:45, 20:00, 21:00, 21:30, 22:00
-  - weg: 10:15, 11:15, 15:00, 16:00, 17:15, 20:30
+  - neu: 13:45, 15:00, 16:00, 16:45
+  - weg: 14:00, 15:30, 16:30, 17:45, 18:15, 19:15, 19:45, 20:00, 22:00
+- **hochrhoen-bergtrail-hilders-2027** – https://beck-bergtrail.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 31.01.
+  - weg: –
+- **schottener-stauseelauf-2027** – https://www.tgv-schotten.de/
+  - neu: –
+  - weg: 17.10.2026
 - **kurparklauf-bad-homburg-v-d-hoehe-2027** – https://www.bad-homburg.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 1.januar2027, 24.12.2026, 10:00uhr, 12:00uhr
-  - weg: 16.12.2026, 09:00uhr
-- **treiser-volkslauf-staufenberg-treis-2027** – http://laufundwalkingtreff-treis.de/
-  - neu: 2027
+  - neu: 25.12.2026, 26.12.2026, 09:00uhr
+  - weg: 15:00uhr, 15:30uhr
+- **silvesterlauf-waldeck-2026** – http://bw-buergel.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 16.12.2026
   - weg: –
-- **beerfelder-stadtlauf-2027, beerfelder-waldlauf-2027** – https://www.skiclub-beerfelden.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 13.01.2027, 17.30uhr, 4:30uhr
-  - weg: 11.11.2026, 14.mai, 21.10.2026, 35:18, 39:46, 6:04, 6:06, 7:01, 7:11, 7:14, 7:15, 8:03
-- **erfurter-heros-weihnachtslauf-2026** – https://spendenmarsch.org/  (nennt jetzt das Jahr des Laufs)
-  - neu: 19.dezember2027, 23.mai2027, 25.september2027
-  - weg: 10.mai2026, 20.06.2026, 20.juni2026
-- **dittrichshuetter-neujahrslauf-2027** – https://lac-rudolstadt.de/
+- **stiefelburglauf-tonndorf-2027** – https://www.sv70tonndorf.de/
   - neu: –
-  - weg: 25.august2026
+  - weg: 29.09.2026
 - **schwarzatallauf-2027** – http://www.tsv-bad-blankenburg.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 18:00, 19:00
+  - neu: 15:00, 17:30
+  - weg: –
+- **vogelberglauf-bleicherode-2027** – http://www.bleicherode.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 08.01.2027, 09.01.2027, 20:00
+  - weg: –
+- **muehlhaeuser-altstadtlauf-2027** – http://www.muehlhausen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 1.september2027
+  - weg: 16.12.2026
 - **s-run-sparkassenlauf-rund-um-das-duenkreuz-2027** – https://www.sgb07.de/
-  - neu: 29.12.2026, 29.dezember2026, 16:00, 16:00uhr, 19:00uhr, 23:59uhr
-  - weg: 08.01.2027, 2027, 20:15, 22:00uhr, 23:15uhr
+  - neu: –
+  - weg: 29.dezember2026, 16:00uhr
+- **treffurter-stadtlauf-2027** – https://treffurt.de/
+  - neu: 14.dezember2026
+  - weg: 09.november2026, 16.12.2026, 9.november2026
 - **steiger-honig-lauf-2027** – http://www.ltv-erfurt.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 06.10., 18.08., 27.10., 16:30, 16:45, 17:30
-  - weg: 03.07., 26.10., 15:00, 16:00, 17:00, 18:30, 20:00, 20:30, 22:00
+  - neu: 14.10., 19.08., 28.10., 15:00, 16:00, 17:00, 18:30, 20:00, 22:00
+  - weg: 06.10., 17.08., 18.08., 27.10., 28.04.2026, 30.03., 16:30, 16:45
+- **bismarckturmlauf-2027** – https://fsv-neustadt-orla.de/
+  - neu: –
+  - weg: 07.09.2026, 3.oktober2027, 2027
 - **fackellauf-goerlitz-2026, fackellauf-goerlitz-2027** – https://running.life/de/termine/fackellauf-zgorzelec
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **braunsteichlauf-weisswasser-2026, braunsteichlauf-weisswasser-2027** – https://laufbewegung-wsw.de/braunsteichlauf-weisswasser/  (nennt jetzt das Jahr des Laufs)
-  - neu: 26.dezember2026, 10:02, 8:05
-  - weg: 10:04, 8:04
-- **leipziger-aok-plus-fruehjahrslauf-2027** – http://www.bsv-aok.de/
-  - neu: 1.dezember2026, 25euro, 2027
-  - weg: –
-- **geringswalder-schlossberglauf-2027** – http://www.lwv-geringswalde.de/
-  - neu: 2027
-  - weg: –
+  - neu: 27.dezember2026, 15:55, 9:57
+  - weg: 10:02, 15:54
+- **duebener-silvesterlauf-2026** – https://sv-bad-dueben.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 17:08
+  - weg: 17.12.2026, 14:00, 15:47
+- **ostritzer-fruehjahrslauf-14-roland-pietsch-gedenklauf-2027** – https://hsg-turbine-zittau.de/
+  - neu: 14:58
+  - weg: 30.12.2025, 2025, 19:58
 - **mensch-gegen-maschine-steinbach-2027** – https://running.life/de/termine/mensch-gegen-maschine-steinbach
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 26.oktober2026, €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **leipzig-marathon-2027** – http://www.leipzigmarathon.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 3.oktober1912, 25eur
+  - weg: 1.dezember
+- **raschuetzlauf-lampertswalde-2027** – http://www.sv-lampertswalde.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 14.12., 14.dezember, 30.04.2027, 18:00
+  - weg: 01.12.2026, 07.12.2026, 16.12.
+- **bluetenfestlauf-borthen-2027** – http://borthenerbluetenfest.de/
+  - neu: 03.mai2026, 3.mai
+  - weg: –
 - **zwickauer-sparkassen-stadtlauf-2027** – https://www.zwickau.de/de/index.php
-  - neu: 26.12.2026, 27.12.2026
-  - weg: –
-- **staedtelauf-plauen-hof-2027** – https://ksb-vogtland.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 1.januar2027, 15.dezember2026, 31.januar, 31.januar2027, 23:59uhr
-  - weg: 21.november2026, 24.november2026, 25.november2026, 30.november2026
-- **woelbbrueckenlauf-2027** – https://www.sg-kesselsdorf.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 08.02., 12.02.2027
-  - weg: 8.februar2027
+  - neu: 28.dezember
+  - weg: 10.12.2026, 18.12.2026, 21.12.2026
 - **gerhard-hamann-gedenklauf-crosslauf-2027** – https://lac-krostitz.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 13.märz2027, 16.januar2027, 20.dezember2026, 27.februar2027, 3.januar2027, 2027
-  - weg: 28.dezember2026, 29.dezember2026, 30.dezember2026, 16:00, 16:30, 17:00, 17:30, 18:00, 19:30
-- **muelsengrundlauf-2027** – http://www.motor-thurm.de/
-  - neu: 2025
-  - weg: 27.09.2026
+  - neu: 4.januar2027, 16:30, 18:00, 19:30
+  - weg: 20.dezember2026, 3.januar2027
+- **duebener-heidelauf-2027** – http://www.sv-bad-dueben.de/
+  - neu: 17:08
+  - weg: 17.12.2026, 14:00, 15:47
+- **drei-talsperren-marathon-2027** – http://www.drei-talsperren-marathon.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 18.september2027, 2027
+  - weg: –
 - **einsiedler-herbstcrosslauf-2027** – http://www.skiverein-einsiedel.de
-  - neu: 03.03.2013, 04.03.2013, 13.03.2016, 22.09.2025
-  - weg: 10.01.2016, 11.03.2014, 24.01.2017, 28.03.2016
-- **merseburger-neujahrslauf-2027** – https://www.kreissportbund-saalekreis.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 09.12.2026, 13.dezember2026, 14.12.2026, 9.dezember2026
+  - neu: 01.01.2019, 12.03.2014, 25.01.2016, 25.05.2015
+  - weg: 03.03.2013, 04.03.2013, 13.03.2016, 22.09.2025
+- **schlagenthiner-osterberglauf-2027** – http://www.laufundtriathlonvereingenthin.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 05.03.2027, 27.03.2027, 28.02.2027
+  - weg: 20.12.2026
 - **gommeraner-seenlauf-2027** – http://www.eintracht-gommern.de/
-  - neu: –
-  - weg: 13:00uhr
+  - neu: 2027
+  - weg: 29.august2026
 - **altstadtlauf-halberstadt-2027** – http://altstadtlauf-halberstadt.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 09:03
-  - weg: 09:06
-- **hopfengarten-pokallauf-2027** – http://www.hsvmedizin.de/
-  - neu: –
-  - weg: 06.11.2026, 4.november2026
+  - neu: 08:59
+  - weg: 09:03
 - **hochkippenlauf-2027** – https://running.life/de/termine/hochkippenlauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **tunnelweg-teufelskanzel-trailmarathon-2027** – https://gotrail.run/de/termine/tunnelweg-teufelskanzel-trailmarathon
-  - neu: 10.januar, €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00, startplätze
+  - neu: €119,00
+  - weg: –
 - **haferberg-hasenmuehle-ultratrail-2027** – https://gotrail.run/de/termine/haferberg-hasenmuhle-ultratrail
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **meissner-marathon-doppeldecker-2027** – https://running.life/de/termine/meissner-marathon-doppeldecker
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **frau-holle-maerchenland-ultra-2027** – https://gotrail.run/de/termine/frau-holle-marchenland-ultra
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **niedermeiserer-dorflauf-2027** – https://running.life/de/termine/niedermeiserer-dorflauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **potsdamer-cross-2026, potsdamer-cross-2027** – https://osc-potsdam.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 13:10
-  - weg: 16.dezember2026, 17.dezember2026
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **forster-herbstlauf-2026, forster-osterlauf-2027** – http://ltsv.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 26.01.2026
+- **hohen-neuendorfer-herbstlauf-2026, hohen-neuendorfer-herbstlauf-2027** – https://www.ssv-hohen-neuendorf.club  (nennt jetzt das Jahr des Laufs)
+  - neu: 15.dezember2026
+  - weg: 27.september2026
+- **michendorfer-nikolauslauf-2026, michendorfer-nikolauslauf-2027** – http://www.lc-michendorf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 06.12.2026
+  - weg: –
+- **silvesterlauf-brandenburg-an-der-havel-2026, beetzseelauf-2027** – http://www.vfl-brandenburg.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 16.november2026, 21.dezember2026
+- **forster-neujahrslauf-2027, forster-rosen-pokal-lauf-2027** – http://www.ltsv.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 26.01.2026
+- **forster-gewichtslauf-2027** – https://ltsv.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 26.01.2026
 - **wurzelwerk-backyard-ultra-2027** – https://running.life/de/termine/wurzelwerk-backyard-ultra
-  - neu: 7.mai2027, €136,99, €93,00, €93,99, €94,00
-  - weg: 07.05.2027, €119,70, €123,50, €139,00, €190,00
-- **sparkassenlauf-preussische-meile-2027** – https://www.fcdeetz.de/
-  - neu: –
-  - weg: 2026
-- **motzenseelauf-2027** – http://www.msvzossen.de/
-  - neu: 2026
+  - neu: €119,00
   - weg: –
-- **schwedter-stadtlauf-2027** – https://www.schwedt.eu/
-  - neu: –
-  - weg: 2.januar2027
 - **jahn-gedenklauf-lanz-2027** – https://kreissportbund-prignitz.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 05.01., 06.01.
-  - weg: –
-- **dabendorfer-herbstlauf-2027** – https://msvzossen.de/
-  - neu: 2026
-  - weg: –
-- **storkower-see-lauf-2027** – http://www.tv-fuerstenwalde.org  (nennt jetzt das Jahr des Laufs)
+  - neu: 05.01.2027, 06.01.2027
+  - weg: 05.01., 06.01.
+- **scholle-natur-marathon-2027** – https://www.vfl-brandenburg.de/
   - neu: –
-  - weg: 13.mai2026
+  - weg: 16.november2026, 21.dezember2026
+- **prignitzer-moormeile-2027** – http://www.moormeile.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 59.31., 03:59
 - **freundschaftslauf-der-llg-wustweiler-2026, illinger-city-lauf-2027, freundschaftslauf-der-llg-wustweiler-2027** – http://www.llgwustweiler.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 05.09.2019, 10.05.2025, 11.03.2017, 11.august2019, 20.09.2025, 22.09., 2025
-  - weg: 08.11.2015, 14.05.2016, 30.10.2021, 31.12.2024
-- **advent-lauf-saarbruecken-2026, advent-lauf-saarbruecken-2027** – http://www.saar05-leichtathletik.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 4.november2026
-- **go-halbmarathon-2027** – http://saar05-leichtathletik.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 4.november2026
-- **sparkassen-city-lauf-saarbruecken-2027** – https://saar05-leichtathletik.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 4.november2026
+  - neu: 06.12.2026, 10.09.2016, 11.12.2026, 13.08.2017, 19.03., 20.06.2026, 22.08.2020, 25.04.2021, 25.11.2017, 31.12.2017
+  - weg: 05.09.2019, 10.05.2025, 11.03.2017, 11.august2019, 20.09.2025, 22.09., 25.10.2026, 31.10.2026, 2025
 - **benin-benefiz-lauf-2027** – http://www.llgwustweiler.de/
-  - neu: 05.09.2019, 10.05.2025, 11.03.2017, 11.august2019, 20.09.2025, 22.09., 2025
-  - weg: 08.11.2015, 14.05.2016, 30.10.2021, 31.12.2024
+  - neu: 06.12.2026, 10.09.2016, 11.12.2026, 13.08.2017, 19.03., 20.06.2026, 22.08.2020, 25.04.2021, 25.11.2017, 31.12.2017
+  - weg: 05.09.2019, 10.05.2025, 11.03.2017, 11.august2019, 20.09.2025, 22.09., 25.10.2026, 31.10.2026, 2025
 - **internationaler-wurzelweg-lauf-2026, internationaler-wurzelweg-lauf-2027** – http://www.tgkonz.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 13.oktober2026, 16.05.2026, 16.mai2026, 17.september2026, 20.mai2026, 24.november2026, 25.november2026, 7.november, 8.september2026
-  - weg: 26.12., 31.12., 13.00uhr
+  - neu: 3.januar2027, 4.januar2027, 2027, fällt aus
+  - weg: –
 - **alzeyer-kunst-und-kultur-ultra-2026** – https://running.life/de/termine/alzeyer-kunst-und-kultur-ultra
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **lauf-der-nahe-crosslauf-serie-in-schwollen-2026, lauf-der-nahe-crosslauf-serie-in-schwollen-2027** – https://running.life/de/termine/lauf-der-nahe-crosslauf-serie-in-schwollen
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **baerenfels-heiligabend-lauf-trail-marathon-mit-10-meilen-und-hauptlauf-8km-2026, baerenfels-sommer-trail-neubruecke-2027, baerenfels-1-mai-trail-2027, baerenfels-sechs-stunden-trail-2027** – https://baerenfelsteam.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: nachmeldung
+  - neu: 08:30uhr, 18:00uhr
   - weg: –
-- **harthaeuser-waldlauf-2027** – http://www.asvharthausen.de/  (nennt jetzt das Jahr des Laufs)
+- **zitronenkraemerlauf-2027** – http://bekond.wordpress.com/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 23.11.2026, 30.11.2026, 9.12.2026
-- **energie-suedwest-cup-48-landauer-volkslauf-2027** – http://www.energie-suedwest.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 02.12.2026, 1.januar2027, 15.01.2027, 2027, 09:59
-  - weg: –
+  - weg: 28.06.
 - **gaeulauf-2027** – http://www.vg-edenkoben.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 08:30uhr
+  - neu: –
+  - weg: 08:30uhr
+- **frankenthaler-strohhutfestlauf-2027** – http://www.frankenthal.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 1.januar2027
+  - weg: 15.12.2026, 16.12.2026
+- **mainzer-drei-bruecken-lauf-2027** – https://www.mainz.de/freizeit-und-sport/dreibrueckenlauf.php  (nennt jetzt das Jahr des Laufs)
+  - neu: 3.januar2027, 2027
   - weg: –
-- **lauf-lauf-durch-den-sportpark-koblenz-2027** – http://www.meddys-lwt.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 19.12.
-  - weg: 31.08.2026
-- **mainzer-drei-bruecken-lauf-2027** – https://www.mainz.de/freizeit-und-sport/dreibrueckenlauf.php
-  - neu: –
-  - weg: 24.dezember2026, 3.januar2027, 2027
-- **idar-obersteiner-altstadtlauf-2027** – http://www.idar-oberstein.de/
-  - neu: –
-  - weg: 17.12.2026
-- **energie-suedwest-cup-2027** – http://www.energie-suedwest.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 02.12.2026, 1.januar2027, 15.01.2027, 2027, 09:59
+- **windener-landschaftslauf-2027** – https://www.wir-in-winden.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 20.99.
   - weg: –
 - **ultramarathon-rund-um-werther-2026** – https://running.life/de/termine/ultramarathon-rund-um-werther
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **martinslauf-2026, martinslauf-duesseldorf-2027** – https://www.sfd.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 12:30, 31:41
-  - weg: 43:01
-- **ladbergen-ultramarathon-2026** – https://running.life/de/termine/ladbergen-marathon/2026-11-13
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **mauritz-lindenweg-marathon-2026** – https://running.life/de/termine/mauritz-lindenweg-marathon
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **kletterfelsen-brumleytal-ultra-trail-2026** – https://running.life/de/termine/kletterfelsen-brumleytal-ultra-trail
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **warendorfer-garagen-backyard-2026** – https://running.life/de/termine/warendorfer-garagen-backyard/2026-11-22
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **mesumer-adventslauf-2026, mesumer-adventslauf-2027** – https://www.tv-mesum.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 13.12.2026
-- **hohe-ward-werse-ultramarathon-2026** – https://running.life/de/termine/hohe-ward-werse-ultramarathon
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **nikolaus-crosslauf-2026, nikolaus-crosslauf-2027** – http://www.tg-neuss.de  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 14.dezember2026
-- **bergbaurundweg-witten-marathon-2026** – https://running.life/de/termine/bergbaurundweg-witten-marathon/2026-12-06
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **schnadegang-rund-um-ennepetal-2026, schnadegang-rund-um-ennepetal-2027** – https://running.life/de/termine/schnadegang-rund-um-ennepetal
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **haus-vortlage-marathon-2026** – https://running.life/de/termine/haus-vortlage-marathon-lengerich/2026-12-15
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **haus-vortlage-marathon-2027** – https://running.life/de/termine/haus-vortlage-marathon-lengerich/2027-01-17
-  - neu: 17.januar2027, €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 17.01.2027, €115,00, €119,95, €94,49, €94,95, anmeldeschluss, meldeschluss, startplätze, 18:00uhr
-- **rheine-kloster-schloss-bentlage-marathon-2026** – https://running.life/de/termine/rheine-klosterschloss-bentlage-marathon/2026-12-19
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **essener-rhein-herne-kanal-marathon-2026** – https://running.life/de/termine/essener-rhein-herne-kanal-marathon/2026-12-20
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **essener-rhein-herne-kanal-marathon-2027-dezember** – https://running.life/de/termine/essener-rhein-herne-kanal-marathon/2027-12-19
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 1.oktober2027, €115,00, €119,95, €94,49, €94,95
-- **essener-rhein-herne-kanal-marathon-2027** – https://running.life/de/termine/essener-rhein-herne-kanal-marathon/2027-09-12
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 1.juli2027, €115,00, €119,95, €94,49, €94,95
-- **haddorfer-seen-marathon-2026** – https://running.life/de/termine/haddorfer-seen-marathon
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **mendener-weihnachtstrail-hm-2026** – https://running.life/de/termine/mendener-weihnachtstrail-hm
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: 24.12.2026, €119,70, €123,50, €139,00, €190,00
-- **vom-see-zum-schloss-ultramarathon-2026** – https://running.life/de/termine/vom-see-zum-schloss-ultramarathon/2026-12-25
-  - neu: 5euro, €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 25.dezember2026, €115,00, €119,95, €94,49, €94,95
-- **sloopsteener-seenrunden-ultramarathon-2026** – https://running.life/de/termine/sloopsteener-seenrunden-ultramarathon
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **doerenther-klippen-ultratrail-2026, emsauen-rheine-ultramarathon-2026, lo-ha-ma-lotte-2027, teutomarsch-route-ultra-lengerich-2027, schloss-harkotten-ultra-2027, hohe-ward-werse-ultramarathon-2027, schopketal-ultra-bielefeld-2027, schmuggler-ultramarathon-nideggen-2027, ultramarathon-rund-um-werther-2027, haus-vortlage-marathon-februar-2027, lengericher-ultratrail-sommer-2027, osnabruecker-ringweg-ultramarathon-2027** – https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/
-  - neu: 06.01.
+  - neu: €119,00
   - weg: –
-- **active-laufshop-silvesterlauf-2026, active-laufshop-silvesterlauf-2027, zfs-muenster-city-run-2027** – https://www.lsf-muenster.de/  (nennt jetzt das Jahr des Laufs)
+- **ladbergen-ultramarathon-2026** – https://running.life/de/termine/ladbergen-marathon/2026-11-13
+  - neu: €119,00
+  - weg: –
+- **steverlauf-2026, steverlauf-2027** – http://www.asv-senden.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 19.dezember2026
+  - weg: 24.november2026, 3.november2026
+- **mauritz-lindenweg-marathon-2026** – https://running.life/de/termine/mauritz-lindenweg-marathon
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **kletterfelsen-brumleytal-ultra-trail-2026** – https://running.life/de/termine/kletterfelsen-brumleytal-ultra-trail
+  - neu: €119,00
+  - weg: –
+- **warendorfer-garagen-backyard-2026** – https://running.life/de/termine/warendorfer-garagen-backyard/2026-11-22
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **hohe-ward-werse-ultramarathon-2026** – https://running.life/de/termine/hohe-ward-werse-ultramarathon
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **steinfurter-nikolauslauf-2026, steinfurter-nikolauslauf-2027** – https://www.marathon-steinfurt.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 29.12.2026
+  - weg: 06.12.2026, 30.11.2026
+- **nikolaus-crosslauf-2026, nikolaus-crosslauf-2027** – http://www.tg-neuss.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 03.01., 06.01.
+  - weg: –
+- **bergbaurundweg-witten-marathon-2026** – https://running.life/de/termine/bergbaurundweg-witten-marathon/2026-12-06
+  - neu: €119,00
+  - weg: –
+- **schnadegang-rund-um-ennepetal-2026, schnadegang-rund-um-ennepetal-2027** – https://running.life/de/termine/schnadegang-rund-um-ennepetal
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **winterlauf-2026** – http://www.winterlauf-aachen.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 7.dezember2026, 2025
+  - weg: 19.dezember2026
+- **haus-vortlage-marathon-2026** – https://running.life/de/termine/haus-vortlage-marathon-lengerich/2026-12-15
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **haus-vortlage-marathon-2027** – https://running.life/de/termine/haus-vortlage-marathon-lengerich/2027-01-17
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **rheine-kloster-schloss-bentlage-marathon-2026** – https://running.life/de/termine/rheine-klosterschloss-bentlage-marathon/2026-12-19
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **essener-rhein-herne-kanal-marathon-2026** – https://running.life/de/termine/essener-rhein-herne-kanal-marathon/2026-12-20
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **essener-rhein-herne-kanal-marathon-2027-dezember** – https://running.life/de/termine/essener-rhein-herne-kanal-marathon/2027-12-19
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **essener-rhein-herne-kanal-marathon-2027** – https://running.life/de/termine/essener-rhein-herne-kanal-marathon/2027-09-12
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **haddorfer-seen-marathon-2026** – https://running.life/de/termine/haddorfer-seen-marathon
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **mendener-weihnachtstrail-hm-2026** – https://running.life/de/termine/mendener-weihnachtstrail-hm
+  - neu: €119,00
+  - weg: –
+- **vom-see-zum-schloss-ultramarathon-2026** – https://running.life/de/termine/vom-see-zum-schloss-ultramarathon/2026-12-25
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **sloopsteener-seenrunden-ultramarathon-2026** – https://running.life/de/termine/sloopsteener-seenrunden-ultramarathon
+  - neu: €119,00
+  - weg: –
 - **emsauen-rheine-ultramarathon-2027** – https://running.life/de/termine/emsauen-rheine-ultramarathon/2027-01-24
-  - neu: 24.januar2027, €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 5euro, €115,00, €119,95, €94,49, €94,95, anmeldeschluss, meldeschluss, nachmeldung, startplätze, teilnehmerlimit
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **lengericher-ultratrail-2027** – https://running.life/de/termine/lengericher-ultratrail-am-neujahrstag/2027-01-01
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **neujahrsbenefizelauf-des-lsv-porz-2027, sommerlauf-des-lsv-porz-2027** – http://www.helmuturbach.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.01.2027, 11:00uhr
+  - neu: €119,00
   - weg: –
 - **boenener-lauf-lauf-am-foerderturm-2027** – http://www.lauffreundeboenen.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 04.01.2027
-  - weg: –
-- **schnadegang-rund-um-halver-2027** – https://running.life/de/termine/schnadegang-rund-um-halver
-  - neu: 15.januar2027, 17.januar2027, €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 15.1.2027, €115,00, €119,95, €94,49, €94,95, 21:00uhr
-- **winterlaufserie-lsv-porz-2027** – http://www.helmuturbach.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.01.2027, 11:00uhr
-  - weg: –
-- **meilen-teuto-challenge-2027** – https://running.life/de/termine/39-meilen-teuto-challenge
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **nobis-printen-cross-2027** – http://www.atg-aachen.de
-  - neu: 2027, 20:00, 22:00
-  - weg: 11.12., 7.dezember2026, 8.12.
-- **im-schatten-der-huenenburg-ultra-2027** – https://running.life/de/termine/im-schatten-der-hunenburg-ultramarathon
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **ultra-im-hoennetal-2027** – https://running.life/de/termine/ultra-im-honnetal
-  - neu: 13.märz2027, 10euro, €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00, anmeldeschluss, meldeschluss, startplätze
-- **koelner-fruehlingslauf-2027** – https://koelner-fruehlingslauf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 11:44
-  - weg: 9:03
-- **teuto-run-and-fun-baukastenlauf-2027** – https://running.life/de/termine/teuto-run-and-fun-marathon
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **warburger-diemellauf-2027** – http://www.warburgersv.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 000euro
-  - weg: –
-- **duesseldorf-marathon-2027** – https://www.duesseldorfmarathon.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 52:49
-  - weg: 37:27
-- **lauf-aktiv-gegen-brustkrebs-bochum-laeuft-2027** – https://running.life/de/termine/lauf-aktiv-gegen-brustkrebs-bochum-lauft
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **osterather-mailauf-2027** – https://otv1893.de/
-  - neu: 1.11., 11:15, 12:15, 15:00, 17:15
-  - weg: 09:30, 10:10, 10:30, 11:10, 11:30, 12:00, 12:10, 13:10, 16:00, 16:45, 17:30, 17:45, 18:30, 18:45, 19:15
-- **residenz-abendlauf-hochstift-cup-2027** – https://www.tsv1887.de/
-  - neu: 04.januar, 31.dezember
-  - weg: 4.dezember2026, 18:00uhr
-- **rosellener-abendlauf-2027** – https://sv-rosellen.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 13.dezember
-- **clarholzer-volkslauf-2027** – http://www.victoria-clarholz.de
-  - neu: 2027
-  - weg: –
-- **langeneicker-pfingstlauf-2027** – https://www.langeneicke.de/
-  - neu: 25.dezember2026
-  - weg: –
-- **vfl-ahaus-stadtfestlauf-2027** – https://www.vflahaus.de/
-  - neu: 11:30uhr
-  - weg: 28.01.2027, 2027, 12:28uhr, 18:00uhr
-- **volkslauf-rund-um-koechel-2027** – http://sgsportfreunde69.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 01.03.2026
-- **neusser-sommernachtslauf-2027** – http://www.neusser-sommernachtslauf.de  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 16.dezember2026
-- **bosselbachlauf-2027** – http://www.fc-germania-vossenack.de/  (nennt jetzt das Jahr des Laufs)
   - neu: 05.01.2027
   - weg: –
-- **oesterweger-feuerwehrlauf-2027** – https://www.versmold.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 09.01.2027, 9.januar, 8.30uhr
-  - weg: 15.dezember, 16.12.2026
+- **ratinger-neujahrslauf-2027** – http://www.asc-ratingen.de
+  - neu: 05.11.2026, 12.12.2026, 15.11.2026, 17.12.2026, 20.11.2026, 25.11.2026, 26.11.2026, 27.11.2026, 4.november2026, 2027, 13:00uhr
+  - weg: 04.11., 13:00, 19:00, 20.00uhr
+- **schnadegang-rund-um-halver-2027** – https://running.life/de/termine/schnadegang-rund-um-halver
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **sieben-quellen-crosslauf-2027** – https://sv19straelen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 04.januar2027
+  - weg: –
+- **meilen-teuto-challenge-2027** – https://running.life/de/termine/39-meilen-teuto-challenge
+  - neu: €119,00
+  - weg: –
+- **nobis-printen-cross-2027** – http://www.atg-aachen.de
+  - neu: –
+  - weg: 19.dezember2026
+- **im-schatten-der-huenenburg-ultra-2027** – https://running.life/de/termine/im-schatten-der-hunenburg-ultramarathon
+  - neu: €119,00
+  - weg: –
+- **strassenlauf-rund-um-das-bayer-kreuz-2027** – https://www.tsvbayer04-leichtathletik.de/
+  - neu: 21.dezember
+  - weg: 27.november, 29.november
+- **ultra-im-hoennetal-2027** – https://running.life/de/termine/ultra-im-honnetal
+  - neu: €119,00
+  - weg: –
+- **sonsbecker-fruehjahrscrosslauf-2027, enni-brunnenlauf-sonsbeck-2027** – http://www.sv-sonsbeck.de/leichtathletik
+  - neu: 22:41
+  - weg: 05.07.2026, 22:29
+- **teuto-run-and-fun-baukastenlauf-2027** – https://running.life/de/termine/teuto-run-and-fun-marathon
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **paderborner-osterlauf-2027** – http://www.paderborner-osterlauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 03.oktober2026, 08.oktober2026, 6.november2026, ausgebucht, startplätze
+- **warburger-diemellauf-2027** – http://www.warburgersv.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 10.11.2026, 21.12.2026
+- **duesseldorf-marathon-2027** – https://www.duesseldorfmarathon.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 33:40
+  - weg: 52:49
+- **lauf-aktiv-gegen-brustkrebs-bochum-laeuft-2027** – https://running.life/de/termine/lauf-aktiv-gegen-brustkrebs-bochum-lauft
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **moerser-schlossparklauf-2027** – http://www.schlossparklauf.org  (nennt jetzt das Jahr des Laufs)
+  - neu: –
+  - weg: 2.april
+- **mettmanner-bachlauf-2027** – http://www.me-sport.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 03.01.2027
+  - weg: 04.10.2026
+- **fluerener-sparkassenhalbmarathon-2027** – http://www.gw-wesel-flueren.de/
+  - neu: –
+  - weg: 9.00.
+- **osterather-mailauf-2027** – https://otv1893.de/
+  - neu: 08:30, 08:45, 10:15, 12:00, 12:20, 13:20, 13:30, 14:45, 16:00, 17:30, 18:30, 20:15, 20:30, 21:00, 21:30
+  - weg: 1.11., 09:00, 10:00, 15:00, 17:00, 21:15
+- **spexarder-volkslauf-2027** – https://www.svspexard.de/
+  - neu: 03.01., 27.12.
+  - weg: 15.10.2026
+- **langeneicker-pfingstlauf-2027** – https://www.langeneicke.de/
+  - neu: 26.dezember2026
+  - weg: –
+- **vfl-ahaus-stadtfestlauf-2027** – https://www.vflahaus.de/
+  - neu: 10:11uhr
+  - weg: 10:00uhr
+- **internationaler-biesfelder-dorflauf-2027** – http://www.union-blau-weiss-biesfeld.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.01.2027, 04.januar2027, 24.april2026, 2027
+  - weg: 07.09., 2.april2026, 4.september2026
+- **neusser-sommernachtslauf-2027** – http://www.neusser-sommernachtslauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 03.01., 06.01.
+  - weg: 17.dezember2026
+- **werner-volksbank-stadtlauf-20-team-firmenlauf-2027** – https://tvwerne.de/sportarten/leichtathletik/  (nennt jetzt das Jahr des Laufs)
+  - neu: 07.01.2027, 21.12.2026
+  - weg: –
 - **volksbank-stadtlauf-selm-2027** – http://www.fokus-selm.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 04.12.2027, 07.03.2027, 1.dezember2026, 20:00
-  - weg: 21.11.2027, 23.01.2027, 19:00uhr
+  - neu: 14.01.2027, 15.06.2027, 21.11.2027, 28.10.2026, 31.08.2027
+  - weg: 04.12.2027, 05.09.2027, 07.03.2027, 1.dezember2026, 20:00
+- **vohwinkeler-fuchslauf-2027** – https://www.vstv.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 05.februar2027
+  - weg: 11.12.2026
 - **cross-und-quer-in-oberbruegge-2027** – http://www.tus-oberbruegge.de/
-  - neu: 16:00, 17:00uhr, 17:15
-  - weg: 16:30, 20:00, 20:45uhr
-- **oberhausener-kleeblatt-lauf-2027** – https://www.rwo1904.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 1.januar2027, 2.18., 2027, 2028
-  - weg: 16.12.2026
+  - neu: 18:00, 19:00, 19:00uhr, 19:30, 20:00uhr, 21:00uhr
+  - weg: 16:00, 17:00uhr, 17:15, 18:00uhr, 20:15, 21:15uhr
+- **enorm-in-form-in-steckenborn-2027** – http://www.komet-steckenborn.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 4.1.2027, 2027
+  - weg: –
 - **koelner-zoolauf-2027** – http://koelner-zoolauf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 10:11
-  - weg: 10:15
+  - neu: 10:07
+  - weg: 10:11
+- **fun-lauf-durch-den-wewerschen-wald-2027** – http://www.lauftreff-wewer.de
+  - neu: –
+  - weg: 23.märz2026
 - **rund-um-detmold-2027-2** – https://running.life/de/termine/rund-um-detmold
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **mops-ultra-night-edition-2027** – https://running.life/de/termine/mops-ultra-night-edition
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **koelner-halbmarathon-die-generalprobe-2027** – http://www.koelner-halbmarathon.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 10:11
-  - weg: 10:16
-- **bergneustaedter-aggerenergie-und-sparkassen-nachtlauf-2027** – http://bergneustadt.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 07.01.2027, 24.12., 24.12.2026
-  - weg: –
-- **klosterlauf-wiedenbrueck-2027** – https://kloster-wiedenbrueck.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 18:03
-  - weg: 19.12.2026, 43:58
+  - neu: 10:08
+  - weg: 10:11
 - **herforder-highway-ultra-2027** – https://running.life/de/termine/herforder-highway-ultra
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **night-run-2027** – https://www.d-running.de/
-  - neu: 55:00
-  - weg: 53:48
+  - neu: 41:42
+  - weg: 55:00
+- **nachtlauf-ueber-7-meilen-und-31-jedermannlauf-ueber-3-1-meilen-5-km-2027** – http://www.sg-zons.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 06.01.
+  - weg: –
 - **trailrun-brenken-2027** – https://running.life/de/termine/trailrun-brenken
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **styrumer-strassenlauf-rund-um-die-neustadtstrasse-2027** – http://www.styrumertv.de
+  - neu: €119,00
+  - weg: –
+- **winterlauf-2027** – http://www.winterlauf-aachen.de
   - neu: –
-  - weg: 25.03.2026
+  - weg: 19.dezember2026
 - **ruller-bruch-marathon-2026** – https://running.life/de/termine/ruller-bruch-marathon/2026-11-08
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **goettinger-cross-serie-lauf-1-2026, goettinger-cross-serie-lauf-1-2027, goettinger-cross-serie-lauf-2-2026, goettinger-cross-serie-lauf-2-2027, goettinger-cross-serie-lauf-3-2027** – http://www.lggoettingen.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 03.märz2015, 05.juli2014, 06.oktober2008, 12.august2014, 16.februar2009, 26.februar2024, 29.mai2012
-  - weg: 03.juli2025, 03.mai2009, 08.august2018, 09.dezember2024, 09.märz2025, 19.juni2017, 27.august2023, 2025
-- **bad-gandersheimer-seeparklauf-2026, bad-gandersheimer-seeparklauf-2027** – http://www.gw-gan.de  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 12.11.2026
+  - neu: 03.juli2013, 04.september2017, 07.april2022, 15.mai2015, 19.februar2014, 21.februar2018, 27.april2017
+  - weg: 03.märz2015, 05.juli2014, 06.oktober2008, 12.august2014, 16.februar2009, 26.februar2024, 29.mai2012
 - **laufen-gegen-gewalt-an-frauen-lemke-2026, laufen-gegen-gewalt-an-frauen-lemke-2027** – https://running.life/de/termine/laufen-gegen-gewalt-an-frauen-lemke
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **friedeholz-cross-2026, friedeholz-cross-2027, country-cross-2026, country-cross-2027** – https://sv-weyhe.de/sportangebote/leichtathletik-ausdauer/syke-weyher-crosslauf  (nennt jetzt das Jahr des Laufs)
-  - neu: 07.11.2027, 19.12.2027, 28.11.2017
-  - weg: –
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **rossmann-nikolauslauf-2026, rossmann-nikolauslauf-2027, der-formtest-2027, adac-marathon-hannover-2027** – https://www.marathon-hannover.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 500euro, ausverkauft
-  - weg: 12.10.2026
-- **bramscher-100-charity-lauf-2026** – https://www.laufen-os.de/wettkaempfe/bramscher-100-charity-lauf-2026
-  - neu: meldeschluss, 23:59uhr
-  - weg: –
+  - neu: 21.januar2027
+  - weg: 05.11.2026, 15.november, fällt aus
 - **northeimer-heiligabend-marathon-2026** – https://running.life/de/termine/northeimer-heiligabend-marathon
-  - neu: 0euro, 5euro, €109,99, €111,95, €92,95, €97,95, €99,95, anmeldeschluss, meldeschluss
-  - weg: 03.08.2023, 24.12.2026, €115,00, €119,95, €94,49, €94,95, startplätze
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **wassermuehlen-ultra-rulle-2026** – https://running.life/de/termine/wassermuhlen-ultra-rulle/2026-12-24
-  - neu: 24.12.2026, €136,99, €93,00, €93,99, €94,00
-  - weg: 24.dezember2026, 5euro, €119,70, €123,50, €139,00, €190,00
-- **silbersee-hueggel-ultratrail-2026** – https://running.life/de/termine/silbersee-huggel-ultratrail
-  - neu: 26.12.2026, €136,99, €93,00, €93,99, €94,00, 7:30
-  - weg: 26.dezember2026, €119,70, €123,50, €139,00, €190,00
-- **erzsteig-ueber-hueggel-gipfel-ultratrail-2026** – https://running.life/de/termine/erzsteig-uber-huggel-gipfel-ultratrail/2026-12-30
-  - neu: 30.12.2026, €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00, 18:00uhr, 9:00
-- **silvesterlauf-des-tsv-poggenhagen-von-1946-e-v-2026, intern-steinhuder-meer-lauf-2027** – http://www.tsv-poggenhagen1946.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 14.02.2027, 2027
-  - weg: 05.09.2026
-- **winser-silvesterlauf-2026** – http://www.mtv-fichte.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 23.11.2026, 9.november2026
-  - weg: 24.11.2026
-- **silvesterlauf-hannover-2026** – http://www.silvesterlauf-hannover.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 500euro, ausverkauft
-  - weg: 12.10.2026
-- **silvesterlauf-am-salzgittersee-2026** – https://www.silvesterlauf-salzgitter.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 29.dezember, 13:15uhr
+  - neu: €119,00
   - weg: –
+- **silbersee-hueggel-ultratrail-2026** – https://running.life/de/termine/silbersee-huggel-ultratrail
+  - neu: €119,00
+  - weg: –
+- **erzsteig-ueber-hueggel-gipfel-ultratrail-2026** – https://running.life/de/termine/erzsteig-uber-huggel-gipfel-ultratrail/2026-12-30
+  - neu: €119,00
+  - weg: –
+- **silvesterlauf-drochtersen-2026** – http://tvg-drochtersen.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 31.12.
+  - weg: –
+- **silvesterlauf-hannover-2026** – http://www.silvesterlauf-hannover.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 21.januar2027
+  - weg: 05.11.2026, 15.november, fällt aus
 - **northeimer-neujahrsmarathon-2027** – https://running.life/de/termine/northeimer-neujahrsmarathon
-  - neu: 1.januar2027, 11.august2016, €136,99, €93,00, €93,99, €94,00
-  - weg: 11.08.2016, €119,70, €123,50, €139,00, €190,00, anmeldeschluss, meldeschluss, 18:00
+  - neu: €119,00
+  - weg: –
 - **gut-sutthausen-ultramarathon-2027** – https://running.life/de/termine/gut-sutthausen-ultramarathon/2027-01-02
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **metallhenge-lauf-2027** – https://running.life/de/termine/metallhenge-lauf
-  - neu: 02.01.2027, 02.januar2027, €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 2.januar2027, 3euro, €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **kraehen-cross-2027** – http://www.holtorfer-sv.de
+  - neu: –
+  - weg: 8.november2026, 14:00uhr
 - **lueneburger-heide-winter-trail-2027** – https://running.life/de/termine/luneburger-heide-winter-trail
-  - neu: 17.01.2027, €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00, nachmeldung
+  - neu: €119,00
+  - weg: –
 - **ems-dollart-winterlaufserie-2027** – http://tv-bunde.de/
-  - neu: 20:00uhr, 21:00uhr, 22:00uhr
-  - weg: 15:20uhr, 17:30uhr, 19:00uhr
+  - neu: 21:30uhr
+  - weg: 22:00uhr
 - **leinetal-ultra-winter-edition-2027** – https://running.life/de/termine/leinetal-ultra-winter-edition
-  - neu: 16.01.2027, 23.01.2027, €136,99, €93,00, €93,99, €94,00
-  - weg: 16.januar2027, €119,70, €123,50, €139,00, €190,00, anmeldeschluss, meldeschluss
+  - neu: €119,00
+  - weg: –
 - **vier-tuerme-hamme-ultra-2027** – https://running.life/de/termine/vier-turme-hamme-ultra
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **deister-arschgeweih-marathon-2027** – https://running.life/de/termine/deister-arschgeweih-marathon
-  - neu: 7.februar2027, €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **rosenmontags-marathon-2027** – https://running.life/de/termine/rosenmontags-marathon
-  - neu: 2.februar2027, 8.februar2027, €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: 02.02.2027, 08.02.2027, €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **glashauslauf-2027** – https://running.life/de/termine/glashauslauf
-  - neu: 10euro, 12euro, 1euro, 2euro, 3euro, 5euro, €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **rvb-harlingerland-cross-waldlauf-2027** – http://www.lt-schafhauserwald.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 14.dezember
-  - weg: 06.12.2026, 30.november, 31.dezember2026
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **vorfruehlings-crosslauf-worpswede-2027** – http://www.tsv-worpswede.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 08:45, 10:15uhr, 13:00, 14:00uhr, 14:15, 14:30, 16:15uhr, 17:15, 18:15, 18:15uhr, 18:45, 19:45uhr, 20:00, 20:00uhr, 21:30uhr
-  - weg: 10:30, 11:30uhr, 16:30, 17:30, 17:30uhr, 18:00, 19:00, 19:15uhr, 19:30, 19:30uhr, 20:30uhr, 22:00uhr
+  - neu: 09:00, 10:00uhr, 15:00, 16:00, 16:00uhr, 17:00, 17:00uhr, 19:00uhr, 19:30
+  - weg: 08:45, 10:15uhr, 13:00, 14:00uhr, 14:15, 14:30, 16:15uhr, 17:15, 18:15, 18:15uhr, 18:30, 18:30uhr, 18:45, 19:45uhr, 20:00
 - **buun-loeppt-2027** – https://www.tv-bunde.de/
-  - neu: 20:00uhr, 21:00uhr, 22:00uhr
-  - weg: 15:20uhr, 17:30uhr, 19:00uhr
-- **gipfelsturm-osnabrueck-2027** – http://www.gipfelsturm-os.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 24.april2027, 2027
+  - neu: 21:30uhr
+  - weg: 22:00uhr
+- **langeooger-osterlauf-2027, langeooger-sanddornlauf-2027** – https://www.langeoog.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 1.11.2027, 3.10.2027, 30.4.2027, 31.12.2026, 13:00, 13:30, 19:00
   - weg: –
 - **inselmarathon-auf-wilhelmstein-2027** – https://gotrail.run/de/termine/inselmarathon-auf-wilhelmstein
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: 1.februar2027, 17.april2027, €119,70, €123,50, €139,00, €190,00
-- **laufzeit-wildeshauser-stadtlauf-2027** – https://www.auszeit-wildeshausen.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 05.02.2027, 10.04.2027, 15:27, 17:00
-  - weg: 15:00, 17:04
-- **fun-run-2027** – https://psv-braunschweig.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 17.dezember2026
-- **sparkassen-schlossparklauf-bueckeburg-2027** – https://vfl-bueckeburg.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 7.januar2027, 18:30
-  - weg: 18:00uhr
-- **goslarer-altstadtlauf-2027** – https://www.mtv-goslar.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 4.mai2025, 5.mai2025
-- **goettingen-halbmarathon-2027** – https://asc46.de/
-  - neu: 07.02., 28.02., 2027
-  - weg: 25.01.
-- **stadtwerke-soltau-lauf-2027** – http://www.mtv-soltau.de/
-  - neu: –
-  - weg: 6.dezember2026, 7.dezember2026
-- **isernhagener-volkslauf-2027** – http://www.volkslaufisernhagen.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 10.juni2027, 13.juni2027, 2027, 09:00uhr
-  - weg: 11.juni2026, 14.juni2026, 2026, 09:30uhr
-- **rvb-harlingerland-volkslauf-2027, esenser-volksbanklauf-31-stadtlauf-2027** – http://www.lt-schafhauserwald.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 14.dezember
-  - weg: 06.12.2026, 30.november, 31.dezember2026
-- **benefizlauf-fuer-den-landkreis-helmstedt-jubilaeumslauf-2027** – http://www.stadt-helmstedt.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 27.12.2026
-  - weg: 11.12.2026, 17.dezember, 20.12.2026, 19:00
-- **bad-essener-abendlauf-2027** – http://www.tusbadessen.de  (nennt jetzt das Jahr des Laufs)
-  - neu: 14.november2026, 31.oktober, 2026
+  - neu: €119,00
   - weg: –
-- **wildkatzenlauf-2027** – http://www.bund-niedersachsen.de/
-  - neu: 26.februar
-  - weg: 27.februar
-- **dammer-stadtlauf-2027** – https://osc-damme.de/
+- **stadtgrabenlauf-wolfenbuettel-2027, wolfenbuetteler-stadtlauf-2027** – http://www.mtv-wolfenbuettel.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 12.januar, 30.januar
+  - weg: 08.10.2026
+- **stadt-und-deichlauf-winsen-2027** – https://www.tsvwinsen.com/
   - neu: –
-  - weg: 5.dezember2026
-- **rammelsberger-steigerlauf-2027** – https://rammelsberger-steigerlauf.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.08.2027, 20.august, 21.august, 15:00, 8:00uhr
-  - weg: 01.08.2026, 20.08., 21.08., 22.08., 2026, 08:00uhr
-- **middenmang-loop-2-emder-vielfaltslauf-2027** – http://www.obw-emden.de/  (nennt jetzt das Jahr des Laufs)
+  - weg: 04.dezember2026, 17.november2026
+- **sparkassen-schlossparklauf-bueckeburg-2027** – https://vfl-bueckeburg.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 07.01., 07.12.2026, 09.01.2027
+  - weg: 02.12.2026, 21.12.2026
+- **vr-bank-abendlauf-2027** – https://www.eintracht-neuenkirchen.de/
+  - neu: 2026
+  - weg: 06.12.
+- **wald-und-wiesenlauf-2027** – http://www.mtv-salzhausen.de
+  - neu: 05.12.
+  - weg: 12.01.2027, 29.oktober2026, 8.november2026, 18:30uhr
+- **nordenhamer-umweltlauf-2027** – https://www.sv-nordenham.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 08.01.2027
+  - weg: –
+- **binner-abendlauf-2027** – http://www.sjb-binnen.de/
   - neu: –
-  - weg: 1.januar2027
+  - weg: 14.02.2023
+- **benefizlauf-fuer-den-landkreis-helmstedt-jubilaeumslauf-2027** – http://www.stadt-helmstedt.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 01.01.2027, 11.01.2027, 31.12.2026, 15:30
+  - weg: 15.12.2026, 27.11.2026, 21:30
+- **volkslauf-rund-um-den-beerster-see-2027** – https://www.tsv-bederkesa.de/
+  - neu: 26.01., 19.00uhr
+  - weg: –
 - **muehlenweg-ultra-2027** – https://running.life/de/termine/muhlenweg-doppeldecker-ultra
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **fem-run-powered-by-infa-2027** – https://www.femrun.de/
-  - neu: 500euro, ausverkauft
-  - weg: 02.10.2026, 25.11.2026
+  - neu: €119,00
+  - weg: –
+- **fem-run-powered-by-infa-2027** – https://www.femrun.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 21.januar2027
+  - weg: 06.10.2026
 - **red-bull-wattlauf-2027** – https://www.redbull.com/de-de/events/red-bull-wattlauf/
+  - neu: 2026, 12:20
+  - weg: –
+- **cloppenburger-citylauf-2027** – https://www.cloppenburg.de/
   - neu: –
-  - weg: 2026, 12:20
-- **cloppenburger-citylauf-2027** – https://www.cloppenburg.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 250euro
+  - weg: 18.12., 28.januar, 7.februar2027, 2027
+- **bleckeder-storchenlauf-2027** – https://www.vfl-bleckede.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 19.03.2027, 2027
+  - weg: –
+- **duemmerlauf-2027** – https://sw-osterfeine.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 08.01., 23.01., 15:00uhr, 16:00uhr, 23:36
+  - weg: 14.dezember2026, 19.12., 20.12., 11:00uhr, 14:30uhr, 17:00uhr
 - **h-21-hannover-2027** – https://www.halbmarathon-hannover.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 500euro, ausverkauft
-  - weg: 12.10.2026
-- **fruehjahrswaldlauf-um-den-eulepokal-2027** – http://www.lgpeinerland.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 17:00uhr, 19:00uhr
+  - neu: 21.januar2027
+  - weg: 05.11.2026, 15.november, fällt aus
 - **manhattan-lauf-2026** – https://running.life/de/termine/manhattan-lauf
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **silvesterlauf-moelln-2026, silvesterlauf-moelln-2027** – http://www.moellnersv.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 01.01.2027, 31.12.2026
-- **kieler-silvesterlauf-2026, kieler-silvesterlauf-2027** – https://www.ltvkiel-ost.de/
-  - neu: –
-  - weg: wartelist
-- **holcim-silvesterlauf-laegerdorf-2026** – https://www.tsv-laegerdorf.de/silvesterlauf/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 27.september2024
-- **neujahrslauf-wedel-2027** – http://www.lauftreff-wedel.de  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 23.08.2026, 23.august2026, 3:24, 50:43, 6:30uhr, 6:44, 8:00uhr, 8:15uhr
+  - neu: €119,00
+  - weg: –
 - **der-reporter-lauf-2027** – https://www.der-reporter.de/startseite/
-  - neu: 2.januar, 25.dezember, 27.dezember, 31.dezember, 17.30uhr
-  - weg: 11.12.2026, 12.12.2026, 18.dezember, 3.dezember
-- **kieler-hochbrueckenlauf-2027** – http://www.lg-albatros-kiel.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 19.dezember2026, 2026
+  - neu: 16.märz1994, 18.dezember, 21.dezember1901, 29.dezember, 30.dezember, 2025, 15:30uhr, 17:30uhr
+  - weg: 14.12.2026, 15.12.2026, 15.dezember, 16.dezember, 17.februar, 17.märz, 20.januar, 000euro
 - **huehnerbrueckenlauf-2027** – http://mtv-handball.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 15.01.2027, 4.2., 36:27
-  - weg: 24.april, 26.11.2026
-- **ostufer-fischhallen-lauf-2027** – http://www.ltvkiel-ost.de/
-  - neu: –
-  - weg: wartelist
+  - neu: 09.05.2014
+  - weg: 14.12., 27.05.2011, 29.11., 30.11.2026, 4.2.
 - **mittelpunkt-marathon-2027** – https://running.life/de/termine/mittelpunkt-marathon
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **buesumer-volkslauf-2027** – http://www.tsv-buesum.com/
+  - neu: –
+  - weg: 1.januar, 2027
+- **nebelseelauf-2026, nebelseelauf-2027** – https://www.seehotel-ichlim.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 09.01.2027, 08:23, 16:54, 17:08, 17:11
+  - weg: 11.12., 12.oktober2026, 13.12.2026, 4.mai2026, 09:37, 14:35, 16:02, 16:40
 - **moenchguter-brennereilauf-2026, moenchguter-brennereilauf-2027** – https://running.life/de/termine/monchguter-brennereilauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **kap-arkona-lauf-2027** – http://www.kap-arkona-lauf.com/  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.10.2027, 01.oktober2027, 02.10.2027, 02.oktober2027, 03.10.2027, 03.oktober2027, 25.07.2027, 2027
-  - weg: 01.01.2026, 01.08.2026, 02.oktober2026, 03.oktober2026, 04.10.2026, 04.oktober2026, 26.september2026
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **warnemuender-stapellauf-2027** – https://fiw.hs-wismar.de/
+  - neu: 17.12.2026
+  - weg: 14.12.2026, 16.11.2026
 - **rostock-10km-2027** – https://running.life/de/termine/rostock-10km
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **oettinger-stadtlauf-2027** – https://running.life/de/termine/oettinger-stadtlauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **rothseelauf-2027** – https://runningconcepts.de/rothseelauf  (nennt jetzt das Jahr des Laufs)
-  - neu: 05.03.2027, 07.03.2027, 12euro, 17euro, 2027
-  - weg: 06.03.2026, 08.03.2026, 10euro, 15euro
-- **indersdorfer-strassenlauf-2027** – https://running.life/de/termine/indersdorfer-strassenlauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **ruhpoldinger-meile-2027** – https://www.runnersworld.de/laufkalender/ruhpoldinger-meile/
-  - neu: –
-  - weg: 9.oktober
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **reischacher-holzlandlauf-2027** – https://holzlandlauf.tsv-reischach.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 09:02
-  - weg: 09:07
-- **ippesheimer-weinparadieslauf-2027** – https://www.runnersworld.de/laufkalender/ippesheimer-weinparadieslauf/
-  - neu: –
-  - weg: 9.oktober
-- **hirschbachschleiferl-kirchdorf-2027** – https://www.runnersworld.de/laufkalender/shirschbachschleiferlkirchdorf/
-  - neu: –
-  - weg: 9.oktober
+  - neu: 09:10
+  - weg: 09:02
 - **schuhbraeualmlauf-raubling-2027** – https://gotrail.run/de/termine/schuhbraualmlauf
-  - neu: 14.märz2027, €136,99, €93,00, €93,99, €94,00
-  - weg: 14.03.2027, €119,70, €123,50, €139,00, €190,00
+  - neu: €119,00
+  - weg: –
 - **lauf-in-den-herbst-putzbrunn-2027** – https://running.life/de/termine/putzbrunner-herbstlauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **schwarzenbacher-ausdauertag-2027** – https://www.runnersworld.de/laufkalender/schwarzenbacher-ausdauertag/
-  - neu: –
-  - weg: 9.oktober
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **doebraberglauf-2027** – https://gotrail.run/de/termine/doebraberglauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **gocklerlauf-spielberg-2027** – http://www.gocklerlauf.de  (nennt jetzt das Jahr des Laufs)
+  - neu: 13.06.2027, 25.06.2027, 26.06.2027, 26.juni2027, 2027
+  - weg: 20.06.2026, 25.06.2026, 26.06.2026, 27.juni2026, nachmeldung
 - **winterstundenlaufserie-arnstadt-1-lauf-2027, winterstundenlaufserie-arnstadt-2-lauf-2027, winterstundenlaufserie-arnstadt-3-lauf-2027** – https://running.life/de/termine/sportident-winter-stundenlaufserie-mit-musik/2027-01-13
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **mut-lauf-kiel-2027** – https://www.laufen.de/laufkalender/details/11-mut-lauf
-  - neu: –
-  - weg: wartelist
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **nikolauslauf-crosslauf-meppen-2026, nikolauslauf-crosslauf-meppen-2027** – https://www.laufen.de/laufkalender/details/nikolauslauf-crosslauf-2026  (nennt jetzt das Jahr des Laufs)
+  - neu: 21.12.2026
+  - weg: –
 - **mainova-frankfurt-marathon-2027** – https://www.frankfurt-marathon.com/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: 26.november2026
+  - weg: 2:05, 2:06, 2:07, 2:08, 2:19, 2:20, 2:22, 2:41, 2:46
 - **schloss-tatenhausen-ultramarathon-2027** – https://running.life/de/termine/schloss-tatenhausen-ultramarathon/2027-06-26
-  - neu: 10euro, €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00, anmeldeschluss, meldeschluss
-- **avenida-stauseelauf-hohenfelden-2027** – https://sportfreunde-kranichfeld.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 26.november2026
-- **last-rabbit-standing-backyard-ultra-2027** – https://www.rabbit-fuel.com/de-at/pages/last-rabbit-standing  (nennt jetzt das Jahr des Laufs)
-  - neu: 2.april2027, 16:00, 18:30uhr
-  - weg: 15:00
-- **burgfeldlauf-2027** – http://www.burgfeldlauf.skiclub-aising-pang.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.januar2027, 22.april2027, 24.april2027, 2025, 2027
-  - weg: 01.januar2026, 23.april2026, 25.april2026, 2026
-- **freyunger-stadtlauf-2027** – https://www.tv-freyung.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 29.august2026
-- **campuslauf-tu-clausthal-2027** – https://www.tu-clausthal.de/
-  - neu: –
-  - weg: 19.11.2026
+  - neu: €119,00
+  - weg: –
+- **noft-wintertrail-2027** – https://trail-magazin.de/noft-2/  (nennt jetzt das Jahr des Laufs)
+  - neu: 11:23
+  - weg: –
+- **lafferde-loop-challenge-2027** – https://run-llc.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: startplätze
+  - weg: –
+- **ammersee-hoehenweglauf-2027** – https://tsv-schondorf.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 21.august2026, 25:52, 54:38
+  - weg: 01.12.2026, 15:21, 50:25
 - **hochstraess-trail-run-2027** – https://www.sportverein-oberreute.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 17:45
+  - neu: 19:45
+  - weg: 19:00, 20:00
+- **windener-775-jahre-lauf-2027** – https://www.wir-in-winden.de/  (nennt jetzt das Jahr des Laufs)
+  - neu: 20.99.
+  - weg: –
 - **sechs-stunden-lauf-am-foerderturm-boenen-2027** – https://lauffreundeboenen.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 04.01.2027
+  - neu: 05.01.2027
   - weg: –
 - **kreuzganglauf-feuchtwangen-2027** – https://www.feuchtwangen.de/  (nennt jetzt das Jahr des Laufs)
-  - neu: 16:27
-  - weg: 08:10, 16:22
-- **walter-thomas-lauf-2027** – http://www.psv-zittau.de
-  - neu: –
-  - weg: 10.01.2027, 13.06.2002, 18.12.2026, 2026, 2027, 17:14
-- **waldsteinlauf-2027** – http://www.waldsteinlauf.de/
-  - neu: 2027
+  - neu: 16:28
   - weg: –
-- **e-con-lauf-memmingen-2027** – https://econ-ag.com/e-con-lauf/  (nennt jetzt das Jahr des Laufs)
-  - neu: 09.07.2027, 10.07.2027, €09, €11, 09:30uhr, 09:45uhr, 10:15uhr, 11:15uhr, 8:00uhr
-  - weg: €5
-- **cochem-zeller-crosslauf-serie-ulmen-2027** – https://www.laufen.de/laufkalender/details/40-cochem-zeller-crosslauf-serie
-  - neu: 15.12.2026, 29.november2026
-  - weg: 22.november2026
-- **hilskammlauf-delligsen-2027** – http://www.delligser-sport-club.de/
-  - neu: 08:30, 10:00, 16:00, 16:30, 17:30
-  - weg: 16:15, 17:15, 18:00, 22:00
-- **fraenkischer-backyard-2027** – https://running.life/de/termine/frankischer-backyard
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **nikolauscrosslauf-polizei-berlin-2026** – https://running.life/de/termine/nikolauscrosslauf-der-polizei-berlin
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **x100-rund-um-muenster-ultramarathon-2027** – https://running.life/de/termine/x100-rund-um-munster-ultramarathon
-  - neu: 25.april2027, €136,99, €93,00, €93,99, €94,00
-  - weg: 25.04.2027, 28euro, €119,70, €123,50, €139,00, €190,00
-- **dyckerhoff-steinbruch-marathon-2027** – https://running.life/de/termine/dyckerhoff-steinbruch-trail
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **waldreiterlauf-grosshansdorf-2027** – https://running.life/de/termine/waldreiterlauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95, ausverkauft
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **westhanglauf-dresden-2027** – https://running.life/de/termine/westhanglauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
-- **trail-wildes-wendland-2027** – https://www.igaswendland.de/veranstaltung+training.html
+- **hallescher-6-stunden-lauf-2027** – https://www.lav-halensia.de/cms/  (nennt jetzt das Jahr des Laufs)
+  - neu: 1.2., 10.1., 10.1.2027, 11.1., 14.09.2027, 14.2.2027, 17.1., 17.1.2027, 18.1., 21.09.2027, 24.1., 24.1.2027, 25.1., 28.02.2027, 3.1.
+  - weg: 07.11.2026, 25.10.2026, 6.november2027, 9:50uhr
+- **bergedorfer-crosslauf-2027** – https://tsg-bergedorf.de/  (nennt jetzt das Jahr des Laufs)
   - neu: –
-  - weg: ausgebucht, startplätze
+  - weg: 27.10.2026, 29.10.
+- **gemeindelauf-niedertaufkirchen-2027** – https://skiclub-ntk.de/
+  - neu: –
+  - weg: 20.dezember
+- **hilskammlauf-delligsen-2027** – http://www.delligser-sport-club.de/
+  - neu: 00:00, 17:15, 18:00, 18:15
+  - weg: 08:30, 10:00, 16:00, 17:30, 19:00, 20:00, 20:30
+- **nikolauscrosslauf-polizei-berlin-2026** – https://running.life/de/termine/nikolauscrosslauf-der-polizei-berlin
+  - neu: €119,00
+  - weg: –
+- **x100-rund-um-muenster-ultramarathon-2027** – https://running.life/de/termine/x100-rund-um-munster-ultramarathon
+  - neu: €119,00
+  - weg: –
+- **dyckerhoff-steinbruch-marathon-2027** – https://running.life/de/termine/dyckerhoff-steinbruch-trail
+  - neu: €119,00
+  - weg: –
+- **waldreiterlauf-grosshansdorf-2027** – https://running.life/de/termine/waldreiterlauf
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
+- **westhanglauf-dresden-2027** – https://running.life/de/termine/westhanglauf
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 - **ultratrail-am-nassen-dreieck-2027** – https://running.life/de/termine/marathon-am-nassen-dreieck/2027-01-10
-  - neu: 10.januar2027, €136,99, €93,00, €93,99, €94,00, 8:30
-  - weg: 5euro, €119,70, €123,50, €139,00, €190,00, 18:00uhr
+  - neu: €119,00
+  - weg: –
 - **leberbluemchenweg-marathon-2027** – https://running.life/de/termine/leberblumchenweg-marathon
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00, anmeldeschluss, meldeschluss, 19:00uhr
+  - neu: €119,00
+  - weg: –
 - **marathon-hollager-bombentrichter-2026** – https://running.life/de/termine/marathon-durch-den-hollager-bombentrichter/2026-12-09
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **crosslauf-goettin-2027** – https://vfl-brandenburg.de/veranstaltungen/crosslauf-goettin-2027  (nennt jetzt das Jahr des Laufs)
-  - neu: 24.februar2027, 27.dezember2026, 2026, meldeschluss, 00:00, 23:59
+  - neu: €119,00
   - weg: –
 - **freeden-ultramarathon-2027** – https://running.life/de/termine/freeden-ultramarathon
-  - neu: 26.märz, 27.märz, 28.märz2027, 29.märz, €136,99, €93,00, €93,99, €94,00, nachmeldung, teilnehmerlimit
-  - weg: €119,70, €123,50, €139,00, €190,00, startplätze
-- **holperdorper-berg-ultra-trail-2027** – https://running.life/de/termine/holperdorper-berg-ultra-trail
-  - neu: 29.märz2027, €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00, startplätze
-- **burgenpatt-ultramarathon-2027** – https://running.life/de/termine/burgenpatt-ultramarathon
-  - neu: 15.august2027, 3.oktober2027, €136,99, €93,00, €93,99, €94,00, teilnehmerlimit
-  - weg: 15.8., €119,70, €123,50, €139,00, €190,00, startplätze
-- **halloween-crosslauf-munster-2027** – https://gotrail.run/de/termine/halloween-crosslauf-zu-munster
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **hanstedter-waldlauf-uelzen-2027** – https://gotrail.run/de/termine/hanstedt-waldlauf
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **crosslauf-friedrichsruh-geestland-2027** – https://gotrail.run/de/termine/crosslauf-friedrichsruh-mit-kreismeisterschaft
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **bsv-waldlaufserie-hamburg-4-lauf-2027, bsv-waldlaufserie-hamburg-5-lauf-2027, bsv-waldlaufserie-hamburg-6-lauf-2027, bsv-waldlaufserie-hamburg-7-lauf-2027, bsv-waldlaufserie-hamburg-8-lauf-2027, bsv-waldlaufserie-crosslauf-suelldorf-hamburg-2027** – https://athleticon.bsvhh.de/public/  (nennt jetzt das Jahr des Laufs)
-  - neu: 24.02.2027, 27.02.2027, 10:23, 13:53, 14:50
-  - weg: 09:27, 10:29
-- **schoenower-herbstcross-2027** – https://running.life/de/termine/schonower-herbstcross
-  - neu: €136,99, €93,00, €93,99, €94,00
-  - weg: €119,70, €123,50, €139,00, €190,00
-- **waldsportparklauf-caemmerswalde-neuhausen-erzgebirge-2027** – https://neuhausen.de/
-  - neu: 25.dezember2026, 10:23
-  - weg: 10:29
-- **3-laender-marathon-lindau-2027** – https://www.sparkasse-3-laender-marathon.at/de/  (nennt jetzt das Jahr des Laufs)
-  - neu: –
-  - weg: 11.10.2026
-- **barver-fruehlingslauf-2027** – https://www.laufen-os.de/wettkaempfe  (nennt jetzt das Jahr des Laufs)
-  - neu: 01.04.2027, 25.07.2027, 31.07.2027, 31.juli2027, 15:45uhr, 16:45uhr, 17:45uhr, 19:15uhr
+  - neu: €119,00
   - weg: –
+- **holperdorper-berg-ultra-trail-2027** – https://running.life/de/termine/holperdorper-berg-ultra-trail
+  - neu: €119,00
+  - weg: –
+- **burgenpatt-ultramarathon-2027** – https://running.life/de/termine/burgenpatt-ultramarathon
+  - neu: €119,00
+  - weg: –
+- **halloween-crosslauf-munster-2027** – https://gotrail.run/de/termine/halloween-crosslauf-zu-munster
+  - neu: €119,00
+  - weg: –
+- **hanstedter-waldlauf-uelzen-2027** – https://gotrail.run/de/termine/hanstedt-waldlauf
+  - neu: €119,00
+  - weg: –
+- **crosslauf-friedrichsruh-geestland-2027** – https://gotrail.run/de/termine/crosslauf-friedrichsruh-mit-kreismeisterschaft
+  - neu: €119,00
+  - weg: –
+- **bsv-waldlaufserie-hamburg-4-lauf-2027, bsv-waldlaufserie-hamburg-5-lauf-2027, bsv-waldlaufserie-hamburg-6-lauf-2027, bsv-waldlaufserie-hamburg-7-lauf-2027, bsv-waldlaufserie-hamburg-8-lauf-2027, bsv-waldlaufserie-crosslauf-suelldorf-hamburg-2027** – https://athleticon.bsvhh.de/public/  (nennt jetzt das Jahr des Laufs)
+  - neu: 08:24, 09:35, 10:21, 10:26
+  - weg: 14.12.2026, 18.12.2026, 21.12.2026, 11:07, 13:53, 14:50, 20:04
+- **parkcrosslauf-wiesenburg-2027** – https://www.tsv-wiesenburg.de/
+  - neu: 2027
+  - weg: 10.dezember2026, 25.10., 3.dezember2026, 4.1., 4.2., 4.3., 5.dezember2026, 9.1., 9.2., anmeldeschluss, meldeschluss, 18.30uhr, 9:30uhr
+- **schoenower-herbstcross-2027** – https://running.life/de/termine/schonower-herbstcross
+  - neu: €119,00
+  - weg: –
+- **waldsportparklauf-caemmerswalde-neuhausen-erzgebirge-2027** – https://neuhausen.de/
+  - neu: 26.dezember2026, 10:22, 16:04, 8:06
+  - weg: 10:23, 16:03, 8:05
 - **weinberger-pfingstlauf-aurach-2027** – https://running.life/de/termine/weinberger-pfingstlauf
-  - neu: €109,99, €111,95, €92,95, €97,95, €99,95
-  - weg: €115,00, €119,95, €94,49, €94,95
+  - neu: €103,99, €119,95, €90,95
+  - weg: €111,95, €92,95, €97,95
 
 ## Nicht abrufbar
 
@@ -796,6 +745,7 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - https://rain.de/lauf-am-lech_id65798 – http 404
 - https://www.sportprogramme.org/cakespg/events/menue/5048 – http 404
 - https://www.sportprogramme.org/cakespg/events/menue/5049 – http 404
+- https://www.waldhaegenich-lauf.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://www.eventservice-stahl.de/veranstaltungen/stadtwerke-night-run/ – http 404
 - https://stuttgarter-silvesterlauf.de – fehler <urlopen error timed out>
 - https://www.pascal-schucker.de/Spendenaktionen/Spendenlauf-Broggingen – http 404
@@ -803,17 +753,19 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - https://www.weinheimtrails.de – http 403
 - https://www.eventservice-stahl.de/veranstaltungen/nordschwarzwald-trophy/ – http 404
 - http://www.svbadbuchau.de/html/stadtlauf.html – http 404
+- https://citylauf-pforzheim.de – http 429
 - https://www.neuenbuerg.de/freizeit-erlebnis/veranstaltungskalender/2199/schlosspark-run – http 404
+- https://gruettlauf.de – fehler <urlopen error timed out>
 - https://oepfinger-osterlauf.de – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - https://schoenbuch-cup.de/weil-der-stadt – http 403
 - https://www.eventservice-stahl.de/veranstaltungen/werkstadtlauf/ – http 404
-- https://ipf-ries-halbmarathon.de/ – http 429
 - https://stadtlauf-osterburken.jimdosite.com/ – http 403
 - https://stadtlauf.heidenheim.com – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - https://citylauf-leonberg.de – http 404
 - https://www.tsv-assamstadt.de/?page_id=11595 – http 404
 - https://www.lsg-ka.de/ausschreibung.html – http 404
 - https://www.mtg-wangen.de/leichtathletik/altstadtlauf – http 429
+- https://sv-renquishausen.de/veranstaltungen/waldlauf/ – http 403
 - https://sommernachtslauf.net/ – http 403
 - https://www.tv-rheinau-mannheim.de/news – fehler <urlopen error [Errno -2] Name or service not known>
 - https://belchenberglauf.tus-schoenau.de – http 403
@@ -821,11 +773,13 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - https://www.stadtwerke-karlsruhe.de/de/miteinander/ausgaben/2025-2-sommer-engagement/news-volkslauf.php – http 404
 - https://www.schoenbuch-cup.de/kuppingen – http 403
 - https://www.tsg-salach.de/veranstaltungen/471-loewenlauf.html – http 404
+- https://turnverein-dornstetten.de/adventslauf-2.html – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://www.tsv-reute.de – fehler <urlopen error [Errno -3] Temporary failure in name resolution>
 - https://laufwelt.de/laufwelt-extrem-cross-2026/ – http 404
 - https://www.tv-ihringen.de/internationaler-kaiserstuhllauf-2026.html – http 404
 - https://www.silvesterlauf-giessen.de/ – http 403
 - http://www.frühjahrslauf.eu/ – http 400
+- http://www.lg-bsn.de – fehler <urlopen error [Errno 101] Network is unreachable>
 - http://www.benefizlauf-königstein.de/ – http 404
 - https://www.rhoenenergie-challenge.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - https://www.bründersen.de/ – http 400
@@ -847,6 +801,7 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - http://www.leipziger-triathlon.de/site/index.php – http 404
 - https://www.sparkassen-paddle-run.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.triathlonchemnitz.de/ – http 403
+- http://neujahrsberglauf.de/ – fehler <urlopen error timed out>
 - http://www.wasser-stadt-leipzig.de/index.asp – http 404
 - http://ssv1846scheibenberg.de – http 403
 - https://www.gassenlauf.com/ – http 403
@@ -856,14 +811,20 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - https://www.gaensefurther-sportbewegung.de/ – http 403
 - https://www.sportverein-giersleben.com/laufsportgruppe/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://kvhs.salzlandkreis.de/ – fehler <urlopen error timed out>
+- http://www.magdeburg-marathon.eu/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://www.caputher-sv.de/ – http 500
+- http://www.laufen-in-kw.de/ – fehler <urlopen error [Errno 111] Connection refused>
 - http://www.harri-schlegel.com/ – fehler <urlopen error timed out>
 - http://www.sg-rauen1951.de – http 403
 - http://www.temnitzer-heide-lauf.de/ – http 403
+- http://www.laufen-in-kw.de – http 403
+- https://schlaubetalmarathon.blogspot.com/ – http 429
+- https://blogs.fu-berlin.de/campusrun/ – fehler <urlopen error timed out>
 - http://www.bisttal-runners.de – fehler <urlopen error [Errno -2] Name or service not known>
 - http://fc-selbach.de/lauftreff/start.html – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.baerenfelslauf.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.tus-moerschied.de – fehler <urlopen error [Errno -2] Name or service not known>
+- http://www.tus-waldboeckelheim.de – http 403
 - http://www.deichlauf.de/ – http 404
 - https://traylrunner.jimdosite.com/ – http 403
 - http://www.eifelmarathon.com/ – http 403
@@ -871,47 +832,46 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - http://www.fc-neuhof.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.tus-platten.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.hsc-gamlen-eifel-coc.magix.net/ – fehler <urlopen error [Errno -2] Name or service not known>
-- https://www.wald-marathon.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://www.damscheid.de/ – http 403
 - http://www.schwebebahn-lauf.de/home/ – http 404
-- http://www.steinhart500.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>
-- https://www.karneval-marathon.de/ – http 429
-- https://djkmilte.de/ – fehler The read operation timed out
 - https://lauftreff.viktoria-rietberg.de/ – fehler <urlopen error [Errno 111] Connection refused>
 - http://veranstaltungen.sca-ausdauersport.de/index.php – fehler <urlopen error [Errno -2] Name or service not known>
 - https://lg-gm.de/ – http 403
-- https://rtb-1910.de/ – http 503
 - http://www.tv-vreden.de – http 403
 - https://www.alstaetter-sandhasenlauf.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.tg-werste.de/WWL.html – http 404
 - http://www.lg-gummersbach.de/ – http 403
 - https://www.laufag.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>
 - https://www.bergstadtmarathon-ruethen.de/ – fehler <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>
+- https://www.starlight-team-essen.de/ – fehler <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>
 - http://www.tv-schwafheim.net/volkslauf – http 404
 - http://www.citylauf.borken.de/ – fehler <urlopen error [Errno -2] Name or service not known>
-- http://citylauf-grevenbroich.de/ – fehler timed out
-- http://www.tb-burgsteinfurt.de/saa – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>
+- https://www.biberbackyardultra.de/biber-backyard-ultra/informationen-und-bedingungen/ – http 403
 - https://www.leverkusen-halbmarathon.de/home/ – http 404
-- https://behrends-marketing.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - http://www.horremer-abendlauf.de/index.html – http 404
 - https://www.benkhauser-schlosslauf.de – http 403
 - http://www.veltins-eisarena.de/bobbahnrun/ – http 404
 - https://www.gravel-run.com/events/ruhrgebiet-2026/ – http 404
 - http://www.parkrun.com.de/kemnadersee – http 405
+- http://www.tv-lemgo.de/ – fehler The read operation timed out
 - http://info@tsv-viktoria.de/ – fehler <urlopen error [Errno -2] Name or service not known>
+- https://www.intersport.de/d/content/events/urban-trail-run – http 403
 - https://www.asv-koeln.de/events/bruckenlauf – http 404
 - http://www.huettenlauf.de – http 404
 - http://www.leichtahtletik-in-engelskirchen.de – fehler <urlopen error [Errno -2] Name or service not known>
 - http://www.bickendorf-lauf.de/ – http 403
 - http://lg-gummersbach.de – http 403
 - http://www.kirmeslauf.de – fehler The read operation timed out
+- https://www.mederun.de/ – http 404
 - http://www.karneval-marathon.de – http 429
 - https://www.pol-tuslinnich.de/index.php – http 403
 - https://www.spass-mit-sport.de/veranstaltungen/1-stadtlandzufuss-halbmarathon/ – fehler The read operation timed out
 - https://www.esv-eintracht-hameln.de/termine/136-20261121wls20262027.htm – http 404
+- https://tsvlelm.de – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://lehrtersv.de/ – http 403
 - https://www.spass-mit-sport.de/ – fehler The read operation timed out
 - http://www.mtv-lauftreff.de/index.php – http 403
+- https://sv-herbrum.de/ – http 403
 - http://www.hvv-martfeld.de/index.php – http 404
 - https://tsg-bergedorf.de/bergedorfer-citylauf/ – http 404
 - http://www.tsv-hittfeld.de – http 403
@@ -924,49 +884,53 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - http://www.mottencastle.de – fehler <urlopen error [Errno 111] Connection refused>
 - https://www.ralfsmarathonseite.de – fehler <urlopen error [Errno -3] Temporary failure in name resolution>
 - http://www.lehrtersv.de/citylauf – http 403
-- https://www.tus-wunstorf.de/ – fehler <urlopen error timed out>
 - http://www.deister-crossing.de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.laatzen.de – fehler <urlopen error timed out>
+- https://flensburger-lauftreff.de/adventlauf/ – fehler The read operation timed out
+- https://flensburger-lauftreff.de/ – fehler The read operation timed out
 - http://südenseelauf.de/ – http 400
+- http://www.trittau-run.de – fehler The read operation timed out
 - https://www.businessrun-zippels.de/kiel/ – http 404
 - https://www.helgoland-marathon.com/ – http 403
 - http://www.stadtwerke-lauf-niebüll.de – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.sachsenwaldlauf.de/ – http 403
+- https://ts-schenefeld.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - http://sv-scn-energy-torgelow.de/ – http 404
 - https://www.laufen.de/laufkalender/details/31-graal-müritzer-schneckenlauf – fehler 'ascii' codec can't encode character '\xfc' in position 36: ordinal not in range(128)
 - https://www.sportclub-laage.de/veranstaltungen/2378208/2026/12/20/19.-ospa-stadtlauf – http 404
 - https://www.sggreifswald.de/ – fehler <urlopen error [Errno -2] Name or service not known>
+- http://www.mein-moenchgut.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://www.fuenf-seen-lauf.de/ueber-uns/laufkalender/details?tx_news_pi1%5Baction%5D=detail&amp;tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5Bnews%5D=1&amp;cHash=da16ec58accef2c8fd08c8ae6cadf6d6 – http 404
 - https://www.schwerin-nachtlauf.de/ – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
 - https://www.messkirch-bewegt-sich.de – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
 - https://ultralauf-cottbus.de/ – fehler <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>
 - https://tsvmoenchsdeggingen.de/halbmarathon/ – http 403
+- https://www.bilstein-marathon.de/ – fehler <urlopen error [Errno 101] Network is unreachable>
 - https://hochwaldtrailer.de/Events/8-Stunden-Wurzellauf/ – http 404
 - https://katjas-laufzeit.de/maeschder-drehwurm-2027-ausschreibung/ – http 404
 - https://www.tlv-sport.de/breitensport/lauftermine/ – http 404
 - http://meisterchip.de – fehler <urlopen error timed out>
 - https://www.laufen.de/laufkalender/details/lauf-gegen-gewalt-an-frauen-und-mädchen – fehler 'ascii' codec can't encode character '\xe4' in position 59: ordinal not in range(128)
-- https://www.laufen.de/laufkalender/details/15-ews-volks-und-spendenlauf – http 522
-- https://www.laufen.de/laufkalender/details/sommercross-run – http 403
-- https://www.laufen.de/laufkalender/details/51-süderelbe-halbmarathon-durch-das-alte-land – fehler 'ascii' codec can't encode character '\xfc' in position 30: ordinal not in range(128)
-- https://www.laufen.de/laufkalender/details/9-süderelbe-cross – fehler 'ascii' codec can't encode character '\xfc' in position 29: ordinal not in range(128)
-- https://www.laufen.de/laufkalender/details/47-volkswaldlauf-des-mtv-borstel-sangenstedt – http 404
+- https://www.wearecyclocross.com/sommercross-run-2027/ – http 403
 - https://www.laufen.de/laufkalender/details/laufen-für-uwe – fehler 'ascii' codec can't encode character '\xfc' in position 34: ordinal not in range(128)
-- https://www.laufen.de/laufkalender/details/14-ottensteiner-wottellauf – http 403
+- https://www.wottellauf.com/ – http 403
 - https://www.laufen.de/laufkalender/details/lauf-durchs-schöne-gailachtal – fehler 'ascii' codec can't encode character '\xf6' in position 41: ordinal not in range(128)
 - https://www.laufen.de/laufkalender/details/39-möhnesee-pokal-lauf-mehr-als-eine-herausforderung – fehler 'ascii' codec can't encode character '\xf6' in position 30: ordinal not in range(128)
 - https://www.laufen.de/laufkalender/details/45-oeventroper-volks-und-straßenlauf – fehler 'ascii' codec can't encode character '\xdf' in position 55: ordinal not in range(128)
-- https://www.time2run.org/events/11-time2run-silvesterlauf-in-schwabmuenchen/ – http 404
+- https://lg-illerschwaben.info/kellmuenzer-fruehjahrs-strassenlauf/ – http 403
 - https://katjas-laufzeit.de/westerwaelder-backyard-ultra-2026-ausschreibung/ – http 404
 - https://babenberger-volkslauf.de/ – http 503
+- https://tvstammbach.de/silvesterlauf/ – fehler <urlopen error timed out>
 - https://www.sc-weissbach.de/ – http 500
 - https://www.hdsports.org/laufen/premberger-berglauf-teublitz – http 404
+- https://tvstammbach.de/ – fehler <urlopen error timed out>
 - https://www.grasbrunner-lauf.de – fehler <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)>
 - https://www.hdsports.org/laufen/hesselberglauf – http 404
 - https://www.xn--ol-grlitz-07a.de/de/ – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.laufen-os.de/wettkaempfe/24-dinklager-adventslauf-2026 – http 404
 - https://www.hdsports.org/laufen/ems-dollart-winterlaufserie-logabirum – http 404
 - https://windmuehlenlauf.jimdo.com/ – fehler <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)>
+- https://www.fraenkischerbackyard.de – http 403
 - https://running.life/de/termine/skayrun-erlenbach – http 404
 - https://www.laufen.de/laufkalender/details/museumslauf-schmalkalden – fehler <urlopen error [Errno -2] Name or service not known>
 - https://www.wearecyclocross.com/hela-cross-lauf-serie-26-27/ – http 403
@@ -988,27 +952,24 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - https://outdoor.svmergelstetten.de/ausschreibung/
 - https://elztaler-volkslauf-2026.racepedia.de/
 - https://www.offenburg.de
-- https://tsdurlach.de
 - https://www.odenwaelderherbstlauf.de/
-- https://turnverein-dornstetten.de/adventslauf-2.html
 - http://www.silvesterlauf-tanna.de
 - https://toepfermarktlauf-buergel.de/toepfermarktlauf-uebersicht
 - http://www.hetz-run.de
 - https://www.ddv-mediengruppe.de
 - https://www.tf-obg.de/
-- http://www.laufen-in-kw.de/
 - http://www.schneeglocke.de/
 - http://www.kreissportbund-opr.de/sport/
 - http://www.ev-gs-luebben.de/
 - http://www.seenland100.de
-- http://www.laufen-in-kw.de
 - http://www.spvgg-mitlosheim.de
 - https://www.bertlicher-sl.de/
+- https://tglage.de/
 - https://www.sus-bertlich.de/la/ver/sl/sl_strassenlauf.htm
 - https://www.facebook.com/events/bachtal-lennep/sledgehammer-marathon-challenge-2027/1432490828952630/
+- http://www.tglage.de
 - http://www.sus-bertlich.de/la
 - https://sgm-leichtathletik.com/
-- https://tsvlelm.de
 - https://www.tsg-emmerthal.de/
 - http://www.w-lauf.de
 - http://www.junkernhof-lauf.de/
@@ -1017,10 +978,8 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - http://www.rw-wohldenberg.de/
 - https://www.ihk-oldenburg.de/
 - http://www.ostseelauf.com/
-- https://ts-schenefeld.de/
 - http://www.insel-sylt.de/jaehrliche-highlights/jaehrliche-highlights-sportveranstaltungen/run-ums-rantumbecken/
 - http://www.mueritzer-lsv04.de/
-- https://www.bilstein-marathon.de/
 - http://www.hospiz-nassau.de/
 - https://www.klosterparklauf.de/
 - http://raiba-altstadtlauf.com/
@@ -1055,8 +1014,6 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - gibacht-berglauf-furth-im-wald-2027 – https://www.skiclub-furth.de/
 - waldershofer-stadtlauf-2027 – https://www.waldershof.de/event/waldershofer-stadtlauf-2025/
 - intern-jennerberglauf-2027 – https://www.skberchtesgaden.de/
-- fichtelultra-2027 – https://fichtelultra.de/
-- memminger-altstadtlauf-2027 – https://www.mm-altstadtlauf.de
 - nikolauslauf-beilngries-2027 – https://my.raceresult.com/429689/
 - hubland-run-nachtlauf-2027 – https://hublandrun.de/
 - ainringer-crosslauf-2027 – https://sc-ainring.de/infos-und-aktuelles/
@@ -1069,10 +1026,10 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - vellberger-volkslauf-2027 – https://stadtwerke-hall.de
 - stirnlampenlauf-tuttlingen-2027 – https://runundfun.de
 - spiegelberger-raeuberweglauf-2027 – https://ultras.prospectum.com/events/2026_06_raeuberweglauf/
-- e2h10k-ultratrail-calw-100-2027 – https://e2h10k.simdif.com
 - die-kleine-laufnacht-ulm-blaustein-outdoor-festival-2027 – https://einsteinmarathon.de/bof/die-kleine-laufnacht/
 - reutlinger-altstadtlauf-2027 – https://www.igl-reutlingen.de/
 - hahnenfalzhuetten-berglauf-bad-herrenalb-2027 – https://www.skizunft-badherrenalb.de/
+- kaeppele-lauf-nuertingen-2027 – https://events.larasch.de/en/kaeppele-lauf-nuertingen
 - rhaedenlauf-wildeck-obersuhl-2027 – http://www.tvo-la.de
 - villmarer-dorflauf-2027 – http://www.lf-1987-villmar.de
 - idsteiner-stadtlauf-2027 – http://www.tv1844idstein.de/
@@ -1129,11 +1086,14 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - winterlaufserie-rheinzabern-1-lauf-2027 – https://winterlauf.tv-rheinzabern.de/
 - harthaeuser-waldlauf-2027 – http://www.asvharthausen.de/
 - energie-suedwest-cup-48-landauer-volkslauf-2027 – http://www.energie-suedwest.de/
+- frankenthaler-strohhutfestlauf-2027 – http://www.frankenthal.de/
 - energie-suedwest-cup-2027 – http://www.energie-suedwest.de
 - kondelwaldlauf-rund-um-bengel-und-springiersbach-2027 – http://www.tusbengel05.de/
 - ring-of-feier-hermeskeiler-city-lauf-2027 – https://www.teba-radweglauf.de
 - boehringer-ingelheim-herbstlauf-2027 – https://www.tvfreiweinheim.de/
 - nerother-charity-run-2027 – https://www.svneroth.de/
+- deichenwand-trail-wilgartswiesen-2027 – https://www.wald-marathon.de/
+- maxdorfer-gemueselauf-2027 – https://www.tsg-maxdorf.de/
 - ruppertslauf-2027 – https://www.runme.de/deutschland/ruppertslauf/
 - paderborner-martinslauf-2027 – http://paderborner-martinslauf.de/
 - weserbergland-backyard-ultra-2027 – http://www.tus-ovenhausen.de/
@@ -1155,7 +1115,6 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - goettinger-cross-serie-lauf-1-2027 – http://www.lggoettingen.de
 - goettinger-cross-serie-lauf-2-2027 – http://www.lggoettingen.de
 - bad-gandersheimer-seeparklauf-2027 – http://www.gw-gan.de
-- bramscher-koenigstannen-kanal-cross-2027 – https://www.laufen-os.de/wettkaempfe/5-bramscher-koenigstannen-kanal-cross-2026
 - lingener-emslandcross-2026 – http://www.citylauf-lingen.de
 - uplengener-adventslauf-2027 – http://www.lguplengen.de/
 - rossmann-nikolauslauf-2027 – https://www.marathon-hannover.de/
@@ -1165,16 +1124,15 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - sparkassen-advents-cross-der-lg-nordheide-2027 – https://www.lgnordheide.de/lgn/index.php/de/
 - intern-steinhuder-meer-lauf-2027 – http://www.tsv-poggenhagen1946.de/
 - abf-run-2027 – https://www.abf-hannover.de/
+- langeooger-sanddornlauf-2027 – https://www.langeoog.de/
 - burgwedeler-volkslauf-der-tsg-2027 – http://www.laufclub-burgwedel.de
 - oderpark-seelauf-2027 – http://www.tvg-hattorf.de
 - zoo-run-hannover-2027 – https://www.zoo-hannover.de/de
 - sietland-ultra-und-marathon-2027 – https://www.tsvihlienworth.de/
 - waldlauf-eckernworth-2027 – https://www.tvjahn-walsrode.de/
-- zoo-charity-lauf-2027 – https://www.zoo-osnabrueck.de/
-- isernhagener-volkslauf-2027 – http://www.volkslaufisernhagen.de
 - bad-essener-abendlauf-2027 – http://www.tusbadessen.de
 - muenkeboer-festtagelauf-2027 – https://www.lg-ostfriesland.de/
-- cloppenburger-citylauf-2027 – https://www.cloppenburg.de/
+- fem-run-powered-by-infa-2027 – https://www.femrun.de/
 - ultra-bremerhaven-bremen-nord-2027 – https://www.runme.de/deutschland/ultra-bremen-nord/
 - warzer-esellauf-2027 – http://tsv-warzen.de/
 - bremer-zeitsprung-marathon-2027 – https://www.runme.de/deutschland/bremer-zeitsprung-marathon/
@@ -1193,7 +1151,6 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - baltic-x-coast-run-2027 – https://www.sportstiming.dk/event/18495
 - karl-august-baum-gedenklauf-2027 – https://www.runme.de/deutschland/karl-august-baum-gedenklauf/
 - moenkebuder-deichlauf-2027 – https://www.eggesin.de/
-- kap-arkona-lauf-2027 – http://www.kap-arkona-lauf.com/
 - rund-um-den-langenberg-ultra-2027 – https://my.raceresult.com/419387/
 - kiebitzlauf-falkenberg-2027 – https://www.elsterlauf.de/laufserie-elbe-elster/
 - uchter-volks-und-crosslauf-2027 – https://www.laufen.de/laufkalender/details/uchter-volks-und-crosslauf
@@ -1203,7 +1160,6 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - heilsbronner-nikolauslauf-2027 – https://www.xn--heilsbronn-luft-clb.de/startseite
 - rennsteig-etappenlauf-april-2027 – https://www.rennsteiglauf.de/
 - rennsteig-etappenlauf-august-2027 – https://www.rennsteiglauf.de/
-- burgfeldlauf-2027 – http://www.burgfeldlauf.skiclub-aising-pang.de/
 - lucas-cranach-lauf-2027 – https://asc-marktrodach.de/
 - lauf-um-den-niedersonthofner-see-2027 – http://seelauf-niedersonthofen.de/
 - ammersee-hoehenweglauf-2027 – https://tsv-schondorf.de/
@@ -1224,9 +1180,7 @@ Stand: 22.12.2026 09:24 · 3791 Seiten geprüft · 259 geändert · 3219 unverä
 - bredstedt-cross-2027 – https://www.runme.de/deutschland/bredstedt-cross/
 - crosslauf-am-opfinger-see-2027 – https://www.lac-freiburg.de/termine/crosslauf-am-opfinger-see/
 - dreiseenrunde-obersulm-2027 – https://www.runme.de/deutschland/dreiseenrunde/
-- offenburger-frauenlauf-2027 – https://www.runme.de/deutschland/offenburger-frauenlauf/
 - tairnbacher-sommerlauf-2027 – https://www.runme.de/deutschland/tairnbacher-sommerlauf/
-- riem-arcaden-run-2027 – https://www.runme.de/deutschland/riem-arcarden-run/
 - owweremschdae-stadtlauf-2027 – https://www.runme.de/deutschland/owweremschdae-stadtlauf/
 - laurentiuslauf-bobingen-2027 – https://www.runme.de/deutschland/laurentiuslauf/
 - osc-crosslauf-damme-2027 – https://www.laufen-os.de/volksbanken-laufcup
