@@ -638,7 +638,13 @@ a.soonrow{text-decoration:none;color:inherit}
 .head{padding:11px 12px 10px}
 .head h2{font-size:1.5rem}
 .head p{margin:6px 0 0;gap:5px;flex-wrap:wrap}
-.head>div:first-child{min-width:0;flex:1 1 auto}
+/* Titel und Umschalter in einer Zeile, die Anzahl darunter über die ganze Breite: so schiebt sich nichts mehr ineinander */
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 10px}
+.head>div:first-child{display:contents}
+.head h2{grid-column:1;grid-row:1;position:relative;z-index:1}
+.head .viewbar{grid-column:2;grid-row:1}
+.head p{grid-column:1/-1;grid-row:2;margin:0;min-width:0;position:relative;z-index:1}
+.head p .hchip{max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .head p .chip{font-size:.7rem;padding:1px 7px}
 .bar .logo{width:100%;align-items:center;text-align:center;font-size:1.9rem;gap:5px}
 .bar .logo .claim{justify-content:center;white-space:nowrap}

@@ -2473,7 +2473,8 @@
    "bezirk": "Oberbayern",
    "kreis": "LK Rosenheim",
    "sold_out_auto": true,
-   "showers": "Umkleiden und WC in der Priental-Halle (Schützenstraße 16) und am Bahnhof; Duschen werden nicht genannt"
+   "showers": "Umkleiden und WC in der Priental-Halle (Schützenstraße 16) und am Bahnhof; Duschen werden nicht genannt",
+   "anmeldung_url": "https://www.vorsilvesterlauf.de/aktueller-lauf/anmeldung/"
   },
   {
    "id": "silvesterlauf-munchen-2026",
@@ -2518,7 +2519,8 @@
    "bezirk": "Oberbayern",
    "kreis": "Stadt München",
    "showers": "Duschen/Umkleiden (begrenzt) und betreute Kleiderabgabe in der Kleinen Olympiahalle",
-   "sold_out_auto": true
+   "sold_out_auto": true,
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/silvesterlaufmuenchen2026"
   },
   {
    "id": "silvesterlauf-munchen-2027",
@@ -2598,7 +2600,8 @@
    "showers": "Umkleiden und Toiletten im Illerstadion",
    "dogs": "Hunde nicht erlaubt",
    "sold_out": true,
-   "status_manuell": true
+   "status_manuell": true,
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/silvesterlaufkempten2026/"
   },
   {
    "id": "crossdogs-silvestertrail-2026",
@@ -2709,7 +2712,8 @@
    ],
    "bezirk": "Mittelfranken",
    "kreis": "LK Roth",
-   "showers": "Umkleiden und Duschen im DJK-Sportheim direkt am Start/Ziel"
+   "showers": "Umkleiden und Duschen im DJK-Sportheim direkt am Start/Ziel",
+   "anmeldung_url": "https://spoferan.com/events/finale-furioso"
   },
   {
    "id": "finale-furioso-silvesterlauf-goggelsbuch-2027",
@@ -2834,7 +2838,8 @@
     "limit"
    ],
    "bezirk": "Schwaben",
-   "kreis": "LK Augsburg"
+   "kreis": "LK Augsburg",
+   "anmeldung_url": "https://silvester-lauf-gersthofen.de/info-service/online-anmeldung/"
   },
   {
    "id": "seubersdorfer-silvesterlauf-2026",
@@ -2999,7 +3004,8 @@
    "late_reg": "Nur digital am 30./31.12. (am 31.12. bis 1 Std. vor Start), mit Aufschlag, nur wenn nicht ausgebucht",
    "info": "Bambini 10:30, Schüler 10:45, 5 km 11:30, 10 km 13:00; Stand 01.11.2026: 10 km 738/1.300, 5 km 273/1.300 gemeldet; keine Erstattung",
    "bezirk": "Mittelfranken",
-   "kreis": "Stadt Nürnberg"
+   "kreis": "Stadt Nürnberg",
+   "anmeldung_url": "https://api.maxx-timing.de/showevents/183"
   },
   {
    "id": "silvesterlauf-nurnberg-2027",
@@ -3303,7 +3309,8 @@
    "late_reg": "Nachmeldung am 06.01. bis 10:00 Uhr, 2 € Aufschlag",
    "info": "Online-Anmeldung offen, Meldeschluss 02.01.2027 18:00; auch Lauinger Stadtmeisterschaft über 10 km; Zeitnahme per Transponder in der Startnummer; Siegerehrung ab 13:30 Uhr in der Stadiongaststätte; Medaillen für Platz 1–3 jeder Altersklasse; Ausschreibung ohne Jahresangabe (Stand 03.11.2026)",
    "bezirk": "Schwaben",
-   "kreis": "LK Dillingen a.d.Donau"
+   "kreis": "LK Dillingen a.d.Donau",
+   "anmeldung_url": "https://triathlon.tvl.de/dreikoenigslauf/anmeldung-dkl/"
   },
   {
    "id": "sparkassen-neujahrs-teamlauf-2027",
@@ -3335,7 +3342,8 @@
    "reg_close": "2027-01-03",
    "late_reg": "Nachmeldung am Start nur möglich, wenn das Teilnehmerlimit vorher nicht erreicht wurde",
    "showers": "Umkleiden und Duschen vorhanden (TSV-Sportgelände)",
-   "sold_out": true
+   "sold_out": true,
+   "anmeldung_url": "https://runandbike-team.de/sparkassen-neujahrs-teamlauf-anmeldung/"
   },
   {
    "id": "three-kings-ultra-trail-2027",
@@ -3358,8 +3366,8 @@
     920,
     1610
    ],
-   "note": "HDsports nennt für den Ultra 74 km. Die Veranstalterseite tkut.runfellows.com war am 16.12.2026 nicht erreichbar.",
-   "url": "https://tkut.runfellows.com/",
+   "note": "Die Seite des Laufs (tkut.runfellows.com) war am 16.12. und 24.12.2026 nicht erreichbar. Der Link führt deshalb zum Veranstalter RunFellows, Fragen zur Anmeldung per E-Mail an info@runfellows.com. HDsports nennt für den Ultra 74 km.",
+   "url": "https://runfellows.com/",
    "reg_open": null,
    "reg_close": null,
    "fee": "60 € (laut HDsports, ohne Jahresangabe und ohne Angabe zu den Strecken)",
@@ -3513,7 +3521,8 @@
    ],
    "bezirk": "Unterfranken",
    "kreis": "LK Main-Spessart",
-   "showers": "Duschen 13:30–16:30 in der Realschulturnhalle (Krönleinsweg 27)"
+   "showers": "Duschen 13:30–16:30 in der Realschulturnhalle (Krönleinsweg 27)",
+   "anmeldung_url": "https://www.sas-online.net/eventportal_bs/849/"
   },
   {
    "id": "crosslauf-der-arnstorfer-lg-2027",
@@ -3591,7 +3600,8 @@
    "info": "24. Auflage; Veranstalter TSV 1860 Dinkelsbühl, Abt. Leichtathletik. Startzeiten: 10 km und 5 km 10:00, Kinder 9:15–9:40. Preise 12 € / 7 € bis 04.01.2027, danach 17 € / 12 € bis 15.01.2027",
    "bezirk": "Mittelfranken",
    "kreis": "LK Ansbach",
-   "showers": "Umkleiden und Duschen in der Turnhalle"
+   "showers": "Umkleiden und Duschen in der Turnhalle",
+   "anmeldung_url": "https://my.raceresult.com/381270/"
   },
   {
    "id": "dingolfinger-stadion-crosslauf-2027",
@@ -3629,7 +3639,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.lv-geiselhoering.de/archive/9582"
+   "gear_note": "Quelle: https://www.lv-geiselhoering.de/archive/9582",
+   "anmeldung_url": "https://spoferan.com/events/dingolfinger-stadioncrosslauf"
   },
   {
    "id": "mountainman-winterloop-2027",
@@ -3702,7 +3713,8 @@
    ],
    "gear_stand": "Ausschreibung 2027",
    "gear_warn": "Stichproben möglich. Fehlende Pflichtausrüstung kann zum Ausschluss führen. Je nach Schnee und Eis kann die Rennleitung zusätzlich Grödel oder Spikes vorschreiben. Mindestalter 18.",
-   "showers": "Duschen"
+   "showers": "Duschen",
+   "anmeldung_url": "https://mountainman.de/produkt/anmeldung-mountainman-winterloop-reit-im-winkl-23-01-2027/"
   },
   {
    "id": "yeti-trail-2027",
@@ -4083,7 +4095,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_warn": "Auf der Strecke gibt es keine Becher, für eigene Getränke stehen Tische bereit."
+   "gear_warn": "Auf der Strecke gibt es keine Becher, für eigene Getränke stehen Tische bereit.",
+   "anmeldung_url": "https://www.wkm-iad.de/wwl27_oam.php"
   },
   {
    "id": "bad-windsheimer-weinturmlauf-2027",
@@ -4209,7 +4222,8 @@
    "kreis": "LK Kitzingen",
    "showers": "Umkleiden, Duschen, Toiletten an Stadion/Sickergrundhalle",
    "start_time": "11:00",
-   "dogs": "Hunde nicht erlaubt"
+   "dogs": "Hunde nicht erlaubt",
+   "anmeldung_url": "https://www.racesolution.de/anmeldung.html?event=id-4-fruehjahrslauf-der-tg-kitzingen"
   },
   {
    "id": "halbmarathon-strasslach-dingharting-2027",
@@ -4253,7 +4267,8 @@
    "info": "10 km und HM starten beide 10:00; Zwergerl 9:15, Schüler 9:30; Zielschluss HM 12:30.",
    "bezirk": "Oberbayern",
    "kreis": "LK München",
-   "showers": "Kleideraufbewahrung; Duschen/Umkleiden"
+   "showers": "Kleideraufbewahrung; Duschen/Umkleiden",
+   "anmeldung_url": "https://www.sas-online.net/eventportal_bs/850/"
   },
   {
    "id": "engelberglauf-2027",
@@ -4302,7 +4317,8 @@
    "bezirk": "Unterfranken",
    "kreis": "LK Miltenberg",
    "showers": "Umkleiden und Duschen in der Guido-Kratschmer-Halle bei Start und Ziel",
-   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)"
+   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
+   "anmeldung_url": "https://api.maxx-timing.de/showevents/200"
   },
   {
    "id": "wurzburger-gedachtnislauf-2027",
@@ -4348,7 +4364,8 @@
    "late_reg": "Möglich am Lauftag vor Ort per Smartphone (Startnummer vor Ort gedruckt)",
    "info": null,
    "bezirk": "Unterfranken",
-   "kreis": "Stadt Würzburg"
+   "kreis": "Stadt Würzburg",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/wgl2027"
   },
   {
    "id": "deggendorfer-halbmarathon-2027",
@@ -4660,7 +4677,7 @@
     4416
    ],
    "note": null,
-   "url": "https://www.junut.de/",
+   "url": "http://www.junut.de/",
    "reg_open": "2026-08-10",
    "fee": "104 km 175 €, 170 km 250 €, 239 km 275 €",
    "start_time": "09:00",
@@ -4866,7 +4883,8 @@
    "info": "Zusätzlich Kinderläufe 0,5/1/1,8 km. Angaben laut Anmeldeportal datasport: Hauptlauf 10 km um 11:15 Uhr, außerdem Hauptlauf 6 km, Kinderläufe 500, 1000 und 1800 m",
    "bezirk": "Schwaben",
    "kreis": "LK Neu-Ulm",
-   "showers": "Toiletten, Umkleiden, Duschen, Garderobe"
+   "showers": "Toiletten, Umkleiden, Duschen, Garderobe",
+   "anmeldung_url": "https://registration.datasport.com/de/silberwaldlauf-2027"
   },
   {
    "id": "forstenrieder-volkslauf-2027",
@@ -4909,7 +4927,8 @@
    "late_reg": "Nachmeldung nur gegen Barzahlung: Fr 09.04.2027 16:00–20:00 Uhr und Sa 10.04. ab 11:00 Uhr bis 60 Min. vor dem Start (HM 40 €, 10 km 32 €, Hobbylauf 21 €, Schülerlauf 11 €, Zwergerl-Lauf 8 €)",
    "info": "40. Ausgabe; Online-Anmeldung voraussichtlich ab Ende November 2026; gestaffelte Startgelder: HM 31 € bis 31.01., 33 € bis 28.02., 35 € bis 07.04.; 10 km 23 / 25 / 27 € (gleiche Stufen); Hobbylauf 6,8 km 18 €, Schülerlauf 1,4 km 8 €, Zwergerl-Lauf 400 m 5 €; Online-Anmeldeschluss mit persönlicher Startnummer 28.03.2027, danach bis 07.04.2027 mit unpersonalisierter Startnummer",
    "bezirk": "Oberbayern",
-   "kreis": "Stadt München"
+   "kreis": "Stadt München",
+   "anmeldung_url": "https://www.forstenriedersc.de/forstenrieder-volkslauf/anmeldung-und-startgelder/"
   },
   {
    "id": "kallmunzer-fruhlingslauf-2027",
@@ -5143,7 +5162,8 @@
    "late_reg": null,
    "info": "Start M 08:30, HM 08:45, 12,5 km 09:00",
    "bezirk": "Oberfranken",
-   "kreis": "LK Lichtenfels"
+   "kreis": "LK Lichtenfels",
+   "anmeldung_url": "https://www.sas-online.net/eventportal_bs/826/"
   },
   {
    "id": "panorama-run-guntersleben-2027",
@@ -5484,7 +5504,8 @@
    "info": "Startzeiten 18.04.2027: Kinderlauf 9:15, Schülerlauf 9:20, 10 km und 5 km 9:40, Halbmarathon 10:20",
    "bezirk": "Oberbayern",
    "kreis": "Stadt München",
-   "showers": "Umkleiden/Duschen Olympiaschwimmhalle"
+   "showers": "Umkleiden/Duschen Olympiaschwimmhalle",
+   "anmeldung_url": "https://www.sas-online.net/eventportal_bs/848"
   },
   {
    "id": "roe-cross-fruhlingslauf-2027",
@@ -5895,7 +5916,7 @@
    ],
    "elevation": null,
    "note": null,
-   "url": "https://running.life/de/termine/valuniq-hiro-run",
+   "url": "https://www.hiro-run.de/",
    "reg_open": null,
    "reg_close": null,
    "fee": null,
@@ -6054,7 +6075,8 @@
    "gear_stand": "FAQ des Veranstalters",
    "gear_warn": "Stöcke sind erlaubt.",
    "showers": "Duschen/Umkleiden im Olympia-Skistadion",
-   "dogs": "Mit Hund auf Lang-, Mittel- und Kurzstrecke, ohne Wertung"
+   "dogs": "Mit Hund auf Lang-, Mittel- und Kurzstrecke, ohne Wertung",
+   "anmeldung_url": "https://www.gapatrail.de/rab-gapa-trail-2027-nur-noch-bis-31-juli-zum-guenstigsten-preis-anmelden/"
   },
   {
    "id": "rottaler-volksmarathon-2027",
@@ -6290,7 +6312,8 @@
    "info": "Personalisierte Startnummer bei Meldung bis 11.04.2027, danach bis 18.04. neutrale Startnummer; Schülerläufe 10:00, Bambini 12:00",
    "bezirk": "Schwaben",
    "kreis": "LK Dillingen a.d.Donau",
-   "showers": "Umkleiden/Duschen in der Kreissporthalle"
+   "showers": "Umkleiden/Duschen in der Kreissporthalle",
+   "anmeldung_url": "https://www.nordschwabenlauf.de/index.php/anmeldung/"
   },
   {
    "id": "walhallalauf-2027",
@@ -6536,7 +6559,8 @@
    "info": null,
    "bezirk": "Oberbayern",
    "kreis": "LK Traunstein",
-   "showers": "Umziehen und Duschen in der Ludwig-Thoma-Turnhalle, Ludwigstraße 10A, Traunstein"
+   "showers": "Umziehen und Duschen in der Ludwig-Thoma-Turnhalle, Ludwigstraße 10A, Traunstein",
+   "anmeldung_url": "https://sportprax.de/traunsteiner12er-anmeldung"
   },
   {
    "id": "insellauf-bad-abbach-2027",
@@ -6659,7 +6683,8 @@
    "gear_stand": "Veranstalterseite 2027",
    "gear_warn": "Ohne Pflichtausrüstung gibt es keine Wertung, Ausschluss vom Start ist möglich. Bei Kälte kann ein Cold-Weather-Kit verlangt werden: lange Hose, langes Oberteil, Mütze.",
    "showers": "Umkleiden und begrenzte Duschmöglichkeit im Trendsportzentrum",
-   "dogs": "Mit Hund nicht auf allen Strecken erlaubt"
+   "dogs": "Mit Hund nicht auf allen Strecken erlaubt",
+   "anmeldung_url": "https://mountainman.de/produkt/anmeldung-mountainman-nesselwang-by-endresshauser-08-05-2027/"
   },
   {
    "id": "schliersee-lauf-2027",
@@ -6955,7 +6980,8 @@
    "info": "Anmeldung 2027 über datasport geöffnet; Boston-Qualifier",
    "bezirk": "Unterfranken",
    "kreis": "Stadt Würzburg",
-   "showers": "Dusch-Truck auf dem WVV-Parkplatz gegenüber dem CCW; Umkleiden im Untergeschoss des CCW"
+   "showers": "Dusch-Truck auf dem WVV-Parkplatz gegenüber dem CCW; Umkleiden im Untergeschoss des CCW",
+   "anmeldung_url": "https://www.wuerzburg-marathon.de/anmeldung/"
   },
   {
    "id": "runandfun-bad-kissingen-2027",
@@ -7002,7 +7028,8 @@
    "bezirk": "Unterfranken",
    "kreis": "LK Bad Kissingen",
    "showers": "Keine Dusch- und Umkleidemöglichkeiten (laut Veranstalter)",
-   "dogs": "Hunde nicht erlaubt"
+   "dogs": "Hunde nicht erlaubt",
+   "anmeldung_url": "https://www.racesolution.de/anmeldung.html?event=id-13runandfun-laufevent-in-bad-kissingen"
   },
   {
    "id": "maincityrun-2027",
@@ -7193,7 +7220,8 @@
    "start_time": "10:00",
    "late_reg": "Am Lauftag am Rathaus bis 1 Stunde vor dem Lauf, zusätzlich 3 €",
    "start_place": "Marktplatz, Freystadt",
-   "pickup": "Startnummern am Rathaus"
+   "pickup": "Startnummern am Rathaus",
+   "anmeldung_url": "https://www.racesolution.de/veranstaltung/freystaedter-volksfestlauf/anmeldung/"
   },
   {
    "id": "ploessberger-weiherlauf-2027",
@@ -7269,7 +7297,8 @@
    "bezirk": "Niederbayern",
    "kreis": "LK Regen",
    "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden",
-   "showers": "WC und Duschen im geringen Umfang (teils Außenduschen ohne Warmwasser), Umkleiden vorhanden (allgemein für den Cup)"
+   "showers": "WC und Duschen im geringen Umfang (teils Außenduschen ohne Warmwasser), Umkleiden vorhanden (allgemein für den Cup)",
+   "anmeldung_url": "https://v2.rats-runners.de/anmelden/"
   },
   {
    "id": "breitenberg-bewegt-dich-2027",
@@ -7801,7 +7830,8 @@
    "cutoff": "54 km: 8:30 Uhr Eck, 14:00 Uhr Scheiben, 15:40 Uhr finaler Anstieg Osser; Zielschluss 18:00 Uhr",
    "sold_out": true,
    "info": "Laut Anmeldeportal auf allen Strecken Teilnehmerlimit erreicht, nur noch Startplatzbörse (Stand 16.12.2026). Startzeiten: 54 km 07:00, 23 km 11:00, 12 km 08:00, Youth Trail 17:00.",
-   "reg_open": "2026-12-01"
+   "reg_open": "2026-12-01",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/utlw2027"
   },
   {
    "id": "kirchberger-kirwalauf-2027",
@@ -8143,7 +8173,8 @@
    "parking": "Parkplatz Hauptschule Waldkirchen",
    "bezirk": "Niederbayern",
    "checked": "2026-11-07",
-   "showers": "Umkleiden, Duschen und Toiletten kostenfrei in der TSV-Turnhalle, weniger als 5 Gehminuten von Start und Ziel"
+   "showers": "Umkleiden, Duschen und Toiletten kostenfrei in der TSV-Turnhalle, weniger als 5 Gehminuten von Start und Ziel",
+   "anmeldung_url": "https://my.raceresult.com/427996/"
   },
   {
    "id": "gibacht-berglauf-furth-im-wald-2027",
@@ -9105,7 +9136,7 @@
     "5"
    ],
    "note": "Abendlauf der Stadt Deggendorf durch Innenstadt und B11-Tunnel mit DJs; Speed-Run (schneller als 6:00 min/km, ab 16 J.) und Demokratie-Lauf (ab 12 J.); Teil des Startgelds an TSV Deggendorf. Anmeldung über Zeitnehmer zeitgemaess.info.",
-   "url": "https://running.life/de/termine/nightrun-beats-stadt-deggendorf",
+   "url": "https://www.deggendorf.de/averanstaltungen/nightrun-beats-vol-5",
    "source": "https://running.life/de/termine/nightrun-beats-stadt-deggendorf",
    "prev": {
     "fee": "Early Bird 17 €, regulär 22 €, Nachmeldung 27 €",
@@ -9187,7 +9218,8 @@
    "info": null,
    "bezirk": "Schwaben",
    "kreis": "LK Aichach-Friedberg",
-   "showers": "Duschen und Umkleiden in der Max-Kreitmayr-Halle, Aichacher Straße 7, ca. 700 m vom Start/Ziel"
+   "showers": "Duschen und Umkleiden in der Max-Kreitmayr-Halle, Aichacher Straße 7, ca. 700 m vom Start/Ziel",
+   "anmeldung_url": "https://my.raceresult.com/417106/"
   },
   {
    "id": "landkreis-lauftag-2027",
@@ -9367,7 +9399,8 @@
    "info": "Termin laut Veranstalterseite bestätigt (Stand 09.11.2026). Startzeiten: Ultra Trail Elite Race 5 Uhr, Classic Trail 66 km 7 Uhr.",
    "waiver": "Unter 18: von den Eltern unterschriebenen Haftungsausschluss bei der Startnummernausgabe vorlegen.",
    "waiver_url": "https://www.woidlaeufer.de/home/abersee-trail-20k",
-   "dogs": "Mit Hund erlaubt, eigene Wertung"
+   "dogs": "Mit Hund erlaubt, eigene Wertung",
+   "anmeldung_url": "https://registration.datasport.com/de/10-arberland-ultra-trail"
   },
   {
    "id": "brauereienlauf-frankische-toskana-2027",
@@ -9753,7 +9786,8 @@
    "gear_stand": "Veranstalterseite 2027",
    "gear_warn": "Ohne Pflichtausrüstung gibt es keine Wertung, Ausschluss vom Start ist möglich. Bei Kälte kann ein Cold-Weather-Kit verlangt werden: lange Hose, langes Oberteil, Regenjacke, Mütze.",
    "showers": "Kostenlose Umkleiden und Duschen im Vereinsgebäude vor Ort",
-   "dogs": "Auf der XXL-Strecke keine Hunde erlaubt"
+   "dogs": "Auf der XXL-Strecke keine Hunde erlaubt",
+   "anmeldung_url": "https://mountainman.de/produkt/anmeldung-mountainman-reit-im-winkl-25-09-2027/"
   },
   {
    "id": "fischhoflauf-tirschenreuth-2027",
@@ -9952,7 +9986,8 @@
    "gear_warn": "Die Ausschreibung nennt sonst keine Pflichtausrüstung. Ein Trinkrucksack wird empfohlen.",
    "showers": "Keine Umkleiden; laut Veranstalter startklar zum Marktplatz kommen",
    "waiver": "Unter 18: bei der Startnummernabholung Erklärung und Haftungsübernahme eines Erziehungsberechtigten vorlegen (Muster zum Download).",
-   "dogs": "Hunde erlaubt"
+   "dogs": "Hunde erlaubt",
+   "anmeldung_url": "https://registration.datasport.com/de/kulmbach-trail-2027"
   },
   {
    "id": "waldmeisterlauf-2027",
@@ -10172,7 +10207,7 @@
     "10"
    ],
    "note": "Asphalt-Wendepunktstrecke im Tal der Kleinen Laber, Veranstalter Laufverein Region Geiselhöring; 2026 mit Niederbayerischen Meisterschaften 10 km. 2026 am Feiertag 3.10. (Samstag) – 2027 fällt der 3.10. auf einen Sonntag, Termin daher unsicher",
-   "url": "https://running.life/de/termine/labertallauf",
+   "url": "https://www.lv-geiselhoering.de/archive/9297",
    "source": "https://running.life/de/termine/labertallauf",
    "prev": {
     "pickup": "Sportheim Hirschling"
@@ -10282,7 +10317,8 @@
     "limit": "Startplätze 2026 innerhalb kürzester Zeit vergeben (ca. 3.500 Teilnehmende)",
     "pickup": "Am Veranstaltungstag ab 10 Uhr in der Mehrzweckhalle"
    },
-   "showers": "Umkleiden und Duschen u. a. in der Mehrzweckhalle (Stand 2026)"
+   "showers": "Umkleiden und Duschen u. a. in der Mehrzweckhalle (Stand 2026)",
+   "anmeldung_url": "https://www.leukaemiehilfe-ostbayern.de/leukaemielauf/anmeldung"
   },
   {
    "id": "vejdacher-hidn-trail-2027",
@@ -10688,7 +10724,8 @@
     }
    ],
    "gear_stand": "Vorjahr 2026 · für 2027 noch nicht veröffentlicht",
-   "gear_warn": "Stirnlampe (72 km) und Trailstöcke (72 und 50 km) sind nur empfohlen."
+   "gear_warn": "Stirnlampe (72 km) und Trailstöcke (72 und 50 km) sind nur empfohlen.",
+   "anmeldung_url": "https://fichtelultra.de/register?distance=9"
   },
   {
    "id": "pfettrachtaler-lauf-2027",
@@ -11535,7 +11572,8 @@
    "waiver_url": "https://www.halbmarathon-ingolstadt.net/teilnahmebedingungen",
    "late_reg": "Nur Fr 07.05. (10–18 Uhr) und Sa 08.05.2027 (9–16 Uhr) in der SATURN-Arena, 75 €, bar",
    "pickup": "Fr 07.05. 10–18 Uhr und Sa 08.05.2027 9–16 Uhr in der SATURN-Arena",
-   "showers": "Umkleiden mit Duschen in der SATURN-Arena"
+   "showers": "Umkleiden mit Duschen in der SATURN-Arena",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/halbmarathoningolstadt2027/"
   },
   {
    "id": "pfaffenhofener-stadtlauf-2027",
@@ -11846,7 +11884,8 @@
    "late_reg": "Nachmeldung am Lauftag 08:30–10:00 Uhr nur für 6 km, Kinderlauf und Inklusionslauf; keine Nachmeldung für 10 km und Halbmarathon",
    "pickup": "Startunterlagen am Vortag 09:00–10:00 Uhr sowie am Lauftag 09:00–10:30 Uhr",
    "parking": "Am Stadion/Sportwelt kein Platz für Teilnehmer; alle bitte am REWE-Parkplatz parken, 10–15 Minuten Fußweg zum Sportheim",
-   "dogs": "Hunde im Stadion erlaubt, an der kurzen Leine"
+   "dogs": "Hunde im Stadion erlaubt, an der kurzen Leine",
+   "anmeldung_url": "https://registration.datasport.com/de/15-ottobeurer-halbmarathon"
   },
   {
    "id": "memminger-altstadtlauf-2027",
@@ -11934,7 +11973,8 @@
    "gear_stand": "Veranstalterseite, noch im Aufbau",
    "gear_warn": "Alpine Erfahrung und Trittsicherheit sind laut Seite unerlässlich. Stöcke sind erlaubt.",
    "gear_note": "Quelle: https://allgaeu-trail.de/",
-   "sold_out": "54,7 km ausgebucht (Limit 200 erreicht, laut Anmeldeportal, Stand 16.12.2026); auf den 27,7 km sind noch 81 Plätze frei."
+   "sold_out": "54,7 km ausgebucht (Limit 200 erreicht, laut Anmeldeportal, Stand 16.12.2026); auf den 27,7 km sind noch 81 Plätze frei.",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/127/3298/11978/"
   },
   {
    "id": "neuendettelsauer-kirchweihlauf-2027",
@@ -12266,7 +12306,8 @@
    "start_place": "Freizeitzentrum Halsbachgraben (Ortsteil Holzen), Burgkirchen",
    "pickup": "am Wettkampfort (Halsbachtalhütte)",
    "parking": "Begrenzt an der Mittelschule (Wendelsteinstr. 33) und im Ortszentrum (über Fußgängerbrücke direkt erreichbar)",
-   "showers": "Umkleide und Duschen im Alzstadion in Burgkirchen-Gendorf"
+   "showers": "Umkleide und Duschen im Alzstadion in Burgkirchen-Gendorf",
+   "anmeldung_url": "https://www.crosslauf-is.de/pages/999anmeldung/999email.php?laufnr=5"
   },
   {
    "id": "schweiger-forstlauf-anzing-2027",
@@ -12285,7 +12326,7 @@
     "10"
    ],
    "note": "Termin 2027 noch nicht veröffentlicht, geschätzt nach Vorjahren (3.10.2025 und 3.10.2026). Veranstalter LG Sempt. 10 km = Oberbayerische Straßenlaufmeisterschaft, 5 km vermessen, aber keine Meisterschaft. Ort laut den meisten Quellen Anzing (Sportplatz), eine Quelle nennt Vaterstetten",
-   "url": "https://gotrail.run/en/race/schweiger-forstlauf",
+   "url": "https://forstlauf.de/",
    "source": "https://gotrail.run/en/race/schweiger-forstlauf",
    "checked": "2026-11-02"
   },
@@ -12331,7 +12372,8 @@
    "reg_close": "2027-05-27",
    "parking": "Parkplätze am Sportheim, Wohnmobile dürfen kostenlos auf dem Festparkplatz übernachten",
    "aid": "Verpflegung während der Läufe und im Ziel",
-   "late_reg": "Nachmeldung vor Ort am Eventtag bis 15:30 Uhr am Sportheim: 25 € (Kinderlauf 15 €)"
+   "late_reg": "Nachmeldung vor Ort am Eventtag bis 15:30 Uhr am Sportheim: 25 € (Kinderlauf 15 €)",
+   "anmeldung_url": "https://koderlauf.de/anmeldung"
   },
   {
    "id": "buxachtal-lauf-memmingen-2027",
@@ -12419,7 +12461,8 @@
    "aid": "Verpflegungspunkte meist alle 5-8 km; Getränke und Snacks; Salatbüfett im Ziel",
    "dogs": "Hunde erlaubt",
    "limit": "350 Teilnehmer (zzgl. Kids Race)",
-   "cutoff": "Cut-off bei km 18,3 nach 3:00 Std. und bei km 33,7 nach 6:00 Std."
+   "cutoff": "Cut-off bei km 18,3 nach 3:00 Std. und bei km 33,7 nach 6:00 Std.",
+   "anmeldung_url": "https://registration.datasport.com/de/crazy-runners-frankenwald-trail-2027"
   },
   {
    "id": "muppberg-trailrun-2027",
@@ -12516,7 +12559,8 @@
     10
    ],
    "aid": "Selbstversorgung; Wasser und Toiletten vor Ort, keine Einwegbecher; alkoholfreies Bier käuflich",
-   "cutoff": "60 Minuten je Loop (6,7 km)"
+   "cutoff": "60 Minuten je Loop (6,7 km)",
+   "anmeldung_url": "https://my.raceresult.com/419750/"
   },
   {
    "id": "buchental-crosslauf-steinfeld-2027",
@@ -12750,7 +12794,8 @@
    "aid": "Verpflegung auf der Strecke und im Ziel; Hochstaufentrail Station am Reichenhaller Haus",
    "showers": "Umkleidezelte am Rathausplatz, Duschen 12:30-20:00 Uhr in der Sporthalle, Münchner Allee 16",
    "cutoff": "Hochstaufentrail: Cut-off Reichenhaller Haus 13:30 Uhr, Zielschluss 15:00 Uhr",
-   "late_reg": "Nachmeldung nach dem 03.06.2027 möglich: Hochstaufentrail 55 €, Citytrails je 30 €, Kombiwertung 70 €, Kinderlauf 7,50 €"
+   "late_reg": "Nachmeldung nach dem 03.06.2027 möglich: Hochstaufentrail 55 €, Citytrails je 30 €, Kombiwertung 70 €, Kinderlauf 7,50 €",
+   "anmeldung_url": "https://time2win.at/event/1103"
   },
   {
    "id": "sri-chinmoy-peace-mile-6-stunden-lauf-2027",
@@ -12774,7 +12819,8 @@
    "start_place": "Parkanlage am Post-Sport-Verein, Am Kapuzinerhölzl 45-47, 80992 München",
    "prev": {
     "start_time": "10:00"
-   }
+   },
+   "anmeldung_url": "https://my.raceresult.com/423493/"
   },
   {
    "id": "oberstdorfer-nebelhornberglauf-2027",
@@ -12810,7 +12856,8 @@
     "start_time": "09:30",
     "pickup": "Talstation Nebelhornbahn, 7:00-8:30 Uhr"
    },
-   "cutoff": "Cut-Off Höfatsblick 11:30 Uhr"
+   "cutoff": "Cut-Off Höfatsblick 11:30 Uhr",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/nebelhornberglauf2027/"
   },
   {
    "id": "lions-12-stunden-lauf-lindenberg-2027",
@@ -13278,7 +13325,8 @@
    "checked": "2026-12-19",
    "showers": "Begrenzte Umkleide- und Duschmöglichkeiten nahe Start und Ziel; Garderobe im Foyer der Stadthalle",
    "reg_close": "2027-05-14",
-   "start_place": "Kreuzung Weißenburger Straße/Luitpoldstraße, 63739 Aschaffenburg"
+   "start_place": "Kreuzung Weißenburger Straße/Luitpoldstraße, 63739 Aschaffenburg",
+   "anmeldung_url": "https://citylauf-aschaffenburg.de/online-anmeldung-startet-1-1-2027/"
   },
   {
    "type": "road",
@@ -13327,7 +13375,8 @@
    "confirmed": true,
    "prev_date": null,
    "checked": "2026-12-19",
-   "start_time": "17:00"
+   "start_time": "17:00",
+   "anmeldung_url": "https://my.raceresult.com/406561/"
   },
   {
    "type": "road",
@@ -13438,7 +13487,6 @@
    "note": "19. Geiersberglauf im Rahmen des 100-jährigen Jubiläums des TSV Waigolshausen; Hauptlauf und Kinderlauf; 2026 starteten 251 Läuferinnen und Läufer",
    "url": "https://www.tsv-waigolshausen.de/seite/504344/laufsport--geiersberglauf.html",
    "source": "https://www.tsv-waigolshausen.de/seite/504344/laufsport--geiersberglauf.html",
-   "anmeldung_url": "https://my.raceresult.com/385394/registration",
    "info": "19. Geiersberglauf am Freitag 02.07.2027 im Rahmen des 100-jährigen Jubiläums des TSV Waigolshausen; Strecken: 6-km-Lauf, 12-km-Lauf, Walking, Kids-Run, Teen-Run; Vorjahr (03.07.2026): Kids-Run 18:00, Teen-Run 18:15, Hauptläufe 18:30 Uhr, 251 Teilnehmende; Anmeldung über RaceResult; Ausschreibung 2027 noch nicht veröffentlicht",
    "id": "geiersberglauf-waigolshausen-2027",
    "lat": 49.964,
@@ -13576,7 +13624,8 @@
    "end": null,
    "confirmed": true,
    "prev_date": null,
-   "checked": "2026-11-03"
+   "checked": "2026-11-03",
+   "anmeldung_url": "https://www.sas-online.net/eventportal_bs/843/"
   },
   {
    "type": "road",
@@ -13853,7 +13902,6 @@
     "10"
    ],
    "note": "21. Schwandorfer Charity Stadtlauf, Veranstalter Ski-Club Schwandorf; Benteler Haupt- und Firmenlauf 5 km, Globus Nordic Walking mit Zeitmessung 5 km, Nabaltec Run & Bike 10 km, Kinderläufe und On.Point-Gaudi-Special (Stutz'n-Staffel-Rallye)",
-   "url": "https://www.sportprogramme.org/cakespg/events/menue/5049",
    "source": "Zeitplan des Veranstalters (Stand 03.11.2026)",
    "prev": {
     "start_time": "10:00"
@@ -14078,7 +14126,6 @@
    "info": "Veranstalter: TSV 1862 Neuburg, Leichtathletik. Die Ausschreibung für 2026 ist noch nicht veröffentlicht; Startgeld, Zeiten und Parken stammen aus der Ausschreibung 2025 (Vorjahr). Anmeldung 2025 über RaceResult bis 29.12., Nachmeldung bis 60 Minuten vor dem Start. 2025: Bambini 10:00, Schüler 10:15, Hauptlauf 6 km 11:00 Uhr; 50. Auflage 2026. Ausschreibung 2026 noch nicht veröffentlicht; 2025 Hauptlauf 6 km um 11:00 Uhr, Nachmeldung bis 60 Minuten vor dem Start",
    "bezirk": "Oberbayern",
    "checked": "2026-12-15",
-   "anmeldung_url": "https://my.raceresult.com/368733/",
    "prev": {
     "fee": "Erwachsene 12 €, Jugend und Schüler 4 €, Bambini frei; Nachmeldung +5 € (Erwachsene) bzw. +3 € (Jugend/Schüler)",
     "start_time": "11:00",
@@ -14667,7 +14714,7 @@
    "distances": [
     "7"
    ],
-   "url": "https://www.hdsports.org/laufen/stoisseralm",
+   "url": "https://www.sc-anger.de/aktuelles-leichtathletik/",
    "source": "https://www.hdsports.org/laufen/stoisseralm",
    "kreis": "LK Berchtesgadener Land",
    "prev": {
@@ -14774,7 +14821,7 @@
     "7,5",
     "11,1"
    ],
-   "url": "https://www.hdsports.org/laufen/osterseenlauf",
+   "url": "https://spoferan.com/events/osterseenlauf",
    "source": "https://www.hdsports.org/laufen/osterseenlauf",
    "kreis": "LK Weilheim-Schongau",
    "start_place": "Maffeistraße 9, 82393 Iffeldorf (Adresse laut hdsports)",
@@ -15527,7 +15574,6 @@
    "info": "Veranstalter: ASV Möhrendorf, Triathlon. Die Ausschreibung für 2027 ist noch nicht veröffentlicht; Werte aus der Ausschreibung 2026 (Vorjahr): Meldeschluss war Mittwoch vor dem Lauf 23:59 Uhr oder bei Erreichen der Höchstgrenze, gestaffelte Gebühren (ab 01.02. / 01.07. / 01.09.), Anmeldung nur online. Termin laut BLV-Laufkalender (Stand 07.11.2026)",
    "bezirk": "Mittelfranken",
    "checked": "2026-11-07",
-   "anmeldung_url": "https://www.karpfenweiherlauf.de",
    "limit": "300 Athleten insgesamt (2025 schlossen zwei Klassen vorzeitig)",
    "showers": "Kabinen im ASV-Heim Möhrendorf (Ausschreibung 2026)",
    "cutoff": "Halbmarathon: erste Runde (10,5 km) in 75 Minuten, Wald wird um 12:50 Uhr freigegeben (Ausschreibung 2026)",
@@ -17587,7 +17633,8 @@
     "limit": "4.000 Teilnehmer (2025 schon vor dem Start erreicht, Anmeldestopp)"
    },
    "limit": "4.000 Startplätze",
-   "sold_out": true
+   "sold_out": true,
+   "anmeldung_url": "https://lgne-running.de/68/silvesterlauf/anmeldung"
   },
   {
    "id": "bietigheimer-silvesterlauf-2027",
@@ -17893,7 +17940,8 @@
    "sold_out": "Ausgebucht laut Anmeldeportal: Volksbank Backnang Hauptlauf, Windmüller Mini Marathon. Die übrigen Strecken zeigen noch freie Plätze oder keine Begrenzung (nachts automatisch geprüft).",
    "sold_out_auto": true,
    "parking": "Parkplatz Bleichwiese (150 m), Parkhaus Stadtmitte/Graben (170 m), Tiefgarage Biegel (210 m), City Parkhaus Windmüller (340 m), Parkplatz Bahnhofstraße (380 m), P+R Parkhaus am Bahnhof (620 m); Gebühren separat beachten; Anreise per Bahn möglich",
-   "showers": "Duschen in der Schillerschule"
+   "showers": "Duschen in der Schillerschule",
+   "anmeldung_url": "https://my.raceresult.com/427627/"
   },
   {
    "id": "backnanger-silvesterlauf-2027",
@@ -17955,7 +18003,8 @@
    "fee": "10 km 15 €, 5 km 10 €, Jugend 10 €",
    "reg_close": "2026-12-31",
    "pickup": "30.12. 18:00 bis 19:00 Uhr und 31.12. 10:00 bis 12:30 Uhr am Clubhaus",
-   "showers": "Ja, Frauen Clubhaus, Männer Halle der Schwarzwaldschule"
+   "showers": "Ja, Frauen Clubhaus, Männer Halle der Schwarzwaldschule",
+   "anmeldung_url": "https://www.sportfreunde-forchheim.de/leichtathletik/silvesterlauf/infos-anmeldung.html"
   },
   {
    "id": "forchheimer-silvesterlauf-2027",
@@ -17984,7 +18033,8 @@
    },
    "info": "Laut laufen.de: 39. Int. Forchheimer Silvesterlauf. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 10.11.2026).",
    "checked": "2026-12-23",
-   "showers": "Frauen im Clubhaus der Sportfreunde Forchheim, Männer in der Halle der Schwarzwaldschule (Stand 2026)"
+   "showers": "Frauen im Clubhaus der Sportfreunde Forchheim, Männer in der Halle der Schwarzwaldschule (Stand 2026)",
+   "anmeldung_url": "https://www.sportfreunde-forchheim.de/leichtathletik/silvesterlauf/infos-anmeldung.html"
   },
   {
    "id": "stuttgarter-silvesterlauf-weilimdorf-2026",
@@ -18006,7 +18056,7 @@
    "lon": 9.186,
    "fee": "Hauptlauf 11 km 17 € (bis 28.12.2026), danach 22 €; 5,5 km 12 € (bis 28.12.2026), danach 18 €; Schülerlauf 2,3 km 8 € (bis 28.12.2026), danach 10 €",
    "reg_close": "2026-12-28",
-   "url": "https://stuttgarter-silvesterlauf.de",
+   "url": "https://www.stuttgarter-silvesterlauf.de/",
    "anmeldung_url": "https://my.raceresult.com/430931",
    "start_place": "Lindenbachhalle, Stuttgart-Weilimdorf",
    "pickup": "Lindenbachhalle",
@@ -18066,7 +18116,7 @@
    "anmeldung_url": "https://my.raceresult.com/396206",
    "info": "Marathon, Halbmarathon, 10 km, 5 km und Bambinilauf. Anmeldung über RaceResult. Termin 03.01.2027 vom Veranstalter bestätigt. Startzeiten: Marathon 10:00, Halbmarathon 11:00, 10 km 12:00, 5 km 13:00, Bambini 14:00 Uhr.",
    "fee": "5 km und 10 km 15 €, Halbmarathon und Marathon 25 € (Bambini kostenlos)",
-   "url": "https://www.pascal-schucker.de/Spendenaktionen/Spendenlauf-Broggingen",
+   "url": "https://www.pascal-schucker.de/",
    "reg_open": "2026-09-14",
    "charity": "Laut Veranstalter ein Benefiz- bzw. Spendenlauf",
    "start_time": "10:00",
@@ -18262,7 +18312,6 @@
     "start_time": "11:15"
    },
    "url": "https://allmendlauf.de",
-   "anmeldung_url": "https://my.raceresult.com/427356/",
    "reg_open": "2026-10-01",
    "start_time": "11:15",
    "pickup": "Startnummernausgabe in der Ludwig-Jahn-Halle, Teningen"
@@ -18303,7 +18352,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/24-01-2027-birkenhard-bc/"
+   "gear_note": "Quelle: https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/24-01-2027-birkenhard-bc/",
+   "anmeldung_url": "https://www.crosslaufserie-oberschwaben.de/anmeldung/"
   },
   {
    "id": "ultralauf-hawei50-2027",
@@ -18447,7 +18497,6 @@
    "prev_date": "2026-03-14",
    "lat": 48.8,
    "lon": 9.799,
-   "anmeldung_url": "https://datasport.com/de/events/41-gmuender-stadtlauf",
    "start_place": "Großsporthalle Schwäbisch Gmünd",
    "info": "Start/Ziel an der Großsporthalle. 5 km (Fitness Run), 10 km, Halbmarathon (Widmann-Cup) und Team-Cup 2 × 5 km, dazu Kinderläufe. Datum 13.03.2027 laut running.life und racenotify. Strecken laut Anmeldeportal datasport: 5 und 10 km auf asphaltiertem Weg an der Rems, Halbmarathon ins Haselbachtal, Team-Cup 2 x 5 km; Datum 13.03.2027. Ausgabe 2026: Voranmeldung bis 12.03.2026, Nachmeldung am Veranstaltungstag ab 11:00 Uhr vor Ort, Startnummernausgabe am Vortag von 16:00 bis 18:00 Uhr Startzeiten: Halbmarathon 14:00, 10 km 14:20, 2×5 km Team-Cup 14:20, 5 km 14:30.",
    "url": "https://gmuender-stadtlauf.de",
@@ -18787,7 +18836,8 @@
    "fee": "5 km 12 € (bis 31.01.2027), danach 15 €; 10 km 25 € (bis 31.01.2027), danach 30 €; Halbmarathon 30 € (bis 31.01.2027), danach 35 € (Jugend 12 €, danach 15 €)",
    "reg_close": "2027-04-04",
    "showers": "Umkleiden an der Stadthalle Gerlingen (Stand 2026)",
-   "cutoff": "Halbmarathon: Zielschluss 12:30 Uhr"
+   "cutoff": "Halbmarathon: Zielschluss 12:30 Uhr",
+   "anmeldung_url": "https://solitudelauf.de/laufinfos/anmeldung/"
   },
   {
    "id": "mein-freiburg-marathon-2027",
@@ -18930,7 +18980,8 @@
    "gear_stand": "Ausschreibung 2027",
    "gear_note": "Quelle: https://www.missio-cross-challenge.de/der-lauf/",
    "late_reg": "Anmeldung vor Ort bis 30 Minuten vor Start der Veranstaltung",
-   "pickup": "Startnummer liegt an der jeweiligen Startstation bereit"
+   "pickup": "Startnummer liegt an der jeweiligen Startstation bereit",
+   "anmeldung_url": "https://www.missio-cross-challenge.de/anmelden-radfahrer/"
   },
   {
    "id": "freiburg-trailrun-2027",
@@ -18973,7 +19024,8 @@
    "late_reg": "Keine Nachmeldungen vor Ort",
    "pickup": "Freitag, 16.04.2027, 16–19 Uhr im Foyer der Freiburger Turnerschaft (Schwarzwaldstr. 181); Samstag, 17.04., ab 6 Uhr im Wettkampfzentrum",
    "aid": "K62: fünf Verpflegungspunkte",
-   "cutoff": "K62: ca. 11 Stunden"
+   "cutoff": "K62: ca. 11 Stunden",
+   "anmeldung_url": "https://www.freiburg-trailrun.de/anmeldung/"
   },
   {
    "id": "wiesenseelauf-hemsbach-2027",
@@ -19066,7 +19118,8 @@
    "limit": "Monnemer Fünfer 700, 10 km 1000 Meldungen (Jugendlauf und Bambini je 200)",
    "pickup": "Samstag 17.04.2027 14:00–16:00 Uhr und Sonntag 18.04.2027 ab 8:30 Uhr im Sportzentrum",
    "parking": "Parkmöglichkeiten vor Ort begrenzt, ÖPNV empfohlen: Haltestelle Fernmeldeturm (RNV-Linie 5) direkt vor dem Sportzentrum",
-   "showers": "Begrenzte Dusch- und Umkleidemöglichkeiten sowie Kleiderabgabe im Sportzentrum"
+   "showers": "Begrenzte Dusch- und Umkleidemöglichkeiten sowie Kleiderabgabe im Sportzentrum",
+   "anmeldung_url": "https://www.soprema-triathlon-team.de/soprema-neckar-run/anmeldung/"
   },
   {
    "id": "albside-up-the-hill-2027",
@@ -19162,7 +19215,8 @@
    "limit": "Halbmarathon 500, Viertele 10,4 km 300, Walking 60",
    "prev": {
     "aid": "Verpflegung ca. alle 3 km (Äpfel, Bananen, Wasser, Iso, Cola) und im Zielbereich"
-   }
+   },
+   "anmeldung_url": "https://www.halbmarathon-fischbach.de/anmeldung/"
   },
   {
    "id": "genusslauf-muellheim-2027",
@@ -19246,7 +19300,8 @@
    "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
    "late_reg": "Nachmeldung Marathon 69 €, nur solange nicht ausgebucht",
    "limit": "Startplätze kontingentiert",
-   "start_place": "Badstraße, Heilbronn"
+   "start_place": "Badstraße, Heilbronn",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/trollingermarathon2027"
   },
   {
    "id": "badische-meile-2027",
@@ -19408,7 +19463,8 @@
    "start_time": "10:00",
    "fee": "Halbmarathon 29 €, Viertelmarathon 20 € (Jugend 14 € bzw. 9,50 €, Bambini & Kids 6 €; Nachmeldung 34 € / 25 € / 8 €)",
    "showers": "Duschen laut Lageplan vorhanden",
-   "cutoff": "Zeitlimit 3 Stunden (Viertelmarathon und Halbmarathon)"
+   "cutoff": "Zeitlimit 3 Stunden (Viertelmarathon und Halbmarathon)",
+   "anmeldung_url": "https://badwaldseer-lauffieber.de/aktuelles/anmeldung-geoeffnet-2027"
   },
   {
    "id": "backyard-swub-2027",
@@ -20187,7 +20243,6 @@
     3630,
     4810
    ],
-   "anmeldung_url": "https://datasport.com",
    "url": "https://www.ultra-trailrun.de/",
    "fee": "10–15 km 35 € (bis 31.12.2026), 40 € (ab 01.01.2027), 45 € (ab 01.09.2027); 18–23 km 45/55/65 €; 30–35 km 60/70/80 €; 50–55 km 85/95/105 €; 77–82 km ab 110 €; 100–110 km ab 140 € (Early Bird)",
    "pickup": "Freitag 17.09.2027 (Uhrzeit folgt); Lichtbildausweis und Anmeldebestätigung mitbringen",
@@ -20333,7 +20388,8 @@
    "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
    "late_reg": "Sa, 09.10.2027, 12–18 Uhr und So, 10.10.2027, ab 7 Uhr, jeweils bis 60 Minuten vor Start in der Stadthalle",
    "parking": "Ausgeschilderte Parkmöglichkeiten ausreichend vorhanden",
-   "aid": "Streckenverpflegung alle 5 km, Nachverpflegung im Ziel"
+   "aid": "Streckenverpflegung alle 5 km, Nachverpflegung im Ziel",
+   "anmeldung_url": "https://schwarzwaldmarathon.de/anmeldung"
   },
   {
    "id": "running-festival-mannheim-2027",
@@ -20562,7 +20618,8 @@
    "pickup": "Sa 25.09.2027 10:00–17:00 Uhr Marathonmesse Ulm-Messe; So 26.09.2027 07:00–08:30 Uhr Messe sowie 11:00–13:30 Uhr Friedrich-List-Schule, Kornhausplatz 7",
    "dogs": "Hunde nicht erlaubt",
    "parking": "Parkplätze an der Messe; am So, 26.09.2027, Böfinger Straße ab 7 Uhr gesperrt",
-   "cutoff": "5 km und 10 km: Zielschluss 16:30 Uhr"
+   "cutoff": "5 km und 10 km: Zielschluss 16:30 Uhr",
+   "anmeldung_url": "https://einsteinmarathon.de/blog/auch-2027-wieder-der-iller-lauf-in-senden-jetzt-anmelden/"
   },
   {
    "id": "ebm-papst-marathon-hohenlohekreis-2027",
@@ -20745,7 +20802,8 @@
    "pickup": "Abholung oder Postversand (Versand nur bei Meldung bis 02.05.2027)",
    "parking": "P+R-Parkplätze an den Haltestellen im VVS-Gebiet nutzen",
    "showers": "Getrennte Umkleiden, Duschen und Toiletten auf dem Eventgelände",
-   "aid": "Getränkestellen an der Strecke"
+   "aid": "Getränkestellen an der Strecke",
+   "anmeldung_url": "https://stuttgart-lauf.de/aktuelles/news/detail/news/jetzt-fuer-den-stuttgart-lauf-2027-anmelden"
   },
   {
    "id": "crailsheimer-halbmarathon-2027",
@@ -21030,7 +21088,8 @@
    "gear_stand": "Ausschreibung 2027",
    "gear_note": "Quelle: https://keibellauf.de",
    "aid": "Verpflegung durch Hundesportverein Huchenfeld, Getränkestation im Ziel/Rundendurchgang",
-   "cutoff": "Zielschluss 19:15 Uhr"
+   "cutoff": "Zielschluss 19:15 Uhr",
+   "anmeldung_url": "https://keibellauf.de/anmeldung/"
   },
   {
    "id": "silvesterlauf-sigmaringen-2026",
@@ -21158,7 +21217,8 @@
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
    "gear_note": "Quelle: https://hegau-bodensee-cross.de",
-   "gear_warn": "Die Strecke ist nicht für Spikes geeignet."
+   "gear_warn": "Die Strecke ist nicht für Spikes geeignet.",
+   "anmeldung_url": "https://hegau-bodensee-cross.de/anmeldung/"
   },
   {
    "id": "hegau-bodensee-crosslaufserie-reichenau-2027",
@@ -21197,7 +21257,8 @@
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
    "gear_note": "Quelle: https://hegau-bodensee-cross.de/serie/reichenau/",
-   "reg_close": "2027-02-18"
+   "reg_close": "2027-02-18",
+   "anmeldung_url": "https://hegau-bodensee-cross.de/anmeldung/"
   },
   {
    "id": "crosslaufserie-oberschwaben-vogt-2027",
@@ -21235,7 +21296,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/10-01-2027-vogt/"
+   "gear_note": "Quelle: https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/10-01-2027-vogt/",
+   "anmeldung_url": "https://www.crosslaufserie-oberschwaben.de/anmeldung/"
   },
   {
    "id": "hegau-bodensee-crosslaufserie-konstanz-2027",
@@ -21270,7 +21332,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://hegau-bodensee-cross.de"
+   "gear_note": "Quelle: https://hegau-bodensee-cross.de",
+   "anmeldung_url": "https://hegau-bodensee-cross.de/anmeldung/"
   },
   {
    "id": "king-of-the-loop-2027",
@@ -21476,7 +21539,8 @@
    "fee": "5 km 12 € (bis 31.12.2026), danach 14 €; 10 km 14 € (bis 31.12.2026), danach 16 € (Kinderläufe 3 bis 5 €)",
    "late_reg": "Online bis kurz vor dem Start, ohne Aufschlag für Nachmeldungen",
    "reg_close": "2027-02-26",
-   "cutoff": "Zielschluss 21:00 Uhr"
+   "cutoff": "Zielschluss 21:00 Uhr",
+   "anmeldung_url": "https://my.raceresult.com/401228/"
   },
   {
    "id": "neckarufer-marathon-stuttgart-2027",
@@ -21806,7 +21870,6 @@
    "source": "https://www.hdsports.org/laufkalender-deutschland",
    "checked": "2026-12-19",
    "info": "Strecken laut hdsports. Veranstalter TV Hürben 1913, Teil der Heidenheimer Laufserie. 2026 am 04.04., überwiegend geschotterte Wege. Ausgabe 2026 am 04.04.2026 war ausgebucht, Voranmeldung bis 31.03.2026, keine Nachmeldung vor Ort; Auftakt der Heidenheimer Laufserie (laut Anmeldeportal). Termin laut WLV-Laufkalender (Stand 08.11.2026)",
-   "anmeldung_url": "https://my.raceresult.com/384568/",
    "prev": {
     "fee": "Hobbylauf 5,2 km und Hauptlauf 10,4 km 10 bis 13 € (Ausgabe 2026)",
     "start_time": "14:00",
@@ -21834,7 +21897,7 @@
    "source": "https://www.hdsports.org/laufkalender-deutschland",
    "checked": "2026-11-04",
    "info": "Termin 2027 laut hdsports vom Veranstalter bestätigt (2026: 04.04.). Strecken laut hdsports. 47. Auflage, über 1.000 Teilnehmer in den letzten Jahren. Der Veranstalter nennt nur eine Facebook-Seite (facebook.com/oepfingerosterlauf).",
-   "url": "https://oepfinger-osterlauf.de",
+   "url": "https://www.oepfinger-osterlauf.de/",
    "prev": {
     "start_time": "12:00"
    }
@@ -22825,7 +22888,8 @@
    "reg_open": "2026-12-01",
    "prev": {
     "aid": "Verpflegung entlang der Strecke"
-   }
+   },
+   "anmeldung_url": "https://registration.datasport.com/de/19-uhldinger-pfahlbau-marathon-2027"
   },
   {
    "id": "altstadtlauf-weinheim-2027",
@@ -23179,7 +23243,8 @@
    "waiver": "Unter 18: schriftliche Einverständniserklärung der Erziehungsberechtigten bei der Anmeldung oder spätestens bei der Startnummernausgabe abgeben.",
    "waiver_url": "https://running-team-ortenau.de/teilnahmebedingungen/",
    "dogs": "Hunde nicht erlaubt",
-   "showers": "Umkleiden und Duschen in der Halle, ca. 200 m von Start und Ziel (Stand 2026)"
+   "showers": "Umkleiden und Duschen in der Halle, ca. 200 m von Start und Ziel (Stand 2026)",
+   "anmeldung_url": "https://running-team-ortenau.de/ortenauer-laufnacht/anmeldung/"
   },
   {
    "id": "elpersheimer-pfingstlauf-um-den-energiezentrum-cup-2027",
@@ -23324,7 +23389,8 @@
    "prev": {
     "aid": "Wasserbar der Stadtwerke im Start-/Zielbereich, Getränke im Ziel",
     "limit": "10-km-Hauptlauf auf 1.000 Teilnehmende begrenzt"
-   }
+   },
+   "anmeldung_url": "https://www.ettlinger-altstadtlauf.de/ettlinger-altstadtlauf/ausschreibung-und-anmeldung.html"
   },
   {
    "id": "mahlberglauf-gaggenau-freiolsheim-2027",
@@ -23604,8 +23670,9 @@
    "source": "https://www.hdsports.org/laufkalender-deutschland",
    "checked": "2026-11-04",
    "info": "Termin 2027 laut hdsports vom Veranstalter bestätigt (2026: 14.06.). Strecken laut hdsports. Startzeiten laut hdsports: Hauptläufe 9:00, Schülerlauf 11:00 Uhr.",
-   "url": "https://stadtlauf.heidenheim.com",
-   "start_time": "09:00"
+   "url": "https://heidenheimer-stadtlauf.de/",
+   "start_time": "09:00",
+   "anmeldung_url": "https://heidenheimer-stadtlauf.de/anmeldung/"
   },
   {
    "id": "seelbach-schwarzwald-sonnwendlauf-2027",
@@ -24381,7 +24448,6 @@
    "checked": "2026-12-23",
    "info": "Strecken laut hdsports. Leichtathletikabteilung der MTG Wangen. Hauptlauf und 30-Minuten-'Stolperer' durch die Altstadt mit Kopfsteinpflaster, dazu Bambini- und Schülerläufe. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
    "url": "https://www.mtg-wangen.de/leichtathletik/altstadtlauf",
-   "anmeldung_url": "https://timing.flofisoft.de",
    "prev": {
     "fee": "Hauptlauf 14 € (Nachmeldung bis 1 h vor Start +4 €); Bambinolauf 7 €, Schullauf 7 € (Ausgabe 2026)",
     "pickup": "Ausgabe ab 13:00 Uhr im Rathaus am Marktplatz (Ausgabe 2026)",
@@ -24580,7 +24646,6 @@
    "source": "https://www.hdsports.org/laufkalender-deutschland",
    "checked": "2026-12-16",
    "info": "Termin 2027 noch nicht veröffentlicht, laut hdsports Prognose aus dem Vorjahr (2026: 10.07.). Strecken laut hdsports. 3. Auflage war 2026, SV Burbach 1962. Jeder Lauf mit eigener Anmeldung.",
-   "anmeldung_url": "https://my.raceresult.com/400603/",
    "prev": {
     "fee": "10 km 10 €, 5 km Walk & Run 8 €, Kinderlauf 3 € (Ausgabe 2026)",
     "start_time": "19:00"
@@ -24613,7 +24678,8 @@
    "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
    "pickup": "Vorab Dienstag 13.07. bis Donnerstag 15.07., je 13–18 Uhr, OptiMove/Pudel, Schillerstraße 7, Ludwigsburg",
    "parking": "Am Veranstaltungsort begrenzt, Anreise mit dem ÖPNV empfohlen",
-   "aid": "Wasser bei ca. 4 km; bei Wärme zusätzliche Getränkestation bei km 7,5"
+   "aid": "Wasser bei ca. 4 km; bei Wärme zusätzliche Getränkestation bei km 7,5",
+   "anmeldung_url": "https://www.barocklauf.de/seite/907052/alles-was-du-wissen-musst-anmeldung"
   },
   {
    "id": "panoramalauf-doeggingen-2027",
@@ -24867,7 +24933,6 @@
    "source": "https://www.hdsports.org/laufkalender-deutschland",
    "checked": "2026-12-23",
    "info": "Strecken laut hdsports. 39. Auflage war 2026. Spendet 1 € je Starter an das Kinderhospiz Stuttgart. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
-   "anmeldung_url": "https://my.raceresult.com/379479/",
    "url": "https://www.sportfreunde-steinenberg.de/",
    "charity": "1 € je Starter geht an das Kinderhospiz Stuttgart",
    "gear": null,
@@ -25288,7 +25353,8 @@
    "parking": "Festplatz, Parkhaus Lohgerbe, Tiefgarage Kursaal; Bahnhof Bad Säckingen direkt nebenan",
    "pickup": "Wettkampfbüro im Kursaal am Rudolf-Eberle-Platz (Startnummern- und Chipausgabe, Nachmeldung)",
    "late_reg": "Nachmeldung am Veranstaltungstag vor Ort, 5 € pro Meldung, Startnummer ohne Name, kein Laufshirt",
-   "aid": "Verpflegungsstationen an der Strecke und am Münsterplatz, Wasser im Zielbereich"
+   "aid": "Verpflegungsstationen an der Strecke und am Münsterplatz, Wasser im Zielbereich",
+   "anmeldung_url": "https://trompeterlauf.de/anmeldung/"
   },
   {
    "id": "klettgaulauf-weisweil-2027",
@@ -26177,7 +26243,7 @@
    "source": "https://www.hdsports.org/laufkalender-deutschland",
    "checked": "2026-11-08",
    "info": "Strecken laut hdsports. Veranstalter Abseitz Stuttgart e.V., Erlös für die AIDS-Hilfe Stuttgart. 20. LebenSlauf war am 20.09.2026 auf der Waldau (Strecken 5,5 km und 9,5 km, dazu tus|kids Kinderlauf). Anmeldung über die Abseitz-Seite. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
-   "url": "https://www.stuttgarter-lebenslauf.de/",
+   "url": "https://www.abseitz.de/lebenslauf/lebenslauf.html",
    "start_place": "Waldau, Stuttgart",
    "charity": "Der Erlös geht an die AIDS-Hilfe Stuttgart"
   },
@@ -26214,7 +26280,8 @@
     "start_place": "Karlsplatz, Heidelberg (Ausgabe 2026)",
     "pickup": "Samstag 15:00–18:00 und Sonntag 07:00–08:45 Uhr (Ausgabe 2026)",
     "parking": "Kostenpflichtige Parkhäuser (P8, P9, P11, P12, P13), ca. 12 € für 08:00–16:00 Uhr; Buslinien 30 und 33 bis Rathaus/Bergbahn, S-Bahn Heidelberg-Altstadt (Ausgabe 2026)"
-   }
+   },
+   "anmeldung_url": "https://www.trailmarathon-heidelberg.de/anmeldung/"
   },
   {
    "id": "tuebinger-erbe-lauf-2027",
@@ -26248,7 +26315,8 @@
    "prev": {
     "pickup": "Freitag, Samstag oder Sonntag in der „Spielhalle“, Uhlandstraße 26",
     "parking": "Anreise mit Bus und Bahn empfohlen; die Anmeldebestätigung galt am Lauftag als Fahrkarte"
-   }
+   },
+   "anmeldung_url": "https://tuebinger-erbe-lauf.de/news/anmeldestart-2027"
   },
   {
    "id": "volkslauf-der-stadtwerke-karlsruhe-2027",
@@ -26269,7 +26337,7 @@
    "source": "https://www.hdsports.org/laufkalender-deutschland",
    "checked": "2026-11-04",
    "info": "Termin 2027 noch nicht veröffentlicht, laut hdsports Prognose aus dem Vorjahr (2026: 24.09.). Strecken laut hdsports. 40. Stadtwerke-Volkslauf war am 24.09.2026 mit rund 1.000 Läufern, Strecken entlang der Alb, für jeden Teilnehmer wird ein Baum gepflanzt, Einnahmen großteils an DRK-Projekte",
-   "url": "https://www.stadtwerke-karlsruhe.de/de/miteinander/ausgaben/2025-2-sommer-engagement/news-volkslauf.php",
+   "url": "https://www.stadtwerke-karlsruhe.de/de/veranstaltungen/termine/dauerveranstaltungen/volkslauf.php",
    "prev": {
     "fee": "5 km 8 €, 10,5 km 12 €, Kindersprint 300 m 5 € (Ausgabe 2026)",
     "start_time": "17:30"
@@ -26900,7 +26968,8 @@
    },
    "start_place": "Burgfriedenhalle, Öhringer Straße 80, Neuhütten (Wüstenrot)",
    "late_reg": "Nachmeldung bis 30 Minuten vor dem Start (2025)",
-   "showers": "In der Burgfriedenhalle Neuhütten (Stand 2026)"
+   "showers": "In der Burgfriedenhalle Neuhütten (Stand 2026)",
+   "anmeldung_url": "https://www.lgneu.de/anmeldung-vl/"
   },
   {
    "id": "black-forest-trailrun-masters-2027",
@@ -27143,7 +27212,8 @@
    },
    "late_reg": "Nachmeldung am Lauftag bei der Startnummernausgabe im Stadel Hofburk bis 45 Minuten vor dem jeweiligen Start",
    "parking": "Ausreichend Parkplätze rund um das Festgelände und im Start-/Zielbereich",
-   "showers": "Duschen und Umkleiden in der 2 km entfernten Mehrzweckhalle \"Forum\" in Rot am See; einfache Umkleiden ohne Dusche im Stadel Hofburk"
+   "showers": "Duschen und Umkleiden in der 2 km entfernten Mehrzweckhalle \"Forum\" in Rot am See; einfache Umkleiden ohne Dusche im Stadel Hofburk",
+   "anmeldung_url": "https://www.muswiesenlauf.de/anmeldung-1/"
   },
   {
    "id": "vulpius-gesundheitslauf-2027",
@@ -27284,7 +27354,8 @@
     "parking": "Hochrheinhalle, Bahnhofstraße, Kantstraße (Schulzentrum) oder Solvaystraße",
     "aid": "Versorgungsstation auf der Strecke"
    },
-   "showers": "Duschen und Toiletten auf dem Turnplatz (Stand 2026)"
+   "showers": "Duschen und Toiletten auf dem Turnplatz (Stand 2026)",
+   "anmeldung_url": "https://suedwestzipfellauf.de/anmeldung/"
   },
   {
    "id": "giengener-stadtlauf-2027",
@@ -28507,7 +28578,8 @@
    "start_time": "11:30",
    "fee": "10 km 22 € oder 19 €, 5 km und 5 km Walking 20 € oder 17 € (zwei Preisstufen im Portal); Bambini- und Schülerläufe 7 €",
    "parking": "Parken in den Wohngebieten um das Immanuel-Kant-Gymnasium und im Start-/Zielbereich verboten (Abschleppgefahr); Parkplätze Donaupark (Stuttgarter Straße 10), Freibad (Badstraße 4) und EnBW (Eltastraße 1–5)",
-   "reg_open": "2026-10-10"
+   "reg_open": "2026-10-10",
+   "anmeldung_url": "https://my.raceresult.com/428661/"
   },
   {
    "id": "tuttlinger-silvesterlauf-2027",
@@ -28784,7 +28856,6 @@
    "source": "https://www.hdsports.org/laufkalender-deutschland",
    "checked": "2026-11-08",
    "info": "Strecken laut hdsports. Veranstalter TSV Reute, im Rahmen des Brunnenfests der Vereine. 17. Brunnenfestlauf war am Freitag 03.07.2026 ab 18:00 Uhr: vermessene, bestenlistenfähige 10-km-Strecke auf Ortsstraßen, Walking, 100 € für einen Streckenrekord. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
-   "url": "https://www.tsv-reute.de",
    "prev": {
     "start_time": "18:00"
    },
@@ -29547,7 +29618,8 @@
    "start_time": "11:00",
    "start_place": "Nerotal 1, 65191 Wiesbaden",
    "fee": "Kostenbeitrag mindestens 3 €",
-   "limit": "400 Teilnehmer"
+   "limit": "400 Teilnehmer",
+   "anmeldung_url": "https://www.lcolympia.de/index.php/events-menue/gbvl/anmeldung"
   },
   {
    "id": "gaensebratenvernichtungslauf-wiesbaden-2027",
@@ -29632,7 +29704,8 @@
    "parking": "Parkplätze direkt an Start/Ziel auf dem Parkplatz der Gerhart-Hauptmann-Schule und auf dem Großparkplatz",
    "fee": "10 km 15 € bzw. 12 €, 5 km und 5 km Walken 12 € bzw. 10 €, Schülerlauf 1,2 km 5 €, Bambinilauf kostenlos; Einzel-Nachmeldung 10 km 20 € bzw. 17 €, 5 km 17 €",
    "reg_open": "2026-09-25",
-   "aid": "Zielverpflegung mit Getränken und Obst"
+   "aid": "Zielverpflegung mit Getränken und Obst",
+   "anmeldung_url": "https://my.raceresult.com/414568/"
   },
   {
    "id": "griesheimer-rewe-michael-weisbrod-silvesterlauf-2027",
@@ -29692,7 +29765,8 @@
    "pickup": "Bei Anmeldung bis 29.11.2026 werden die Startunterlagen zugeschickt (nicht ins Ausland), Kosten im Startgeld enthalten",
    "showers": "Begrenzte Zahl an Duschen und Umkleiden in der Wintersporthalle",
    "aid": "Im Ziel Wasser, Apfelsaftschorle, Tee und Bananen",
-   "parking": "Parkplatz Gleisdreieck ab 8 Uhr, 5 € in bar; Anreise auch mit der S-Bahn"
+   "parking": "Parkplatz Gleisdreieck ab 8 Uhr, 5 € in bar; Anreise auch mit der S-Bahn",
+   "anmeldung_url": "http://www.datasport.de/anmeldeservice/silvesterlauffrankfurt2026"
   },
   {
    "id": "spiridon-mainova-silvesterlauf-frankfurt-2027",
@@ -30183,7 +30257,8 @@
    "showers": "Duschen im ca. 400 m entfernten Sportzentrum Dudenhofen",
    "prev": {
     "aid": "Strecken- und Zielverpflegung"
-   }
+   },
+   "anmeldung_url": "https://ultra.rlt-rodgau.de/ultra-online-anmeldung-ist-geoeffnet/"
   },
   {
    "id": "pohlheimer-limes-winterlaufserie-2026",
@@ -30314,7 +30389,7 @@
    ],
    "source": "https://www.runme.de/deutschland/fruehjahrslauf-gross-gerau/",
    "checked": "2026-12-23",
-   "url": "http://www.frühjahrslauf.eu/",
+   "url": "https://www.xn--frhjahrslauf-elb.eu/",
    "info": "Strecken laut RUNME. Findet laut Terminkalender immer am Fastnachtssamstag statt (Ausgabe 10.02.2024), daher 06.02.2027 angenommen; ob der Lauf noch stattfindet, ist ungeklärt, die Vereinsseite ist nicht lesbar. Startzeit der letzten Ausgabe laut RUNME (10 km um 14:00 Uhr). Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026). Beim Veranstalter war der Termin am 23.12.2026 nicht zu finden, bitte vor der Anreise nachfragen.",
    "prev": {
     "start_time": "14:00"
@@ -30879,7 +30954,8 @@
    },
    "limit": "max. 10.500 Teilnehmende (zusätzliches Kontingent für DM und Firmen)",
    "cutoff": "Zeitlimit 2:45 h",
-   "dogs": "Hunde nicht erlaubt"
+   "dogs": "Hunde nicht erlaubt",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/frankfurterhalbmarathon2027"
   },
   {
    "id": "zwei-huegel-crosslauf-darmstadt-wixhausen-2027",
@@ -31846,7 +31922,7 @@
    ],
    "source": "https://www.runme.de/deutschland/gwv-challenge-lauf-fulda/",
    "checked": "2026-12-23",
-   "url": "https://www.rhoenenergie-challenge.de/",
+   "url": "https://rhoenenergie-challenge.de/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Laut Veranstalter: 20. Jubiläum am 09.05.2026, dazu eine mehrwöchige Challenge mit virtueller Variante; Termin 2027 noch nicht veröffentlicht. Startzeit der letzten Ausgabe laut RUNME (6,8 km um 15:00 Uhr).",
    "prev": {
     "start_time": "15:00"
@@ -32773,7 +32849,8 @@
    "dogs": "Hunde nicht erlaubt",
    "start_place": "Eschenplatz, 65760 Eschborn",
    "pickup": "Samstag, 12.06.2027, 10–14 Uhr; am Lauftag 7–8 Uhr am Eschenplatz",
-   "showers": "Keine festen Umkleidemöglichkeiten (Stand 2026)"
+   "showers": "Keine festen Umkleidemöglichkeiten (Stand 2026)",
+   "anmeldung_url": "https://www.eschathlon.de/anmeldung-2027/"
   },
   {
    "id": "kurt-roth-lauf-wersau-2027",
@@ -33685,7 +33762,8 @@
     "aid": "Mineralwasser jeweils nach 2,5 km"
    },
    "reg_open": "2027-06-14",
-   "reg_close": "2027-08-04"
+   "reg_close": "2027-08-04",
+   "anmeldung_url": "https://ksv1890.de/stadtlauf/stadtlauf-anmeldung/"
   },
   {
    "id": "see-mer-kerwelauf-seeheim-jugenheim-2027",
@@ -35961,7 +36039,8 @@
    "start_place": "Hartwig-Gauder-Halle am Steigerwaldstadion, Johann-Sebastian-Bach-Straße 2, 99096 Erfurt",
    "aid": "Warme Getränke nach dem Zieleinlauf",
    "waiver": "Minderjährige: Die Eltern müssen eine Einverständniserklärung unterschreiben.",
-   "waiver_url": "https://www.erfurtersilvesterlauf.de/erfurter-silvesterlauf"
+   "waiver_url": "https://www.erfurtersilvesterlauf.de/erfurter-silvesterlauf",
+   "anmeldung_url": "https://runtix.com/sts/10021/3106"
   },
   {
    "id": "silvesterlauf-waldeck-2026",
@@ -36060,7 +36139,6 @@
    "start_time": "10:30",
    "start_place": "Schlosspark Meiningen",
    "pickup": "Am Lauftag in den Räumen des Marstalls neben Schloss Elisabethenburg",
-   "anmeldung_url": "https://my.raceresult.com/347256",
    "prev": {
     "fee": "10 km 10 €, 6 km 6 €, 4 km 4 €, 2 km 2 €, Nachmeldegebühr 3 € (Ausgabe 2025)"
    },
@@ -36270,7 +36348,8 @@
    "reg_open": "2026-10-01",
    "limit": "750 Teilnehmer insgesamt",
    "start_place": "Erlebnis Bergwerk Merkers",
-   "cutoff": "Marathon 4:45 h (nach 12. Runde), Halbmarathon 3:00 h (nach 6. Runde)"
+   "cutoff": "Marathon 4:45 h (nach 12. Runde), Halbmarathon 3:00 h (nach 6. Runde)",
+   "anmeldung_url": "https://baer-service.de/veranstaltung/KMA"
   },
   {
    "id": "spendenlauf-helauf-lauf-der-narren-2027",
@@ -36461,7 +36540,8 @@
    "limit": "15 km max. 250, 5 km max. 100, 3 km max. 75 Startplätze",
    "fee": "15 km 20 €, 5 km 15 € (3 km 10 €, Schüler und Jugendliche frei; Nachmeldung ab 01.03.2027 +5 €)",
    "cutoff": "15 km: Zielschluss nach 2 Stunden",
-   "showers": "Umkleiden in der Jugendherberge Froschmühle, keine Duschen (Stand 2026)"
+   "showers": "Umkleiden in der Jugendherberge Froschmühle, keine Duschen (Stand 2026)",
+   "anmeldung_url": "https://www.muehltallauf.de/ausschreibung-anmeldung-mühltallauf/"
   },
   {
    "id": "wickerstedter-marathon-2027",
@@ -36854,7 +36934,8 @@
    "reg_close": "2027-04-13",
    "parking": "Ausreichend Parkplätze im Bereich der Sporthalle",
    "aid": "50 km 8 Verpflegungsstellen, 30 km 5, 15 km 2, Berglauf 1; Tee, Wasser, Cola, Riegel und Obst im Ziel",
-   "showers": "Umkleideräume und Duschen in der Sporthalle"
+   "showers": "Umkleideräume und Duschen in der Sporthalle",
+   "anmeldung_url": "https://www.plesslauf.de/de/Anmeldungen/"
   },
   {
    "id": "lange-bahn-lauf-2027",
@@ -37245,7 +37326,8 @@
    "late_reg": "Am 01.05.2027 von 14–18 Uhr und am Lauftag ab 7 Uhr bis 30 Minuten vor Busabfahrt bzw. Start",
    "pickup": "Am Veranstaltungstag ab 7 Uhr, Im Steinfeld 5 (Herkules-Einkaufszentrum, Parkplatz)",
    "aid": "Verpflegungspunkte an der Strecke, auf der Marathonstrecke zusätzlich an Talsperre und Gondelteich",
-   "dogs": "Hunde erlaubt (Startgebühr 20 €)"
+   "dogs": "Hunde erlaubt (Startgebühr 20 €)",
+   "anmeldung_url": "https://harztorlauf.de/service/anmelden/"
   },
   {
    "id": "gothaer-sparkassen-schlossparklauf-2027",
@@ -37376,7 +37458,8 @@
    ],
    "pickup": "Nur im jeweiligen Startort, gegen Vorlage der Meldebestätigung",
    "parking": "Parkplätze in den Start- und Zielorten, Parkleitsystem beachten",
-   "dogs": "Hunde nicht erlaubt"
+   "dogs": "Hunde nicht erlaubt",
+   "anmeldung_url": "https://rennsteiglauf.de/dein-lauf/anmeldung/"
   },
   {
    "id": "scharfensteinlauf-2027",
@@ -37646,7 +37729,8 @@
    "parking": "OBI-Parkplatz Windischleuba, kostenloser Shuttlebus zum „Goldenen Pflug“ in Altenburg und zurück",
    "prev": {
     "aid": "Läuferverpflegung an der Strecke"
-   }
+   },
+   "anmeldung_url": "https://baer-service.de/veranstaltung/SSM/"
   },
   {
    "id": "kirschlauf-2027",
@@ -37873,7 +37957,7 @@
     "5,9",
     "11,3"
    ],
-   "url": "https://suedeichsfeldlauf.de/",
+   "url": "https://sv-diedorf.de/suedeichsfeldlauf/",
    "source": "https://www.runme.de/deutschland/suedeichsfeldlauf/",
    "info": "Termin noch nicht bestätigt (geschätzt): Der 9. Südeichsfeldlauf in Diedorf war laut Anmeldeportal von br-timing am 12.09.2026 (die frühere Prognose 26.06.2027 stammte von RUNME). Strecken 2026 laut Anmeldeportal: 11,3 km und 5,9 km.",
    "checked": "2026-12-02",
@@ -38020,7 +38104,7 @@
     "6,7",
     "13,7"
    ],
-   "url": "http://wickerstedter-crosslauf.jimdo.com",
+   "url": "https://wickerstedter-crosslauf.jimdofree.com/",
    "source": "https://www.runme.de/deutschland/wickerstedter-crosslauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Laut Veranstalter: 13. Wickerstedter Crosslauf am 10.07.2027 ab 9:00 Uhr, Online-Anmeldeschluss 08.07.2027 12 Uhr (zugleich Bierathlon um 14:00 Uhr)",
    "checked": "2026-12-16",
@@ -39721,7 +39805,7 @@
     "4,5",
     "9"
    ],
-   "url": "https://running.life/de/termine/fackellauf-zgorzelec",
+   "url": "https://www.europamarathon.de/lauf/fackellauf/",
    "date": "2027-11-05",
    "confirmed": true,
    "prev_date": "2026-11-13",
@@ -40240,7 +40324,8 @@
    "reg_close": "2026-12-30",
    "late_reg": "Am 31.12. bis 30 Minuten vor dem Start, Bezahlung vor Ort",
    "start_place": "An der Elster 35, 04159 Leipzig-Wahren",
-   "parking": "Kostenlose Parkplätze an der August-Bebel-Kampfbahn; ÖPNV Straßenbahn 10/11 bis Rathaus Wahren, ca. 10 Min. Fußweg (Angabe vom 100-km-Lauf am selben Ort)"
+   "parking": "Kostenlose Parkplätze an der August-Bebel-Kampfbahn; ÖPNV Straßenbahn 10/11 bis Rathaus Wahren, ca. 10 Min. Fußweg (Angabe vom 100-km-Lauf am selben Ort)",
+   "anmeldung_url": "http://www.lc-auensee-leipzig.de/2026/12/03/anmeldungen-fuer-den-silvesterlauf/"
   },
   {
    "id": "oberlichtenauer-silvesterlauf-2026",
@@ -40457,7 +40542,7 @@
     "8,3",
     "16,6"
    ],
-   "url": "http://www.wasser-stadt-leipzig.de/index.asp",
+   "url": "https://www.wasser-stadt-leipzig.de/aktionen/br%C3%BCckenlauf/einladung/",
    "source": "https://www.runme.de/deutschland/leipziger-brueckenlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (16,6 km um 11:00 Uhr, frühester Lauf ab 5 km). Teilangaben ergänzt laut gotrail.run (Veranstalterseite dazu nicht gefunden)",
    "checked": "2026-12-23",
@@ -40499,7 +40584,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.remse-radsport.de/"
+   "gear_note": "Quelle: https://www.remse-radsport.de/",
+   "anmeldung_url": "https://events.remse-radsport.de/Remser_Wintercross/anmeldung.php"
   },
   {
    "id": "winterlauf-des-tsv-1893-leipzig-wahren-e-v-2027",
@@ -40835,7 +40921,8 @@
    "late_reg": "Keine Nachmeldungen",
    "start_place": "Sportplatz Friedrich-Ludwig-Allee 9, 01471 Radeburg",
    "start_time": "10:00",
-   "reg_close": "2027-02-28"
+   "reg_close": "2027-02-28",
+   "anmeldung_url": "https://www.lausitzer-sportevents.de/anmeldung/anm.php?N=2027046"
   },
   {
    "id": "lauf-in-den-fruehling-2027",
@@ -40910,7 +40997,8 @@
    "start_time": "11:00",
    "showers": "Kostenlose Umkleiden",
    "fee": "Halbmarathon 38 € (bis 31.01.2027), danach 43 € (Bambini 5 €)",
-   "reg_open": "2026-03-29"
+   "reg_open": "2026-03-29",
+   "anmeldung_url": "https://muldelauf.maximalpuls.com/anmeldung"
   },
   {
    "id": "borna-halbmarathon-2027",
@@ -41076,7 +41164,8 @@
    "elevation": [
     null,
     600
-   ]
+   ],
+   "anmeldung_url": "https://baer-service.de/veranstaltung/WIL"
   },
   {
    "id": "lauf-durch-die-roederaue-2027",
@@ -41184,7 +41273,8 @@
     120,
     220
    ],
-   "aid": "Verpflegung u. a. an Cotta-Eiche (km 3), Teerkreuzung (km 6), Weidmannsruhe (km 10,5); 7 km: Cotta-Eiche km 3; 12 km: km 3, 6, 8; HM: km 3, 6, 10,5, 15, 17"
+   "aid": "Verpflegung u. a. an Cotta-Eiche (km 3), Teerkreuzung (km 6), Weidmannsruhe (km 10,5); 7 km: Cotta-Eiche km 3; 12 km: km 3, 6, 8; HM: km 3, 6, 10,5, 15, 17",
+   "anmeldung_url": "https://anmeldung.laufauswertung.com/Anmeldung/index.php?VID=1692F017B5"
   },
   {
    "id": "raschuetzlauf-lampertswalde-2027",
@@ -41432,7 +41522,8 @@
    "reg_close": "2027-04-30",
    "fee": "Erwachsene 15 € (Anmeldungen 1–500), 17 € (501–1.000), 20 € (ab 1.001) (inkl. 4 € Spende; Jugend/Schüler 9 €; Team-/Mutter-Kind-Wertung +1 €; Streckenummeldung und Nachmeldung +3 €)",
    "start_place": "Clara-Zetkin-Park beim BSV AOK Leipzig e.V., Anton-Bruckner-Allee 1, 04229 Leipzig",
-   "aid": "Ziel- und Streckenversorgung"
+   "aid": "Ziel- und Streckenversorgung",
+   "anmeldung_url": "https://leipzigerfrauenlauf.de/anmeldung/"
   },
   {
    "id": "aschberglauf-2027",
@@ -41872,7 +41963,8 @@
    "reg_open": "2026-09-18",
    "fee": "6 km 26 €, 9 km 28 € (bis 31.01.2027); 6 km 28 €, 9 km 30 € (bis 31.03.); 6 km 30 €, 9 km 32 € (bis 11.06.2027)",
    "start_place": "Alte Messe, Leipzig",
-   "showers": "Kostenlose Umkleiden"
+   "showers": "Kostenlose Umkleiden",
+   "anmeldung_url": "https://nachtlauf.maximalpuls.com/anmeldung"
   },
   {
    "id": "rammenauer-fichte-lauf-2027",
@@ -42464,7 +42556,8 @@
    "fee": "9,4 km und 7,7 km 15 € (ab 01.05.2027 18 €, ab 01.08.2027 20 €), Mini-Lauf (Kinder) 5 €, Inklusionslauf 5 €",
    "reg_close": "2027-08-13",
    "limit": "1.200 Teilnehmer",
-   "showers": "Begrenzte Umkleide- und Waschmöglichkeiten auf der Festung in Zielnähe"
+   "showers": "Begrenzte Umkleide- und Waschmöglichkeiten auf der Festung in Zielnähe",
+   "anmeldung_url": "https://www.festungslauf.de/vorweihnachtliche-ueberraschung-in-koenigstein-zum-anmeldestart/"
   },
   {
    "id": "vsb-dresdner-nachtlauf-2027",
@@ -42495,7 +42588,8 @@
    "late_reg": "Nachmeldung am Veranstaltungstag mit 5 € Zusatzgebühr (außer Kinder und Bambini)",
    "start_time": "20:00",
    "cutoff": "Zielschluss 11,5 km 21:40 Uhr, 6,2 km 23:15 Uhr",
-   "aid": "Getränke auf der Strecke; Getränke und Obst im Zielbereich"
+   "aid": "Getränke auf der Strecke; Getränke und Obst im Zielbereich",
+   "anmeldung_url": "https://dresdner-nachtlauf.de/anmelden"
   },
   {
    "id": "scheibenberger-berglauf-2027",
@@ -42656,7 +42750,8 @@
     "start_time": "10:30",
     "pickup": "Am Lauftag ab 08:30 Uhr"
    },
-   "parking": "Innenstadt; Fahrgemeinschaften empfohlen"
+   "parking": "Innenstadt; Fahrgemeinschaften empfohlen",
+   "anmeldung_url": "https://stadtwerkelauf-delitzsch.de/anmeldung/"
   },
   {
    "id": "bielebohlauf-2027",
@@ -42729,7 +42824,6 @@
     "4,7",
     "11"
    ],
-   "anmeldung_url": "https://my.raceresult.com/409925/",
    "source": "https://www.runme.de/deutschland/landskron-cross-goerlitz/",
    "info": "Strecken laut RUNME. Ausgabe 2026 (48. Landskron-Cross, Stadtrangliste Görlitz) am Mittwoch 26.08.2026 um 17:30 Uhr; Nachmeldung am Wettkampftag bis 17:15 Uhr, Gebühr 2 €; Anreise zum Start an der Landeskrone am Pfaffendorfer Weg. Termin 01.09.2027 laut HDsports (vom Veranstalter bestätigt) (Stand 15.12.2026)",
    "checked": "2026-12-15",
@@ -42882,7 +42976,8 @@
    "reg_close": "2027-08-25",
    "start_time": "11:15",
    "fee": "30 km 25 €, Halbmarathon 20 €, 10 km 12 €, 5 km 8 € (bis 25.08.2027; unter 18 Jahren 5 km 3 €; 10,5 km Walking 15 €; Bambini kostenlos)",
-   "start_place": "Kurort Hartha, Tharandt"
+   "start_place": "Kurort Hartha, Tharandt",
+   "anmeldung_url": "https://lausitzer-sportevents.de/anmeldung/anm.php?N=2027092"
   },
   {
    "id": "zschopautallauf-2027",
@@ -43292,7 +43387,8 @@
     900
    ],
    "waiver": "Unter 18: unterschriebene Einverständniserklärung der Eltern zur Startunterlagen-Abholung mitbringen.",
-   "waiver_url": "https://drei-talsperren-marathon.de/anmeldung/teilnehmer-infos/"
+   "waiver_url": "https://drei-talsperren-marathon.de/anmeldung/teilnehmer-infos/",
+   "anmeldung_url": "https://drei-talsperren-marathon.de/anmeldung/online-anmeldung/"
   },
   {
    "id": "dresden-frauenlauf-2027",
@@ -43338,7 +43434,7 @@
    "distances": [
     "10"
    ],
-   "url": "http://www.hoywojcitylauf.sportclub-hoyerswerda.de/",
+   "url": "https://hoywojcitylauf.sportclub-hoyerswerda.de/",
    "source": "https://www.runme.de/deutschland/hoywoy-dak-citylauf-hoyerswerda/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (10 km um 10:30 Uhr).",
    "checked": "2026-12-23",
@@ -44409,7 +44505,8 @@
    "checked": "2026-12-23",
    "start_time": "10:40",
    "reg_close": "2027-01-01",
-   "start_place": "Comenius-Ganztagsschule, Salzwedel"
+   "start_place": "Comenius-Ganztagsschule, Salzwedel",
+   "anmeldung_url": "https://eintracht-salzwedel.de/anmeldung-neujahrslauf/"
   },
   {
    "id": "flemmingen-wintercross-2027",
@@ -44692,7 +44789,8 @@
    },
    "reg_close": "2027-03-24",
    "late_reg": "Keine Nachmeldungen",
-   "limit": "600 gesamt (100 Nachwuchslauf, 200 über 8,7 km, 300 über 16,5 km)"
+   "limit": "600 gesamt (100 Nachwuchslauf, 200 über 8,7 km, 300 über 16,5 km)",
+   "anmeldung_url": "https://www.brockenlauf.de/beitrag/jetzt-fuer-den-ilsenburger-osterlauf-2027-anmelden"
   },
   {
    "id": "schlagenthiner-osterberglauf-2027",
@@ -44843,7 +44941,8 @@
    "fee": "Marathon 40 € bis 11.01.2027, 45 € bis 09.03., 50 € bis 07.04., 55 € bis 18.04.2027; Halbmarathon 35 / 40 / 45 / 50 €; 10 km 20 / 25 / 30 / 40 €; 4,2 km 10 / 12 / 16 €",
    "parking": "Grünflächen unterhalb der Burg, Bleichenberg (Zufahrt über Schlossfreiheit), Hansepark/Kirschallee u. a.; Hafengelände und Schloßfreiheit nicht nutzbar; vom Bahnhof 10 Min. zu Fuß",
    "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
-   "cutoff": "Zeitlimit 6 Stunden"
+   "cutoff": "Zeitlimit 6 Stunden",
+   "anmeldung_url": "https://www.elbdeichmarathon.de/news/startschuss-fuer-die-anmeldung-der-17-tangermuender-elbdeichmarathon-ruft/"
   },
   {
    "id": "naumburger-waldlauf-2027",
@@ -45022,7 +45121,8 @@
    "prev": {
     "parking": "Park & Ride-Plätze mit Shuttle-Service (Bericht zum 46. Finnelauf 2026)",
     "aid": "Drei Verpflegungsstellen pro Runde"
-   }
+   },
+   "anmeldung_url": "https://www.finnelauf.de/infos-zur-anmeldung"
   },
   {
    "id": "gommeraner-seenlauf-2027",
@@ -45754,7 +45854,7 @@
     "5",
     "10"
    ],
-   "url": "https://running.life/de/termine/hochkippenlauf",
+   "url": "https://www.sveintrachtprofen.de/seite/736875/10.-hochkippenlauf.html",
    "source": "https://www.runme.de/deutschland/hochkippenlauf-profen/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 10:00 Uhr, frühester Lauf ab 5 km). Ausrichter SV Eintracht Profen; Ausgabe 2026 am 04.07.2026 mit Strecken von 400 m bis 10 km, Meldung bis 01.07.2026, Nachmeldung vor Ort gegen Gebühr (laut running.life). Die frühere Webseite des Laufs ist nicht mehr erreichbar.",
    "checked": "2026-11-08",
@@ -45892,7 +45992,8 @@
    "prev": {
     "pickup": "Am Lauftag 08.30–10.00 Uhr im Startbereich der Schierker Feuerstein Arena",
     "aid": "Alkoholfreie Getränke auf der Strecke und im Ziel, Obst im Ziel"
-   }
+   },
+   "anmeldung_url": "https://www.schierker-sommerlauf.de/anmeldung/"
   },
   {
    "id": "tangermuender-lichterlauf-2027",
@@ -46096,7 +46197,8 @@
    ],
    "parking": "Harzlandhalle und Schulhof der Prinzess-Ilse-Grundschule; nicht auf den Parkplätzen der Einkaufsmärkte",
    "reg_close": "2027-08-29",
-   "limit": "1.200 Teilnehmer (Läufer und Wanderer, je Strecke begrenzt)"
+   "limit": "1.200 Teilnehmer (Läufer und Wanderer, je Strecke begrenzt)",
+   "anmeldung_url": "https://timing.sportident.com/meldung/entries.php?wkid=20270904952701&sprache=de"
   },
   {
    "id": "noerdlicher-saale-kreislauf-2027",
@@ -46385,7 +46487,8 @@
    "fee": "5 km und 10 km 12 €, Halbmarathon 20 € (ab Jahrgang 2009); Jahrgang 2010 und jünger 5 €; Nachmeldung ab 12.09.2027 +5 €",
    "pickup": "Ausgabe der Startunterlagen ab 08:30 Uhr",
    "start_place": "Marktplatz am Bürgercenter, Am Schulwall 1, 29410 Salzwedel",
-   "start_time": "09:30"
+   "start_time": "09:30",
+   "anmeldung_url": "https://www.altstadtlauf-salzwedel.de/anmeldung/"
   },
   {
    "id": "bergzeitlauf-brockenheroes-2027",
@@ -46672,7 +46775,8 @@
    "prev": {
     "fee": "7 km 9,20 €, jede weitere Strecke 18 €",
     "aid": "Verpflegungspunkt im Start-/Zielbereich, also alle 7,2 km"
-   }
+   },
+   "anmeldung_url": "https://kulkiathlon.com/anmeldung/"
   },
   {
    "id": "pokallauf-rossbach-2026",
@@ -47328,7 +47432,8 @@
    "url": "https://www.sommernachtslauf-limburg.de/",
    "source": "https://haid.app/en/events/sommernachtslauf-limburg-mq95v370",
    "info": "Abendlicher Stadtlauf durch die Limburger Altstadt mit beleuchteter Strecke, Familienlauf, Teamlauf, 5 km, 10 km und Halbmarathon. Die Ausgabe 2026 wurde wegen Baustellen in der Innenstadt auf den 12.06.2027 verschoben. 10 Prozent des Nettostartgelds gehen an die Lebenshilfe Limburg-Diez. Angaben laut haid.app/running.life.",
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "anmeldung_url": "https://www.sommernachtslauf-limburg.de/teilnehmer-informationen/anmeldung/"
   },
   {
    "id": "run-fun-tuttlingen-2027",
@@ -47363,7 +47468,8 @@
    "showers": "Duschen und Umkleide in der Mühlau-Sporthalle (Stand 2026)",
    "prev": {
     "aid": "Verpflegungsstationen auf der Strecke, Zielverpflegung und Sportlerbuffet im Ziel"
-   }
+   },
+   "anmeldung_url": "https://runundfun.de/anmeldung/"
   },
   {
    "id": "forster-herbstlauf-2026",
@@ -47851,7 +47957,8 @@
    "late_reg": "Vor Ort am 05.12.2027 bis 10 Uhr, begrenzte Plätze, +2 €",
    "start_place": "Dorfplatz am Gemeindezentrum „Zum Apfelbaum“, Potsdamer Str. 64, 14552 Michendorf",
    "pickup": "04.12.2027, 15–17 Uhr und am Lauftag 8:30–10:30 Uhr im Gemeindesaal",
-   "showers": "Umkleide: großer Gemeinschaftsraum im Gemeindezentrum „Zum Apfelbaum“"
+   "showers": "Umkleide: großer Gemeinschaftsraum im Gemeindezentrum „Zum Apfelbaum“",
+   "anmeldung_url": "https://www.lc-michendorf.de/seite/742856/anmeldung-2027"
   },
   {
    "id": "nikolauslauf-finsterwalde-2026",
@@ -47927,7 +48034,8 @@
    "showers": "Umkleiden und Duschen vorhanden",
    "reg_close": "2026-12-29",
    "late_reg": "Vor Ort gegen 5 € Nachmeldegebühr",
-   "fee": "5 km 9 €, 10 km 13 € (bis 26.12.2026, danach 14/18 €), 2,5 km Einsteigerlauf 6 €, Bambini 3 €"
+   "fee": "5 km 9 €, 10 km 13 € (bis 26.12.2026, danach 14/18 €), 2,5 km Einsteigerlauf 6 €, Bambini 3 €",
+   "anmeldung_url": "https://anmeldung.laufauswertung.com/Anmeldung/index.php?VID=ECA61927CB"
   },
   {
    "id": "forster-neujahrslauf-2027",
@@ -48046,7 +48154,8 @@
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
    "gear_note": "Quelle: https://frostwiese.de/",
    "aid": "Verpflegungspunkte Sa 10:50–13:00 Uhr, So 10:15–13:30 Uhr besetzt",
-   "dogs": "Hunde dürfen nicht ins Bootshaus"
+   "dogs": "Hunde dürfen nicht ins Bootshaus",
+   "anmeldung_url": "https://lausitzer-sportevents.de/anmeldung/anm.php?N=2027021"
   },
   {
    "id": "pfannkuchenlauf-cottbus-2027",
@@ -48109,7 +48218,8 @@
    "fee": "10 € (alle 4 Läufe zusammen 30 €; Kinder und Jugend 6 €, kurze Strecke 5 €; Nachmeldung +2 €)",
    "pickup": "Anmeldung/Startunterlagen im Seitengebäude am Sportplatz",
    "showers": "Dusch- und Umkleidemöglichkeiten im Seitengebäude des Sportplatzes",
-   "aid": "warmer Tee"
+   "aid": "warmer Tee",
+   "anmeldung_url": "https://anmeldung.laufauswertung.com/Anmeldung/index.php?VID=38C52AE33E"
   },
   {
    "id": "luckenwalder-crosslaufserie-4-lauf-2027",
@@ -48321,7 +48431,8 @@
    "fee": "10 km 15 € (bis 28.02.2027), danach 20 €; Halbmarathon 20 € (bis 28.02.2027), danach 25 €; 30 km 25 € (bis 28.02.2027), danach 30 €; Marathon 30 € (bis 28.02.2027), danach 35 €; 50 km 35 € (bis 28.02.2027), danach 40 €; 6 Stunden 45 € (bis 28.02.2027), danach 50 €",
    "pickup": "Am Wettkampftag im Start-/Zielbereich ab 8:00 Uhr, Albert-Einstein-Ring / Max-Planck-Allee, 14532 Kleinmachnow",
    "parking": "Parkplätze im Teerofendamm, in der Heinrich-Hertz-Straße und an den Hotels",
-   "showers": "Zelt zum Umkleiden mit Kleiderablage (Stand 2026)"
+   "showers": "Zelt zum Umkleiden mit Kleiderablage (Stand 2026)",
+   "anmeldung_url": "https://myracepartner.com/veranstaltung/?event-id=637699"
   },
   {
    "id": "the-last-light-backyard-ultra-2027",
@@ -48534,7 +48645,8 @@
    "start_place": "Sportplatz Stadtsportkomplex Süd (Gemeindeacker), Tucholskystraße 105a, 16761 Hennigsdorf",
    "late_reg": "Nachmeldung nur online von 10.03. bis 13.03.2027 11:59 Uhr, +3 € Nachmeldegebühr",
    "limit": "1.000 Startplätze insgesamt",
-   "fee": "5 km und 10 km 13 € (bis 09.03.2027), danach 16 € (Jugend 5 km 5 €)"
+   "fee": "5 km und 10 km 13 € (bis 09.03.2027), danach 16 € (Jugend 5 km 5 €)",
+   "anmeldung_url": "https://myracepartner.com/veranstaltung/?event-id=671747"
   },
   {
    "id": "schneegloeckchen-lauf-2027",
@@ -48579,7 +48691,7 @@
     "50",
     "100"
    ],
-   "url": "http://www.harri-schlegel.com/",
+   "url": "https://www.harri-schlegel.de/",
    "source": "https://www.runme.de/deutschland/100-km-lauf-von-gruenheide-kienbaum-gruenheide-kienbaum/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (50 km um 06:30 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
@@ -48613,7 +48725,8 @@
    "start_time": "13:20",
    "start_place": "Große Sporthalle am Barnim-Gymnasium, Hans-Wittwer-Straße, Bernau-Waldfrieden",
    "reg_close": "2027-03-04",
-   "late_reg": "Am Lauftag bis 15 Minuten vor dem Start, +3 €"
+   "late_reg": "Am Lauftag bis 15 Minuten vor dem Start, +3 €",
+   "anmeldung_url": "https://anmeldung.laufauswertung.com/Anmeldung/index.php?VID=05F5D81342"
   },
   {
    "id": "neuruppiner-stadtparklauf-2027",
@@ -48967,7 +49080,8 @@
    "late_reg": "Keine Nachmeldungen möglich",
    "start_place": "Festplatz in Burg (Spreewald), nahe der Touristinformation",
    "reg_close": "2027-04-04",
-   "showers": "Keine Duschen (Baumaßnahmen an der Turnhalle) (Stand 2026)"
+   "showers": "Keine Duschen (Baumaßnahmen an der Turnhalle) (Stand 2026)",
+   "anmeldung_url": "https://www.lausitzer-sportevents.de/anmeldung/anm.php?N=2027041"
   },
   {
    "id": "lauf-rund-um-die-roemerschanze-rangsdorf-2027",
@@ -49068,7 +49182,8 @@
     "start_time": "09:30",
     "fee": "6,7 km 10 €, Halbmarathon 15 € (Kinder-Schnupperlauf 1,8 km 3 €; Nachmeldung +3 €; SG-Mitglieder frei)",
     "start_place": "Sportplatz in Alt-Töplitz, Neu-Töplitzer Straße 17"
-   }
+   },
+   "anmeldung_url": "https://insellauf-toeplitz.de/anmeldung/"
   },
   {
    "id": "luise-lauf-2027",
@@ -49436,7 +49551,8 @@
    "start_time": "09:00",
    "start_place": "DEKRA-Lausitzring (Testoval), Klettwitz",
    "late_reg": "Nachmeldungen am Samstag, 08.05.2027 bis 70 Minuten vor dem jeweiligen Start möglich",
-   "pickup": "Ausgabe der Startunterlagen und Nachmeldungen im Innenraum des DEKRA-TESTOvals (Servicecenter), Senftenberger Str. 30, Klettwitz"
+   "pickup": "Ausgabe der Startunterlagen und Nachmeldungen im Innenraum des DEKRA-TESTOvals (Servicecenter), Senftenberger Str. 30, Klettwitz",
+   "anmeldung_url": "https://lausitzer-sportevents.de/anmeldung/anm.php?N=2027061"
   },
   {
    "id": "oderpokallauf-2027",
@@ -49593,7 +49709,7 @@
     "10",
     "8"
    ],
-   "url": "https://www.hdsports.org/laufen/granseer-stadtwaldlauf",
+   "url": "https://www.emb-cup.de/veranstaltungen/",
    "source": "https://www.hdsports.org/laufen/granseer-stadtwaldlauf",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-11-05"
@@ -49936,7 +50052,8 @@
    "fee": "17,7 km 13 €, 10 km 10,50 €, 5,4 km 9,50 €, 3,2 km 8,50 €, Kinder/Jugend (U10 bis U20) 5 €, Bambini kostenlos",
    "reg_close": "2027-06-18",
    "late_reg": "Online bis Sa 19.06.2027 08:50 Uhr, 2 € Nachmeldegebühr",
-   "parking": "Parkplatzeinweisung, kostenfrei bis 14:00 Uhr auf dem Tagesparkplatz"
+   "parking": "Parkplatzeinweisung, kostenfrei bis 14:00 Uhr auf dem Tagesparkplatz",
+   "anmeldung_url": "http://www.lscgrosskoschen.de/anmeldung.html"
   },
   {
    "id": "luckenwalder-turmfestlauf-2027",
@@ -50083,7 +50200,8 @@
    "fee": "7 km 45 €, 11 km 45 €, 14 km 60 €, 17 km 60 € (Kinder/Jugendliche bis 17 Jahre 10 € ohne Shirt, ohne Alkohol)",
    "start_place": "Ortrand, am Schwimmbad",
    "aid": "Wein- und Verpflegungspunkte unterwegs (Böhla, Ponickau, Wiese Ortrand, Schloss Linz, Park Kraußnitz), Öffnungszeiten bindend; Rücktransport ab Linz 19:00 und ab Kraußnitz 19:30 Uhr",
-   "cutoff": "Zielschluss 21:00 Uhr"
+   "cutoff": "Zielschluss 21:00 Uhr",
+   "anmeldung_url": "https://www.lausitzer-sportevents.de/anmeldung/anm.php?N=2027069"
   },
   {
    "id": "schlueser-troedellauf-2027",
@@ -50120,7 +50238,7 @@
     "12",
     "8"
    ],
-   "url": "https://www.hdsports.org/laufen/angermuender-wiesellauf",
+   "url": "http://www.angermünder-wiesel.de/",
    "source": "https://www.hdsports.org/laufen/angermuender-wiesellauf",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-12-16",
@@ -50525,7 +50643,8 @@
    "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden",
    "prev": {
     "start_place": "Dorf- und Vereinsanlage, Alter Postweg 7, 03058 Neuhausen/Spree OT Haasow"
-   }
+   },
+   "anmeldung_url": "https://www.berlin-timing.de/Haasower-Waldlauf"
   },
   {
    "id": "semliner-3-seen-lauf-2027",
@@ -51094,7 +51213,8 @@
    "start_place": "Am Clubhaus des MSC Hänchen e.V. (ausgeschildert)",
    "parking": "Kostenfreie Parkplätze direkt am Laufgelände, Zelten und Campen möglich",
    "showers": "Duschen im Start- und Zielbereich (derzeit nur im Herrenbereich, eine Lösung für alle ist angekündigt)",
-   "aid": "Strecken- und Zielverpflegung"
+   "aid": "Strecken- und Zielverpflegung",
+   "anmeldung_url": "https://runtix.com/sts/10021/3210"
   },
   {
    "id": "regionalparklauf-barnimer-feldmark-2027",
@@ -51644,7 +51764,8 @@
    "showers": "Umkleidezelte auf dem Burghof, Duschen in der Sporthalle Karl-Liebknecht-Straße; kleine unbewachte Gepäckablage im Torweg",
    "parking": "Nicht bis vor die Burg fahren; kostenfreie Parkplätze Richtung Innenstadt, Bahnhof und Bergholz (vom Bahnhof ca. 500 m zu Fuß)",
    "start_time": "07:30",
-   "fee": "8 km 14 €, 25 km 28 €, 50 km 55 € (bis 06.10.2027) (Juniorlauf 4 km 10 €, Kids-Lauf 1,5 km 7 €, 8 km Walken 12 €; Jugend/Kinder ermäßigt)"
+   "fee": "8 km 14 €, 25 km 28 €, 50 km 55 € (bis 06.10.2027) (Juniorlauf 4 km 10 €, Kids-Lauf 1,5 km 7 €, 8 km Walken 12 €; Jugend/Kinder ermäßigt)",
+   "anmeldung_url": "https://lausitzer-sportevents.de/anmeldung/anm.php?N=2027103"
   },
   {
    "id": "herbstlauf-finsterwalde-2027",
@@ -52188,7 +52309,8 @@
    "start_time": "10:00",
    "start_place": "Elvirasteig, Schlachtensee",
    "late_reg": "Nachmeldung am Wettkampftag nur online gegen Gebühr, falls nicht ausgebucht",
-   "pickup": "Auch am Wettkampftag (Samstag) ab 8 Uhr, Elvirasteig / Ecke Schillerstraße"
+   "pickup": "Auch am Wettkampftag (Samstag) ab 8 Uhr, Elvirasteig / Ecke Schillerstraße",
+   "anmeldung_url": "https://myracepartner.com/veranstaltung/?event-id=637696"
   },
   {
    "id": "crosslauf-weissenseer-sportverein-2026",
@@ -52358,7 +52480,8 @@
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
    "gear_note": "Quelle: https://www.vfv-spandau.de/",
-   "parking": "Mit dem Auto nahe dem Vereinsheim VfV parken; am Start selbst Waldgebiet mit Parkverbot"
+   "parking": "Mit dem Auto nahe dem Vereinsheim VfV parken; am Start selbst Waldgebiet mit Parkverbot",
+   "anmeldung_url": "https://www.vfv-spandau.de/2026/10/spandau-winterwald-am-17-01-2027-und-der-38-lauf-der-sympathie-am-14-03-2027-genehmigt-und-anmeldung-freigeschaltet/"
   },
   {
    "id": "plaenterwaldlauf-2027",
@@ -52455,7 +52578,8 @@
    "start_place": "Britzer Garten, Eingang Sangerhauser Weg, 12349 Berlin",
    "showers": "Keine Umkleiden, Duschen und bewachte Gepäckaufbewahrung; Taschen unter dem Dach der großen Bühne",
    "dogs": "Hunde nicht erlaubt",
-   "parking": "Nur begrenzt Parkplätze; ÖPNV empfohlen (U Alt-Mariendorf, dann Bus 179)"
+   "parking": "Nur begrenzt Parkplätze; ÖPNV empfohlen (U Alt-Mariendorf, dann Bus 179)",
+   "anmeldung_url": "https://www.nsf-la.de/britzer-garten-lauf/anmeldung"
   },
   {
    "id": "frohnaulauf-2027",
@@ -52484,7 +52608,8 @@
    "reg_close": "2027-04-06",
    "prev": {
     "aid": "Zielverpflegung mit Wasser, Tee und frischem Obst"
-   }
+   },
+   "anmeldung_url": "https://frohnaulauf.de/anmelden/"
   },
   {
    "id": "rund-um-den-mueggelturm-der-lauf-in-den-fruehling-2027",
@@ -52585,7 +52710,8 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (21,0975 km um 09:15 Uhr, frühester Lauf ab 5 km). Laut Veranstalter werden die Startplätze 2027 per Losverfahren vergeben; die Registrierung für die Verlosung lief vom 02.04. bis 28.05.2026. Die Startplätze 2027 wurden verlost, die Bewerbung lief vom 02.04. bis 28.05.2026.",
    "checked": "2026-12-16",
    "start_time": "09:15",
-   "fee": "Halbmarathon 89 € (Startplatz per Verlosung)"
+   "fee": "Halbmarathon 89 € (Startplatz per Verlosung)",
+   "anmeldung_url": "https://www.generali-berliner-halbmarathon.de/anmelden/infos-zur-anmeldung"
   },
   {
    "id": "wartenberger-osterlauf-2027",
@@ -52651,7 +52777,8 @@
    "pickup": "Am Wettkampftag ab 8:00 Uhr, Fischerhüttenstraße 137 (zwischen Schlachtensee und Krumme Lanke)",
    "late_reg": "Nachmeldung am Wettkampftag nur online, mit Gebühr",
    "fee": "5,6 km 17,50 € (bis 21.03.2027), danach 22,50 €; 10,9 km 20 € (bis 21.03.2027), danach 25 €; 16,2 km 22,50 € (bis 21.03.2027), danach 27,50 €; Halbmarathon 25 € (bis 21.03.2027), danach 30 €; 26,8 km 27,50 € (bis 21.03.2027), danach 32,50 €",
-   "showers": "Großes Zelt zum Umkleiden und Deponieren am Start, nicht beaufsichtigt"
+   "showers": "Großes Zelt zum Umkleiden und Deponieren am Start, nicht beaufsichtigt",
+   "anmeldung_url": "https://myracepartner.com/veranstaltung/?event-id=637688"
   },
   {
    "id": "s-25-berlin-2027",
@@ -52763,7 +52890,7 @@
    "distances": [
     "10"
    ],
-   "url": "https://www.hdsports.org/laufen/scc-waldlauf-berlin",
+   "url": "https://www.leichtathletik-berlin.de/berliner-laeufercup-47.html",
    "source": "https://www.hdsports.org/laufen/scc-waldlauf-berlin",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-12-16",
@@ -52839,7 +52966,8 @@
    "reg_close": "2027-05-06",
    "fee": "5/10 km mit Zeitmessung: 38 € (Stufe 1), 44 € (Stufe 2), 48 € (Stufe 3, Nachmeldung); ohne Zeitmessung 36/42/48 € (Jugend 18/21/24 € bzw. 15/18/21 €)",
    "late_reg": "Nachmeldung zu Preisstufe 3 (48 € Erwachsene mit Zeitmessung)",
-   "start_place": "Straße des 17. Juni, zwischen Siegessäule und Brandenburger Tor"
+   "start_place": "Straße des 17. Juni, zwischen Siegessäule und Brandenburger Tor",
+   "anmeldung_url": "https://www.berliner-frauenlauf.de/anmelden/anmeldung"
   },
   {
    "id": "generalprobe-55-km-2027",
@@ -53044,7 +53172,7 @@
     "7,5",
     "10"
    ],
-   "url": "https://blogs.fu-berlin.de/campusrun/",
+   "url": "https://www.fu-sport.de/angebote/aktueller_zeitraum/__Campus_Run_2027__.html",
    "source": "https://blogs.fu-berlin.de/campusrun/",
    "checked": "2026-12-21",
    "prev": {
@@ -53054,7 +53182,8 @@
    "fee": "Erwachsene 12 €, 14 € oder 17 € bis 30.04.2027, danach 17 €, 19 € oder 22 €; Kinderlauf 5 € (danach 7 €)",
    "reg_close": "2027-06-17",
    "start_place": "Fabeckstraße, Berlin-Dahlem",
-   "waiver": "Minderjährige brauchen zur Anmeldung das schriftliche Einverständnis der Erziehungsberechtigten."
+   "waiver": "Minderjährige brauchen zur Anmeldung das schriftliche Einverständnis der Erziehungsberechtigten.",
+   "anmeldung_url": "https://www.fu-sport.de/angebote/aktueller_zeitraum/__Campus_Run_2027__.html"
   },
   {
    "id": "hohenschoenhausener-gartenlauf-2027",
@@ -53151,7 +53280,8 @@
    "showers": "Umkleidezelte auf dem Gelände, keine Duschen (Stand 2026)",
    "prev": {
     "parking": "Keine reservierten Parkplätze; Verkehrsbeeinträchtigungen durch Sperrungen"
-   }
+   },
+   "anmeldung_url": "https://www.berlin-citynight.de/anmelden/anmeldung"
   },
   {
    "id": "die-generalprobe-halbmarathon-2027",
@@ -53282,7 +53412,8 @@
    "limit": "2.400",
    "reg_open": "2026-09-11",
    "start_time": "09:00",
-   "cutoff": "Halbmarathon 3:15 h ab Überqueren der Startlinie (4. Runde muss nach 2:25 h begonnen sein)"
+   "cutoff": "Halbmarathon 3:15 h ab Überqueren der Startlinie (4. Runde muss nach 2:25 h begonnen sein)",
+   "anmeldung_url": "https://borsighalbmarathon.de/anmeldung-2027"
   },
   {
    "id": "life-run-2027",
@@ -53568,7 +53699,7 @@
     "10",
     "HM"
    ],
-   "url": "https://www.hdsports.org/laufen/aok-mueggelsee-halbmarathon",
+   "url": "http://www.mueggelsee-halbmarathon.de/",
    "source": "https://www.hdsports.org/laufen/aok-mueggelsee-halbmarathon",
    "info": "21. Müggelseelauf am 24.10.2027 laut Lausitz-Laufserie (lausitzer-sportevents.de): 10:00 Uhr 21,1 km, 10:20 Uhr 5 km, 10:30 Uhr 10 km. HDsports nannte als Prognose den 17.10.",
    "checked": "2026-11-05"
@@ -54133,7 +54264,8 @@
    "showers": "Duschen in der Mehrzweckhalle Urexweiler",
    "late_reg": "Keine Anmeldung am Veranstaltungstag; Nachmeldung nur online oder, wenn noch Plätze frei sind, beim Vorbereitungslauf am 20.03.2027 (10:00 Uhr, kostenlos)",
    "reg_open": "2026-12-06",
-   "aid": "Verpflegung ab 11:00 Uhr in der Mehrzweckhalle Urexweiler"
+   "aid": "Verpflegung ab 11:00 Uhr in der Mehrzweckhalle Urexweiler",
+   "anmeldung_url": "https://lcfru.de/anmeldung/"
   },
   {
    "id": "talsperre-nonnweiler-panoramalauf-2027",
@@ -54150,7 +54282,7 @@
     "10",
     "HM"
    ],
-   "url": "https://www.runme.de/deutschland/talsperren-halbmarathon/",
+   "url": "https://www.vfrotzenhausen.de/",
    "source": "https://www.runme.de/deutschland/talsperren-halbmarathon/",
    "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (21,0975 km um 10:00 Uhr). Termin laut Saar-Laufkalender laufdatensaar.de (Stand 08.11.2026).",
    "checked": "2026-11-08",
@@ -54685,7 +54817,8 @@
    ],
    "gear_stand": "Veranstalterseite, Stand 19.12.2026",
    "gear_note": "Quelle: https://www.hartfuesslertrail.de/information-in-english",
-   "dogs": "Hunde nicht erlaubt"
+   "dogs": "Hunde nicht erlaubt",
+   "anmeldung_url": "https://www.hartfuesslertrail.de/anmeldung"
   },
   {
    "id": "dm-frauenlauf-saarlouis-2027",
@@ -54831,7 +54964,6 @@
     "10",
     "15"
    ],
-   "url": "http://www.bisttal-runners.de",
    "source": "https://www.runme.de/deutschland/freundschaftslauf-differten/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 10:00 Uhr).",
    "checked": "2026-11-05",
@@ -55058,7 +55190,8 @@
    "reg_close": "2027-09-26",
    "limit": "3.100 Startplätze gesamt",
    "start_place": "Kulturbiergarten Saarbrücken-St. Arnual, Koßmannstraße 35",
-   "pickup": "Startunterlagen am Samstag 14:00–18:00 Uhr in der Mehrzweckhalle St. Arnual, Scharnhorststraße 12"
+   "pickup": "Startunterlagen am Samstag 14:00–18:00 Uhr in der Mehrzweckhalle St. Arnual, Scharnhorststraße 12",
+   "anmeldung_url": "https://saarathon.de/news/saarathon-2027-anmeldung-geoeffnet/"
   },
   {
    "id": "halloweenlauf-lg-reimsbach-oppen-2027",
@@ -55115,7 +55248,6 @@
     "6",
     "10"
    ],
-   "url": "http://fc-selbach.de/lauftreff/start.html",
    "source": "https://www.laufdatensaar.de/home/index.php?men=4",
    "info": "Termin 04.06. Termin laut Saar-Laufkalender laufdatensaar.de (Stand 08.11.2026).",
    "checked": "2026-11-08"
@@ -56367,7 +56499,8 @@
    "showers": "Sporthalle am Umweltcampus, Neubrücker Straße, 55768 Neubrücke",
    "aid": "Getränke und Essen im Startgeld enthalten",
    "included": "Finisher-Medaille, Urkunde und Funktionsshirt",
-   "late_reg": "Nachmeldung vor Ort möglich"
+   "late_reg": "Nachmeldung vor Ort möglich",
+   "anmeldung_url": "https://baerenfelsteam.de/online-anmeldung/"
   },
   {
    "id": "baerenfels-heiligabend-lauf-trail-marathon-mit-10-meilen-und-hauptlauf-8km-2027",
@@ -56383,7 +56516,6 @@
     "10",
     "M"
    ],
-   "url": "http://www.baerenfelslauf.de/",
    "date": "2027-12-24",
    "confirmed": true,
    "prev_date": "2026-12-24",
@@ -56527,7 +56659,8 @@
    "reg_open": "2026-09-01",
    "start_place": "Mons-Tabor-Bad, Eifelstraße 65, 56410 Montabaur",
    "aid": "Kostenlose Warm- und Kaltgetränke für alle Teilnehmer, Verpflegung im Ziel",
-   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)"
+   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
+   "anmeldung_url": "https://muenz-sport.de/teilnahme"
   },
   {
    "id": "muenz-silvesterlauf-2027",
@@ -56595,11 +56728,12 @@
    "distances": [
     "10"
    ],
-   "url": "http://www.tus-moerschied.de",
+   "url": "https://tusmoerschied.de/silvesterlauf/",
    "source": "https://www.runme.de/deutschland/silvesterlauf-moerschied/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (10 km um 11:00 Uhr, frühester Lauf ab 5 km). Beim Veranstalter war der Termin am 23.12.2026 nicht zu finden, bitte vor der Anreise nachfragen.",
    "checked": "2026-12-23",
-   "start_time": "11:00"
+   "start_time": "11:00",
+   "anmeldung_url": "https://my.raceresult.com/418908/home"
   },
   {
    "id": "silvesterlauf-auf-dem-kuhberg-kh-2026",
@@ -56654,7 +56788,8 @@
    "reg_open": "2026-10-10",
    "start_place": "Schul- und Sportzentrum am Neustückweg, Schifferstadt (Startnummernausgabe Neue Kreissporthalle, Ziel im Stadion)",
    "late_reg": "Nachmeldung vor Ort ab 12 Uhr bis 45 min vor dem jeweiligen Start, 2 € Nachmeldegebühr",
-   "pickup": "Startnummernausgabe in der Neuen Kreissporthalle"
+   "pickup": "Startnummernausgabe in der Neuen Kreissporthalle",
+   "anmeldung_url": "https://www.lc-schifferstadt.de/silvesterlauf/anmeldestart-44-silvesterlauf-schifferstadt-2026/"
   },
   {
    "id": "silvesterlauf-schifferstadt-2027",
@@ -56814,7 +56949,8 @@
     "pickup": "Am Lauftag 13:00–15:10 Uhr in der Bruchfesthalle",
     "parking": "Großer Parkplatz am Waldrand mit begrenzten Plätzen, Einweiser vor Ort",
     "aid": "Wasser nach ca. 3 km, im Ziel warmer Tee und Bananen"
-   }
+   },
+   "anmeldung_url": "https://runtix.com/sts/10021/3239"
   },
   {
    "id": "oie-nahe-crosslaufserie-2027",
@@ -56915,7 +57051,8 @@
    "reg_close": "2027-01-04",
    "showers": "Umkleiden und Duschen im Zielbereich: Herren VG Sporthalle, Damen Römerbadhalle (Stand 2026)",
    "aid": "Keine Verpflegung auf der Strecke, Verpflegung im Ziel",
-   "cutoff": "15 km: Zielschluss nach 2:00 Stunden"
+   "cutoff": "15 km: Zielschluss nach 2:00 Stunden",
+   "anmeldung_url": "https://winterlauf.tv-rheinzabern.de/anmeldung/"
   },
   {
    "id": "crosslaufserie-kreis-bernkastel-wittlich-lauf-bengel-2027",
@@ -56954,7 +57091,8 @@
    "gear_warn": null,
    "gear_stand": "Ausschreibung des Veranstalters",
    "gear_note": "Quelle: https://lg-bernkastel-wittlich.de/crossanmeldung/",
-   "cutoff": "Langstrecke: Zielschluss eine Stunde nach dem Start"
+   "cutoff": "Langstrecke: Zielschluss eine Stunde nach dem Start",
+   "anmeldung_url": "https://cross.lg-bernkastel-wittlich.de/"
   },
   {
    "id": "eifellauf-dahlem-2027",
@@ -57161,7 +57299,8 @@
    "reg_close": "2027-01-23",
    "start_place": "Vereinsgaststätte „Harmonie“, Dackenheimer Str. 40, Freinsheim",
    "late_reg": "Nachmeldung am Wettkampftag bis max. 30 Minuten vor dem Start, 4 € Gebühr",
-   "pickup": "Startnummernausgabe ab 08:15 Uhr an der Vereinsgaststätte „Harmonie“"
+   "pickup": "Startnummernausgabe ab 08:15 Uhr an der Vereinsgaststätte „Harmonie“",
+   "anmeldung_url": "https://runtix.com/sts/10021/3252"
   },
   {
    "id": "eifellauf-ralingen-2027",
@@ -57213,7 +57352,8 @@
    "pickup": "Ab 8:30 Uhr in der IGS-Sporthalle",
    "showers": "Umkleiden und Duschen im Zielbereich: Herren VG Sporthalle, Damen Römerbadhalle (Stand 2026)",
    "aid": "Keine Verpflegung auf der Strecke, Verpflegung im Ziel",
-   "cutoff": "20 km: Zielschluss nach 2:30 Stunden"
+   "cutoff": "20 km: Zielschluss nach 2:30 Stunden",
+   "anmeldung_url": "https://winterlauf.tv-rheinzabern.de/anmeldung/"
   },
   {
    "id": "zitronenkraemerlauf-2027",
@@ -57241,7 +57381,8 @@
    "reg_open": "2026-10-23",
    "reg_close": "2027-01-28",
    "start_place": "Schulstraße, Bekond",
-   "charity": "Benefizlauf zugunsten der Welthungerhilfe"
+   "charity": "Benefizlauf zugunsten der Welthungerhilfe",
+   "anmeldung_url": "https://www.chiplauf.de/de/events/18-lauf-zum-zitronenkraemerkreuz-2027"
   },
   {
    "id": "crosslaufserie-kreis-bernkastel-wittlich-wintrich-2027",
@@ -57278,7 +57419,8 @@
    "fee": "Erwachsene 8 €, Kinder und Jugend 4 €, Bambini frei (Nachmeldung vor Ort +2 €)",
    "late_reg": "Vor Ort bis 1 Stunde vor dem Start, 2 € Aufschlag",
    "showers": "Duschen im Vereinshaus",
-   "cutoff": "Langstrecke: Zielschluss eine Stunde nach dem Start"
+   "cutoff": "Langstrecke: Zielschluss eine Stunde nach dem Start",
+   "anmeldung_url": "https://cross.lg-bernkastel-wittlich.de/"
   },
   {
    "id": "eifellauf-mettendorf-2027",
@@ -57414,7 +57556,8 @@
    "reg_close": "2027-02-20",
    "pickup": "Am Lauftag ab 8:00 Uhr",
    "showers": "Umkleiden und Duschen in der Bezirkssportanlage",
-   "aid": "Zielgetränke, Kaffee und Kuchen im Ziel"
+   "aid": "Zielgetränke, Kaffee und Kuchen im Ziel",
+   "anmeldung_url": "https://runtix.com/sts/10021/3208"
   },
   {
    "id": "donnersberglauf-2027",
@@ -57517,7 +57660,8 @@
     }
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
-   "gear_note": "Quelle: https://www.sv-gerolstein.de/veranstaltungen/eifelsteig-crosslauf/"
+   "gear_note": "Quelle: https://www.sv-gerolstein.de/veranstaltungen/eifelsteig-crosslauf/",
+   "anmeldung_url": "https://lauf-anmeldung.de/CrossGerolstein27/"
   },
   {
    "id": "rhein-lahn-volkslauf-2027",
@@ -58079,7 +58223,8 @@
    "late_reg": "Am Lauftag bis 60 Minuten vor dem jeweiligen Lauf",
    "pickup": "Am Lauftag ab 13:00 Uhr in der Grafschafter Festhalle",
    "reg_open": "2026-12-16",
-   "cutoff": "Zeitlimit für alle Läufe bis 18:00 Uhr"
+   "cutoff": "Zeitlimit für alle Läufe bis 18:00 Uhr",
+   "anmeldung_url": "https://www.zeppelinlauf.de/anmeldung.html"
   },
   {
    "id": "schinderhanneslauf-2027",
@@ -58280,7 +58425,8 @@
    "showers": "Toiletten, Umkleiden und Duschen in der TuS-Halle",
    "start_place": "Carl-Zuckmayer-Platz 1 (Am Rathaus), 55299 Nackenheim",
    "aid": "Essens- und Getränkestand in der TuS-Halle",
-   "reg_open": "2026-11-29"
+   "reg_open": "2026-11-29",
+   "anmeldung_url": "https://www.tus-nackenheim.de/index.php/anmeldung-rothenberglauf.html"
   },
   {
    "id": "viva-bolivia-spenden-u-inklusionslauf-2027",
@@ -58562,7 +58708,8 @@
    "gear_warn": null,
    "gear_stand": "Ausschreibung 2027",
    "gear_note": "Quelle: https://www.pfalztrail.de/anmeldung/reglement/",
-   "late_reg": "Nachmeldung am 25.04.2027 bis 30 Minuten vor dem Start, sofern das Limit nicht erreicht ist (36 km 75 €)"
+   "late_reg": "Nachmeldung am 25.04.2027 bis 30 Minuten vor dem Start, sofern das Limit nicht erreicht ist (36 km 75 €)",
+   "anmeldung_url": "https://www.pfalztrail.de/anmeldung/"
   },
   {
    "id": "charity-run-lauf-in-den-mai-2027",
@@ -59377,7 +59524,7 @@
     "15",
     "6"
    ],
-   "url": "https://www.hdsports.org/laufen/arzbacher-trailrun",
+   "url": "https://www.svarzbach.de",
    "source": "https://www.hdsports.org/laufen/arzbacher-trailrun",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-12-16",
@@ -59574,7 +59721,8 @@
     "fee": "Nachmeldung vor Ort: Marathon 67,50 €, Halbmarathon 57,50 €"
    },
    "aid": "Verpflegungspunkte entlang der Strecke mit Wasser, Obst und Iso-Getränken, dazu Wein und Gourmethäppchen; Marathon passiert alle Stände 2x",
-   "cutoff": "Letzter Zieleinlauf mit Wertung 16:00 Uhr (Stand 2026)"
+   "cutoff": "Letzter Zieleinlauf mit Wertung 16:00 Uhr (Stand 2026)",
+   "anmeldung_url": "https://ahrathon.de/laeuferinfo/anmeldung/"
   },
   {
    "id": "internationaler-trail-lauf-rund-um-die-sporkenburg-sauerstoff-pur-mit-loewenstein-medical-2027",
@@ -59850,7 +59998,8 @@
    "late_reg": "Nachmeldung bis 30 Minuten vor dem jeweiligen Start, +2 € pro Lauf",
    "start_place": "Sportplatz Roth, Auf dem Hofacker 1, 54568 Gerolstein-Roth",
    "pickup": "Startnummernausgabe am Sportplatz Roth ab 14:00 Uhr",
-   "showers": "Umkleiden und Duschen am Sportplatz Roth"
+   "showers": "Umkleiden und Duschen am Sportplatz Roth",
+   "anmeldung_url": "https://www.chiplauf.de/de/events/40-int-gerolsteiner-stadtlauf-2027"
   },
   {
    "id": "draisinenlauf-altenglan-2027",
@@ -59976,7 +60125,8 @@
    "gear_warn": null,
    "gear_stand": "Ausschreibung 2027",
    "gear_note": "Quelle: https://www.xn--hunsrck-trail-0ob.de/info-strecken",
-   "aid": "25 km drei Verpflegungsstellen, 13 km und 7 km je eine"
+   "aid": "25 km drei Verpflegungsstellen, 13 km und 7 km je eine",
+   "anmeldung_url": "https://www.xn--hunsrck-trail-0ob.de/anmeldung-laufe"
   },
   {
    "id": "mainzer-drei-bruecken-lauf-2027",
@@ -60271,7 +60421,6 @@
    "distances": [
     "7,2"
    ],
-   "url": "http://www.fc-neuhof.de/",
    "source": "https://www.runme.de/deutschland/schafsberglauf-neuhof/",
    "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (7,2 km um 15:00 Uhr).",
    "checked": "2026-12-16",
@@ -60495,7 +60644,7 @@
     "5",
     "10"
    ],
-   "url": "http://www.tus-platten.de/",
+   "url": "https://tusplatten.de/index.php/sportfest-strassenlauf/strassenlauf-news",
    "source": "https://www.runme.de/deutschland/plattener-strassenlauf-auf-elsenborn/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 18:45 Uhr).",
    "checked": "2026-11-05",
@@ -60664,7 +60813,8 @@
    "parking": "Parkplatz Gerbhausstraße und Parkplatz an der Nahe",
    "showers": "Toiletten und Duschen des benachbarten Rudervereins",
    "aid": "Verpflegung an 6 Streckenposten und bei Start/Ziel",
-   "cutoff": "Maximale Zielzeit z. B. 7 Stunden, danach Wertung nur selbstgestoppt"
+   "cutoff": "Maximale Zielzeit z. B. 7 Stunden, danach Wertung nur selbstgestoppt",
+   "anmeldung_url": "https://cmrbingen.de/deine-anmeldung/"
   },
   {
    "id": "brohlbachtal-lauf-mit-halbmarathon-und-walking-2027",
@@ -60682,7 +60832,6 @@
     "10",
     "HM"
    ],
-   "url": "http://www.hsc-gamlen-eifel-coc.magix.net/",
    "source": "https://www.runme.de/deutschland/brohlbachtal-lauf-gamlen-eifel/",
    "info": "Termin 2027 laut Anmeldeliste des Leichtathletik-Verbands Rheinhessen-Rheinland (lvrheinland.de, Stand 19.10.2026). Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 14:30 Uhr).",
    "checked": "2026-11-08",
@@ -60891,7 +61040,8 @@
    "pickup": "Bei Anmeldung bis 7 Tage vorher kommen die Startunterlagen per Post",
    "showers": "Umkleiden, Duschen und Toiletten am Start/Ziel in Gillenfeld",
    "aid": "Verpflegung auf der Strecke und im Zielbereich",
-   "cutoff": "Zielschluss 20:00 Uhr"
+   "cutoff": "Zielschluss 20:00 Uhr",
+   "anmeldung_url": "https://www.maaremosellauf.de/anmeldung/"
   },
   {
    "id": "mussbacher-eselshautlauf-2027",
@@ -61200,7 +61350,8 @@
    "cutoff": "Halbmarathon Zielschluss 12:45 Uhr; 5-km-Läufe Zielschluss 09:55 Uhr",
    "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
    "fee": "Halbmarathon 30 €, 10 km 20 €, 5-km-Frauenlauf 10 € (bis 31.12.2026), danach teurer (10-km-Walking 15 €)",
-   "showers": "Duschen in der Nibelungenschule"
+   "showers": "Duschen in der Nibelungenschule",
+   "anmeldung_url": "https://runtix.com/sts/10021/3229"
   },
   {
    "id": "seewooglauf-2027",
@@ -65532,7 +65683,6 @@
     "5",
     "10"
    ],
-   "url": "http://veranstaltungen.sca-ausdauersport.de/index.php",
    "source": "https://www.runme.de/deutschland/silvesterlauf-durch-den-altenrheiner-brook-rheine/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 12:15 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-12-23",
@@ -65658,7 +65808,8 @@
    "parking": "Parkhäuser rund um den Marktplatz",
    "reg_open": "2026-09-01",
    "aid": "Verpflegungsstelle auf der Großkölnstraße am Ende jeder Runde und auf dem Markt nach dem Zieleinlauf",
-   "pickup": "29.12. ganztägig und 30.12. bis 19 Uhr bei Intersport Plum, Alexanderstraße 29, Aachen; am 31.12. auch in der Nähe von Start/Ziel"
+   "pickup": "29.12. ganztägig und 30.12. bis 19 Uhr bei Intersport Plum, Alexanderstraße 29, Aachen; am 31.12. auch in der Nähe von Start/Ziel",
+   "anmeldung_url": "https://dlc-aachen.de/silvesterlauf/anmeldung/"
   },
   {
    "id": "aachener-silvesterlauf-presented-by-j-j-medtech-2027",
@@ -65716,7 +65867,8 @@
    "pickup": "31.12. von 09:45 bis 12:45 Uhr im Meldebüro (Tennisheim des TuS Köln rrh.).",
    "start_place": "Günter-Kuxdorf-Weg (Start 5 und 10 km), Ziel auf der Leichtathletikbahn im Stadion.",
    "late_reg": "am Veranstaltungstag bis 45 Minuten vor dem Start (Meldebüro im Tennisheim des TuS Köln rrh.)",
-   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)"
+   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
+   "anmeldung_url": "https://my.raceresult.com/410553/"
   },
   {
    "id": "koelner-silvesterlauf-2027",
@@ -65996,7 +66148,8 @@
    "limit": "600",
    "showers": "keine Umkleide- und Duschmöglichkeiten am Lauftreff",
    "aid": "Heißer Tee vom DRK, Bratwürstchen, Glühwein und Kaltgetränke",
-   "dogs": "Hunde erlaubt, nur angeleint"
+   "dogs": "Hunde erlaubt, nur angeleint",
+   "anmeldung_url": "https://www.cvjm-roedinghausen-silvesterlauf.de/online-anmeldung/index.php"
   },
   {
    "id": "bedburger-auftaktlauf-2027",
@@ -66022,7 +66175,8 @@
    "start_place": "Schützenhütte in Bedburg-Weiler Hohenholz",
    "cutoff": "2 Stunden (Erwachsene und Walking)",
    "info": "Laut TV Bedburg wird aus dem bisherigen Silvester-Brezel-Lauf (31.12.) ab 2027 der Bedburger Auftaktlauf: 1. Auftaktlauf mit Walking am Sonntag, 17.01.2027. Läufer entscheiden unterwegs über rund 5, 10 oder 15 km (Extra-Runde ein- oder zweimal), Walker rund 5 oder 10 km; Erwachsene und Walking um 12:00 Uhr, Kinderläufe um 10:30 Uhr. Startzeiten: Kinderläufe 10:30, Erwachsene und Walker 12:00.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "anmeldung_url": "https://www.bedburger-silvesterlauf.de/anmeldung-fuer-den-1-bedburger-auftaktlauf-ist-offen/"
   },
   {
    "id": "silvestercross-duesseldorf-galopprennbahn-2026",
@@ -66143,7 +66297,8 @@
    "reg_close": "2026-12-30",
    "late_reg": "Vor Ort ab 11:00 Uhr im Gebäude H der Fachhochschule, 15 € (online 12 €)",
    "aid": "Im Zielbereich Wasser, Tee und ein kleiner Snack",
-   "dogs": "Hunde erlaubt, nur angeleint"
+   "dogs": "Hunde erlaubt, nur angeleint",
+   "anmeldung_url": "https://my.raceresult.com/412297/"
   },
   {
    "id": "lengericher-ultratrail-2027",
@@ -66382,7 +66537,8 @@
    "late_reg": "Online-Anmeldung bis zum Veranstaltungstag geöffnet (kurz vorher mit Nachmeldegebühr)",
    "fee": "5 km und 10 km 14 € (bis 06.01.2027), danach 16 €; Jahrgang 2007–2018 10 € bzw. 12 €; Schülerläufe 6 € bzw. 8 €, Bambini 4 € bzw. 6 €",
    "reg_close": "2027-01-09",
-   "start_place": "Albert-Schweitzer-Str. 57, 47259 Duisburg-Huckingen"
+   "start_place": "Albert-Schweitzer-Str. 57, 47259 Duisburg-Huckingen",
+   "anmeldung_url": "https://www.sued-cup.de/angerlauf/anmeldung-angerlauf/"
   },
   {
    "id": "boenener-lauf-lauf-am-foerderturm-2027",
@@ -66437,7 +66593,8 @@
    "pickup": "Wettkampfbüro Friedrich-Ebert-Schule: Sa 09.01.2027 11–13 Uhr, So 10.01.2027 ab 9 Uhr bis 1 Std. vor dem jeweiligen Start",
    "late_reg": "Nachmeldung am Sa 09.01. und So 10.01.2027 in der Friedrich-Ebert-Schule, +2 € (Jugend +1/+2 €)",
    "fee": "5 km und 10 km 13 € (U18/U20 8 €, U12 bis U16 6 €; Nachmeldung +2 €)",
-   "showers": "Umkleiden und Duschen in der Friedrich-Ebert-Schule, Philippstr. 30"
+   "showers": "Umkleiden und Duschen in der Friedrich-Ebert-Schule, Philippstr. 30",
+   "anmeldung_url": "https://cologne-timing.de/anmeldung/neujahrlauf-ratingen-1?utm_campaign=RNL&utm_content=registration&utm_medium=link&utm_source=eventwebsite&utm_term=2027"
   },
   {
    "id": "g1-gruenguertelultra-lauf-2027",
@@ -67558,7 +67715,8 @@
    "source": "https://www.runme.de/deutschland/alstaetter-sandhasenlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 14:00 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-12-23",
-   "start_time": "14:00"
+   "start_time": "14:00",
+   "anmeldung_url": "https://my.raceresult.com/385796/"
   },
   {
    "id": "belgenbachtrail-2027",
@@ -67897,7 +68055,8 @@
    "showers": "Umkleiden am Sportgelände SC Fortuna Liblar",
    "fee": "Hauptlauf 11 €, Halbmarathon 13 €, Familienlauf/Walking 8 €, Schüler 5 €, Bambini frei",
    "late_reg": "Nachmeldung +3 €, nur solange das Teilnehmerlimit nicht erreicht ist",
-   "cutoff": "Halbmarathon Zielschluss 3:00 Stunden"
+   "cutoff": "Halbmarathon Zielschluss 3:00 Stunden",
+   "anmeldung_url": "https://time-and-voice.com/de/running/donatuslauf-2027/anmeldung"
   },
   {
    "id": "zuelpicher-chlodwiglauf-2027",
@@ -68176,7 +68335,8 @@
    "sold_out": true,
    "pickup": "Nur am Lauftag ab 11:00 Uhr, Sporthalle der Ludwigschule, Groner Allee 49",
    "aid": "4 Stationen (sechsmal Gelegenheit zu trinken): Wasser, Tee, an der letzten Cola; Obst im Ziel",
-   "cutoff": "Zielschluss 16:30 Uhr"
+   "cutoff": "Zielschluss 16:30 Uhr",
+   "anmeldung_url": "https://www.ibbenbuerener-klippenlauf.de/Anmeldung"
   },
   {
    "id": "ibbenbuerener-aaseelauf-2027",
@@ -68341,7 +68501,8 @@
    "parking": "Park & Ride: alle 15 Min. kostenfreier Shuttle ab Home Deluxe Arena, P1 Parkplatz Stadion, Im Quinhagen 96, 33104 Paderborn",
    "aid": "Wasserstellen und Zielverpflegung, 3 Verpflegungsstellen beim 10 km und Halbmarathon",
    "cutoff": "Halbmarathon Zielschluss 17:15 Uhr",
-   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)"
+   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
+   "anmeldung_url": "https://www.paderborner-osterlauf.de/anmeldung.html"
   },
   {
    "id": "velmerstot-volkslauf-2027",
@@ -68679,7 +68840,8 @@
    "showers": "Umkleiden und Duschen nahe Start/Ziel, Umkleiden 7:00–17:30 Uhr (Stand 2026)",
    "prev": {
     "parking": "Begrenzte offizielle Parkplätze unter der A565-Brücke (Anschlussstelle Bonn-Auerberg, Herseler Straße) und am Sportplatz Nord"
-   }
+   },
+   "anmeldung_url": "https://www.deutschepostmarathonbonn.de/2026/10/03/jetzt-anmelden-und-2027-dabei-sein/"
   },
   {
    "id": "fruehjahrslauf-2027",
@@ -68738,7 +68900,8 @@
    "reg_open": "2026-12-01",
    "late_reg": "Online-Nachmeldung ab 4.4. bis 30 Min. vor dem Start, +2 €; manuelle Nachmeldung am Lauftag ab 8 Uhr in der Sporthalle",
    "start_place": "Sportpark Sentruper Höhe am Aasee, Münster (Start/Ziel an der Sporthalle)",
-   "pickup": "Voraussichtlich Do 8.4. und Fr 9.4. 15-18 Uhr bei Sportorthopädie Dahlmann sowie Sa 10.4. 18-20 Uhr und So ab 8 Uhr in der Sporthalle Sentruper Höhe"
+   "pickup": "Voraussichtlich Do 8.4. und Fr 9.4. 15-18 Uhr bei Sportorthopädie Dahlmann sowie Sa 10.4. 18-20 Uhr und So ab 8 Uhr in der Sporthalle Sentruper Höhe",
+   "anmeldung_url": "https://wasser-freizeit.de/veranstaltungen/zoolauf-muenster/anmeldung-zoolauf"
   },
   {
    "id": "geschers-volksbank-run-2027",
@@ -68966,7 +69129,8 @@
    "checked": "2026-11-05",
    "start_time": "08:15",
    "reg_close": "2027-04-04",
-   "fee": "Preisstufen nach Teilnehmerzahl: 90 € (bis 1000 Teilnehmer) bzw. 105 € (ab 1001) für Jahrgang 2009 und älter; 70 € bzw. 85 € für Jahrgang 2011 und älter"
+   "fee": "Preisstufen nach Teilnehmerzahl: 90 € (bis 1000 Teilnehmer) bzw. 105 € (ab 1001) für Jahrgang 2009 und älter; 70 € bzw. 85 € für Jahrgang 2011 und älter",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/duesseldorfmarathon2027"
   },
   {
    "id": "hammer-charity-fruehlingslauf-2027",
@@ -69167,7 +69331,7 @@
    "distances": [
     "6,4"
    ],
-   "url": "https://www.laufag.de/",
+   "url": "http://laufag.de/",
    "source": "https://www.runme.de/deutschland/geseker-meile/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (6,4 km um 19:00 Uhr).",
    "checked": "2026-12-23",
@@ -69584,7 +69748,8 @@
    "pickup": "Nur am Veranstaltungstag ab 9:30 Uhr in Halle 5",
    "parking": "Parkplätze A1, A2 und C kostenlos (Navi: Fritz-Schupp-Allee)",
    "showers": "Umkleiden im Gleisboulevard, keine Duschen",
-   "aid": "Zielverpflegung"
+   "aid": "Zielverpflegung",
+   "anmeldung_url": "https://www.herz-kreislauf-essen.de/anmeldung/"
   },
   {
    "id": "internationaler-erndtebruecker-volkslauf-2027",
@@ -69862,7 +70027,8 @@
    "cutoff": "Marathon 5:30 Stunden, Halbmarathon 3:15 Stunden",
    "prev": {
     "aid": "18 Verpflegungsstände beim Marathon, 10 beim Halbmarathon"
-   }
+   },
+   "anmeldung_url": "https://www.rhein-ruhr-marathon.de/anmeldung/online-anmeldung.html"
   },
   {
    "id": "simmerather-kraremannslauf-2027",
@@ -70116,7 +70282,8 @@
    "fee": "Volks- und Straßenlauf 14 €, Jedermann-Lauf 13 € (bis 14.02.2027) (Schülerlauf 5 €; Nachmeldung +5 €)",
    "parking": "Am Berliner Platz beim Mariengymnasium (Meldebüro) ausreichend Parkplätze",
    "aid": "Zielverpflegung",
-   "cutoff": "Zielschluss nach 1:15 Stunden"
+   "cutoff": "Zielschluss nach 1:15 Stunden",
+   "anmeldung_url": "https://www.bocholter-citylauf.de/anmeldung/"
   },
   {
    "id": "clarholzer-volkslauf-2027",
@@ -70470,7 +70637,7 @@
     "HM",
     "M"
    ],
-   "url": "https://www.bergstadtmarathon-ruethen.de/",
+   "url": "https://bibertal-lauf.de/",
    "source": "https://www.runme.de/deutschland/bergstadt-marathon-ruethen/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (42,195 km um 08:30 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
@@ -71193,7 +71360,8 @@
    "fee": "Halbmarathon 16 €, 10 km 14 €, 5 km 11 € (bis 28.03.2027; bis 25.04. 19/17/14 €, ab 26.04. 21/19/16 €), Schüler 1,2 km 5 €, Bambini kostenlos",
    "late_reg": "Online bis einschließlich 16.05.2027, vor Ort Pfingstsonntag 16–18 Uhr und Pfingstmontag ab 8 Uhr bis 60 Minuten vor dem Start",
    "pickup": "Kochschule, Westerwikstr. 13, Pfingstsonntag 16–18 Uhr oder Pfingstmontag ab 8 Uhr",
-   "start_time": "09:45"
+   "start_time": "09:45",
+   "anmeldung_url": "https://www.tsvkirchlinde.de/friedenslauf/anmeldung/"
   },
   {
    "id": "guetersloher-sparkassen-pfingstlauf-2027",
@@ -71959,7 +72127,8 @@
    "source": "https://www.runme.de/deutschland/neusser-sommernachtslauf/",
    "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut RUNME. running.life nennt dafür den 2027-06-18. Startzeit laut RUNME (10 km um 18:30 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
-   "start_time": "18:30"
+   "start_time": "18:30",
+   "anmeldung_url": "https://tg-neuss.de/sommernachtslauf/anmeldung/"
   },
   {
    "id": "one-moor-ultra-2027",
@@ -72089,7 +72258,8 @@
    ],
    "gear_warn": null,
    "gear_stand": "Ausschreibung 2027",
-   "gear_note": "Quelle: https://sauerland-trailrun.de/infos/"
+   "gear_note": "Quelle: https://sauerland-trailrun.de/infos/",
+   "anmeldung_url": "https://sauerland-trailrun.de/anmeldung/"
   },
   {
    "id": "wartturmlauf-luebbecke-2027",
@@ -72141,7 +72311,8 @@
    "start_place": "Sportplatz Vossenack",
    "dogs": "Hunde nicht erlaubt",
    "parking": "Parkplätze direkt am Sportplatz",
-   "showers": "Umkleiden und Duschen im Sportheim"
+   "showers": "Umkleiden und Duschen im Sportheim",
+   "anmeldung_url": "https://www.fc-germania-vossenack.de/bosselbachlauf/anmeldung"
   },
   {
    "id": "unilauf-volksbank-koeln-bonn-2027",
@@ -72588,7 +72759,8 @@
    "checked": "2026-12-23",
    "reg_open": "2026-12-13",
    "start_time": "09:00",
-   "showers": "Duschen und Umkleiden in der Ostermann-Arena direkt am Zielbereich"
+   "showers": "Duschen und Umkleiden in der Ostermann-Arena direkt am Zielbereich",
+   "anmeldung_url": "https://anmeldung.cologne-timing.de/MnsYNt"
   },
   {
    "id": "bochum-urban-run-2027",
@@ -73387,7 +73559,8 @@
    "start_place": "Dorfplatz Isselhorst (Start/Ziel)",
    "fee": "Hauptlauf 13 €, Jedermannlauf 10 €, Jugend 9 € bzw. 7 € (ab 01.06.2027 je 3 € mehr)",
    "start_time": "21:30",
-   "aid": "Eine Getränkestation an der Strecke; nach jedem Lauf Getränke und Obst auf dem Dorfplatz"
+   "aid": "Eine Getränkestation an der Strecke; nach jedem Lauf Getränke und Obst auf dem Dorfplatz",
+   "anmeldung_url": "https://isselhorster-nacht.de/2026/12/05/neuer-laufkurs-in-2027-anmeldung-ab-01-01-2027/"
   },
   {
    "id": "gvg-abteilauf-brauweiler-2027",
@@ -73706,7 +73879,8 @@
    "parking": "Anfahrt und Parkplatz: Benkhauser Straße, 32339 Espelkamp",
    "showers": "Sporthalle der Grundschule Benkhausen",
    "aid": "Weg- und Zielverpflegung",
-   "dogs": "Hunde nicht erlaubt (auch keine Kinderwagen)"
+   "dogs": "Hunde nicht erlaubt (auch keine Kinderwagen)",
+   "anmeldung_url": "https://www.benkhauser-schlosslauf.de/anmeldung/"
   },
   {
    "id": "eicherscheider-heckenlauf-mit-halbmarathon-2027",
@@ -73775,7 +73949,7 @@
     "10",
     "5"
    ],
-   "url": "https://www.hdsports.org/laufen/buke-l-run",
+   "url": "http://www.tsv-buke.de/",
    "source": "https://www.hdsports.org/laufen/buke-l-run",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-11-05"
@@ -73952,7 +74126,8 @@
    "start_place": "Eventwiese an der Park-/Badstraße im Stadtpark Gütersloh, 33332 Gütersloh",
    "charity": "1 € je Anmeldung an die Stiftung Deutsche Schlaganfall-Hilfe",
    "parking": "Anreise zu Fuß aus der Innenstadt empfohlen; Teil der Parkstraße gesperrt",
-   "aid": "Kostenloses Trinkwasser auf dem Gelände; im Nachzielbereich Wasser oder alkoholfreies Getränk"
+   "aid": "Kostenloses Trinkwasser auf dem Gelände; im Nachzielbereich Wasser oder alkoholfreies Getränk",
+   "anmeldung_url": "https://guetersloh-laeuft.de/anmeldung/"
   },
   {
    "id": "roruper-abendlauf-2027",
@@ -73982,7 +74157,8 @@
     "pickup": "Am Veranstaltungstag ab 16:30 Uhr am Sportgelände des SV Brukteria Rorup",
     "parking": "Teilsperrung der Dülmener Straße ab Ortsausgang als Parkfläche, außerdem im Ortskern",
     "aid": "10 km und Halbmarathon: bis zu 6 Wasserstellen"
-   }
+   },
+   "anmeldung_url": "https://www.rorup.net/lauftreff/einzelanmeldung.php"
   },
   {
    "id": "giller-lauf-2027",
@@ -74177,7 +74353,8 @@
    "aid": "5 km: zwei Wasserstationen an der Strecke, Zielverpflegung auf dem Marktplatz",
    "cutoff": "5 km: Zielschluss 15:15 Uhr",
    "pickup": "Fr 09.07. und Sa 10.07.2027 im neuen AOK-Haupthaus am Marktplatz",
-   "parking": "Ausreichend Parkplätze in der Umgebung; Bahnhof 5 Gehminuten entfernt"
+   "parking": "Ausreichend Parkplätze in der Umgebung; Bahnhof 5 Gehminuten entfernt",
+   "anmeldung_url": "https://anmeldung.cologne-timing.de/MAN3Y1"
   },
   {
    "id": "hembser-3-doerfer-lauf-2027",
@@ -74988,7 +75165,8 @@
    "pickup": "ab 08:00 Uhr im Sportpark Exter",
    "start_place": "Sportpark Exter, Schulstr. 2, 32602 Vlotho",
    "parking": "Parkvorschläge im Lageplan (PDF); nicht auf Geh- und Radwegen parken",
-   "aid": "Wasser, Iso, Obst im Sportpark; zwei Wasserstellen auf der Strecke nach 4,0 km und 8,5 km"
+   "aid": "Wasser, Iso, Obst im Sportpark; zwei Wasserstellen auf der Strecke nach 4,0 km und 8,5 km",
+   "anmeldung_url": "http://www.exterflexrun.de/Anmeldung/anmeldung.html"
   },
   {
    "id": "kemnader-see-parkrun-2027",
@@ -75498,7 +75676,8 @@
    "reg_close": "2027-08-15",
    "late_reg": "Online oder am Lauftag vor Ort",
    "start_place": "Phoenix-West, Carlo-Schmid-Allee, Dortmund (2,5-km-Rundkurs)",
-   "showers": "Umkleide in der Sporthalle der Marie-Reinders-Realschule, Hochofenstraße 38 (Stand 2026)"
+   "showers": "Umkleide in der Sporthalle der Marie-Reinders-Realschule, Hochofenstraße 38 (Stand 2026)",
+   "anmeldung_url": "https://doitfast.de/anmelden/"
   },
   {
    "id": "grafschaftslauf-2027",
@@ -76060,7 +76239,8 @@
     "fee": "Meile 16 € (Early Runner bis 04.05.2026) bzw. 19 € (bis 30.08.2026), 5 km 21 € bzw. 24 €; Kinder- und Schülerläufe 10 €; Bambini: die ersten 200 Startplätze kostenlos",
     "pickup": "Vorab in Düsseldorf (Roßstraße 69), am Lauftag ab 08:15 Uhr auf der Königsallee/Benrather Straße"
    },
-   "parking": "in den umliegenden Straßen und Parkhäusern (Parkleitsystem Düsseldorf)"
+   "parking": "in den umliegenden Straßen und Parkhäusern (Parkleitsystem Düsseldorf)",
+   "anmeldung_url": "https://www.diekoemeile.de/registration"
   },
   {
    "id": "sparkassen-stadtlauf-wachtendonk-2027",
@@ -76287,7 +76467,8 @@
    "pickup": "Startnummernausgabe am Lauftag ab 16:30 Uhr; wer sich bis 05.09.2027 anmeldet, bekommt das Startpaket per Post",
    "fee": "5 und 10 km 20 € (ab 06.09.2027 Nachmeldegebühr +5 €; Bambini kostenlos)",
    "late_reg": "Online bis 17.09. und am Lauftag, 5 € Aufschlag",
-   "aid": "Im Ziel 0,5-l-Getränkeflasche und alkoholfreies Getränk"
+   "aid": "Im Ziel 0,5-l-Getränkeflasche und alkoholfreies Getränk",
+   "anmeldung_url": "https://lichterlauf.bunert.de/anmeldung"
   },
   {
    "id": "panoramaweglauf-2027",
@@ -76454,7 +76635,6 @@
    "distances": [
     "5"
    ],
-   "url": "http://www.huettenlauf.de",
    "source": "https://www.runme.de/deutschland/hattinger-huettenlauf/",
    "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 11:30 Uhr). Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
    "checked": "2026-11-08",
@@ -76750,7 +76930,8 @@
    "start_place": "Welterbe Zollverein, Im Welterbe 10, 45141 Essen",
    "prev": {
     "parking": "Parkplätze A1 (Fritz-Schupp-Allee), A2 (Bullmannaue, zeitweise gesperrt) und C"
-   }
+   },
+   "anmeldung_url": "https://www.welterbelauf-zollverein.de/index.php/anmeldung"
   },
   {
    "id": "wuppertaler-volkslauf-2027",
@@ -76870,7 +77051,8 @@
    "source": "https://www.runme.de/deutschland/seidenraupen-cross-krefeld/",
    "info": "Termin laut Veranstaltungskalender des Leichtathletik-Verbands Nordrhein (beim Verband angemeldet). Strecken laut RUNME. Startzeit laut RUNME (16 km um 11:00 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
-   "start_time": "11:00"
+   "start_time": "11:00",
+   "anmeldung_url": "https://seidenraupen.org/seidenraupencross/anmeldung/"
   },
   {
    "id": "uentroper-geithelauf-2027",
@@ -76979,7 +77161,8 @@
    },
    "start_place": "Sportzentrum des SV Arminia Appelhülsen, Kücklingsweg 6, 48301 Nottuln-Appelhülsen",
    "showers": "Umkleide- und Duschmöglichkeiten am Sportzentrum des SV Arminia Appelhülsen",
-   "parking": "Parkplatz mit Navi-Adresse Marienplatz 15, 48301 Nottuln"
+   "parking": "Parkplatz mit Navi-Adresse Marienplatz 15, 48301 Nottuln",
+   "anmeldung_url": "https://www.appelhuelsener-landlauf.de/anmeldung"
   },
   {
    "id": "trailrun-brenken-2027",
@@ -76996,7 +77179,7 @@
     "5",
     "10"
    ],
-   "url": "https://running.life/de/termine/trailrun-brenken",
+   "url": "https://bueren-laeuft.de/trailrun-brenken/",
    "anmeldung_url": "https://my.raceresult.com/433042/",
    "source": "https://running.life/de/termine/trailrun-brenken",
    "info": "Termin und Strecken laut running.life/gotrail.run. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026). Laut Anmeldeportal RaceResult (Stand 15.12.2026) Startzeiten: 5 km 13:30 Uhr, 10 km 14:20 Uhr.",
@@ -77036,7 +77219,8 @@
    "fee": "10 km 11 €, 5 km 9 €, Fun Run 5 € (Nachmeldung +2 €)",
    "start_time": "15:15",
    "late_reg": "beim Vorabend-Check-in 17:30–19:30 Uhr im Hallenfoyer oder am Lauftag bis 30 Minuten vor dem Start (+2 €)",
-   "aid": "Getränkestation auf halber Strecke beim 5-km-Lauf"
+   "aid": "Getränkestation auf halber Strecke beim 5-km-Lauf",
+   "anmeldung_url": "https://www.citylauf-telgte.de/citylauf-telgte/anmeldung/"
   },
   {
    "id": "bickendorfer-buedchenlauf-2027",
@@ -77307,7 +77491,8 @@
    "waiver": "Unter 18: für die Anmeldung ist zwingend eine schriftliche Einverständniserklärung der Eltern nötig.",
    "waiver_url": "https://generali-koeln-marathon.de/wettbewerbe/marathon/",
    "pickup": "Running.EXPO (Messe) am Freitag und Samstag; Samstag, 02.10.2027, 9–18 Uhr",
-   "cutoff": "Marathon und Staffelmarathon: 6:00 Stunden netto"
+   "cutoff": "Marathon und Staffelmarathon: 6:00 Stunden netto",
+   "anmeldung_url": "https://generali-koeln-marathon.de/anmeldung"
   },
   {
    "id": "luftschifflauf-2027",
@@ -77390,7 +77575,8 @@
    "prev": {
     "parking": "Parkhaus An der Phoenixseestraße, Parkplatz bei Rewe (Hermannstraße 108), Aussichtshügel",
     "aid": "Wasser und Bananen bei km 4, 11 und 17, Wasser bei km 7"
-   }
+   },
+   "anmeldung_url": "https://sparkassen-phoenix-halbmarathon.de/anmeldung/"
   },
   {
    "id": "ret-team-backyard-kreuzau-2027",
@@ -77630,7 +77816,7 @@
     "9",
     "4,5"
    ],
-   "url": "https://www.hdsports.org/laufen/olsberg-bewegt-inklusionslauf",
+   "url": "https://www.olsberg.de/olsberg-bewegt",
    "source": "https://www.hdsports.org/laufen/olsberg-bewegt-inklusionslauf",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-11-05"
@@ -77720,7 +77906,6 @@
     "10",
     "5"
    ],
-   "url": "https://www.mederun.de/",
    "source": "https://www.hdsports.org/laufen/mederun-medebach",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-12-23",
@@ -77991,7 +78176,8 @@
    "showers": "Umkleideräume und Duschen in der Sporthalle Auf dem Schulberg",
    "start_time": "13:15",
    "late_reg": "Nachmeldung am Lauftag im Meldebüro, 5,00 € Gebühr",
-   "aid": "Kostenlose Getränke an der Strecke und im Ziel"
+   "aid": "Kostenlose Getränke an der Strecke und im Ziel",
+   "anmeldung_url": "https://stadtsportverband-burscheid.de/meldung.html"
   },
   {
    "id": "styrumer-strassenlauf-rund-um-die-neustadtstrasse-2027",
@@ -81490,7 +81676,8 @@
    "start_place": "Große Wiese im Hastedter Park am Weserwehr",
    "prev": {
     "aid": "Verpflegungsstellen und Zielverpflegung"
-   }
+   },
+   "anmeldung_url": "https://silvesterlauf-bremen.de/anmeldung/"
   },
   {
    "id": "silvesterlauf-bremen-2027",
@@ -81625,7 +81812,8 @@
    "fee": "5 km und 10 km je 13 €, Schülerlauf (1 km) 5 €",
    "reg_close": "2026-12-26",
    "parking": "Hinweise der Feuerwehr Bernshausen beachten; empfohlen wird der Parkplatz in Seeburg.",
-   "showers": "Keine Duschen, Umkleiden in der Mehrzweckhalle nutzbar (Stand 2026)"
+   "showers": "Keine Duschen, Umkleiden in der Mehrzweckhalle nutzbar (Stand 2026)",
+   "anmeldung_url": "https://my.raceresult.com/381991/"
   },
   {
    "id": "luechower-silvesterlauf-2026",
@@ -81997,7 +82185,8 @@
    "fee": "Erwachsene 10 €, Jugendliche 7 € (Nachmeldung +2 €)",
    "pickup": "Für Vorangemeldete 15.12. bis 23.12., 10:00 bis 13:00 Uhr, Wüstenrot, Am Burggraben 9-11",
    "parking": "Ausreichend Parkplätze in der Nähe des Starts",
-   "reg_close": "2026-12-29"
+   "reg_close": "2026-12-29",
+   "anmeldung_url": "https://portal.run-timing.de/1038/registration"
   },
   {
    "id": "otb-silvesterlauf-2026",
@@ -82084,7 +82273,8 @@
    "sold_out": "Hauptlauf (5,8 km) ausgebucht (Stand 22.12.2026)",
    "prev": {
     "aid": "Zielverpflegung mit Tee, Glühwein und Krapfen"
-   }
+   },
+   "anmeldung_url": "https://www.silvesterlauf-hannover.de/anmeldung.html"
   },
   {
    "id": "silvesterlauf-sv-eidelstedt-2026",
@@ -82493,7 +82683,8 @@
    "fee": "1 € pro Lauf (Pokal 2,50 €)",
    "start_place": "Sporthalle Jaderberg, Jader Straße, 26349 Jaderberg",
    "parking": "Nicht nur vor der Halle: Zum Hesterbusch (Grundschule) und Schulstraße (Jade-Gymnasium)",
-   "showers": "Ja, in der Sporthalle"
+   "showers": "Ja, in der Sporthalle",
+   "anmeldung_url": "https://www.tusjaderberg.de/news/turntickets-2026-2027"
   },
   {
    "id": "bramfelder-winterlauf-serie-3-lauf-2027",
@@ -83701,7 +83892,8 @@
    "late_reg": "am Veranstaltungstag bis 09:30 Uhr nur online (Lastschrift)",
    "fee": "5/10/15/20 km 16,50 € (bis 20.12.), 18,50 € (bis 01.01.), 20,50 € (bis 09.01.), am Lauftag 22,50 €; Kinder 1,8 km 6,50 bis 12,50 €",
    "reg_close": "2027-01-09",
-   "aid": "Verpflegung an der Strecke und im Ziel"
+   "aid": "Verpflegung an der Strecke und im Ziel",
+   "anmeldung_url": "https://bremer-winterlaufserie.com/anmeldung/"
   },
   {
    "id": "cross-am-helvesieker-berg-2027",
@@ -84155,7 +84347,8 @@
    "start_place": "Grillwiese am Werdersee bei der DLRG-Rettungswache, Bremen",
    "late_reg": "Anmeldung ab 08.03.2027 als Nachmeldung mit Startnummer ohne eigenen Namen, Online-Anmeldung bis 30 Minuten vor dem Start oder bis zum Teilnehmerlimit",
    "aid": "Eine Verpflegungsstelle an der Strecke und Zielverpflegung",
-   "cutoff": "Zielschluss 50 km 16:15 Uhr, 33,3 km 13:00 Uhr"
+   "cutoff": "Zielschluss 50 km 16:15 Uhr, 33,3 km 13:00 Uhr",
+   "anmeldung_url": "https://werderseelauf.de/anmeldung/"
   },
   {
    "id": "schwuelmetal-volkslauf-2027",
@@ -84475,7 +84668,8 @@
    "pickup": "Marathon-Expo: Fr 9.4. 12-19 Uhr, Sa 10.4. 10-19 Uhr, So 11.4. ab 7 Uhr",
    "start_place": "Vor dem Neuen Rathaus, Friedrichswall, Hannover",
    "aid": "Verpflegung an der Strecke und im Ziel",
-   "cutoff": "Zielschluss 10 km 10:45 Uhr, Marathon 16:00 Uhr"
+   "cutoff": "Zielschluss 10 km 10:45 Uhr, Marathon 16:00 Uhr",
+   "anmeldung_url": "https://www.marathon-hannover.de/anmeldung/anmeldung.html"
   },
   {
    "id": "emder-berglauf-2027",
@@ -84566,7 +84760,8 @@
    "reg_close": "2027-03-27",
    "aid": "Verpflegungspunkt oben auf dem Piesberg (zweimal pro Runde, km 5 und 6,5) mit Wasser zur Selbstbedienung; keine Einwegbecher",
    "waiver_pdf": "https://www.piesbergultra.de/images/haftungsausschluss__und_verzichtserkl_rung_piesberg_ultra_marathon_2027.pdf",
-   "dogs": "Hunde nicht erlaubt"
+   "dogs": "Hunde nicht erlaubt",
+   "anmeldung_url": "https://www.piesbergultra.de/anmeldung.html"
   },
   {
    "id": "hammer-lauf-2027",
@@ -84598,7 +84793,8 @@
    "start_place": "Stadion Hammer Park, Bei der Vogelstange, Hamburg",
    "prev": {
     "aid": "Wasserstelle für 10 km und Halbmarathon; im Ziel Wasser und Obst"
-   }
+   },
+   "anmeldung_url": "https://www.hammer-lauf-hamburg.de/anmeldung/"
   },
   {
    "id": "junkernhof-lauf-2027",
@@ -85584,7 +85780,8 @@
    "start_place": "Schulstraße, 26215 Wiefelstede-Gristede",
    "showers": "Umkleiden, Duschen und Toiletten in der Sporthalle",
    "aid": "ca. alle 2,5 km Verpflegungsstelle mit Wasser, im Ziel Verpflegung",
-   "cutoff": "10 km: 90 Minuten"
+   "cutoff": "10 km: 90 Minuten",
+   "anmeldung_url": "https://portal.run-timing.de/1039/registration"
   },
   {
    "id": "stadtgrabenlauf-wolfenbuettel-2027",
@@ -85793,7 +85990,8 @@
    "showers": "Umkleiden vorhanden, keine Duschen (Stand 2026)",
    "prev": {
     "aid": "Kostenlose Getränke, Getränkestationen an der Strecke"
-   }
+   },
+   "anmeldung_url": "https://i-run-achim.de/anmeldung/"
   },
   {
    "id": "sparkassen-schlossparklauf-bueckeburg-2027",
@@ -85848,7 +86046,8 @@
    "charity": "Wohnstätten-Halbmarathon 2027 als Solidaritätslauf für das Hospiz Cuxhaven (Spende bei der Anmeldung möglich)",
    "prev": {
     "aid": "Im Ziel alkoholfreies Bier, Wasser und Obst"
-   }
+   },
+   "anmeldung_url": "https://www.cuxhaven-marathon.de/anmeldung/"
   },
   {
    "id": "goslarer-altstadtlauf-2027",
@@ -85906,7 +86105,8 @@
    "start_time": "10:00",
    "start_place": "5 km und 10 km: Hallenbad Hude, Auf dem Klüterort 13, 27798 Hude; Halbmarathon: Parkstraße (zwischen Krokusweg und Fliederweg)",
    "late_reg": "Bis 60 Minuten vor dem jeweiligen Start im Meldebüro",
-   "aid": "10 km und Halbmarathon: Getränkestation nach ca. 4,5 km"
+   "aid": "10 km und Halbmarathon: Getränkestation nach ca. 4,5 km",
+   "anmeldung_url": "https://portal.run-timing.de/1048/registration"
   },
   {
    "id": "sparkassenlauf-rad-und-wandertag-tus-bergen-von-1867-e-v-2027",
@@ -86323,7 +86523,8 @@
    "reg_open": "2026-10-15",
    "reg_close": "2027-05-10",
    "late_reg": "Nachmeldung vor Ort mit Zahlung vor Ort",
-   "pickup": "Am Vorabend 17–19 Uhr und am Veranstaltungstag ab 8 Uhr, An der Rennbahn 1, Bad Harzburg"
+   "pickup": "Am Vorabend 17–19 Uhr und am Veranstaltungstag ab 8 Uhr, An der Rennbahn 1, Bad Harzburg",
+   "anmeldung_url": "https://bergmarathon-harzburg.de/anmeldung/"
   },
   {
    "id": "endmoraenenlauf-2027",
@@ -86625,7 +86826,8 @@
    "source": "https://www.runme.de/deutschland/rintelner-volksbank-lauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 10:30 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
-   "start_time": "10:30"
+   "start_time": "10:30",
+   "anmeldung_url": "https://www.fivefriendsevents.de/Anmeldeportal/AnmeldungRintelnerVolksbanklauf/"
   },
   {
    "id": "suedheide-volkslauf-2027",
@@ -86734,7 +86936,8 @@
    "aid": "Mindestens eine Erfrischungsstelle an der Strecke, Zielverpflegung",
    "prev": {
     "parking": "Hansa Carré, Pfalzburger Str. 41, unteres Parkdeck"
-   }
+   },
+   "anmeldung_url": "https://frauenlauf-bremen.de/anmeldung/"
   },
   {
    "id": "wettlauf-mensch-gegen-maschine-2027",
@@ -86854,7 +87057,8 @@
    "fee": "5 km und 10 km 9 € bis 31.01.2027, 10 € bis 30.04.2027, 11 € bis 26.05.2027 (Staffel 5 x 0,5 km ab 9 €, Kinderläufe 5 €; Nachmeldung +3 €)",
    "reg_close": "2027-05-26",
    "late_reg": "Vor Ort ab 15:30 Uhr, +3 €",
-   "showers": "Umkleiden und Duschen in der Sporthalle der Schule am Roten Berg (Stand 2026)"
+   "showers": "Umkleiden und Duschen in der Sporthalle der Schule am Roten Berg (Stand 2026)",
+   "anmeldung_url": "https://www.laufen-os.de/wettkaempfe/46-nacht-von-hasbergen-28-mai-2027"
   },
   {
    "id": "zehnmeilenlauf-grossenkneten-2027",
@@ -87800,7 +88004,8 @@
     "fee": "Erwachsene 13 € (Jugendliche/Schüler 8 €; inkl. Eintritt Landesgartenschau 2026)",
     "start_place": "Kurpromenade im Kurpark Bad Nenndorf",
     "parking": "Agnes-Miegel-Platz und Am Thermalbad"
-   }
+   },
+   "anmeldung_url": "https://www.fivefriendsevents.de/Anmeldeportal/AnmeldungKurparklauf"
   },
   {
    "id": "drebber-marathon-2027",
@@ -87995,7 +88200,8 @@
    "showers": "Duschtruck nach dem Lauf",
    "prev": {
     "aid": "Verpflegung im Ziel"
-   }
+   },
+   "anmeldung_url": "https://womensrun-hamburg.de/anmeldung-geoeffnet/"
   },
   {
    "id": "windmuehlenlauf-gross-mimmelage-2027",
@@ -88043,7 +88249,8 @@
    "source": "https://www.runme.de/deutschland/brawo-nachtlauf-braunschweig/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 20:30 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
-   "start_time": "20:30"
+   "start_time": "20:30",
+   "anmeldung_url": "https://www.mtv-bs.de/de/anmeldung/"
   },
   {
    "id": "jemgumer-doerploop-2027",
@@ -88298,7 +88505,7 @@
     "10",
     "HM"
    ],
-   "url": "http://windmuehlenlauf.jimdo.com/",
+   "url": "https://windmuehlenlauf.jimdofree.com/",
    "source": "https://www.runme.de/deutschland/nordholzer-windmuehlenlauf/",
    "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5 km um 16:00 Uhr). Termin 19.06.2027 laut NLV-Laufkalender (Stand 15.12.2026)",
    "checked": "2026-12-15",
@@ -88386,7 +88593,8 @@
    "parking": "Parkplätze in der Nähe des Veranstaltungsgeländes (10–15 Minuten Fußweg)",
    "showers": "Umkleiden und Duschen in der Sporthalle Süd, Rheinstraße 116",
    "aid": "Mehrere Getränkestellen entlang der Strecke",
-   "cutoff": "Halbmarathon 3:00 h, 10 km 2:00 h, 5 km 1:30 h"
+   "cutoff": "Halbmarathon 3:00 h, 10 km 2:00 h, 5 km 1:30 h",
+   "anmeldung_url": "https://gorch-fock-lauf.de/anmelden.html"
   },
   {
    "id": "rvb-harlingerland-volkslauf-2027",
@@ -88879,7 +89087,8 @@
    "aid": "Erfrischungs- und Verpflegungsstationen, Verpflegung nach dem Ziel",
    "prev": {
     "parking": "Parkplätze an der Sportanlage Jakobsberg sehr begrenzt"
-   }
+   },
+   "anmeldung_url": "https://bremer-brueckenlauf.de/anmeldung/"
   },
   {
    "id": "wybelsumer-polderlauf-2027",
@@ -89067,7 +89276,8 @@
    "prev": {
     "parking": "Wenig Parkplätze, ÖPNV empfohlen (S3/S5 bis Wilhelmsburg); kostenpflichtig: iPark (Neuenfelder Str. 31), Park + Ride (Wilhelm-Strauß-Weg 1B)",
     "aid": "Erfrischungspunkt mit stillem Wasser an der Strecke, im Ziel Getränke und Obst"
-   }
+   },
+   "anmeldung_url": "https://www.sunset-series.de/anmeldung-hamburg/"
   },
   {
    "id": "luechower-zehner-mit-km-2027",
@@ -89252,11 +89462,12 @@
     "10",
     "HM"
    ],
-   "url": "https://www.norderney-lauf.de/",
+   "url": "https://www.meine-insel-lauf-norderney.de/",
    "source": "https://www.runme.de/deutschland/olb-cityabendlauf-norderney/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (21,0975 km um 19:00 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-11-05",
-   "start_time": "19:00"
+   "start_time": "19:00",
+   "anmeldung_url": "https://www.frielingsdorf-datenservice.de/anmeldung/2027/meineinsellauf/"
   },
   {
    "id": "sommerlaufserie-des-tv-georgsmarienhuette-4-lauf-2027",
@@ -89394,7 +89605,7 @@
    "distances": [
     "6,706"
    ],
-   "url": "https://www.hdsports.org/laufen/hannover-backyard-ultra",
+   "url": "https://hannover-runners.de/",
    "source": "https://www.hdsports.org/laufen/hannover-backyard-ultra",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-11-05"
@@ -89441,7 +89652,7 @@
     "9",
     "4,5"
    ],
-   "url": "https://www.hdsports.org/laufen/wittmunder-dorffest-lauf-negenbargen-jackstede",
+   "url": "http://www.negenbargen.de/",
    "source": "https://www.hdsports.org/laufen/wittmunder-dorffest-lauf-negenbargen-jackstede",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-12-23",
@@ -89592,7 +89803,8 @@
    "start_place": "Wanderparkplatz Ecke Genhookstraße/An den Brunnenwiesen, 49565 Bramsche",
    "showers": "Keine Duschen, Toiletten und Umkleiden vor Ort",
    "aid": "Selbstversorgung, nach jeder Runde am eigenen Auto",
-   "cutoff": "8 Stunden plus Toleranz des Veranstalters"
+   "cutoff": "8 Stunden plus Toleranz des Veranstalters",
+   "anmeldung_url": "https://racetimer-app.de/event_details.php?id=71"
   },
   {
    "id": "sommerlaufserie-des-tv-georgsmarienhuette-7-lauf-2027",
@@ -89858,7 +90070,6 @@
     "HM",
     "M"
    ],
-   "url": "https://www.ralfsmarathonseite.de",
    "source": "https://www.runme.de/deutschland/lintiger-waldrundenlauf/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (42,195 km um 10:00 Uhr).",
    "checked": "2026-11-05",
@@ -90111,7 +90322,8 @@
    "late_reg": "Nachmeldung vor Ort möglich",
    "pickup": "Am Veranstaltungstag direkt am Eingang zum Sportplatz, ab 9 Uhr",
    "showers": "Umkleiden und Duschen auf der Sportanlage",
-   "aid": "Verpflegung auf der Strecke (2,5-km-Runde) und im Start-/Zielbereich"
+   "aid": "Verpflegung auf der Strecke (2,5-km-Runde) und im Start-/Zielbereich",
+   "anmeldung_url": "https://ot-bremen-run.bremenracing.online/anmeldung/"
   },
   {
    "id": "women-s-half-marathon-2027",
@@ -90202,7 +90414,7 @@
     "11",
     "5,5"
    ],
-   "url": "https://www.hdsports.org/laufen/lauf-durch-die-nemitzer-heide",
+   "url": "https://www.igaswendland.de/",
    "source": "https://www.igaswendland.de/veranstaltung+training.html",
    "checked": "2026-11-21",
    "info": "Nemitzer Heide-Lauf am 27.08.2027 laut Terminplanung des Kreisleichtathletikverbands Lüchow-Dannenberg auf igaswendland.de (Stand 21.11.2026): 11 km, 5,5 km und 1 km"
@@ -90826,7 +91038,8 @@
    "charity": "1 € pro Startplatz an das Kinderhospiz Löwenherz",
    "dogs": "Hunde nicht erlaubt",
    "aid": "Versorgungsstellen ca. alle 2,5 km",
-   "cutoff": "Zeitlimit bis 16:00 Uhr"
+   "cutoff": "Zeitlimit bis 16:00 Uhr",
+   "anmeldung_url": "https://www.laufmanager.net/Anmeldung/Direktaufruf_Onlineanmeldung.php?ID=Jahr2027/Sommerlauf"
   },
   {
    "id": "schoninger-volkslauf-2027",
@@ -90968,7 +91181,8 @@
    "showers": "Weserstrandbad: kostenfrei duschen (Warmdusche 50 Cent), Einlass mit Startnummer (Stand 2026)",
    "late_reg": "Samstag, 04.09.2027, 14–18 Uhr und Sonntag, 05.09.2027, ab 8 Uhr, Am Längengrad 8",
    "aid": "Versorgungsstelle mit Äpfeln, Bananen, Wasser und Cola (Langstrecken) sowie Zielverpflegung",
-   "cutoff": "Veranstaltungsende 16:00 Uhr"
+   "cutoff": "Veranstaltungsende 16:00 Uhr",
+   "anmeldung_url": "http://www.bremerhaven-marathon.de/anmeldung"
   },
   {
    "id": "sommerlaufserie-des-tv-georgsmarienhuette-10-lauf-2027",
@@ -92223,7 +92437,8 @@
     "start_time": "13:10",
     "start_place": "Münsterplatz, Northeim",
     "pickup": "Bürgersaal am Münsterplatz: Vortag 16:00–19:00 Uhr, Lauftag ab 11:00 Uhr"
-   }
+   },
+   "anmeldung_url": "https://www.northeimer-stadtlauf.de/anmeldung/"
   },
   {
    "id": "vinnhorster-volkslauf-hannover-2027",
@@ -92569,7 +92784,6 @@
     "71,2"
    ],
    "url": "https://www.runme.de/deutschland/ultra-bremen-nord/",
-   "anmeldung_url": "https://my.raceresult.com/380339/",
    "source": "https://www.runme.de/deutschland/ultra-bremen-nord/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (71,2 km um 08:00 Uhr).",
    "checked": "2026-12-19",
@@ -92813,7 +93027,8 @@
    "start_place": "Georgstraße, Start in Richtung Aegidientorplatz",
    "showers": "Umkleiden und Garderobe vorhanden (Duschen nicht genannt)",
    "aid": "Versorgungsstellen an der Strecke, Zielverpflegung",
-   "cutoff": "Zielschluss 22:30 Uhr"
+   "cutoff": "Zielschluss 22:30 Uhr",
+   "anmeldung_url": "https://www.halbmarathon-hannover.de/join"
   },
   {
    "id": "rotenburger-city-lauf-powered-by-sport-lehmann-2027",
@@ -92975,7 +93190,6 @@
     "M"
    ],
    "url": "https://www.runme.de/deutschland/bremer-zeitsprung-marathon/",
-   "anmeldung_url": "https://my.raceresult.com/374167/",
    "source": "https://www.runme.de/deutschland/bremer-zeitsprung-marathon/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (42,195 km um 00:01 Uhr).",
    "checked": "2026-12-19",
@@ -93186,7 +93400,8 @@
    "pickup": "Am Lauftag ab 14:00 Uhr auf dem Veranstaltungsgelände",
    "parking": "Wird ausgeschildert",
    "showers": "Umkleidemöglichkeit im Veranstaltungsbereich, mobile Toiletten",
-   "aid": "Verpflegung an der Strecke und im Ziel"
+   "aid": "Verpflegung an der Strecke und im Ziel",
+   "anmeldung_url": "https://halloween-run-rotenburg.de/anmeldung/"
   },
   {
    "id": "muendener-altstadtlauf-2027",
@@ -94213,7 +94428,8 @@
    "late_reg": "am Lauftag vor Ort möglich",
    "start_place": "Sportplatz an der Breitenburger Straße, Lägerdorf",
    "included": "Medaille, Getränk und Berliner im Ziel",
-   "parking": "Alter Marktplatz (Mittelweg), Alsenhof (Dorfstraße), Schulgelände Liliencronschule, Parkfläche Gärtnerstraße; Netto-Parkplatz nicht verfügbar"
+   "parking": "Alter Marktplatz (Mittelweg), Alsenhof (Dorfstraße), Schulgelände Liliencronschule, Parkfläche Gärtnerstraße; Netto-Parkplatz nicht verfügbar",
+   "anmeldung_url": "https://www.tsv-laegerdorf.de/anmeldung-zum-holcim-silvesterlauf-2026/"
   },
   {
    "id": "neujahrslauf-wedel-2027",
@@ -94349,7 +94565,8 @@
    "pickup": "Startnummern und Transponder am Veranstaltungstag ab 9:00 Uhr im Clubraum des Ruderclubs.",
    "late_reg": "Am Veranstaltungstag ab 9:00 Uhr bis 30 Minuten vor dem Start (Erwachsene 15 €).",
    "start_time": "11:30",
-   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)"
+   "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
+   "anmeldung_url": "https://www.stgk.de/Anmeldung_1_0_0_0_0_0_0_0.asp?Code=21"
   },
   {
    "id": "cross-und-waldlaufserie-im-kreisforst-weddingstedt-2027",
@@ -94750,7 +94967,8 @@
    "late_reg": "Nach dem 28.02.2027 Online-Nachmeldung möglich, sofern Startplätze vorhanden sind",
    "fee": "5 km 12 €, 10 km 12 €, Halbmarathon 18 €",
    "parking": "Ausgeschildert; fußläufig: LIDL-Parkplatz (Merkurstraße 24) und EDEKA-Parkplatz (Engelsbyer Weg 29), sonst Seitenstraßen",
-   "aid": "Getränke und Verpflegung im Zielbereich"
+   "aid": "Getränke und Verpflegung im Zielbereich",
+   "anmeldung_url": "https://stadtwerke-flensburg-lauf.de/anmeldung/"
   },
   {
    "id": "kirschenholzer-osterlauf-2027",
@@ -94767,14 +94985,15 @@
     "5",
     "10"
    ],
-   "url": "http://www.kirschenholz.de",
+   "url": "https://kirschenholz.de/osterlauf/",
    "source": "https://www.runme.de/deutschland/kirschenholz-lauf-schillsdorf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5 km um 14:00 Uhr, frühester Lauf ab 5 km). Startgeld laut Terminliste des VfL Bokel (Stand 15.12.2026).",
    "checked": "2026-12-19",
    "start_time": "14:00",
    "fee": "5 km 8 €, 10 km 10 € (Bambini-Lauf 1,3 km 3 €; Nachmeldegebühr 3 €)",
    "late_reg": "Nachmeldegebühr 3 €",
-   "start_place": "Kirschenholz, Hauptstraße 4, 24637 Schillsdorf"
+   "start_place": "Kirschenholz, Hauptstraße 4, 24637 Schillsdorf",
+   "anmeldung_url": "https://kirschenholz.de/osterlauf/"
   },
   {
    "id": "osterlauf-st-peter-ording-2027",
@@ -94855,7 +95074,8 @@
    "prev": {
     "pickup": "Startunterlagen am Veranstaltungstag ab 09:00 Uhr am Freibad Ulitzhörn"
    },
-   "parking": "Parkplatz am Freibad Ulitzhörn am Wettkampftag nicht nutzbar; drei Parkplätze in der näheren Umgebung, Anreise auch mit Bus möglich"
+   "parking": "Parkplatz am Freibad Ulitzhörn am Wettkampftag nicht nutzbar; drei Parkplätze in der näheren Umgebung, Anreise auch mit Bus möglich",
+   "anmeldung_url": "https://www.stgk.de/Veranstaltung_Detail.asp?Code=17"
   },
   {
    "id": "knicklauf-2027",
@@ -95202,7 +95422,8 @@
    "late_reg": "Online bis 20.05.2027 und vor Ort am Vortag (21.05.) bis 17:00 Uhr, jeweils 5 € Zuschlag",
    "cutoff": "6 Stunden (Sollzeit)",
    "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
-   "limit": "Mini-Marathon max. 250 Personen"
+   "limit": "Mini-Marathon max. 250 Personen",
+   "anmeldung_url": "https://www.helgoland-marathon.com/anmeldung/"
   },
   {
    "id": "hermann-juelich-lauf-2027",
@@ -95277,7 +95498,8 @@
     100
    ],
    "waiver_pdf": "https://www.ultra-marathon.org/images/dokumente/attest/attest.pdf",
-   "dogs": "Hunde nicht erlaubt"
+   "dogs": "Hunde nicht erlaubt",
+   "anmeldung_url": "https://www.northseaultra.com/anmeldung/2027/zugang/"
   },
   {
    "id": "schleswiger-vr-bank-nord-stadtlauf-2027",
@@ -95471,7 +95693,8 @@
    "late_reg": "Um-/Nachmeldung nach Meldeschluss 5 € Zuschlag, am Veranstaltungstag nicht möglich",
    "reg_open": "2027-03-01",
    "start_place": "Große Paaschburg / Talstraße, Itzehoe (Ziel Cirencester Park)",
-   "pickup": "Do 20.05. 12–17 Uhr (SCI, Beethovenstr. 2-4); Fr 21.05. 16–18 Uhr und Sa 22.05. ab 11 Uhr (Mensa der Auguste-Viktoria-Schule)"
+   "pickup": "Do 20.05. 12–17 Uhr (SCI, Beethovenstr. 2-4); Fr 21.05. 16–18 Uhr und Sa 22.05. ab 11 Uhr (Mensa der Auguste-Viktoria-Schule)",
+   "anmeldung_url": "https://www.stoerlauf.de/anmeldung.html"
   },
   {
    "id": "ostufer-fischhallen-lauf-2027",
@@ -95805,7 +96028,6 @@
     "M"
    ],
    "url": "https://www.runme.de/deutschland/balzburg-marathon/",
-   "anmeldung_url": "https://my.raceresult.com/358636/registration",
    "source": "https://www.runme.de/deutschland/balzburg-marathon/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (42,195 km um 09:00 Uhr).",
    "checked": "2026-12-19",
@@ -95951,7 +96173,7 @@
     "10",
     "5"
    ],
-   "url": "https://www.hdsports.org/laufen/arriba-stadtlauf-friedrichsgabe",
+   "url": "http://www.svfriedrichsgabe.de/stadtlauf/",
    "source": "https://www.hdsports.org/laufen/arriba-stadtlauf-friedrichsgabe",
    "info": "Termin und Strecken laut HDsports (Termin noch nicht bestätigt, Prognose aus dem Vorjahr).",
    "checked": "2026-11-05"
@@ -96153,7 +96375,8 @@
    "start_place": "Hohner Sportplatz, Hohe Straße 11, 24806 Hohn",
    "parking": "Kostenfreie Parkmöglichkeiten rund um den Hohner Sportplatz",
    "showers": "Toiletten, Umkleidezelt und Duschen am Hohner Sportplatz",
-   "pickup": "Am Lauftag ab 16 Uhr bis 30 Minuten vor dem Start des jeweiligen Laufs"
+   "pickup": "Am Lauftag ab 16 Uhr bis 30 Minuten vor dem Start des jeweiligen Laufs",
+   "anmeldung_url": "https://www.hohner-see-lauf.de/anmeldung"
   },
   {
    "id": "buesumer-volkslauf-2027",
@@ -96331,7 +96554,8 @@
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5,5 km um 17:00 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-12-19",
    "start_time": "17:00",
-   "late_reg": "Nachmeldung vor Ort grundsätzlich nicht vorgesehen"
+   "late_reg": "Nachmeldung vor Ort grundsätzlich nicht vorgesehen",
+   "anmeldung_url": "https://time2win.at/event/1082"
   },
   {
    "id": "wyker-stadtlauf-2027",
@@ -96471,7 +96695,8 @@
    "late_reg": "Bis 15.08.2027, 20:00 Uhr, per Internet-Anmeldung oder E-Mail (soweit Plätze frei)",
    "pickup": "19.08.2027 18–20 Uhr und am Lauftag ab 15 Uhr bis 1 Stunde vor dem Start, Ausgabezelt neben der Blockhütte",
    "parking": "Begrenzt, u. a. vor dem Vereinsheim Koggenweg; ÖPNV empfohlen",
-   "cutoff": "Geplant mit höchstens 9 min/km (Walking 12 min/km)"
+   "cutoff": "Geplant mit höchstens 9 min/km (Walking 12 min/km)",
+   "anmeldung_url": "https://www.buntekuhlauf.de/anmeldung.php"
   },
   {
    "id": "strassenlauf-rund-um-den-holtenauer-leuchtturm-2027",
@@ -97285,7 +97510,6 @@
     "M"
    ],
    "url": "https://www.runme.de/deutschland/idstedt-marathon/",
-   "anmeldung_url": "https://my.raceresult.com/419211/",
    "source": "https://www.runme.de/deutschland/idstedt-marathon/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (42,5 km um 10:00 Uhr).",
    "checked": "2026-11-05",
@@ -97355,7 +97579,8 @@
    "charity": "Spendenpartner Nervenkitzel e.V. (Lübeck)",
    "late_reg": "01.10. bis 09.10.2027 mit 15 € Nachmeldegebühr",
    "parking": "Parkplätze in der Nähe von Start und Ziel; Busse der Stadtwerke Lübeck in die Innenstadt",
-   "cutoff": "Marathon: Travemünde Mole 13:00 Uhr, Kücknitz 14:30 Uhr, Ziel 17:00 Uhr"
+   "cutoff": "Marathon: Travemünde Mole 13:00 Uhr, Kücknitz 14:30 Uhr, Ziel 17:00 Uhr",
+   "anmeldung_url": "https://swhl-marathon.de/anmeldung/"
   },
   {
    "id": "lg-alsternord-herbstwaldlauf-norderstedt-2027",
@@ -97501,7 +97726,8 @@
    "start_place": "Sporthalle Kranichweg, Kranichweg 5/6, 18106 Rostock",
    "pickup": "Am Veranstaltungstag direkt vor Ort an der Sporthalle Kranichweg",
    "parking": "Parkplätze vor Ort begrenzt; Anreise zu Fuß oder mit Bus/Bahn empfohlen (Haltestelle Thomas-Morus-Straße, Bus 25, 28, Straßenbahn 1 und 5)",
-   "showers": "Umkleiden in der Sporthalle Kranichweg, kostenfreie Nutzung der Duschen"
+   "showers": "Umkleiden in der Sporthalle Kranichweg, kostenfreie Nutzung der Duschen",
+   "anmeldung_url": "https://rostocker-herbstlauf.de/anmeldung/"
   },
   {
    "id": "graal-mueritzer-schneckenlauf-2026",
@@ -97793,11 +98019,11 @@
    "distances": [
     "5,6"
    ],
-   "url": "https://www.sggreifswald.de/",
    "source": "https://www.runme.de/deutschland/greifswalder-silvesterlauf/",
    "info": "Termin laut RUNME (nicht als Prognose gekennzeichnet). Strecken laut RUNME. Startzeit laut RUNME (5,6 km um 10:00 Uhr, frühester Lauf ab 5 km).",
    "checked": "2026-12-23",
-   "start_time": "10:00"
+   "start_time": "10:00",
+   "anmeldung_url": "https://my.raceresult.com/407623/"
   },
   {
    "id": "silvesterlauf-grevesmuehlen-2026",
@@ -98276,7 +98502,8 @@
     "start_time": "09:45"
    },
    "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden",
-   "reg_close": "2027-04-21"
+   "reg_close": "2027-04-21",
+   "anmeldung_url": "https://anmeldung.laufauswertung.com/Anmeldung/index.php?VID=CD05ED6C24"
   },
   {
    "id": "drk-volkslauf-entlang-der-mollistur-2027",
@@ -98492,7 +98719,6 @@
     "7,5",
     "11,3"
    ],
-   "url": "http://sv-scn-energy-torgelow.de/",
    "source": "https://www.runme.de/deutschland/scn-energy-lauf-jatznick-torgelow/",
    "info": "Termin noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (7,5 km um 09:30 Uhr).",
    "checked": "2026-11-05",
@@ -98529,7 +98755,8 @@
    "dogs": "Hunde erlaubt, nur angeleint",
    "prev": {
     "aid": "Verpflegungs- oder Erfrischungsstellen an der Strecke und im Ziel"
-   }
+   },
+   "anmeldung_url": "https://ostseekuestenlauf.de/anmeldung/"
   },
   {
    "id": "ueckermuender-bahnlauf-i-2027",
@@ -98581,7 +98808,8 @@
    "reg_close": "2027-05-07",
    "reg_open": "2026-12-01",
    "start_time": "13:00",
-   "showers": "Umkleiden und Duschen in der Sporthalle des Jahn-Gymnasiums, 9–16 Uhr (Stand 2026)"
+   "showers": "Umkleiden und Duschen in der Sporthalle des Jahn-Gymnasiums, 9–16 Uhr (Stand 2026)",
+   "anmeldung_url": "https://www.citylauf-greifswald.de/20-greifswalder-sparkassen-citylauf-2027-die-online-anmeldung-startet-am-1-dezember/"
   },
   {
    "id": "neuklosterseelauf-2027",
@@ -98654,7 +98882,8 @@
     "fee": "Halbmarathon 43 €, 10 km 31 €, 6 km 23 € (als Nachmeldepreise genannt)",
     "start_place": "Halbmarathon: Universitätsplatz; 10 km: Grünes Tor; 6 km: Neuer Markt",
     "aid": "Verpflegungs- oder Erfrischungsstellen an der Strecke und im Ziel"
-   }
+   },
+   "anmeldung_url": "https://rostocker-citylauf.de/anmeldung/"
   },
   {
    "id": "prosekener-abendlauf-2027",
@@ -98733,7 +98962,8 @@
    "pickup": "am Veranstaltungstag 8:00–9:45 Uhr",
    "limit": "10 km 200 Teilnehmer, 5 km 100 Teilnehmer",
    "start_place": "Güstrower Inselsee, Heidberg 2, 18273 Güstrow",
-   "parking": "Wenige Plätze am Inselseestrand; zusätzlich Wiese vor dem Speedwaystadion (ca. 8 Min. Fußweg), Parkplatz-Adresse Plauer Chaussee 4"
+   "parking": "Wenige Plätze am Inselseestrand; zusätzlich Wiese vor dem Speedwaystadion (ca. 8 Min. Fußweg), Parkplatz-Adresse Plauer Chaussee 4",
+   "anmeldung_url": "https://redtime.de/anmeldung.php?event=inselseelauf2027"
   },
   {
    "id": "usedom-beach-marathon-2027",
@@ -99239,7 +99469,8 @@
     "pickup": "Freitag (Vortag) 14:00–19:30 Uhr und am Lauftagmorgen am Meldestand auf dem Bertha-Klingberg-Platz, nur gegen Vorlage der Meldebestätigung",
     "parking": "Kostenlose Parkplätze auf der „Paulshöhe“, Schleifmühlenweg 19, ca. 1,6 km Fußweg zum Start",
     "aid": "Streckenverpflegung beim Halbmarathon an mehreren Punkten"
-   }
+   },
+   "anmeldung_url": "https://www.fuenf-seen-lauf.de/der-lauf/anmeldung-/-wettbewerbe"
   },
   {
    "id": "karl-krull-gedenklauf-2027",
@@ -99535,7 +99766,7 @@
     "10",
     "5"
    ],
-   "url": "https://www.hdsports.org/laufen/buetzower-citylauf",
+   "url": "https://www.buetzow.de/",
    "source": "https://www.hdsports.org/laufen/buetzower-citylauf",
    "info": "Termin und Strecken laut HDsports.",
    "checked": "2026-11-05",
@@ -99643,7 +99874,8 @@
    "pickup": "direkt vor Ort",
    "parking": "keine Parkplätze nahe dem Start; Anreise zu Fuß oder mit Bus und Bahn empfohlen, begrenzt Parkplätze im Parkhaus am Stadthafen",
    "showers": "keine Duschen (Stand 2026); Umkleiden und Gepäckabgabe begrenzt",
-   "aid": "kostenfreie Verpflegung auf der Strecke und im Zielbereich (Getränke & Obst)"
+   "aid": "kostenfreie Verpflegung auf der Strecke und im Zielbereich (Getränke & Obst)",
+   "anmeldung_url": "https://rostocker-frauenlauf.de/anmeldung-offen-auf-zum-naechsten-rekord-beim-24-rostocker-frauenlauf/"
   },
   {
    "id": "we-beat-cancer-wbc-run-neubrandenburg-2027",
@@ -99870,7 +100102,6 @@
     "11,3"
    ],
    "url": "https://www.runme.de/deutschland/peenetal-crosslauf-2026/",
-   "anmeldung_url": "https://my.raceresult.com/386845/",
    "source": "https://www.runme.de/deutschland/peenetal-crosslauf-2026/",
    "info": "Strecken laut RUNME. Startzeit der letzten Ausgabe laut RUNME (5,2 km um 11:00 Uhr). Laut Anmeldeportal RaceResult (Stand 15.12.2026)",
    "checked": "2026-12-15",
@@ -100021,7 +100252,7 @@
    "distances": [
     "10"
    ],
-   "url": "https://running.life/de/termine/rostock-10km",
+   "url": "https://rostock10.de/informationen/",
    "anmeldung_url": "https://my.raceresult.com/427096/",
    "source": "https://running.life/de/termine/rostock-10km",
    "info": "Termin und Strecken laut running.life/gotrail.run. Laut Anmeldeportal RaceResult (Stand 15.12.2026)",
@@ -100188,7 +100419,7 @@
    "distances": [
     "10"
    ],
-   "url": "https://www.messkirch-bewegt-sich.de",
+   "url": "http://www.messkirch-bewegt-sich.de/",
    "source": "https://my.raceresult.com/424286/",
    "info": "Meßkircher Stadtlauf des TV Meßkirch (Abteilung Leichtathletik) am 10.07.2027 laut Anmeldeportal RaceResult; Strecke 10 km laut Portal, weitere Angaben (Startzeit, Startgeld, Fristen) noch nicht veröffentlicht.",
    "checked": "2026-11-06"
@@ -100233,7 +100464,7 @@
    "distances": [
     "63"
    ],
-   "url": "https://ultralauf-cottbus.de/",
+   "url": "http://ultralauf-cottbus.de/",
    "source": "https://running.life/de/termine/ultra-lauf-cottbus",
    "info": "Rundkurs um Cottbus auf Wald- und Feldwegen, Start und Ziel in Kolkwitz. Termin laut Laufkalender, noch nicht vom Veranstalter bestätigt (die Ausgabe 2026 lief als 63-km-Trail-Schleife). Termin 10.04.2027 laut DUV-Ultrakalender (Stand 15.12.2026)",
    "checked": "2026-12-16",
@@ -100259,7 +100490,7 @@
     "10",
     "HM"
    ],
-   "url": "https://running.life/en/event/lufthansa-technik-halbmarathon",
+   "url": "https://www.lsvham.de/sparte/halbmarathon/",
    "source": "https://running.life/en/event/lufthansa-technik-halbmarathon",
    "info": "Am Bramfelder See. Termin laut running.life und HAID (Terminportale), die Veranstalterseite wurde nicht gefunden; die dort genannten Strecken reichen von 8 bis 21 km.",
    "checked": "2026-11-07"
@@ -100390,7 +100621,8 @@
    "pickup": "Expo-Area, 24.04.2027 von 12:00 bis 16:00 Uhr",
    "dogs": "Hunde nicht erlaubt",
    "showers": "Keine Duschen, Umziehmöglichkeiten nur begrenzt (Stand 2026)",
-   "aid": "Zielverpflegung"
+   "aid": "Zielverpflegung",
+   "anmeldung_url": "https://www.sporting-women.de/womens-run/anmeldung/"
   },
   {
    "id": "gravel-marathon-schliersee-thiersee-2027",
@@ -101251,7 +101483,8 @@
    "info": "2. Lauf der Ismaninger Winterlaufserie über 17 km, Start 10:00 Uhr; Termin auch laut BLV-Laufkalender.",
    "bezirk": "Oberbayern",
    "kreis": "LK München",
-   "showers": "Umkleidekabinen vorhanden, aber klein (Stand 2025)"
+   "showers": "Umkleidekabinen vorhanden, aber klein (Stand 2025)",
+   "anmeldung_url": "https://www.sas-online.net/eventportal_bs/840/"
   },
   {
    "id": "ismaninger-winterlaufserie-3-lauf-2027",
@@ -101293,7 +101526,8 @@
    "info": "3. Lauf der Ismaninger Winterlaufserie über die Halbmarathondistanz, Start 10:00 Uhr; Termin auch laut BLV-Laufkalender.",
    "bezirk": "Oberbayern",
    "kreis": "LK München",
-   "showers": "Umkleidekabinen vorhanden, aber klein (Stand 2025)"
+   "showers": "Umkleidekabinen vorhanden, aber klein (Stand 2025)",
+   "anmeldung_url": "https://www.sas-online.net/eventportal_bs/840/"
   },
   {
    "id": "nurnberger-winterlaufserie-2-lauf-2027",
@@ -101489,7 +101723,7 @@
    "distances": [
     "7,2"
    ],
-   "url": "https://www.runnersworld.de/laufkalender/ruhpoldinger-meile/",
+   "url": "https://meile.sv-ruhpolding.de/",
    "source": "https://blv-sport.de/laufsport/laufkalender",
    "info": "Volkslauf über die „Bayerische Meile“ (7,2 km, Rundkurs), dazu die Rauschbergmeile (1 Meile) und Kinderläufe; Veranstalter SV Ruhpolding. Termin laut BLV-Laufkalender; Strecken laut Ausschreibung 2024.",
    "checked": "2026-12-22",
@@ -102086,7 +102320,7 @@
     "5,8",
     "9,2"
    ],
-   "url": "https://www.runnersworld.de/laufkalender/ippesheimer-weinparadieslauf/",
+   "url": "https://weinparadieslauf.weinbauverein-ippesheim.de/",
    "source": "https://blv-sport.de/laufsport/laufkalender",
    "info": "3. Ippesheimer Weinparadieslauf durch Weinberge, Wald und Wiesen bis zum Bullenheimer Berg, Start am ASV-Sportheim. Strecken laut TrainerDay (Ausgabe 2026). Termin laut BLV-Laufkalender.",
    "checked": "2026-12-16",
@@ -102149,7 +102383,7 @@
     "6,8",
     "9,7"
    ],
-   "url": "https://www.runnersworld.de/laufkalender/shirschbachschleiferlkirchdorf/",
+   "url": "https://lauftreff-kirchdorf.jimdofree.com/",
    "source": "https://blv-sport.de/laufsport/laufkalender",
    "info": "26. Hirschbachschleiferl des SC Kirchdorf: Runde von ca. 9,7 km mit rund 100 Höhenmetern entlang des Hirschbachs, Start am Rathausplatz; dazu Kinder- und Schülerläufe. Strecken laut Runner's World und TrainerDay. Termin laut BLV-Laufkalender.",
    "checked": "2026-11-07",
@@ -102169,7 +102403,7 @@
    "distances": [
     "7,5"
    ],
-   "url": "https://gotrail.run/de/termine/schuhbraualmlauf",
+   "url": "https://www.asv-grossholzhausen.de/schubraualmlauf/",
    "source": "https://blv-sport.de/laufsport/laufkalender",
    "info": "42. Berglauf zur Schuhbräualm des ASV Großholzhausen, traditionell am ersten Mittwoch im August; ca. 7,5 km mit rund 680 Höhenmetern (laut Laufkalendern). Termin laut BLV-Laufkalender.",
    "checked": "2026-11-07",
@@ -102192,7 +102426,7 @@
     "5,3",
     "10,7"
    ],
-   "url": "https://running.life/de/termine/putzbrunner-herbstlauf",
+   "url": "https://putzbrunner-herbstlauf.de/",
    "source": "https://blv-sport.de/laufsport/laufkalender",
    "info": "21. Lauf in den Herbst in Putzbrunn. Strecken laut running.life (dort als Putzbrunner Herbstlauf geführt, 600 m bis 10,7 km); laut Runner's World Start bei der Dreifachturnhalle des PSV, Hohenbrunner Str. 5. Termin laut BLV-Laufkalender.",
    "checked": "2026-11-07"
@@ -102213,7 +102447,7 @@
     "10",
     "HM"
    ],
-   "url": "https://www.runnersworld.de/laufkalender/schwarzenbacher-ausdauertag/",
+   "url": "https://schwarzenbacher-ausdauertage.de/",
    "source": "https://blv-sport.de/laufsport/laufkalender",
    "info": "24. Schwarzenbacher Ausdauertag mit Halbmarathon, 10 km, 5 km und Kinderläufen. Strecken laut Runner's World und TrainerDay (Ausgabe 2026). Termin laut BLV-Laufkalender.",
    "checked": "2026-12-23",
@@ -102242,7 +102476,7 @@
     "15",
     "23"
    ],
-   "url": "https://gotrail.run/de/termine/doebraberglauf",
+   "url": "https://doebraberglauf.de/",
    "source": "https://blv-sport.de/laufsport/laufkalender",
    "info": "57. Döbraberglauf. Strecken 9, 15 und 23 km laut gotrail.run (Ausgabe 2026). Termin laut BLV-Laufkalender.",
    "checked": "2026-11-07"
@@ -103120,7 +103354,8 @@
    "elevation": [
     null,
     120
-   ]
+   ],
+   "anmeldung_url": "https://kirbelauf.de/anmeldung"
   },
   {
    "id": "alten-busecker-winterlaufserie-2-lauf-2026",
@@ -104209,7 +104444,8 @@
    "reg_close": "2027-04-18",
    "prev": {
     "parking": "Anreise mit Bus und Bahn empfohlen; Tram 16 bis Otto-Hahn-Platz"
-   }
+   },
+   "anmeldung_url": "https://www.frankfurter-runden.de/anmeldung/"
   },
   {
    "id": "lsg-waldauer-wiesen-lauf-2027",
@@ -104665,7 +104901,8 @@
    "gear_note": "Quelle: https://taunus-ultratrail.de/Hauptlauf/",
    "reg_open": "2026-11-05",
    "sold_out": true,
-   "aid": "Verpflegung an der Basis nach jeder Runde, während und nach dem Lauf"
+   "aid": "Verpflegung an der Basis nach jeder Runde, während und nach dem Lauf",
+   "anmeldung_url": "https://taunus-ultratrail.de/Hauptlauf/Anmeldung-Hauptlauf/"
   },
   {
    "id": "bilstein-marathon-2027",
@@ -104777,7 +105014,8 @@
     null,
     1700
    ],
-   "dogs": "Hunde erlaubt (ohne Wertung)"
+   "dogs": "Hunde erlaubt (ohne Wertung)",
+   "anmeldung_url": "https://wurzellauf.eventbuch24.de/index.php?eb_page=registration"
   },
   {
    "id": "maeschder-drehwurm-2027",
@@ -105299,13 +105537,14 @@
    "distances": [
     "1 h"
    ],
-   "url": "https://running.life/de/termine/sportident-winter-stundenlaufserie-mit-musik/2027-01-13",
+   "url": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de",
    "source": "https://www.tlv-sport.de/breitensport/lauftermine/",
    "checked": "2026-12-23",
    "info": "1. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026). Stundenlauf und Halbstundenlauf auf einer beleuchteten Runde von etwa 490 m um das Theater, mit Musik. Beim Veranstalter war der Termin am 23.12.2026 nicht zu finden, bitte vor der Anreise nachfragen.",
    "late_reg": "Nachmeldung bis 60 Minuten vor dem ersten Start, +2 €",
    "start_place": "Theatervorplatz im Schlossgarten, Arnstadt",
-   "fee": "4 € (wird vor Ort bezahlt; Nachmeldung +2 €)"
+   "fee": "4 € (wird vor Ort bezahlt; Nachmeldung +2 €)",
+   "anmeldung_url": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de"
   },
   {
    "id": "winterstundenlaufserie-arnstadt-2-lauf-2027",
@@ -105321,7 +105560,7 @@
    "distances": [
     "1 h"
    ],
-   "url": "https://running.life/de/termine/sportident-winter-stundenlaufserie-mit-musik/2027-01-13",
+   "url": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de",
    "source": "https://www.tlv-sport.de/breitensport/lauftermine/",
    "checked": "2026-12-23",
    "info": "2. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026). Stundenlauf und Halbstundenlauf auf einer beleuchteten Runde von etwa 490 m um das Theater, mit Musik.",
@@ -105344,7 +105583,7 @@
    "distances": [
     "1 h"
    ],
-   "url": "https://running.life/de/termine/sportident-winter-stundenlaufserie-mit-musik/2027-01-13",
+   "url": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de",
    "source": "https://www.tlv-sport.de/breitensport/lauftermine/",
    "checked": "2026-12-16",
    "info": "3. Lauf der 4. Sportident Winterstundenlaufserie (Stundenlauf, mittwochs). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026). Stundenlauf und Halbstundenlauf auf einer beleuchteten Runde von etwa 490 m um das Theater, mit Musik.",
@@ -105366,7 +105605,7 @@
    "distances": [
     "10"
    ],
-   "url": "https://www.tlv-sport.de/breitensport/lauftermine/",
+   "url": "https://www.uni-erfurt.de/universitaet/aktuelles/veranstaltungsreihen/campuslauf",
    "source": "https://www.tlv-sport.de/breitensport/lauftermine/",
    "checked": "2026-11-08",
    "info": "11. Erfurter Campuslauf an der Universität Erfurt (Mittwoch). Strecke laut Ausgabe 2026 (10 km, Start 17 Uhr). Termin laut Lauftermine des Thüringer Leichtathletik-Verbands (Stand 08.11.2026).",
@@ -106016,7 +106255,8 @@
    "pickup": "Bei Online-Meldung bis 17.10.2027 per Post, sonst Sachsenlandhalle am 23.10.2027 (13:30–15:00 Uhr) oder am Lauftag 7:30–9:00 Uhr",
    "dogs": "Hunde nicht erlaubt (auch keine Babyjogger)",
    "showers": "Kostenlose Duschen in der Sachsenlandhalle",
-   "aid": "Kostenlos an der Strecke und im Ziel: Tee, Mineralwasser, Bananen, Äpfel, Kuchen"
+   "aid": "Kostenlos an der Strecke und im Ziel: Tee, Mineralwasser, Bananen, Äpfel, Kuchen",
+   "anmeldung_url": "https://www.glauchauer-herbstlauf.de/anmeldung/"
   },
   {
    "id": "hohen-neuendorfer-herbstlauf-2027",
@@ -106194,7 +106434,7 @@
     "5",
     "10"
    ],
-   "url": "https://www.esv-eintracht-hameln.de/termine/136-20261121wls20262027.htm",
+   "url": "https://www.esv-eintracht-hameln.de/abteilungen/leichtathletik/aktuelles/745.htm",
    "source": "https://running.life/de/termine/winterlauf-cross-serie-hameln/2026-11-21",
    "info": "Termin und Strecken laut running.life/gotrail.run. Gemeinsame Startzeit für alle Strecken 14:00 Uhr, Zielschluss 15:15 Uhr. Laut ESV Eintracht Hameln Serie 2026/2027 mit sechs Läufen: 21.11.2026, 05.12.2026, 09.01., 30.01., 13.02. und 27.02.2027, jeweils 14:00 Uhr am Jugendgästehaus Finkenborn.",
    "checked": "2026-12-23",
@@ -106228,7 +106468,7 @@
     "5",
     "10"
    ],
-   "url": "https://www.esv-eintracht-hameln.de/termine/136-20261121wls20262027.htm",
+   "url": "https://www.esv-eintracht-hameln.de/abteilungen/leichtathletik/aktuelles/745.htm",
    "source": "https://running.life/de/termine/winterlauf-cross-serie-hameln/2026-11-21",
    "info": "Termin und Strecken laut running.life/gotrail.run. Gemeinsame Startzeit für alle Strecken 14:00 Uhr, Zielschluss 15:15 Uhr. Laut ESV Eintracht Hameln Serie 2026/2027 mit sechs Läufen: 21.11.2026, 05.12.2026, 09.01., 30.01., 13.02. und 27.02.2027, jeweils 14:00 Uhr am Jugendgästehaus Finkenborn.",
    "checked": "2026-12-23",
@@ -106262,7 +106502,7 @@
     "5",
     "10"
    ],
-   "url": "https://www.esv-eintracht-hameln.de/termine/136-20261121wls20262027.htm",
+   "url": "https://www.esv-eintracht-hameln.de/abteilungen/leichtathletik/aktuelles/745.htm",
    "source": "https://running.life/de/termine/winterlauf-cross-serie-hameln/2026-11-21",
    "info": "Termin und Strecken laut running.life/gotrail.run. Gemeinsame Startzeit für alle Strecken 14:00 Uhr, Zielschluss 15:15 Uhr. Laut ESV Eintracht Hameln Serie 2026/2027 mit sechs Läufen: 21.11.2026, 05.12.2026, 09.01., 30.01., 13.02. und 27.02.2027, jeweils 14:00 Uhr am Jugendgästehaus Finkenborn.",
    "checked": "2026-12-23",
@@ -106579,7 +106819,8 @@
    "info": "1. Bergfexe Trail des LTF Mauschbach mit 14, 18 und 26 km. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026).",
    "start_place": "Mehrzweckhalle Bliesen, Kirmesplatz (Saint-Cyr-en-Val-Platz), 66606 Bliesen",
    "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden",
-   "start_time": "10:00"
+   "start_time": "10:00",
+   "anmeldung_url": "https://www.bergfexe.de/trail/anmeldung.html"
   },
   {
    "id": "sonnenaufgangslauf-marpingen-2027",
@@ -107008,7 +107249,8 @@
    "start_place": "Halenreie, gegenüber dem Wochenmarkt, Hamburg-Volksdorf",
    "pickup": "Startkarte selbst ausdrucken (Teilnahmebestätigung)",
    "parking": "Parkhaus an der U-Bahn Volksdorf",
-   "showers": "Umkleiden und Duschen im Walddörfer Sportforum"
+   "showers": "Umkleiden und Duschen im Walddörfer Sportforum",
+   "anmeldung_url": "https://walddoerfer-sv.de/anmeldungen-tickets/"
   },
   {
    "id": "benefizlauf-lions-club-alveslohe-2027",
@@ -107479,7 +107721,8 @@
    "showers": "Umkleiden und Duschen im Trainings-Therapie-Zentrum",
    "pickup": "Freitag 16.04.2027 18:00-18:45 Uhr im Haus des Gastes (Kurzentrum) und am Veranstaltungstag bis 30 Minuten vor dem jeweiligen Start",
    "parking": "Parken im Bad Bentheimer Kurzentrum, der Beschilderung folgen",
-   "aid": "Getränke für alle Teilnehmer im Zielbereich"
+   "aid": "Getränke für alle Teilnehmer im Zielbereich",
+   "anmeldung_url": "https://bentheimer-waldlauf.de/anmeldung/"
   },
   {
    "id": "33-um-humfeld-2027",
@@ -108041,7 +108284,8 @@
    "reg_close": "2027-04-24",
    "late_reg": "Am Starttag bis 60 Minuten vor dem Start im Rathaus, 5 € Aufschlag",
    "pickup": "ab 13:00 Uhr im Rathaus Bad Urach",
-   "start_place": "Marktplatz, 72574 Bad Urach"
+   "start_place": "Marktplatz, 72574 Bad Urach",
+   "anmeldung_url": "https://www.tsvurach.de/stadtlauf-anmeldung/"
   },
   {
    "id": "denkendorfer-schlehenlauf-2027",
@@ -108125,7 +108369,7 @@
    "distances": [
     "28"
    ],
-   "url": "https://www.laufen.de/laufkalender/details/54-rothaarwaldlauf",
+   "url": "https://www.rothaar-laufserie.de/",
    "source": "https://www.laufen.de/laufkalender/details/54-rothaarwaldlauf",
    "checked": "2026-11-08",
    "info": "54. Rothaarwaldlauf in Bad Berleburg-Aue. Strecken 2 bis 28 km. Termin laut DLV-Laufkalender auf laufen.de (beim Leichtathletik-Verband angemeldeter Lauf, Stand 08.11.2026)."
@@ -109728,7 +109972,8 @@
    "parking": "Parkplätze in Reutershagen begrenzt",
    "showers": "keine Umkleiden",
    "start_place": "Rostocker Freizeitzentrum, Kuphalstraße 77, 18069 Rostock",
-   "late_reg": "Am Veranstaltungstag, solange der Vorrat reicht"
+   "late_reg": "Am Veranstaltungstag, solange der Vorrat reicht",
+   "anmeldung_url": "https://rostocker-spendenlauf.de/anmeldung/"
   },
   {
    "id": "crosslauf-waldkraiburg-2027",
@@ -109799,7 +110044,8 @@
    ],
    "gear_stand": "Veranstalterseite, Stand 16.12.2026",
    "gear_note": "Quelle: https://www.crosslauf-is.de/pages/archiv/ausschreibungen/2027/CRL02.php",
-   "start_time": "14:10"
+   "start_time": "14:10",
+   "anmeldung_url": "http://www.crosslauf-is.de/pages/999anmeldung/999email.php?laufnr=2"
   },
   {
    "id": "forster-neisse-winterlauf-2027",
@@ -110427,7 +110673,8 @@
    "pickup": "ab 9:00 Uhr",
    "limit": "80 Startplätze",
    "start_place": "Campingplatz Hohenfelden, Am Stausee 9, 99448 Hohenfelden",
-   "aid": "Strecken- und Zielverpflegung"
+   "aid": "Strecken- und Zielverpflegung",
+   "anmeldung_url": "https://sportfreunde-kranichfeld.de/laufgruppe/avenida-stauseelauf-am-6-maerz-2027-bald-koennt-ihr-euch-hier-anmelden/"
   },
   {
    "id": "hemslingen-ultra-2027",
@@ -110720,7 +110967,8 @@
    "start_place": "Unterer Lohwall, 48231 Warendorf",
    "showers": "Keine Duschen, keine Toiletten",
    "aid": "Selbstversorgung; bei jeder Runde kommt man an den eigenen Autos vorbei",
-   "cutoff": "8 Stunden plus Toleranz des Veranstalters"
+   "cutoff": "8 Stunden plus Toleranz des Veranstalters",
+   "anmeldung_url": "http://racetimer-app.de/event_details.php?id=53"
   },
   {
    "id": "gemeinsam-miteinander-lauf-der-kulturen-lab-lauf-in-bramsche-hesepe-2027",
@@ -111304,7 +111552,8 @@
    "reg_close": "2027-04-22",
    "start_place": "Volksschulgelände Rosenheim-Aising, Gärtnerstraße 6",
    "fee": "Hauptlauf (5/10 km) 18 € (Schülerstaffel 18 € je Staffel; Nachmeldung +2 €)",
-   "late_reg": "Am Lauftag 12:00–13:30 Uhr, 2 € Aufpreis (Staffeln: keine Nachmeldung); Voranmeldung nur online"
+   "late_reg": "Am Lauftag 12:00–13:30 Uhr, 2 € Aufpreis (Staffeln: keine Nachmeldung); Voranmeldung nur online",
+   "anmeldung_url": "https://burgfeldlauf.skiclub-aising-pang.de/html/z/anm.html"
   },
   {
    "id": "eine-welt-lauf-titting-2027",
@@ -111457,7 +111706,8 @@
    "lon": 10.313,
    "start_place": "Residenzplatz Kempten",
    "reg_close": "2027-04-22",
-   "late_reg": "An der Startnummernausgabe gegen 5 € Zuschlag, solange Limit nicht erreicht"
+   "late_reg": "An der Startnummernausgabe gegen 5 € Zuschlag, solange Limit nicht erreicht",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/laufsporttagkempten2027/"
   },
   {
    "id": "lauf-mit-2027",
@@ -111900,7 +112150,8 @@
    "bezirk": "Düsseldorf",
    "kreis": "LK Kleve",
    "lat": 51.519,
-   "lon": 6.324
+   "lon": 6.324,
+   "anmeldung_url": "https://www.taf-timing.de/veranstaltungen/"
   },
   {
    "id": "lauf-um-den-niedersonthofner-see-2027",
@@ -112457,7 +112708,8 @@
    "start_time": "00:00",
    "start_place": "Je nach Distanz: Weserstadion Bremen (100 Miles), Rotenburg (Wümme) (SanktPauli100), Tostedt beim TSV Todtglüsingen (SanktPauli50); Ziel Millerntor-Stadion Hamburg",
    "aid": "Verpflegungsstationen etwa alle 15–20 Kilometer",
-   "cutoff": "Zielschluss 23:59:59 Uhr am Millerntor-Stadion Hamburg St. Pauli"
+   "cutoff": "Zielschluss 23:59:59 Uhr am Millerntor-Stadion Hamburg St. Pauli",
+   "anmeldung_url": "https://www.bremensanktpauli.de/anmeldung"
   },
   {
    "id": "wehrheimer-backyard-ultra-wehbu-2027",
@@ -112650,7 +112902,8 @@
    "start_place": "Bornekamp Unna, Martinstr. 32, 59423 Unna",
    "aid": "Verpflegungspunkt mit warmen und kalten Optionen am Start/Ziel; Helfer- und Sanitätsstation im Kurs; Rundkurs 1.947 m",
    "cutoff": "48-Stunden-Lauf ohne Cut-off; Wertung endet exakt nach 48 Stunden",
-   "late_reg": "Spät- und Tagesanmeldung nur, sofern noch Startplätze frei sind"
+   "late_reg": "Spät- und Tagesanmeldung nur, sofern noch Startplätze frei sind",
+   "anmeldung_url": "https://www.borne-run.de/anmeldung/"
   },
   {
    "id": "krackenlauf-2027",
@@ -113027,7 +113280,8 @@
    "pickup": "Am Lauftag ab 15:00 Uhr bis 15 Minuten vor dem Start am Sportplatz des TSV Großmehring",
    "start_place": "Uferstraße, Höhe Sportplatz TSV Großmehring",
    "aid": "Alle 2,5 km eine Verpflegungsstation",
-   "included": "Starterpaket, Finisher-Medaille, Verpflegung, Online-Urkunde"
+   "included": "Starterpaket, Finisher-Medaille, Verpflegung, Online-Urkunde",
+   "anmeldung_url": "https://nibelungenrun.de/anmeldung"
   },
   {
    "id": "osternburger-mittsommernachts-berglauf-2027",
@@ -113132,7 +113386,8 @@
     "limit": "800 Starter",
     "pickup": "Meldebüro ab 11:30 Uhr (Weingut Blöser, Bachstraße 112); Startnummern auch bei 7G runergy, Bad Honnef (nach Bezahlung)",
     "aid": "Verpflegungsstände mit Wein, Wasser und Leckerbissen (Tonbecher beim Start)"
-   }
+   },
+   "anmeldung_url": "https://lepetitmedoc.de/der-lauf/le-petit-medoc-anmeldung/"
   },
   {
    "id": "stadtlauf-sulzbach-rosenberg-2027",
@@ -114487,7 +114742,8 @@
    "parking": "Park-&-Ride-Parkplatz am Start/Ziel; Autos liegen an der Runde",
    "showers": "Keine Duschen, keine Toiletten",
    "aid": "Selbstversorgung; bei jeder Runde kommt man an den eigenen Autos vorbei",
-   "cutoff": "8 Stunden plus Toleranz des Veranstalters"
+   "cutoff": "8 Stunden plus Toleranz des Veranstalters",
+   "anmeldung_url": "https://racetimer-app.de/event_details.php?id=72"
   },
   {
    "id": "blocky-block-spendenlauf-laage-2027",
@@ -115045,7 +115301,8 @@
    "lon": 9.017,
    "start_time": "09:00",
    "aid": "Verpflegungspunkte bei km 21,5 / 64,5 / 105 / 142 und bei Start/Ziel der Segmente",
-   "cutoff": "27 Stunden"
+   "cutoff": "27 Stunden",
+   "anmeldung_url": "https://kleeblattultra.de/de/index.php/anmeldung"
   },
   {
    "id": "mosbacher-stadtlauf-2027",
@@ -116639,7 +116896,8 @@
    "parking": "Öffentliche Parkplätze; kostenfreie Dauerparkplätze Brühl GmbH, Bürgerstraße 10",
    "reg_open": "2026-12-10",
    "fee": "4 km 25 € (bis 20.01.2027), 30 € (bis 06.04.2027), 35 € (bis 13.08.2027); 8 km 60 €, 70 €, 75 €; 16 km 70 €, 80 €, 85 € (gleiche Fristen; ab 29.06.2027 ohne Finisher-Shirt)",
-   "aid": "Verpflegung auf der Strecke"
+   "aid": "Verpflegung auf der Strecke",
+   "anmeldung_url": "https://spoferan.com/participate/red-castle-run-2027"
   },
   {
    "id": "zimmersmuehlenlauf-2027",
@@ -116659,7 +116917,8 @@
    "kreis": "Hochtaunuskreis",
    "lat": 50.207,
    "lon": 8.578,
-   "start_time": "18:00"
+   "start_time": "18:00",
+   "anmeldung_url": "https://zimmersmuehlenlauf.de/anmeldung/"
   },
   {
    "id": "igensdorfer-adventslauf-2026",
@@ -116755,7 +117014,8 @@
    "start_place": "Sport- und Gemeindezentrum, Graben 3, 95236 Stammbach",
    "aid": "Verpflegung auf der Strecke (8 und 11 km) und im Ziel",
    "showers": "Duschen und WC im Sportzentrum",
-   "parking": "Direkt am Sportzentrum"
+   "parking": "Direkt am Sportzentrum",
+   "anmeldung_url": "https://tvstammbach.de/anmeldung-silvesterlauf/"
   },
   {
    "id": "fruehjahrslauf-freising-2027",
@@ -117211,7 +117471,6 @@
    "distances": [
     "6,2"
    ],
-   "url": "https://www.hdsports.org/laufen/premberger-berglauf-teublitz",
    "source": "https://www.hdsports.org/laufen/premberger-berglauf-teublitz",
    "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 23.05.).",
    "checked": "2026-12-16",
@@ -117526,7 +117785,6 @@
     "5",
     "10"
    ],
-   "url": "https://www.grasbrunner-lauf.de",
    "source": "https://www.runme.de/deutschland/grasbrunner-lauf/",
    "info": "Termin 2027 noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Strecken auch für Walking und Nordic Walking.",
    "checked": "2026-11-11",
@@ -117954,7 +118212,6 @@
    "distances": [
     "7,9"
    ],
-   "url": "https://www.hdsports.org/laufen/hesselberglauf",
    "source": "https://www.hdsports.org/laufen/hesselberglauf",
    "info": "Termin 2027 laut hdsports vom Veranstalter bestätigt (2026: 11.10.). Berglauf auf den Hesselberg, 7,9 km mit 330 Höhenmetern, dazu 1-km-Berglauf und Kinderläufe.",
    "checked": "2026-11-11",
@@ -118373,7 +118630,8 @@
    "late_reg": "Keine Nachmeldung am Veranstaltungstag (Anmeldung nur online mit Soforteinzug)",
    "parking": "Kostenlos am Freibad/Fundora, Am Filzteich 1, ca. 5 Min. Fußweg zum Start/Ziel",
    "aid": "Imbissangebot vom Grill (KiEZ)",
-   "dogs": "Hunde nicht erlaubt"
+   "dogs": "Hunde nicht erlaubt",
+   "anmeldung_url": "https://www.racesolution.de/veranstaltung/id-46-silvesterlauf-aue/anmeldung/"
   },
   {
    "id": "scharfenberger-silberlauf-2027",
@@ -119053,7 +119311,8 @@
    "aid": "Verpflegungsstationen auf der Strecke, die erste etwa bei km 6",
    "reg_close": "2027-09-26",
    "showers": "Keine Umkleiden am Start in Düsseldorf; Umkleiden erst in Duisburg",
-   "cutoff": "Zielschluss nach 3 Stunden"
+   "cutoff": "Zielschluss nach 3 Stunden",
+   "anmeldung_url": "https://www.rhein-city-run.de/anmeldung/"
   },
   {
    "id": "lippeultratrail-2027",
@@ -119249,7 +119508,6 @@
     "6",
     "10,5"
    ],
-   "url": "https://www.laufen-os.de/wettkaempfe/24-dinklager-adventslauf-2026",
    "date": "2027-11-28",
    "confirmed": false,
    "prev_date": "2026-11-29",
@@ -119333,7 +119591,6 @@
     "15,9",
     "21,2"
    ],
-   "url": "https://www.hdsports.org/laufen/ems-dollart-winterlaufserie-logabirum",
    "source": "https://www.hdsports.org/laufen/ems-dollart-winterlaufserie-logabirum",
    "info": "Lauf der Ems-Dollart-Winterlaufserie. Termin laut Laufkalender 2027 des TV Bunde, Mitveranstalter der Serie (Stand 15.12.2026)",
    "checked": "2026-12-15"
@@ -119352,7 +119609,7 @@
    "distances": [
     "6 h"
    ],
-   "url": "https://windmuehlenlauf.jimdo.com/",
+   "url": "https://windmuehlenlauf.jimdofree.com/",
    "source": "https://www.runme.de/deutschland/nordholzer-6-stunden-lauf/",
    "info": "Termin 2027 noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr. Auch als Staffel; Startzeit der letzten Ausgabe laut RUNME.",
    "checked": "2026-11-11",
@@ -119561,7 +119818,8 @@
     "pickup": "Ab 15:00 Uhr im Start-/Zielbereich"
    },
    "showers": "Umkleiden und Duschen in der Sporthalle an der Bergschule am Friedhofsweg",
-   "start_place": "Friedhofsweg, Höhe Einfahrt Realschule, Fockbek"
+   "start_place": "Friedhofsweg, Höhe Einfahrt Realschule, Fockbek",
+   "anmeldung_url": "http://sv-fockbek.de/dorflauf-anmeldung"
   },
   {
    "id": "torgelower-crosslauf-2027",
@@ -119848,7 +120106,7 @@
     "5,5",
     "10"
    ],
-   "url": "https://www.runme.de/deutschland/halloweenlauf-stadtlauf-tsv-buchen/",
+   "url": "https://www.tsv-buchen.de/",
    "source": "https://www.runme.de/deutschland/halloweenlauf-stadtlauf-tsv-buchen/",
    "info": "Termin 2027 noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr (Samstag, 30.10.2027). Abendlauf durch Buchen mit 10 km (2026: 18:00 Uhr), 5,5 km und 3,3 km Walking sowie Kinderläufen.",
    "checked": "2026-11-12",
@@ -120395,7 +120653,7 @@
     "5",
     "10"
    ],
-   "url": "https://www.runme.de/deutschland/tairnbacher-sommerlauf/",
+   "url": "https://www.sg-tairnbach.de/event/sommerlauf/",
    "source": "https://www.runme.de/deutschland/tairnbacher-sommerlauf/",
    "info": "Termin 2027 noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr (11.07.2027). 10 km und 5 km (auch Walking).",
    "checked": "2026-11-12"
@@ -120689,7 +120947,7 @@
     "10",
     "23"
    ],
-   "url": "https://www.runme.de/deutschland/laurentiuslauf/",
+   "url": "https://laurentiuslauf.de/",
    "source": "https://www.runme.de/deutschland/laurentiuslauf/",
    "info": "Termin 2027 noch nicht bestätigt, laut RUNME Prognose aus dem Vorjahr (19.09.2027, 2026: 20.09. zusammen mit dem Landkreislauf). 23 km, 10 km und 5,6 km (auch Walking).",
    "checked": "2026-11-12"
@@ -120717,7 +120975,8 @@
    "fee": "Erwachsene 10 €, Hobbylauf 8 €, Jugend 5 €, Kinder und Jugend U16 4 €; Nachmeldung bis 1 Stunde vor dem Start +3 €",
    "start_time": "13:35",
    "late_reg": "Nachmeldung bis 1 Stunde vor dem Start am Wettkampfort, 3 € Aufschlag",
-   "start_place": "Turnhalle am Sportplatz, TSV Winhöring (Start und Ziel)"
+   "start_place": "Turnhalle am Sportplatz, TSV Winhöring (Start und Ziel)",
+   "anmeldung_url": "https://www.crosslauf-is.de/pages/999anmeldung/999email.php?laufnr=4"
   },
   {
    "id": "klosterseelauf-trennfeld-2027",
@@ -120771,7 +121030,8 @@
     "parking": "Große Parkplätze (einer von Riegelsberg kommend, einer von Neuhaus kommend); Plätze an der Scheune nur für Restaurant und Rettungswagen"
    },
    "dogs": "Hunde nicht erlaubt",
-   "showers": "Nur eine Dusche an der Urwaldscheune (Stand 2026)"
+   "showers": "Nur eine Dusche an der Urwaldscheune (Stand 2026)",
+   "anmeldung_url": "https://urwaldlauf.de/anmeldung"
   },
   {
    "id": "nikolauscrosslauf-polizei-berlin-2026",
@@ -121033,11 +121293,12 @@
    "distances": [
     "7"
    ],
-   "url": "https://running.life/de/termine/skayrun-erlenbach",
+   "url": "https://www.skayrun.de/",
    "source": "https://www.runme.de/deutschland/skayrun-erlenbach/",
    "info": "RUNME und running.life nennen den 26.06.2027, hdsports als Prognose den 03.07. (2026: 04.07.). 7-km-Dorflauf (wird hier geführt), dazu ein 12-km-Hindernislauf mit 250 Hm und ein Kinderlauf. Termin 26.06.2027 laut HDsports (vom Veranstalter bestätigt) (Stand 15.12.2026)",
    "checked": "2026-12-16",
-   "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden"
+   "gear_open": "Am 16.12.2026 gesucht, keine eindeutige Angabe gefunden",
+   "anmeldung_url": "https://www.datasport.de/anmeldeservice/skayrun2027/"
   },
   {
    "id": "nippeser-gelaendelauf-2027",
@@ -121079,7 +121340,7 @@
    "distances": [
     "1284"
    ],
-   "url": "https://www.hdsports.org/laufen/deutschlandlauf",
+   "url": "https://deutschlandlauf.run/",
    "source": "https://running.life/de/termine/deutschlandlauf",
    "info": "Etappenlauf quer durch Deutschland. 2026 ging es in 20 Etappen über rund 1.340 km von Sylt zur Zugspitze. Laut Veranstalter gibt es für die nächste Auflage noch keinen Termin, sie soll anders werden (Stand 15.12.2026). Das Datum ist geschätzt.",
    "checked": "2026-12-15"
@@ -121156,7 +121417,8 @@
    "start_place": "Westerfeldstraße 76, 49597 Rieste",
    "showers": "keine Duschen, Toiletten und Umkleiden vor Ort",
    "aid": "Selbstversorgung, nach jeder Runde am Auto vorbei",
-   "cutoff": "8 Stunden plus Toleranz des Veranstalters"
+   "cutoff": "8 Stunden plus Toleranz des Veranstalters",
+   "anmeldung_url": "https://racetimer-app.de/event_details.php?id=60"
   },
   {
    "id": "hutzellauf-darmstadt-2027",
@@ -121174,7 +121436,7 @@
     "14,4",
     "20,6"
    ],
-   "url": "https://www.hdsports.org/laufen/hutzellauf",
+   "url": "http://www.darmstaedter-lauftreff.de/",
    "source": "https://www.hdsports.org/laufen/hutzellauf",
    "info": "Termin 2027 noch nicht vom Veranstalter bestätigt (Prognose nach dem letzten Termin laut hdsports) (2026: 26.09.). 20,6 km und 14,4 km.",
    "checked": "2026-11-12"
@@ -121551,7 +121813,8 @@
    "late_reg": "Nachmeldung vor Ort möglich, solange Plätze verfügbar sind",
    "limit": "300 Startplätze über alle Kategorien des Konstanzer Triathlons (ohne BWTV-Liga)",
    "pickup": "Samstag, 24.04.2027 ab 08:00 Uhr bis eine Stunde vor dem jeweiligen Start, Sportzentrum Wollmatingen, Schwaketenstraße 51",
-   "parking": "Parkmöglichkeiten im Bereich des Schwaketenbads und an der Geschwister-Scholl-Schule; zeitweise Straßensperrungen ab ca. 09:30 Uhr"
+   "parking": "Parkmöglichkeiten im Bereich des Schwaketenbads und an der Geschwister-Scholl-Schule; zeitweise Straßensperrungen ab ca. 09:30 Uhr",
+   "anmeldung_url": "https://asc-konstanz.de/triathlon-anmeldung/"
   },
   {
    "id": "schwarzwaldlauf-freudenstadt-2027",
@@ -121620,7 +121883,8 @@
    "reg_close": "2027-09-12",
    "late_reg": "Ab 24.09.2027 an der Startunterlagenausgabe vor dem Auestadion, Zusatzgebühr 10 €",
    "showers": "Duschen im städtischen Teil der Auesporthalle (Rückseite) (Stand 2026)",
-   "cutoff": "Marathon: Zielschluss 6 Stunden"
+   "cutoff": "Marathon: Zielschluss 6 Stunden",
+   "anmeldung_url": "https://kassel-marathon.de/los-gehts-anmeldung-fuer-2027-startet/"
   },
   {
    "id": "sommernachtslauf-am-hufeisen-2027",
@@ -121740,7 +122004,8 @@
    "limit": "10 Teilnehmende",
    "parking": "Parkplatz ca. 50 m hinter dem Grundstück auf der gegenüberliegenden Seite (ca. 25–30 m lang)",
    "showers": "keine Duschen, Toiletten und Umkleiden",
-   "aid": "Selbstversorgung, nach jeder Runde am Auto"
+   "aid": "Selbstversorgung, nach jeder Runde am Auto",
+   "anmeldung_url": "https://racetimer-app.de/event_details.php?id=90"
   },
   {
    "id": "bilster-berg-circuit-run-2027",
@@ -121818,7 +122083,8 @@
    "elevation": [
     null,
     2100
-   ]
+   ],
+   "anmeldung_url": "https://racetimer-app.de/event_details.php?id=41"
   },
   {
    "id": "fernsehturm-steinegge-ultra-2027",
@@ -122043,7 +122309,8 @@
    "start_time": "10:30",
    "fee": "10 km 15 € / 20 € / 25 €, 5 km 10 € / 12 € / 15 € (bis 31.03. / 30.06. / 26.08.2027); Nachmeldung +2 €",
    "reg_close": "2027-08-26",
-   "late_reg": "Am Lauftag bis 09:30 Uhr, zusätzlich 2 €"
+   "late_reg": "Am Lauftag bis 09:30 Uhr, zusätzlich 2 €",
+   "anmeldung_url": "https://www.lausitzer-sportevents.de/anmeldung/anm.php?N=2027089"
   },
   {
    "id": "kalkreuther-jochelbeerlauf-2027",
@@ -122250,7 +122517,8 @@
    "pickup": "Am Veranstaltungstag ab 08:30 Uhr im Start-/Zielbereich (Waldparkplatz)",
    "aid": "Schmalz- und Nutellastullen und Getränke im Start-/Zielbereich",
    "cutoff": "Zielschluss 12:00 Uhr",
-   "parking": "Anreise per ÖPNV: U-/S-Bahn bis Tegel, dann Bus 125 Richtung Frohnau bis Haltestelle Schulzendorfer Straße"
+   "parking": "Anreise per ÖPNV: U-/S-Bahn bis Tegel, dann Bus 125 Richtung Frohnau bis Haltestelle Schulzendorfer Straße",
+   "anmeldung_url": "https://anmeldung.laufauswertung.com/Anmeldung/index.php?VID=3C2B136841"
   },
   {
    "id": "museumslauf-schmalkalden-2027",
@@ -122313,7 +122581,8 @@
    "start_place": "SKV-Waldstadion Mörfelden",
    "parking": "Parkplatz im Stadion an den Lauf-Sonntagen geöffnet",
    "info": "Laut LG Mörfelden-Walldorf wird die bisherige Winterlaufserie vom 29.11.2026 bis 28.02.2027 als „Winter-Lauf-Treff“ fortgeführt: an 14 Sonntagen zwischen 9:00 und 11:30 Uhr 5- oder 10-km-Runden laufen oder walken (höchstens 30 km). Ohne Zeitmessung: Wer mitmacht, registriert sich in einer Web-Anwendung und trägt die gelaufenen Kilometer am jeweiligen Sonntag selbst ein. Am 28.02.2027 ab 11 Uhr kleine Abschlussfeier im Sportlerheim",
-   "checked": "2026-11-21"
+   "checked": "2026-11-21",
+   "anmeldung_url": "https://winterlauf.skv-moerfelden.de/register.php"
   },
   {
    "id": "seeland-lauf-nachterstedt-2027",
@@ -124275,7 +124544,8 @@
    "prev": {
     "start_time": "10:00"
    },
-   "late_reg": "Nachmeldung bis 30 Minuten vor dem Start (2026: +5 €)"
+   "late_reg": "Nachmeldung bis 30 Minuten vor dem Start (2026: +5 €)",
+   "anmeldung_url": "https://www.atv-la.de/anmeldung-lauf-in-den-fruhling"
   },
   {
    "id": "uetzer-spendenlauf-2027",
@@ -124325,7 +124595,8 @@
    "charity": "Herzkinder Ostfriesland, Jugendfeuerwehr Sandhorst und Förderverein des TuS Weene (Ausgabe 2026)",
    "prev": {
     "start_time": "13:00"
-   }
+   },
+   "anmeldung_url": "https://www.laufmanager.net/Anmeldung/Start20.php?ID=Jahr2027/Aurich"
   },
   {
    "id": "weinbergschneckenlauf-homburg-2027",
@@ -124568,7 +124839,8 @@
    "dogs": "Hunde nicht erlaubt",
    "prev": {
     "aid": "Wasser an der Strecke, Erfrischung und Snacks im Ziel"
-   }
+   },
+   "anmeldung_url": "https://citylauf-cottbus.de/news/anmeldung-gestartet"
   },
   {
    "id": "kalandslauf-rotenburger-werke-2027",
@@ -124587,7 +124859,8 @@
    "url": "https://portal.run-timing.de/1081/registration",
    "source": "https://portal.run-timing.de/1081/registration",
    "info": "4. Kalandslauf der Rotenburger Werke am 17.04.2027 laut Anmeldeportal (Runtiming): FunRun, Joggerlauf, Hauptlauf und Staffel über 1,2 bis 10 km, Anmeldung geöffnet",
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "anmeldung_url": "https://portal.run-timing.de/1081/registration"
   },
   {
    "id": "quickborn-run-2027",
@@ -124719,7 +124992,8 @@
    "checked": "2026-12-15",
    "end": "2027-10-25",
    "fee": "49 € zuzüglich Gebühr (bis 31.05.2027, danach 59 €, ab 01.10. 69 €)",
-   "reg_close": "2027-10-21"
+   "reg_close": "2027-10-21",
+   "anmeldung_url": "https://www.sportstiming.dk/event/20143"
   },
   {
    "id": "solidaritaetslauf-hamburg-2027",
@@ -125813,7 +126087,8 @@
    "waiver": "Kinder unter 12 Jahren starten nur mit Erziehungsberechtigten; dafür bei der Startnummernabholung einen Haftungsausschluss unterschreiben.",
    "waiver_url": "https://www.roter-sand-trail.de?page=ausschreibung",
    "dogs": "Hunde nicht erlaubt",
-   "showers": "2 Duschen im Clubhaus bei den Umkleiden (Stand 2026)"
+   "showers": "2 Duschen im Clubhaus bei den Umkleiden (Stand 2026)",
+   "anmeldung_url": "https://www.roter-sand-trail.de/?page=anmeldung"
   },
   {
    "id": "bienenflug-lauf-lambsheim-2027",
@@ -126324,7 +126599,7 @@
     "5",
     "6,2"
    ],
-   "url": "https://running.life/de/termine/schonower-herbstcross",
+   "url": "https://anmeldung.laufauswertung.com/Anmeldung/index.php?VID=1F25E8A497",
    "source": "https://running.life/de/termine/schonower-herbstcross",
    "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach der letzten Ausgabe am 18.10.2026. life), Veranstalterseite/Anmeldeportal nicht gelesen. Strecken 0,8 bis 6,2 km; Ortszuordnung Schwedt laut Portal, es könnte auch Schönow bei Bernau sein: vor dem Anlegen klären",
    "checked": "2026-12-15"
@@ -126494,7 +126769,7 @@
     "5",
     "11"
    ],
-   "url": "http://www.sv-groszwaltersdorf.de",
+   "url": "https://sv-groszwaltersdorf.de/herbstcrosslauf/",
    "source": "https://skiverbandsachsen.de/media/Default/user_upload/Ausschreibung-Herbstcrosslauf-2026.pdf",
    "info": "Termin 2027 noch nicht veröffentlicht, geschätzt nach der letzten Ausgabe am 01.11.2026. 56. Ausgabe, zugleich Sächsische Hochschulmeisterschaft (11 km). 10:00 = Veranstaltungsbeginn, nicht sicher der Hauptlauf. Vereinsseite heute 404",
    "checked": "2026-12-19",
@@ -127901,7 +128176,8 @@
    "prev": {
     "parking": "Zahlreiche Parkplätze nahe Bahnhof und Hafen Bregenz",
     "aid": "Verpflegungspunkte u. a. bei km 10,1, 15,2 und 19,8, Eigenverpflegung möglich"
-   }
+   },
+   "anmeldung_url": "https://sparkasse-3-laender-marathon.at/news/bis-31-12-anmelden-und-geld-sparen/"
   },
   {
    "id": "benefizlauf-eggmuehl-2027",
@@ -129589,7 +129865,8 @@
    "aid": "Verpflegung an Strecke und Ziel",
    "prev": {
     "pickup": "Donnerstag und Freitag vor dem Lauf 14–18 Uhr"
-   }
+   },
+   "anmeldung_url": "https://halloween-run-bremen.de/anmeldung/"
   },
   {
    "id": "ruhal-rund-um-halle-2027",

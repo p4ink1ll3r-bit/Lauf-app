@@ -157,7 +157,7 @@ Impressum: `
 <p>Ein gestricheltes Kalenderblatt mit „Termin offen“ heißt: Der Veranstalter hat den neuen Termin noch nicht veröffentlicht, wir schätzen ihn nach dem Vorjahr. Steht bei Startgeld oder Startzeit „Vorjahr“, gilt die Angabe vom letzten Mal, bis es neue gibt.</p>
 
 <h3>Wie melde ich mich für einen Lauf an?</h3>
-<p>Über „Zur Anmeldung“ auf der Seite des Laufs. Die Anmeldung läuft immer beim Veranstalter, Race Hunt selbst nimmt keine Anmeldungen und kein Startgeld an. Danach kannst du den Lauf mit „Ich bin angemeldet“ markieren.</p>
+<p>Über den Knopf „Zur Anmeldung“ auf der Seite des Laufs. Steht dort „Zum Veranstalter“, findest du die Anmeldung auf dessen Seite, oder sie ist noch nicht offen. Die Anmeldung läuft immer beim Veranstalter, Race Hunt selbst nimmt keine Anmeldungen und kein Startgeld an. Danach kannst du den Lauf mit „Ich bin angemeldet“ markieren.</p>
 
 <h3>Ein Lauf fehlt oder etwas stimmt nicht</h3>
 <p>Tippe auf der Seite des Laufs auf „Falsch?“ bzw. „Fehler melden“, für fehlende Läufe auf „Lauf fehlt?“. Wir prüfen jede Meldung.</p>

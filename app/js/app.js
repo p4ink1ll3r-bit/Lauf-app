@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v95"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v96"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 // Android-App: andere Wörter, Kalender über Google statt .ics, Zurück-Taste
@@ -37,6 +37,9 @@ function daysTo(s){return Math.round((dt(s)-TODAY)/864e5)}
 function okUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?u:""}
 const ISO=/^\d{4}-\d\d-\d\d$/;
 function gutLauf(x){return !!x&&typeof x.id==="string"&&/^[a-z0-9-]+$/.test(x.id)&&typeof x.name==="string"&&ISO.test(x.date||"")&&typeof x.lat==="number"&&typeof x.lon==="number"}
+// Knopf auf der Laufseite: „Zur Anmeldung“ nur, wenn die Anmeldeseite geprüft ist, sonst ehrlich sagen, wohin er führt
+const KALHOST=/(^|\.)(hdsports\.(org|at)|running\.life|gotrail\.run|runme\.de|laufen\.de|haid\.app|runnersworld\.de|trainerday\.com|hlv\.de|blv-online\.de|laufdatensaar\.de|ladv\.de)$/;
+function linkText(r){return r.ua?"Zur Anmeldung":KALHOST.test(host(r.u))?"Zum Laufkalender":"Zum Veranstalter"}
 function host(u){try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return u}}
 const norm=s=>s.toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss");
 
@@ -65,7 +68,7 @@ const HEART=IC.heart;
 // „6 h“ ist keine 6-km-Strecke: ab 6 Stunden Ultra, kürzere Stundenläufe unter „Sonstige“; Meilen umrechnen
 function kmWert(k){const v=parseFloat(String(k).replace(",","."));return/^[\d,]+$/.test(k)?v:/^[\d,]+ ?h$|Stunden/.test(k)?(v>=6?60:NaN):/min$/.test(k)?NaN:/Meilen|mi$/.test(k)?v*1.609:/Tage/.test(k)?60:v}
 // Läufe-Datei in das interne Format übersetzen und Merkmale ableiten
-function prepare(list){list=(Array.isArray(list)?list:[]).filter(gutLauf);const x0={};list.forEach(x=>x0[x.id]=x);R=list.map(x=>({id:x.id,t:x.type,n:x.name,o:x.place,at:x.land==="AT",bl:x.bl||"",la:x.lat,lo:x.lon,d:x.date,e:ISO.test(x.end||"")&&x.end>x.date?x.end:undefined,ok:x.confirmed,prev:x.prev_date,k:Array.isArray(x.distances)?x.distances.map(String):[],hm:x.elevation,note:x.note,u:okUrl(x.url),checked:x.checked,fee:x.fee,ro:x.reg_open,rc:x.reg_close,st:x.start_time,info:x.info,src:x.source,sp:x.start_place,pick:x.pickup,park:x.parking,aid:x.aid,course:x.course,extras:x.extras,showers:x.showers,gear:x.gear,gearNote:x.gear_note,gl:x.gear_levels,gs:x.gear_stand,wv:x.waiver,wp:okUrl(x.waiver_pdf),wu:okUrl(x.waiver_url),gw:x.gear_warn,prof:x.profile,gpx:okUrl(x.gpx),limit:x.limit,soldout:x.sold_out===true,soldPart:typeof x.sold_out==="string"?x.sold_out:"",cutoff:x.cutoff,incl:x.included,late:x.late_reg,gz:x.charity||""}));
+function prepare(list){list=(Array.isArray(list)?list:[]).filter(gutLauf);const x0={};list.forEach(x=>x0[x.id]=x);R=list.map(x=>({id:x.id,t:x.type,n:x.name,o:x.place,at:x.land==="AT",bl:x.bl||"",la:x.lat,lo:x.lon,d:x.date,e:ISO.test(x.end||"")&&x.end>x.date?x.end:undefined,ok:x.confirmed,prev:x.prev_date,k:Array.isArray(x.distances)?x.distances.map(String):[],hm:x.elevation,note:x.note,u:okUrl(x.url),ua:okUrl(x.anmeldung_url),checked:x.checked,fee:x.fee,ro:x.reg_open,rc:x.reg_close,st:x.start_time,info:x.info,src:x.source,sp:x.start_place,pick:x.pickup,park:x.parking,aid:x.aid,course:x.course,extras:x.extras,showers:x.showers,gear:x.gear,gearNote:x.gear_note,gl:x.gear_levels,gs:x.gear_stand,wv:x.waiver,wp:okUrl(x.waiver_pdf),wu:okUrl(x.waiver_url),gw:x.gear_warn,prof:x.profile,gpx:okUrl(x.gpx),limit:x.limit,soldout:x.sold_out===true,soldPart:typeof x.sold_out==="string"?x.sold_out:"",cutoff:x.cutoff,incl:x.included,late:x.late_reg,gz:x.charity||""}));
 R.forEach(r=>{
   r.oldId=r.n.toLowerCase().replace(/[^a-z0-9äöüß]+/g,"-")+"-"+r.d.slice(0,4);
   const kms=r.k.map(k=>k==="HM"||/bis HM/.test(k)?21.1:k==="M"?42.2:k==="Backyard"?60:kmWert(k));
@@ -534,8 +537,8 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
      '<div class="top">'+leafHTML(r)+'<div class="tt"><span class="kick">'+(r.t==="trail"?"Trail":"Straße")+' · '+esc(r.o)+(r.at?', Österreich':"")+'</span><h2 id="d-title">'+esc(r.n)+'</h2><span class="when">'+when+'</span></div></div>'+
      '<div class="pills">'+(r.ok?'<span class="pill ok">Termin bestätigt</span>':'<span class="pill open">Termin offen'+(r.prev?' · Vorjahr '+fmt(r.prev):'')+'</span>')+
      (reg?'<span class="pill reg">Angemeldet ✓</span>':"")+'<span class="hchip">'+(days<=0?"Heute":(days===1?"morgen":"noch <b>"+days+"</b> Tage"))+'</span>'+(r.dist==null?"":'<span class="hchip"><b>'+r.dist+'</b> km'+(fahrtMin(r)?' · '+fahrtTxt(r)+' Fahrt':' entfernt')+'</span>')+'</div></div>'+
-   '<div class="regbar'+(r.u?"":" solo")+'" role="group" aria-label="Anmeldung">'+statusBanner(r)+
-     (r.u?'<a class="cta" href="'+esc(r.u)+'" target="_blank" rel="noopener" data-goreg="'+r.id+'">Zur Anmeldung '+IC.ext.replace('<svg','<svg width="16" height="16"')+'</a>':"")+
+   '<div class="regbar'+(r.ua||r.u?"":" solo")+'" role="group" aria-label="Anmeldung">'+statusBanner(r)+
+     (r.ua||r.u?'<a class="cta" href="'+esc(r.ua||r.u)+'" target="_blank" rel="noopener" data-goreg="'+r.id+'">'+linkText(r)+' '+IC.ext.replace('<svg','<svg width="16" height="16"')+'</a>':"")+
      '<button type="button" class="regbtn" data-reg="'+r.id+'" aria-pressed="'+reg+'">'+(reg?"✓ Angemeldet":"Ich bin angemeldet")+'</button>'+
      '<span class="reghint">Schon angemeldet? Hake es hier ab, dann steht der Lauf unter „Meine Läufe“.</span></div>'+
    '<div class="stats">'+tiles+'</div>'+
@@ -552,7 +555,7 @@ function openDetail(id){const r=R.find(x=>x.id===id);if(!r)return;if($("detail")
    '<section class="box"><h3>'+IC.cal+'In den Kalender</h3>'+(KAL?'<button type="button" class="kalbtn'+(state.kal[r.id]?" an":"")+'" data-kal="'+esc(r.id)+'">'+kalKnopf(r)+'</button>':'<div class="btns">'+(ANDROID?"":'<a class="btn" href="'+ICS_DIR+encodeURIComponent(r.id)+'.ics">Apple Kalender (iPhone), mit Erinnerungen</a>')+'<a class="btn" href="'+esc(gcal(r.n,r.d,r.e,det,loc,r.st))+'" target="_blank" rel="noopener">Google '+IC.ext+'</a><a class="btn" href="'+esc(ocal(r.n,r.d,r.e,det,loc))+'" target="_blank" rel="noopener">Outlook '+IC.ext+'</a>'+
      (r.rc&&daysTo(r.rc)>=0?'<a class="btn" href="'+esc(gcal("Meldeschluss: "+r.n,r.rc,null,"Letzter Tag zur Anmeldung für "+r.n+" am "+fmt(r.d)+(r.u?" · "+r.u:""),""))+'" target="_blank" rel="noopener">Meldeschluss (Google) '+IC.ext+'</a>':"")+'</div><span class="src">'+(ANDROID?"Race Hunt erinnert dich auch per Mitteilung: bei gemerkten Läufen an Anmeldestart und Meldeschluss, bei angemeldeten am Vorabend (Einstellungen → Mitteilungen).":"Die Apple-Datei enthält Lauftag, Meldeschluss und Anmeldestart, soweit sie noch kommen, mit Erinnerungen: Lauftag eine Woche und einen Tag vorher, Meldeschluss 7, 3 und 1 Tag vorher.")+'</span>')+'</section>'+
    ((r.info||r.note)?'<section class="box"><h3>'+IC.info+'Gut zu wissen</h3>'+(r.info?'<div>'+esc(r.info)+'</div>':"")+(r.note?'<div>'+esc(r.note)+'</div>':"")+'</section>':"")+
-   '<span class="src">'+(r.u?'Infos: '+esc(host(r.u)):"")+(r.src?(r.u?' · ':'')+'Termin-Quelle: '+esc(host(r.src)):"")+(r.checked?' · geprüft am '+fmt(r.checked):"")+'. Angaben ohne Gewähr.</span>'+
+   '<span class="src">'+(r.u?'Infos: <a href="'+esc(r.u)+'" target="_blank" rel="noopener">'+esc(host(r.u))+'</a>':"")+(r.src?(r.u?' · ':'')+'Termin-Quelle: '+esc(host(r.src)):"")+(r.checked?' · geprüft am '+fmt(r.checked):"")+'. Angaben ohne Gewähr.</span>'+
    '<button type="button" class="reportbig" data-report="'+r.id+'">'+IC.flag+'Stimmt etwas nicht? Melden</button><span class="src rnote">Dauert eine halbe Minute und hilft allen Läufern.</span>'+
   '</div>';
   $("detail").hidden=false;$("detail").scrollTop=0;loadWeather(r,days);document.body.classList.add("locked");$("detail").querySelector("[data-close]").focus({preventScroll:true,focusVisible:false})}
