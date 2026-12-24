@@ -168,6 +168,16 @@ Impressum: `
 <h3>Meine gemerkten Läufe auf ein neues Handy bringen</h3>
 <p>Einstellungen → „Gemerkte Läufe sichern“ erzeugt einen Code. Den legst du zum Beispiel in einer Notiz ab und fügst ihn auf dem neuen Handy an derselben Stelle ein.</p>
 
+<h3>Wie lasse ich meine Daten löschen?</h3>
+<p>Race Hunt hat keine Konten. Gemerkte Läufe, Startpunkt und Einstellungen liegen nur auf deinem Gerät. Du löschst sie mit Einstellungen → „Alles zurücksetzen“ oder indem du die App entfernst.</p>
+<p>Bei uns liegen nur Meldungen und Feedback, die du abgeschickt hast. So lässt du sie löschen:</p>
+<ol>
+<li>Schreib eine E-Mail an <a href="mailto:race-hunt@web.de?subject=Meldung%20l%C3%B6schen">race-hunt@web.de</a> mit dem Betreff „Meldung löschen“.</li>
+<li>Schreib dazu, worum es ging und wann du sie ungefähr gesendet hast. Einen Namen enthält die Meldung nicht, anders finden wir sie also nicht.</li>
+<li>Wir löschen sie und geben dir Bescheid. In der nicht öffentlichen Sicherung verschwindet sie spätestens nach 90 Tagen.</li>
+</ol>
+<p>Ohne Anfrage löschen wir Meldungen spätestens 12 Monate, nachdem sie bearbeitet sind.</p>
+
 <h3>Braucht die App meinen Standort?</h3>
 <p>Nein. Du kannst stattdessen Ort oder Postleitzahl eingeben. Wenn du den Standort freigibst, wird er nur auf deinem Gerät verwendet, um Entfernungen zu berechnen.</p>
 

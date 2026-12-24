@@ -1,6 +1,6 @@
 let R=[],PLZ=[],META={};
 // Einstellungen: Datenordner, Teilen-Link und Adresse für „Fehler melden“ (leer = Meldung zum Kopieren)
-const APP_VERSION="v96"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
+const APP_VERSION="v97"; // gleich wie VERSION in service-worker.js; steht in den Einstellungen, damit man sieht, welche Fassung läuft
 // In der iPhone-/Android-App (Capacitor) kommen Laufdaten, Teilen-Links und Kalenderdateien von der Website; ohne Netz gilt die mitgelieferte Kopie
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 // Android-App: andere Wörter, Kalender über Google statt .ics, Zurück-Taste
@@ -1078,12 +1078,13 @@ if(NATIVE&&!ANDROID)["detail","report"].forEach(id=>{const el=$(id),weg=()=>id==
 function zurueck(){
   if(!$("legalsheet").hidden){$("lg-done").click();return true}
   if(!$("datasheet").hidden){$("da-done").click();return true}
+  const wk=$("wk");if(wk&&!wk.hidden){const z=wk.querySelector('[data-wk="zurueck"]');if(z){z.click();return true}return false}   // Begrüßung: einen Schritt zurück
   const offen=[...document.querySelectorAll(".bsheet")].some(x=>!x.hidden);
   if(offen){if($("locsheet").classList.contains("welcome"))return false;closeSheets();return true}
   if(!$("report").hidden){closeReport();return true}
   if(!$("detail").hidden){closeDetail();return true}
   if(!$("field").hidden){$("q").value="";$("q").dispatchEvent(new Event("input",{bubbles:true}));$("field").hidden=true;return true}
-  if(state.tab==="fav"){state.tab="road";save();animNext=true;render();window.scrollTo(0,0);return true}
+  const st=document.querySelector('.nav [data-k="start"]');if(st&&state.tab!=="start"){st.click();window.scrollTo(0,0);return true}   // aus jedem Reiter erst zur Startseite
   return false}
 if(ANDROID){const A=PL("App");if(A)A.addListener("backButton",()=>{if(!zurueck())(A.minimizeApp?A.minimizeApp():A.exitApp())});
 }
