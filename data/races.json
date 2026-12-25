@@ -11948,7 +11948,7 @@
    "reg_close": "2027-09-02",
    "fee": "54,7 km: 119 € bis 30.06.2027, 129 € bis 02.09.2027, Nachmeldung vor Ort 140 €; 27,7 km: 74 € / 84 € / 95 €",
    "start_time": "06:00",
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "source": "https://www.datasport.de/anmeldeservice/ato2027",
    "start_place": null,
    "limit": "54,7 km: 200 Plätze, 27,7 km: 300 Plätze",
@@ -11973,7 +11973,6 @@
    "gear_stand": "Veranstalterseite, noch im Aufbau",
    "gear_warn": "Alpine Erfahrung und Trittsicherheit sind laut Seite unerlässlich. Stöcke sind erlaubt.",
    "gear_note": "Quelle: https://allgaeu-trail.de/",
-   "sold_out": "54,7 km ausgebucht (Limit 200 erreicht, laut Anmeldeportal, Stand 16.12.2026); auf den 27,7 km sind noch 81 Plätze frei.",
    "anmeldung_url": "https://www.datasport.de/anmeldeservice/127/3298/11978/"
   },
   {
