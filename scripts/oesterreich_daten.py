@@ -18,11 +18,29 @@ IN = QUELLE + '/intern/oesterreich/'
 lies = lambda p: json.load(open(p, encoding='utf-8'))
 def schreib(p, d): open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
 
+# ---- „Vor Ort“ und Strecke: die Arbeitsdaten haben eigene Felder, die App zeigt nur extras und course
+def ende(t):   # „(2026) Text“ -> „Text (2026)“
+    t = str(t).strip().rstrip('.')
+    m = re.match(r'\((2026|Stand 2026)\)\s*(.+)', t, re.S)
+    return f'{m[2]} ({m[1]})' if m else t
+def vor_ort(r):
+    teile = []
+    if r.get('bag'): teile.append(ende(r['bag']))
+    if r.get('min_age'):
+        x = ende(r['min_age']); teile.append(x if re.search(r'mindestalter|jahren?\b.*(erlaubt|dürfen|teilnahme|startberechtigt)', x, re.I) else ('Altersklassen: ' if re.match(r'kinder|kids|bambini|knirps|schüler|nachwuchs', x, re.I) else 'Mindestalter: ') + x)
+    if r.get('transfer'): teile.append(ende(r['transfer']))
+    if r.get('extras'): teile.append(ende(r['extras']))
+    if r.get('transit'): teile.append('Anreise: ' + re.sub(r'^Anreise:? ', '', ende(r['transit'])))
+    return '; '.join(x[:1].upper() + x[1:] for x in teile)
+
 # ---- Läufe: österreichisches Arbeitsformat in das App-Format
 def lauf(r):
     bl = r.get('land'); r = {k: v for k, v in r.items() if k not in ('_frage', 'land', 'bezirk')}; r['land'] = 'AT'; r['bl'] = bl
     for d in (r, r.get('prev') or {}):
         if d.get('fee'): d['fee'] = re.sub(r'(?:€|\bEuro) (\d+(?:,\d\d)?)(?:,-)?', r'\1 €', d['fee'])   # „€ 10“ -> „10 €“, sonst fehlt der ab-Preis
+    x = vor_ort(r)
+    if x: r['extras'] = x
+    if not r.get('course') and r.get('surface'): r['course'] = ende(r['surface'])
     e = r.get('elevation')
     if isinstance(e, dict):   # Höhenmeter als Liste passend zu den Strecken
         l = [int(e[k]) if str(e.get(k, '')).isdigit() else None for k in r['distances']]; r.pop('elevation')
